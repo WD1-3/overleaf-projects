@@ -1,0 +1,532 @@
+\section{一元函数积分学}
+
+% 1
+\begin{question}[index=1]
+若 $f(x)$ 的导函数是 $\sin x$,则 $f(x)$ 有一个原函数为
+
+\begin{choices}
+  \item $1+\sin x.$ 
+  \item $1-\sin x.$ 
+  \item $1+\cos x.$ 
+  \item $1-\cos x.$  
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+设$f(x)=\begin{cases}\cos x,x\geqslant0,\\ \sin x,x<0,\end{cases}$$g(x)=\begin{cases}x\sin\frac{1}{x},&x\neq0,\\0,&x=0,\end{cases}$则在$(-\infty+\infty)$上
+
+\begin{choices}
+  \item $f(x)$与$g(x)$都存在原函数.
+  \item $f(x)$与$g(x)$都不存在原函数.
+  \item $f(x)$存在原函数,$g(x)$不存在原函数.
+  \item $f(x)$不存在原函数,$g(x)$存在原函数.  
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+已知$f(x)=\begin{cases}x^{2},&0\leqslant x<1,\\1,&1\leqslant x\leqslant2.\end{cases}$设$F(x)=\int_{1}^{x}f(t)\,\mathrm{d}t(0\leqslant x\leqslant2)$,则$F(x)$为
+
+\begin{choices}
+  \item $\left\{\begin{array}{ll} \frac{1}{3}x^{3}, & 0 \leqslant x < 1, \\ x, & 1 \leqslant x \leqslant 2. \end{array}\right.$
+  \item $\left\{\begin{array}{ll} \frac{1}{3}x^{3}-\frac{1}{3}, & 0 \leqslant x < 1, \\ x, & 1 \leqslant x \leqslant 2. \end{array}\right.$
+  \item $\left\{\begin{array}{ll} \frac{1}{3}x^{3}, & 0 \leqslant x < 1, \\ x-1, & 1 \leqslant x \leqslant 2. \end{array}\right.$
+  \item $\left\{\begin{array}{ll} \frac{1}{3}x^{3}-\frac{1}{3}, & 0 \leqslant x < 1, \\ x-1, & 1 \leqslant x \leqslant 2. \end{array}\right.$  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+设$f(x)=\begin{cases}\eu^{x},&x\leqslant0,\\x^{2}+a,&x>0,\end{cases}$则$F(x)=\int_{-1}^{x}f(t)\,\mathrm{d}t$在$x=0$处
+
+\begin{choices}
+  \item  极限存在但不连续.
+  \item  连续但不可导.
+  \item  可导.
+  \item  是否可导与 $a$ 的取值有关.  
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+设在区间$[a,b]$上$f(x)>0$, $f'(x)<0$, $f''(x)>0$. 令$S_1=\int_a^b f(x)\mathrm{d}x$, $S_2=f(b)(b-a)$, $S_3=\frac{1}{2}[f(a)+f(b)](b-a)$, 则
+
+\begin{choices}
+  \item $S_1<S_2<S_3$.
+  \item $S_2<S_1<S_3$.
+  \item $S_3<S_1<S_2$.
+  \item $S_2<S_3<S_1$.  
+\end{choices}   
+    }{
+    \includegraphics[width=0.3\textwidth]{pics/p3.5.png}
+    }
+
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+设$f(x)$连续,则$\frac{\mathrm{d}}{\mathrm{d}x}\int_{0}^{x}tf(x^{2}-t^{2})\mathrm{d}t=$
+
+\begin{choices}
+  \item $xf(x^{2})$.
+  \item $-xf(x^{2})$.
+  \item $2xf(x^{2})$.
+  \item $-2xf(x^{2})$.  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+设$f(x)$连续,且存在常数$a$,满足$5x^{3}+40=\int_{a}^{x}f(t)\mathrm{d}t$.当$x\rightarrow0$时,$axf(x)$与$c(\tan x-x)^{k}$是等价无穷小,则
+
+\begin{choices}
+  \item $k=3$, $c=4$. 
+  \item $k=2$, $c=-4$. 
+  \item $k=1$, $c=-30$. 
+  \item $k=1$, $c=-90$.  
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+设$a_{n}=\frac{3}{2}\int_{0}^{\frac{n}{n+1}}x^{n-1}\sqrt{1+x^{n}}\mathrm{d}x$,则极限$\lim_{n\to\infty}na_{n}$等于
+
+\begin{choices}
+  \item $(1+\mathrm{e})^{\frac{3}{2}}+1.$
+  \item $(1+\mathrm{e}^{-1})^{\frac{3}{2}}-1.$
+  \item $(1+\mathrm{e}^{-1})^{\frac{3}{2}}+1.$
+  \item $(1+\mathrm{e})^{\frac{3}{2}}-1.$  
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+ $\lim_{n\to\infty}\ln \sqrt[n]{\left(1+\frac{1}{n}\right)^2\left(1+\frac{2}{n}\right)^2\cdots\left(1+\frac{n}{n}\right)^2}$ 等于
+
+\begin{choices}
+  \item $\int_{1}^{2}\ln^{2}x\mathrm{d}x.$ 
+  \item $2\int_{1}^{2}\ln x\mathrm{d}x.$ 
+  \item $2\int_{1}^{2}\ln(1+x)\mathrm{d}x.$ 
+  \item $\int_{1}^{2}\ln^{2}(1+x)\mathrm{d}x.$  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+设$I_{1}=\int_{0}^{\frac{\pi}{2}}\sin(\sin x)\mathrm{d}x,I_{2}=\int_{0}^{\frac{\pi}{2}}\cos(\sin x)\mathrm{d}x$,则
+
+\begin{choices}
+  \item $I_{1}<1<I_{2}$. 
+  \item $1<I_{1}<I_{2}$. 
+  \item $I_{2}<1<I_{1}$. 
+  \item $I_{1}<I_{2}<1$.  
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+设$I=\int_{0}^{\frac{\pi}{4}}\ln\sin x\mathrm{d}x,J=\int_{0}^{\frac{\pi}{4}}\ln\cot x\mathrm{d}x,K=\int_{0}^{\frac{\pi}{4}}\ln\cos x\mathrm{d}x$,则$I,J,K$的大小关系为
+
+\begin{choices}
+  \item $I < J < K$. 
+  \item $I < K < J$. 
+  \item $J < I < K$. 
+  \item $K < J < I$.  
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+设$I_{k}=\int_{0}^{k\pi}\mathrm{e}^{x^{2}}\sin x\mathrm{d}x(k=1,2,3)$,则有
+
+\begin{choices}
+  \item $I_{1}<I_{2}<I_{3}$. 
+  \item $I_{3}<I_{2}<I_{1}$. 
+  \item $I_{2}<I_{3}<I_{1}$. 
+  \item $I_{2}<I_{1}<I_{3}$.  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+曲线 $y=\sin^{\frac{3}{2}}x(0\leqslant x\leqslant\pi)$ 与 $x$ 轴围成的图形绕 $x$ 轴旋转所成的旋转体的体积为
+
+\begin{choices}
+  \item  $\frac{4}{3}$. 
+  \item  $\frac{4}{3}\pi$. 
+  \item  $\frac{4}{3}\pi^{2}$. 
+  \item  $\frac{2}{3}\pi$.  
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  $\int\frac{x+5}{x^{2}-6x+13}\mathrm{d}x=$\blankline
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   $\int \frac{\arcsin x}{x^{2}}\mathrm{d}x=$ \blankline
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  $\int\frac{x^{2}\eu^{x}}{(x+2)^{2}}\mathrm{d}x=$\blankline
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  设$f(x)$是连续函数,且$\int_{0}^{x^{3}-1}f(t)\mathrm{d}t=x-1$,则$f(7)=$\blankline
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  设$f(x)$是连续函数,且$f(x)=x+2\int_{0}^{1}f(t)\mathrm{d}t$,则$f(x)=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+   $\int_{0}^{1}\frac{x\mathrm{d}x}{(2-x^{2})\sqrt{1-x^{2}}}$ = \blankline
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   $\int_{0}^{\pi^{2}}\sqrt{x}\cos\sqrt{x}\mathrm{d}x=$ \blankline
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   $\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}[\cos^{2}x+\int_{0}^{x}\mathrm{e}^{-t^{2}}\mathrm{d}t]\sin^{2}x\mathrm{d}x=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+   $\int_{0}^{\pi} x \sqrt{\cos^{2}x - \cos^{4}x} \mathrm{d}x =$ \blankline .
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  设$a>0$,则$\int_{0}^{2a}x\sqrt{2ax-x^{2}}\mathrm{d}x=$\blankline
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  设$f(x)=x-\int_{0}^{\pi}f(x)\cos x\mathrm{d}x$,则$f(x)=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  设$f(x)$为连续函数,且$\int_{0}^{x}f(t)\mathrm{d}t=3x^{3}-x\int_{-1}^{1}f(t)\mathrm{d}t$,则$f(x)=$\blankline
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+   $\lim _{n \rightarrow \infty} \frac{1}{n^{2}}\left[\sqrt{n^{2}-1}+\sqrt{n^{2}-2^{2}}+\cdots+\sqrt{n^{2}-(n-1)^{2}}\right]=$\blankline
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+    $\lim _ { n \to \infty } { \frac { 1 } { n } } \Big ( { \sqrt { 1 + \cos { \frac { \pi } { n } } } } + { \sqrt { 1 + \cos { \frac { 2 \pi } { n } } } } + \cdots + { \sqrt { 1 + \cos { \frac { n \pi } { n } } } } \Big ) =$ \blankline .
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+   $\lim _{n \rightarrow \infty} \int_{0}^{1} \mathrm{e}^{-x} \sin n x \, \mathrm{d} x=$\blankline
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+  设函数 $f(x)$ 连续,且 $\int_{0}^{x} f(t-x)\mathrm{d}t = (1+x^{2})^{x}-1$,则 $\int_{-1}^{1} f(x)dx = \blankline$.
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  若$\int_{0}^{x}f(t)\,\mathrm{d}t=x\mathrm{e}^{-x}$,则$\int_{1}^{+\infty}\frac{f(\ln x)}{x}\,\mathrm{d}x=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+   $\int_{2}^{+\infty} \frac{\mathrm{d}x}{(x+7) \sqrt{x-2}}=$ \blankline
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+   函数 $y=\frac{x^{2}}{\sqrt{1-x^{2}}}$ 在区间 $\left[\frac{1}{2},\frac{\sqrt{3}}{2}\right]$ 上的平均值为\blankline
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+  由曲线 $y=x+\frac{1}{x}, x=2$ 及 $y=2$ 所围图形的面积S=\blankline
+\end{question}
+\vfill
+\newpage
+
+% 34
+\begin{question}
+  设曲线的极坐标方程为$r=\mathrm{e}^{a\theta}(a>0)$,则该曲线上相应于$\theta$从0变到$2\pi$的一段弧与极轴所围成的图形的面积为\blankline
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+   (数学三不要求) 曲线 $y=\int_{0}^{x}\tan\,t\mathrm{d}t\left(0\leqslant x\leqslant\frac{\pi}{4}\right)$ 的弧长 $s=$ \blankline
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+  (数学三不要求)一根长为1的细棒位于$x$轴的区间[0,1]上,若其线密度$\rho=-x^{2}+2x+1$,则该细棒的质心坐标$\bar{x}=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+   计算$\int_{0}^{1}\frac{f(x)}{\sqrt{x}}\mathrm{d}x$,其中 $f(x)=\int_{1}^{x}\frac{\ln(1+t)}{t}\mathrm{d}t$.
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+   计算积分$\int_{\frac{1}{2}}^{\frac{3}{2}}\frac{\mathrm{d}x}{\sqrt{|x-x^{2}|}}.$
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+求极限 $\lim _{x \rightarrow 0} \frac{\displaystyle\int_{0}^{x}\left[\int_{0}^{u^{2}} \arctan (1+t) \mathrm{d} t\right] \mathrm{d}u}{x(1-\cos x)}$.  
+\end{question}
+\vfill
+\newpage
+
+% 40
+\begin{question}
+  设$f(x)$为非负连续函数,且$f(x)\int_{0}^{x}f(x-t)\mathrm{d}t=\sin^{4}x$,求$f(x)$在$[0,\frac{\pi}{2}]$上的平均值.
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+  设$f(x)$在$x=a$的某邻域内可导,且$f(a)\neq0$,求极限$\lim_{x\to a}\left(\frac{1}{(x-a)f(a)}-\frac{1}{\displaystyle\int_{a}^{x}f(t)\mathrm{d}t}\right)$.
+\end{question}
+\vfill
+\newpage
+
+% 42
+\begin{question}
+   函数 $f(x)$ 在 $[0,+\infty)$ 上可导, $f(0)=0$, 且其反函数为 $g(x)$, 若 $\int_{x}^{x+f(x)} g(t-x)\mathrm{d}t=x^{2}\ln(1+x)$, 求 $f(x)$.
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+  设函数 $S(x)=\int_{0}^{x}\mid\cos t\mid \mathrm{d}t$,
+
+(1) 当 $n$ 为正整数, 且 $n\pi \leqslant x < (n+1)\pi$ 时, 证明 $2n \leqslant S(x) < 2(n+1)$;
+
+(2) 求 $\lim _{x \rightarrow+\infty} \frac{S(x)}{x}$.  
+\end{question}
+\vfill
+\newpage
+
+% 44
+\begin{question}
+  (1) 比较$\int_{0}^{1} \mid \ln t \mid [\ln(1+t)]^{n}\mathrm{d}t$与$\int_{0}^{1}t^{n} \mid \ln t \mid \mathrm{d}t(n=1,2,\cdots)$的大小,说明理由;
+
+(2) 记$u_{n}=\int_{0}^{1} \mid \ln t \mid [\ln(1+t)]^{n}\mathrm{d}t(n=1,2,\cdots)$,求极限$\lim_{n\to\infty}u_{n}$.  
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+  设$f(x)$在$[0,1]$上连续,在$(0,1)$内可导,且满足$f ( 1 ) = k \int _ { 0 } ^{\frac { 1} { k } } x \mathrm { e } ^{1 - x} f ( x ) \mathrm { d } x  ( k > 1 ) .$证明至少存在一点 $\xi \in (0,1)$, 使得 $f'(\xi) = (1-\xi^{-1})f(\xi)$.  
+\end{question}
+\vfill
+\newpage
+
+% 46
+\begin{question}
+  设函数$f(x)$在$[0,3]$上连续,在$(0,3)$内存在二阶导数,且$2 f ( 0 ) = \int _ { 0 } ^{2} f ( x ) \mathrm { d } x = f ( 2 ) + f ( 3 ) .$
+
+(1) 证明存在 $\eta \in (0,2)$, 使得 $f(\eta) = f(0)$;  
+
+(2) 证明存在 $\xi \in (0,3)$, 使得 $f''(\xi)=0$.  
+\end{question}
+\vfill
+
+% 47
+\begin{question}
+  设$f(x)$在$[0,a](a>0)$上连续,且$\int_{0}^{a}f(x)\mathrm{d}x=0$.试证存在$\xi\in(0,a)$,使得$f(a-\xi)=-f(\xi)$.
+\end{question}
+\vfill
+\newpage
+
+% 48
+\begin{question}
+  设$f(x)$在$[0,1]$上连续,证明存在$\xi\in(0,1)$,使$\int_{0}^{\xi}f(t)\mathrm{d}t=(1-\xi)f(\xi)$;若又设$f(x)>0$且单调减,则这种$\xi$是唯一的.
+\end{question}
+\vfill
+
+% 49
+\begin{question}
+  设 $y=f(x)$ 是区间$[0,1]$ 上的任一非负连续函数.
+
+(1)试证存在$x_{0}\in(0,1)$,使得在区间$[0,x_{0}]$上以$f(x_{0})$为高的矩形面积,等于在区间$[x_{0},1]$上以$y=f(x)$为曲边的曲边梯形面积;  
+
+(2)设$f(x)$在区间$(0,1)$内可导,且$f'(x)>-\frac{2f(x)}{x}$,证明(1)中的$x_0$是唯一的.  
+\end{question}
+\vfill
+\newpage
+
+% 50
+\begin{question}
+  设函数 $f(x)$ 在 $[0,1]$ 上有连续一阶导数, 且 $f(0)=0$, 试证至少存在一点 $\xi \in [0,1]$, 使 $f'(\xi)=2\int_{0}^{1}f(x)\mathrm{d}x$.
+\end{question}
+\vfill
+
+% 51
+\begin{question}
+  设函数$f(x)$在$[-l,l]$上连续,在$x=0$处可导,且$f'(0)\neq0$.
+
+(1)证明:对任意$x\in(0,l)$,至少存在$\theta\in(0,1)$,使得$\int _ { 0 } ^{x} f ( t ) \, \mathrm { d } t + \int _ { 0 } ^{- x} f ( t ) \, \mathrm { d } t = x \left[ f ( \theta x ) - f ( - \theta x ) \right] ;$
+
+(2) 求极限 $\lim_{x \to 0^{+}} \theta$.  
+\end{question}
+\vfill
+\newpage
+
+% 52
+\begin{question}
+  设$f(x)$在$[0,2\pi]$上具有二阶连续导数,且$f''(x)\geqslant0$,证明:$\int _ { 0 } ^{2 \pi} f ( x ) \cos \, x \mathrm{d} x \geqslant 0 .$
+\end{question}
+\vfill
+
+% 53
+\begin{question}
+  设函数 $f(x)$ 在区间 $[0,1]$ 上可导, 且 $|f'(x)| < M$, 证明:$\left| \int _ { 0 } ^{1} f ( x ) \mathrm { d } x - { \frac { 1 } { n } } \sum _ { k = 1 } ^{n} f ( { \frac { k } { n } } ) \right| \leqslant { \frac { M } { 2 n } } .$
+\end{question}
+\vfill
+\newpage
+
+% 54
+\begin{question}
+  设$f(x)$满足$f(1)=1$, $f'(x)=\frac{1}{x^2+f^2(x)}(x\geqslant1)$,试证$\lim_{x\to+\infty}f(x)$存在且不超过$1+\frac{\pi}{4}$.
+\end{question}
+\vfill
+
+% 55
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+   (数学三不要求)一容器的内侧是由图中曲线绕$y$轴旋转一周而成的曲面,该曲线由$x^{2}+y^{2}=2y\left(y\geqslant\frac{1}{2}\right)$与$x^{2}+y^{2}=1\left(y\leqslant\frac{1}{2}\right)$连接而成.
+
+(1) 求容器的容积;
+
+(2) 若将容器内盛满的水从容器顶部全部抽出, 至少需要做多少功?
+
+(长度单位: $\mathrm{m}$, 重力加速度为 $g \, \mathrm{m/s^{2}}$, 水的密度为 $10^{3} \mathrm{kg} / \mathrm{m}^{3}$).
+    }{
+    \includegraphics[width=0.3\textwidth]{pics/p3.55.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 56
+\begin{question}
+  (数学三不要求)设曲线$L$的方程为$y=\frac{1}{4}x^{2}-\frac{1}{2}\ln x(1\leqslant x\leqslant \eu).$
+
+(1) 求 $L$ 的弧长;
+
+(2) 设 $D$ 是由曲线 $L$, 直线 $x=1, x=\eu$ 及 $x$ 轴所围成的平面图形. 求 $D$ 的形心的横坐标.  
+\end{question}
+\vfill
+
+% 57
+\begin{question}
+  求曲线 $y=3-|x^{2}-1|$ 与 $x$ 轴围成的封闭图形绕直线 $y=3$ 旋转所得的旋转体体积.
+\end{question}
+\vfill
+\newpage
+
+% 58
+\begin{question}
+   设有抛物线 $\Gamma$: $y=a-bx^{2}(a>0,b>0)$, 试确定常数 $a$,$b$ 的值, 使得
+
+(1) $\Gamma$ 与直线 $y=x+1$ 相切;
+
+(2) $\Gamma$ 与 $x$ 轴所围图形绕 $y$ 轴旋转所得旋转体体积最大,  
+\end{question}
+\vfill
+
+% 59
+\begin{question}
+  设曲线 $y=\frac{1}{x}$ 与直线 $y=x$ 及 $y=2$ 所围区域为 $D$,
+
+(1) 求区域 $D$ 分别绕 $x$ 轴和 $y$ 轴旋转所得旋转体的体积;
+
+(2) 求区域 $D$ 分别绕 $x=2$ 和 $y=2$ 旋转所得旋转体的体积.  
+\end{question}
+\vfill
+\newpage
+
+% 60
+\begin{question}
+  求曲线 $y=x^{2}$ 与直线 $y=x$ 所围区域 $D$ 绕直线 $y=x$ 旋转一周所得旋转体的体积.
+\end{question}
+\vfill
+
+% 61
+\begin{question}
+  设平面域$D$由曲线$r=(1+\cos\theta)$所围成,试求
+
+(1) 区域 $D$ 的面积;
+
+(2) 区域 $D$ 绕极轴旋转一周所得旋转体的体积.  
+\end{question}
+\vfill
+
+\newpage

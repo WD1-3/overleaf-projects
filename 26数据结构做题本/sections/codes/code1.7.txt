@@ -1,0 +1,8 @@
+void combineSort(int i, int j) {
+    if (i != j) {
+        int k = (i + j) / 2;
+        combineSort(i, k);
+        combineSort(k + 1, j);
+        combine(i, j, k); //本函数的时间复杂度为 O(n)
+    }
+}

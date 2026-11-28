@@ -1,0 +1,274 @@
+\section{散列(Hash)表}
+
+% 1
+\begin{question}[index=1]
+   Hash 函数有一个共同的性质, 即函数值应当尽量以取其值域的每个值\pp
+
+  \begin{choices}
+    \item  最大概率
+    \item  最小概率
+    \item  平均概率
+    \item  同等概率
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   哈希表构建时采用线性探测法处理冲突, 在某关键字查找成功的情况下, 所探测的多个位置上的关键字\pp
+
+  \begin{choices}
+    \item  不一定都是同义词
+    \item  一定是同义词
+    \item  一定都不是同义词
+    \item  必然有序
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   理论上, 散列表的平均比较次数为\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  n
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   下面关于哈希(Hash)查找的说法正确的是\pp
+
+  \begin{choices}
+    \item  哈希函数构造越复杂越好, 因为这样随机性好, 冲突小
+    \item  除留余数法是所有哈希函数中最好的
+    \item  不存在特别好与坏的哈希函数, 要视情况而定
+    \item  若要在哈希表中删去一个元素, 不管用什么方法解决冲突, 都只需简单将该元素删去即可
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   下列关于散列冲突的说法中, 正确的是\pp
+
+  \begin{choices}
+    \item  再散列在处理冲突时不会产生“堆积”现象
+    \item  在哈希表中进行查找是不需要进行关键字比较的
+    \item  散列函数选的好可以减少冲突现象
+    \item  采用线性探测法处理冲突时, 所有同义词在散列表中一定相邻
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   设哈希表长为13, 哈希函数是 $H(key) = key \% 13$，表中已有关键字18, 39, 75, 93共4个，现要将关键字为70的结点加到表中，用伪随机探测再散列法解决冲突，使用的伪随机序列为5, 8, 3, 9, 7, 1, 6, 4, 2, 11, 13, 21，则放入的位置是\pp
+
+  \begin{choices}
+    \item  8
+    \item  11
+    \item  7
+    \item  5
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   从19个有序的元素中查找其中某个元素，共进行了6次元素之间的比较，则采用的查找算法可能是\pp
+\begin{choices}[label = \Roman*]
+  \item 折半查找
+  \item 二叉排序树查找
+  \item 顺序查找
+  \item 哈希查找
+\end{choices}
+  \begin{choices}
+    \item  仅I
+    \item  I和II
+    \item  II、III和IV
+    \item  II和IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   对线性表(7, 34, 55, 25, 64, 46, 20, 10)进行散列存储时，用链地址法构造散列表，若选用 $H(key) = key \mod 9$ 作为散列函数，则散列地址为1的元素有个\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   设哈希表长为12，哈希函数为 $H(key) = key \mod 11$，表中已有数据关键字为26, 16, 50, 68共4个。现要将关键字为38的结点加到列表中，用线性探测再散列解决冲突，则放入的位置是\pp
+
+  \begin{choices}
+    \item  3
+    \item  5
+    \item  7
+    \item  9
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   采用链地址法解决冲突的哈希表中，查找成功的平均查找长度\pp
+
+  \begin{choices}
+    \item  直接与关键字个数有关
+    \item  直接与装填因子有关
+    \item  直接与表的容量有关
+    \item  直接与哈希函数有关
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   设哈希表 $m=14$，哈希函数 $H(key) = key \mod 7$。表中已有 4 个结点：ADDR(15) = 1，ADDR(38) = 3，ADDR(61) = 5；ADDR(84) = 0，其余地址为空。如用二次探测再用哈希法解决冲突，关键字为 68 的结点的地址是\pp
+
+  \begin{choices}
+    \item  3
+    \item  5
+    \item  6
+    \item  8
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   已知一个线性表（1，13，12，34，38，33，27，22），假定采用 $H(k) = k \mod 11$ 计算散列地址进行散列存储，若用链地址法处理冲突，则查找成功的平均查找长度为\pp
+
+  \begin{choices}
+    \item  1
+    \item  9/8
+    \item  13/11
+    \item  13/8
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   假定有 $k$ 个关键字互为同义词，若用线性探测法把这 $k$ 个关键字存入散列表中，至少要进行次探测\pp
+
+  \begin{choices}
+    \item  $k-1$ 次
+    \item  $k$ 次
+    \item  $k+1$ 次
+    \item  $k(k+1)/2$ 次
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   采用开放定址法解决冲突的哈希查找中，发生集聚的原因主要是\pp
+
+  \begin{choices}
+    \item  数据元素过多
+    \item  负载因子过大
+    \item  哈希函数选择不当
+    \item  解决冲突的算法选择不好
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   下列说法中正确的是\pp
+
+  \begin{choices}
+    \item  散列函数越复杂越好，因为这样随机性好，冲突概率小
+    \item  在散列查找中，“比较”操作一般也是不可避免的
+    \item  若散列表的负载因子小于 1，则可避免碰撞的产生
+    \item  若装填因子为 1，则向散列表中散列元素时一定会产生冲突
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  (2011)为提高散列（Hash）表的查找效率，可以采取的正确措施是\pp
+\begin{choices}[label = \Roman*]
+  \item 增大装填（载）因子
+  \item 设计冲突（碰撞）少的散列函数
+  \item 处理冲突（碰撞）时避免产生聚集（堆积）现象
+\end{choices}
+  \begin{choices}
+    \item  仅I
+    \item  仅II
+    \item  仅I、II
+    \item  仅II、III
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  (2014)用哈希（散列）方法处理冲突（碰撞）时可能出现堆积（聚集）现象，下列选项中，会受堆积现象直接影响的是\pp
+
+  \begin{choices}
+    \item  存储效率
+    \item  散列函数
+    \item  装填（装载）因子
+    \item  平均查找长度
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  (2018)现有长度为7、初始为空的散列表$HT$，散列函数$H(k)=k\%7$，用线性探测再散列法解决冲突。将关键字22，43，15依次插入到$HT$后，查找成功的平均查找长度是\pp
+
+  \begin{choices}
+    \item  1.5
+    \item  1.6
+    \item  2
+    \item  3
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+  (2019)现有长度为11且初始为空的散列表$HT$，散列函数是$H(key)=key\%7$，采用线性探查（线性探测再散列）法解决冲突将关键字序列（87，40，30，6，11，22，98，20）依次插入到$HT$后，$HT$查找失败的平均查找长度是\pp
+
+  \begin{choices}
+    \item  4
+    \item  5.25
+    \item  6
+    \item  6.29
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+  (2010)将关键字序列（7，8，30，11，18，9，14）散列存储到散列表中。散列表的存储空间是一个下标从0开始的一维数组，散列函数为：$H(key)=(key×3)mod7$，处理冲突采用线性探测再散列法，要求装填（载）因子为0.7。请回答下列问题。
+
+(1) 请画出所构造的散列表。
+
+(2) 分别计算等概率情况下查找成功和查找不成功的平均查找长度
+\end{question}
+\vfill
+
+\newpage

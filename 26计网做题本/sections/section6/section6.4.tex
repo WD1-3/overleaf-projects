@@ -1,0 +1,209 @@
+\section{电子邮件}
+% 1
+\begin{question}[index=1]
+ SMTP 和 POP3 分别基于传输层的\pp 协议
+
+\begin{choices}
+  \item  TCP、TCP
+  \item  TCP、UDP
+  \item  UDP、UDP
+  \item  UDP、UDP
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列关于POP3 协议的说法，错误的是\pp
+
+\begin{choices}
+  \item  接收邮件后是否将邮件保存在服务器上由服务器而非客户端决定
+  \item  POP3 协议不能直接传输二进制文件
+  \item  TCP 连接建立之后，才能建立 POP3 会话连接
+  \item  建立 POP3 连接时需要先完成用户的身份认证
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+用户代理只能发送而不能接收电子邮件时，可能是\pp 地址错误
+
+\begin{choices}
+  \item  POP3
+  \item  SMTP
+  \item  HTTP
+  \item  E-Mail
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+通过浏览器采用基于 WEB 的方式发送邮件时，邮件保存到发送邮件服务器使用\pp 的协议， 邮件从发送邮件服务器发送到接收邮件服务器使用\pp 协议
+
+\begin{choices}
+  \item  HTTP、HTTP
+  \item  HTTP、SMTP
+  \item  SMTP、SNMP
+  \item  SNMP、HTTP
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+能够支持电子邮件内容采用中文的协议是\pp 
+
+\begin{choices}
+  \item  SMTP
+  \item  MIME
+  \item  POP3
+  \item  IMAP
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ MIME 在电子邮件功能中的作用是\pp 
+
+\begin{choices}
+  \item  发送电子邮件
+  \item  接收电子邮件
+  \item  支持多种字符集和各种附件
+  \item  电子邮件邮箱管理
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ IMAP 协议从功能上与哪个协议最接近\pp 
+
+\begin{choices}
+  \item  SMTP
+  \item  MIME
+  \item  HTTP
+  \item  POP
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下列协议中不能用于从邮件服务器接收电子邮件的是\pp 
+
+\begin{choices}
+  \item  HTTP
+  \item  POP3
+  \item  IMAP
+  \item  SMTP
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+在 Chrome 中使用 Gmail 中向邮件服务器发送邮件时, 使用的是\pp 协议
+
+\begin{choices}
+  \item  HTTP
+  \item  POP3
+  \item  P2P
+  \item  SMTP
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+下列关于电子邮件格式的描述，错误的是\pp 
+
+\begin{choices}
+  \item  电子邮件包含首部和主体两部分
+  \item  邮件地址中的用户名在邮件服务器上必须是唯一的
+  \item  邮件首部中的From、To 和Subject 字段必填，且需要用户手动填写
+  \item  MIME 协议支持电子邮件传输图像、音频及视频等非ASCII 码文件
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  为什么 HTTP、SMTP 及 POP3 都运行在 TCP，而不是 UDP 上?
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+  电子邮件协议 HTTP、SMTP 及 POP3 都基于传输层 TCP 协议，为什么会出现邮件发送失败的情况？接收方如果收不到邮件，可能是什么问题？
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+(2012)若用户1与用户2之间发送和接收电子邮件的过程如下图所示，则图中\circlednumber{1}、\circlednumber{2}、\circlednumber{3}阶段 分别使用的应用层协议可以是\pp 
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p6.4.13.png}
+\end{center}
+\begin{choices}
+  \item  SMTP、SMTP、SMTP
+  \item  POP3、SMTP、POP3
+  \item  POP3、SMTP、SMTP
+  \item  SMTP、SMTP、POP3
+\end{choices}
+\end{question}
+\vfill
+\newpage
+\newpage
+
+% 14
+\begin{question}
+(2013)下列关于SMTP协议的叙述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  只支持传输 7 比特 ASCII 码内容 
+  \item  支持在邮件服务器之间发送邮件 
+  \item  支持从用户代理向邮件服务器发送邮件 
+  \item  支持从邮件服务器向用户代理发送邮件 
+\end{choices}
+\begin{choices}
+  \item  仅 I、II 和 III
+  \item  仅 I、II 和 IV
+  \item  仅 I、III 和 IV
+  \item  仅 II、III 和 IV
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+(2015)通过POP3协议接收邮件时，使用的传输层服务类型是\pp 
+
+\begin{choices}
+  \item  无连接不可靠的数据传输服务
+  \item  无连接可靠的数据传输服务
+  \item  有连接不可靠的数据传输服务
+  \item  有连接可靠的数据传输服务
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+(2018)无须转换即可由SMTP 协议直接传输的内容是\pp 
+
+\begin{choices}
+  \item  JPEG图像
+  \item  MPEG视频
+  \item  EXE文件
+  \item  ASCII文本
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

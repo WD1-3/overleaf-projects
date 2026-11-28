@@ -1,0 +1,89 @@
+\section{存储器层次结构}
+% 1
+\begin{question}[index=1]
+对于下列代码，以下哪种改变使其具有更好的局部性\pp 
+\VerbatimInput[fontsize=\small]{codes/code3.2.1.txt}
+\begin{choices}
+  \item  将第2行与第3行互换
+  \item  将第2行与第4行互换
+  \item  将第5行改为：sum += a[i][k][i];
+  \item  将第5行改为：sum += a[j][i][k];
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+关于这段代码中体现出的时间局部性和空间局部性。以下说法中正确的是\pp 
+\VerbatimInput[fontsize=\small]{codes/code3.2.2.txt}
+\begin{choices}
+  \item  对于变量i和sum的访问体现出较好的时间局部性，对数组arr的访问仅体现出空间局部性
+  \item  对于变量i和sum的访问体现出了较好的空间局部性
+  \item  对于变量i、sum的访问体现出了较好的时间局部性，对数组arr的访问体现出了较好的时间和空间局部性
+  \item  对于变量i、sum和数组arr的访问体现出了较好的空间局部性
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+以下哪种存储器与CPU没有直接数据通路\pp 
+
+\begin{choices}
+  \item  内存
+  \item  Cache
+  \item  硬盘
+  \item  寄存器
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+层次化存储器结构的设计依据的原理是\pp 
+
+\begin{choices}
+  \item  存储器周期性
+  \item  存储器强制性
+  \item  访存局部性
+  \item  容量实效性
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+ CPU 可直接由地址访问的存储器是\pp 
+
+\begin{choices}
+  \item  虚拟存储器
+  \item  磁盘存储器
+  \item  磁带存储器
+  \item  主存储器
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+  对于下列三个函数，数组按行优先的方式存储，均在相同条件下运行。请你结合局部性原理对其运行效率进行排序，并说明原因
+\VerbatimInput[fontsize=\small]{codes/code3.2.6.txt}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+(2017)某C语言程序段如下，下列关于数组a的访问局部性的描述中，正确的是\pp 
+\VerbatimInput[fontsize=\small]{codes/code3.2.7.txt}
+\begin{choices}
+  \item  时间局部性和空间局部性皆有
+  \item  无时间局部性，有空间局部性
+  \item  有时间局部性，无空间局部性
+  \item  时间局部性和空间局部性皆无
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

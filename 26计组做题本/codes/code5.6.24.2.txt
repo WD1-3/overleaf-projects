@@ -1,0 +1,16 @@
+08048440: 55                            push %ebp
+08048441: 89 e5                         mov %esp,%ebp
+08048443: 83 ec 10                      sub $0x10,%esp
+08048446: c7 45 fc 00 00 00 00          movl $0x0,-0x4(%ebp)
+0804845d: eb la                         jmp 08048469<sum+0x29>
+0804845f: 8b 45 fc                      mov -0x4(%ebp),%eax
+08048452: 8b 14 05 ab 97 04 08          mov 0x80497ab,(%eax,4),%edx
+08048459: a1 af 97 04 08                mov 0x80497af, %eax
+0804845e: 01d0                          add %edx,%eax
+08048460: a3 af 97 04 08                mov %edx, 0x80497af
+08048465: 83 45 fc 01                   addl $0x1, -0x4(%ebp)
+08048469: 83 7d fc 03                   cmpl $0x3, -0x4(%ebp)
+0804846d: 7e e0                         jle 0804845f<sum+0xf>
+0804846f: a1 f0 96 04 08                mov 0x80497af, %eax
+08048474: c9                            leave
+08048475: c8                            ret

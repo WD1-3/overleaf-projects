@@ -13,62 +13,45 @@ jobs:
       matrix:
         project: 
           - name: "26李艳芳900题"
-            url: "https://www.overleaf.com/project/6938153fa7bfe48a96682edd/download/zip"
             ename: "liyanfang"
           - name: "26李林880题"
-            url: "https://www.overleaf.com/project/693952b82ab4edb0635d9a6d/download/zip"
             ename: "lilin"
           - name: "26武忠祥高数严选题"
-            url: "https://www.overleaf.com/project/69426cb371b752e36a043752/download/zip"
             ename: "wuzhongxiang"
           - name: "26周洋鑫考点全刷800题"
-            url: "https://www.overleaf.com/project/694273ca0004cd133c015538/download/zip"
             ename: "zhouyangxin"
           - name: "26数据结构做题本"
-            url: "https://www.overleaf.com/project/693c1bd1b7757c632e5994dc/download/zip"
             ename: "datastructure"
           - name: "26操作系统做题本"
-            url: "https://www.overleaf.com/project/693e433b3844a5658596ea38/download/zip"
             ename: "system"
           - name: "26计组做题本"
-            url: "https://www.overleaf.com/project/695604664269680786fd1eb2/download/zip"
             ename: "construct"
           - name: "26计网做题本"
-            url: "https://www.overleaf.com/project/69562d74426968078605fec3/download/zip"
             ename: "network"
           - name: "24数学模拟卷"
-            url: "https://www.overleaf.com/project/69510f5b2a2da77347ae2c01/download/zip"
             sub: true
             ename: "mathpaper24"
           - name: "25数学模拟卷"
-            url: "https://www.overleaf.com/project/695c75ec0dc61c016dfe9644/download/zip"
             sub: true
             ename: "mathpaper25"
           - name: "26数学模拟卷"
-            url: "https://www.overleaf.com/project/695c76428d7895ec31ce2b07/download/zip"
             sub: true
             ename: "mathpaper26"
           - name: "27数学模拟卷"
-            url: "https://cn.overleaf.com/project/6a9685aeca88a979c0345877/download/zip"
             sub: true
             ename: "mathpaper27"
           - name: "数学历年真题"
-            url: "https://www.overleaf.com/project/69526b934d1938e26c9773a3/download/zip"
             sub: true
             ename: "mathpaper"
           - name: '计算机历年真题'
-            url: 'https://www.overleaf.com/project/69623fdc0818cdd3f98a1e7d/download/zip'
             sub: true
             c: true
             ename: "computerpaper"
           - name: "线性代数陈建龙"
-            url: "https://www.overleaf.com/project/694a85dbedca3140fd82fa92/download/zip"
             ename: "chenjianlong"
           - name: "茆书概率论"
-            url: "https://www.overleaf.com/project/695098b32c6528541a5d30a4/download/zip"
             ename: "maoshisong"
           - name: "黄炜概率论"
-            url: "https://www.overleaf.com/project/695519924fd1d15c372fa6eb/download/zip"
             ename: "huangwei"
     
     steps:
@@ -76,14 +59,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
-      
-      - name: Clone source
-        run: |
-          PROJECT_NAME="${{ matrix.project.name }}"
-          PROJECT_URL="${{ matrix.project.url }}"
-          
-          curl -H "Cookie: ${{ secrets.COOKIE }}" "$PROJECT_URL" -o "$PROJECT_NAME.zip"
-          unzip "./$PROJECT_NAME.zip" -d "./$PROJECT_NAME"
 
       - name: Setup compile script for sub projects
         run: |

@@ -1,0 +1,812 @@
+\section{$n$维向量}
+
+\subsection{自测题}
+
+\subsubsection{填空题}
+
+% 1
+\begin{question}[index=1]
+  设向量 $\alpha=\begin{pmatrix}3\\5\\1\\2\end{pmatrix}$, $\beta=\begin{pmatrix}-1\\2\\3\\0\end{pmatrix}$, 并且 $2\alpha+\eta=3\beta$, 则 $\eta=$\blankline
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  向量组 $\alpha_{1}=\begin{pmatrix}1\\2\\3\\4\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix}2\\3\\4\\5\end{pmatrix}$, $\alpha_{3}=\begin{pmatrix}3\\4\\5\\6\end{pmatrix}$, $\alpha_{4}=\begin{pmatrix}4\\5\\6\\7\end{pmatrix}$ 的秩为\blankline
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  若向量组 $\alpha_{1}=\begin{pmatrix} 1\\ 2\\ 3\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix} 2\\ 1\\ 0\end{pmatrix}$, $\alpha_{3}=\begin{pmatrix} 5\\ a\\ 5\end{pmatrix}$ 的秩为 2, 则参数 $a$ 的值为 \blankline
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  向量组 $\alpha_{1}=\begin{pmatrix} 1\\ 2\\ 1\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix}-1\\ 1\\ 0\end{pmatrix}$, $\alpha_{3}=\begin{pmatrix} 1\\ 5\\ 2\end{pmatrix}$ 是线性\blankline 关的.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  已知向量组 $\alpha=(a,0,b)$, $\beta=(2,4,3)$, $\gamma=(1,3,2)$ 线性相关, 则参数 $a,b$ 满足条件 \blankline
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  设 $A=\begin{pmatrix}1&2&-2\\2&1&2\\3&0&4\end{pmatrix}$, $\alpha=\begin{pmatrix}a\\1\\1\end{pmatrix}$, 若 $A\alpha$, $\alpha$ 线性相关, 则 $a=$ \blankline
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设矩阵 $A=\begin{pmatrix}1&0&1\\1&1&2\\ 0&1&1\end{pmatrix}$, $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 为线性无关的 3 维列向量, 则向量组 $A\alpha_{1}$, $A\alpha_{2}$, $A\alpha_{3}$ 的秩为 \blankline
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 与 $\beta_{1}$, $\beta_{2}$ 满足 $\alpha_{1}=\beta_{1}+\beta_{2}$, $\alpha_{2}=2\beta_{1}-\beta_{2}$, $\alpha_{3}=2\beta_{1}+5\beta_{2}$, 则向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 一定线性\blankline 关.
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  设向量组 $\beta_{1}$, $\beta_{2}$, $\beta_{3}$ 线性无关, 并且 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 与 $\beta_{1}$, $\beta_{2}$, $\beta_{3}$ 满足 $\alpha_{1}=\beta_{1}+\beta_{2}+\beta_{3}$, $\alpha_{2}=\beta_{1}-\beta_{2}+\beta_{3}$, $\alpha_{3}=2\beta_{1}+\beta_{2}+a\beta_{3}$. 若 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 与 $\beta_{1}$, $\beta_{2}$, $\beta_{3}$ 等价, 则参数 $a$ 满足条件\blankline
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  矩阵 $A=\begin{pmatrix}0&1&0&4\\2&0&0&5\\0&0&3&6\\0&0&0&0\end{pmatrix}$ 的列向量组的一个极大无关组为 \blankline
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  矩阵 $A$ 与上小题相同, 则 $A$ 的行向量组的一个极大无关组为\blankline
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  向量空间 $V=\{(x,y,z)\mid x+y+z=0\}$ 的一组基是\blankline
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  向量空间 $V=\left\{(x,y,z) \Bigl| \begin{array}{l}
+      x + y + z = 0 \\
+      x -y - z = 0
+  \end{array}\right\}$ 的一组基是\blankline
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  向量空间 $\mathbf{R}^{2}$ 中向量 $\eta=\begin{pmatrix}1\\3\end{pmatrix}$ 在 $\mathbf{R}^{2}$ 的基 $\alpha_{1}=\begin{pmatrix}2\\3\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix}1\\2\end{pmatrix}$ 下的坐标是\blankline
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  向量空间 $\mathbf{R}^{2}$ 的从基 $\alpha_{1}=\begin{pmatrix} 2 \\ 3 \end{pmatrix}$, $\alpha_{2}=\begin{pmatrix} 1 \\ 3 \end{pmatrix}$ 到基 $\beta_{1}=\begin{pmatrix} 2 \\ 1 \end{pmatrix}$, $\beta_{2}=\begin{pmatrix} 1 \\ 2 \end{pmatrix}$ 的过渡矩阵是\blankline
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  设$\alpha_{1}=\begin{pmatrix}1\\0\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix}1\\1\end{pmatrix}$; $\beta_{1}=\begin{pmatrix}1\\2\end{pmatrix}$, $\beta_{2}=\begin{pmatrix}2\\1\end{pmatrix}$, 若$\gamma$在基$\alpha_{1}$, $\alpha_{2}$下的坐标向量是$\begin{pmatrix}2\\3\end{pmatrix}$, 则 $\gamma$ 在基 $\beta_{1}$, $\beta_{2}$ 下的坐标向量是 \blankline
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  若向量 $\alpha_{1}=\begin{pmatrix}1 \\ s\end{pmatrix}$ 与 $\alpha_{2}=\begin{pmatrix}t \\ 2\end{pmatrix}$ 正交, 则 $s, t$ 满足条件 \blankline
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  与向量组 $\alpha_{1}=\begin{pmatrix}1\\2\\2\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix}2\\1\\1\end{pmatrix}$ 等价的一个标准正交向量组是\blankline
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$是$\mathbf{R}^{3}$的标准正交基, 其中$\alpha_{1}=\left(\frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}}\right)^{\mathrm{T}}$, $\alpha_{2}=\left(-\frac{1}{\sqrt{6}}, -\frac{1}{\sqrt{6}}, \frac{2}{\sqrt{6}}\right)^{\mathrm{T}}$. 则$\alpha_{3}=$\blankline
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  若矩阵 $A=\begin{pmatrix}a & b \\ c & a+2\end{pmatrix}$ 是正交矩阵, 则参数 $a, b, c$ 满足条件 \blankline
+\end{question}
+\vfill
+
+
+\subsubsection{选择题}
+
+
+% 1
+\begin{question}[index=1]
+已知向量 $\alpha_{1}=\begin{pmatrix} 1\\ 2\\ 3\end{pmatrix}, \alpha_{2}=\begin{pmatrix} 2\\ 1\\ 1\end{pmatrix}, \beta_{1}=\begin{pmatrix} 2\\ 5\\ 9\end{pmatrix}, \beta_{2}=\begin{pmatrix} 1\\ 0\\ 1\end{pmatrix}$, 若 $\gamma$ 既可由 $\alpha_{1}, \alpha_{2}$ 线性表示, 也可由 $\beta_{1}, \beta_{2}$ 线性表示, 则 $\gamma=$ \pp
+
+\begin{choices}
+  \item  $k\begin{pmatrix}3\\3\\4\end{pmatrix}$, $k$任意;
+  \item  $k\begin{pmatrix}3\\5\\10\end{pmatrix}$, $k$任意;
+  \item  $k\begin{pmatrix}-1\\1\\2\end{pmatrix}$, $k$任意;
+  \item  $k\begin{pmatrix}1\\5\\8\end{pmatrix}$, $k$任意.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 2
+\begin{question}
+已知直线 $l_{1}:\frac{x-a_{2}}{a_{1}}=\frac{y-b_{2}}{b_{1}}=\frac{z-c_{2}}{c_{1}}$ 与直线 $l_{2}:\frac{x-a_{3}}{a_{2}}=\frac{y-b_{3}}{b_{2}}=\frac{z-c_{3}}{c_{2}}$ 相交于一点, 记向量 $\alpha_{i}=\begin{pmatrix}a_{i} \\ b_{i} \\ c_{i}\end{pmatrix}$, $i=1,2,3$, 则 \pp 
+
+\begin{choices}
+  \item  $\alpha_{1}$ 可由 $\alpha_{2}, \alpha_{3}$ 线性表示;
+  \item  $\alpha_{2}$ 可由 $\alpha_{1}, \alpha_{3}$ 线性表示;
+  \item  $\alpha_{3}$ 可由 $\alpha_{1}, \alpha_{2}$ 线性表示;
+  \item  $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性无关.
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 线性无关的充分必要条件是\pp
+
+\begin{choices}
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中任意向量都不是零向量;
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中任意两个向量的分量都不成比例;
+  \item  由 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 构成的矩阵中有一个 $s$ 阶子式不为零;
+  \item  由 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 构成的矩阵中任意 $s$ 阶子式都不为零.
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 的秩为 $r$ 的充分必要条件是\pp
+
+\begin{choices}
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中任意 $r$ 个向量线性无关;
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中存在 $r$ 个线性无关的向量;
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中任意 $r+1$ 个向量线性相关;
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中存在 $r$ 个线性无关的向量, 但任意 $r+1$ 个向量线性相关.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+设$A$为$s \times n$矩阵,则\pp
+
+\begin{choices}
+  \item  当 $A$ 的行向量组的秩为 $r$ 时, $A$ 的列向量组的秩也为 $r$; 
+  \item  当 $A$ 的行向量组的秩为 $s$ 时, $A$ 的列向量组的秩为 $n$; 
+  \item  当 $A$ 的行向量组线性无关时, $A$ 的列向量组也线性无关; 
+  \item  当 $A$ 的行向量组线性相关时, $A$ 的列向量组也线性相关.
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+设向量组I: $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 可由向量组II: $\beta_{1}, \beta_{2}, \cdots, \beta_{t}$ 线性表示, 则\pp
+
+\begin{choices}
+  \item  当 $s < t$ 时, 向量组 I 必线性无关;
+  \item  当 $s < t$ 时, 向量组 II 必线性无关;
+  \item  当 $s > t$ 时, 向量组 I 必线性相关;
+  \item  当 $s > t$ 时, 向量组 II 必线性相关.
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 线性无关的充分必要条件是\pp
+
+\begin{choices}
+  \item  存在全为零的数 $k_{1}, k_{2}, \cdots, k_{s}$, 使得 $k_{1} \alpha_{1} + k_{2} \alpha_{2} + \cdots + k_{s} \alpha_{s} = 0$; 
+  \item  当 $k_{1} \alpha_{1} + k_{2} \alpha_{2} + \cdots + k_{s} \alpha_{s} \neq 0$ 时, $k_{1}, k_{2}, \cdots, k_{s}$ 不全为零; 
+  \item  $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 中任意一个向量都不能由其余 $s-1$ 个向量线性表示; 
+  \item  $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 中存在一个向量不能由其余 $s-1$ 个向量线性表示.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+设向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $\alpha_{4}$ 线性无关, 则 \pp
+
+\begin{choices}
+  \item  $\alpha_{1}+\alpha_{2}$, $\alpha_{2}+\alpha_{3}$, $\alpha_{3}+\alpha_{4}$, $\alpha_{4}+\alpha_{1}$ 线性无关;
+  \item  $\alpha_{1}-\alpha_{2}$, $\alpha_{2}-\alpha_{3}$, $\alpha_{3}-\alpha_{4}$, $\alpha_{4}-\alpha_{1}$ 线性无关;
+  \item  $\alpha_{1}+\alpha_{2}$, $\alpha_{3}-\alpha_{2}$, $\alpha_{4}-\alpha_{3}$, $\alpha_{4}+\alpha_{1}$ 线性无关;
+  \item  $\alpha_{1}+\alpha_{2}$, $\alpha_{2}+\alpha_{3}$, $\alpha_{3}+\alpha_{4}$, $\alpha_{4}-\alpha_{1}$ 线性无关.
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+设$\alpha_{1}=\begin{pmatrix}\lambda \\ 1 \\ 1\end{pmatrix}, \alpha_{2}=\begin{pmatrix}1 \\ \lambda \\ 1\end{pmatrix}, \alpha_{3}=\begin{pmatrix}1 \\ 1 \\ \lambda\end{pmatrix}, \alpha_{4}=\begin{pmatrix}1 \\ \lambda \\ \lambda^2 \end{pmatrix}, \text { 若 } \alpha_{1}, \alpha_{2}, \alpha_{3} \text { 与 } \alpha_{1}, \alpha_{2}, \alpha_{4} \text { 等 价, 则 \pp . }$
+
+\begin{choices}
+  \item  $\lambda=0$ 或 $\lambda=1$;
+  \item  $\lambda\neq-1$;
+  \item  $\lambda\neq-1$ 且 $\lambda\neq-2$;
+  \item  $\lambda\neq-2$.
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+设$n$维列向量组$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$线性无关, 则$n$维列向量组$\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{s}$线性无关的充分必要条件为\pp
+
+\begin{choices}
+  \item  向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 可以由向量组 $\beta_{1}, \beta_{2}, \cdots, \beta_{s}$ 线性表示;
+  \item  向量组 $\beta_{1}, \beta_{2}, \cdots, \beta_{s}$ 可以由向量组 $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 线性表示;
+  \item  向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 与 $\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{s}$ 等价;
+  \item  矩阵 $A = (\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s})$ 与 $B = (\beta_{1}, \beta_{2}, \cdots, \beta_{s})$ 等价.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+设向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 线性无关, 向量 $\beta_{1}$ 可以由 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 线性表示, 而 $\beta_{2}$ 不能由 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 线性表示, 则对任意常数 $k$, 必有 \pp
+
+\begin{choices}
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $k\beta_{1} + \beta_{2}$ 线性无关;
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $k\beta_{1} + \beta_{2}$ 线性相关;
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $\beta_{1} + k\beta_{2}$ 线性无关;
+  \item  $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $\beta_{1} + k\beta_{2}$ 线性相关.
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+设向量组 $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 的秩为 $r$, 则以下选项中错误的结论为\pp
+
+\begin{choices}
+  \item  与 $α_{1}$, $α_{2}$, …, $α_{s}$ 等价的任意一个线性无关向量组均含 $r$ 个向量;
+  \item  $α_{1}$, $α_{2}$, …, $α_{s}$ 中任意 $r$ 个向量都是这个向量组的极大无关组;
+  \item  $α_{1}$, $α_{2}$, …, $α_{s}$ 中任意 $r$ 个线性无关的向量都是这个向量组的极大无关组;
+  \item  $α_{1}$, $α_{2}$, …, $α_{s}$ 的任意极大无关组均含 $r$ 个向量.
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+设向量空间 $V = \mathrm{L}(\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \cdots, \boldsymbol{\alpha}_n)$, $W = \mathrm{L}(\beta_1, \beta_2, \cdots, \beta_m)$, 则 \pp
+
+\begin{choices}
+  \item  $V \subseteq W$ 当且仅当集合 $\{\alpha_1, \alpha_2, \cdots, \alpha_n\} \subseteq \{\beta_1, \beta_2, \cdots, \beta_m\}$;
+  \item  $V \subseteq W$ 当且仅当向量组 $\alpha_1$, $\alpha_2$, $\cdots$, $\alpha_n$ 可以由向量组 $\beta_1$, $\beta_2$, $\cdots$, $\beta_m$ 线性表示;
+  \item  $V \subseteq W$ 当且仅当 $V$ 的基都是 $W$ 的基;
+  \item  $V \subseteq W$ 当且仅当 $\dim V \leqslant \dim W$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+设$\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$为向量空间$V$的一组标准正交基, $\xi=\alpha_{1}-\alpha_{2}+\alpha_{3}$, $\eta=a\alpha_{1}+b\alpha_{2}-c\alpha_{3}$, 则\pp
+
+\begin{choices}
+  \item  $\xi{\perp}\eta$ 当且仅当 $a+b+c=0$;
+  \item  $\xi{\perp}\eta$ 当且仅当 $a-b+c=0$;
+  \item  $\xi{\perp}\eta$ 当且仅当 $a+b-c=0$;
+  \item  $\xi{\perp}\eta$ 当且仅当 $b+c-a=0$.
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+设$\alpha_{1}=\begin{pmatrix}1\\0\\1\end{pmatrix}$,$\alpha_{2}=\begin{pmatrix}1\\2\\1\end{pmatrix}$,$\alpha_{3}=\begin{pmatrix}3\\1\\2\end{pmatrix}$, 记$\beta_{1}=\alpha_{1},\beta_{2}=\alpha_{2}-k\beta_{1},\beta_{3}=\alpha_{3}-l_{1}\beta_{1}-l_{2}\beta_{2}$, 若$\beta_{1},\beta_{2},\beta_{3}$两两正交, 则$l_{1},l_{2}$依次为\pp
+
+\begin{choices}
+  \item  $\frac{5}{2}$, $\frac{1}{2}$; 
+  \item  $-\frac{5}{2}$, $\frac{1}{2}$; 
+  \item  $\frac{5}{2}$, $-\frac{1}{2}$; 
+  \item  $-\frac{5}{2}$, $-\frac{1}{2}$.
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+设$A,B$是$n$阶正交矩阵,则以下矩阵中是正交矩阵的是\pp
+
+\begin{choices}
+  \item  $A+B$; 
+  \item  $A-B$; 
+  \item  $2AB$; 
+  \item  $A^{2}B$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+\subsection{练习题}
+
+% 1
+\begin{question}[index=1]
+  已知向量组I,II分别为
+
+$$
+\begin{array}{r} { \mathrm { I } : \alpha _ { 1 } = \begin{pmatrix} { 1 } \\{ 2 } \\{ 3 } \end{pmatrix} , \; \alpha _ { 2 } =  \begin{pmatrix} { 3 } \\{ 4 } \\{ 5 } \end{pmatrix} ;  \mathrm { I I } : e _ { 1 } = \begin{pmatrix} { 1 } \\{ 0 } \\{ 0 } \end{pmatrix} , \; e _ { 2 } = \begin{pmatrix} { 0 } \\{ 1 } \\{ 0 } \end{pmatrix}  , \; e _ { 3 } = \begin{pmatrix} { 0 } \\{ 0 } \\{ 1 } \end{pmatrix} . } \end{array}
+$$
+
+证明向量组I可以由向量组II线性表示, 但向量组II不可以由向量组I线性表示.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  求下列向量组的秩:
+
+\begin{mcol}
+(1) $\alpha_{1}=\begin{pmatrix}1 \\ 2\end{pmatrix}, \alpha_{2}=\begin{pmatrix}2 \\ 3\end{pmatrix}, \alpha_{3}=\begin{pmatrix}3 \\ 4\end{pmatrix}$;    
+\end{mcol}
+\hfill
+\begin{mcol}
+(2) $\alpha_{1}=\begin{pmatrix}3 \\ 5 \\ 7\end{pmatrix}, \alpha_{2}=\begin{pmatrix}5 \\ 9 \\ 4\end{pmatrix}, \alpha_{3}=\begin{pmatrix}0 \\ 0 \\ 0\end{pmatrix}$;    
+\end{mcol}
+\vfill
+
+\begin{mcol}
+(3)$\alpha_{1}=\begin{pmatrix}0 \\ 1 \\ -1\end{pmatrix}, \alpha_{2}=\begin{pmatrix}1 \\ 0 \\ 1\end{pmatrix}, \alpha_{3}=\begin{pmatrix}1 \\ 1 \\ 1\end{pmatrix}$;    
+\end{mcol}
+\hfill
+\begin{mcol}
+(4)$\alpha_{1}=\begin{pmatrix}3 \\ 2 \\ 0 \\ -1\end{pmatrix}, \alpha_{2}=\begin{pmatrix}1 \\ 1 \\ -1 \\ 0\end{pmatrix}, \alpha_{3}=\begin{pmatrix}2 \\ 1 \\ 1 \\ -1\end{pmatrix}.$
+\end{mcol}
+
+\end{question}
+\vfill
+\newpage
+
+
+% 3
+\begin{question}
+已知向量组 $\alpha_{1}=\begin{pmatrix}a\\3\\1\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix}1\\b\\2\end{pmatrix}$, $\alpha_{3}=\begin{pmatrix}1\\1\\0\end{pmatrix}$, $\alpha_{4}=\begin{pmatrix}2\\3\\1\end{pmatrix}$ 的秩为 2. 求参数 $a$, $b$ 的值.
+
+\end{question}
+\vfill
+
+%4
+\begin{question}
+设$a$，$b$为参数. 讨论向量组$\begin{pmatrix} 2 \\ 5 \\ 6 \end{pmatrix}$，$\begin{pmatrix} 0 \\ a \\ 0 \end{pmatrix}$，$\begin{pmatrix} b \\ 0 \\ 1 \end{pmatrix}$的秩，并问：当$a$，$b$满足什么条件时，该向量组线性无关？
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  设向量$\beta$可由向量组$\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$线性表示, 但不能由$\alpha_{1},\alpha_{2},\cdots,\alpha_{s-1}$线性表示. 证明:
+
+(1) $\alpha_{s}$ 不能由 $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s-1}$ 线性表示.
+
+(2) $\alpha_{s}$ 可以由 $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s-1}, \beta$ 线性表示.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$线性无关,$\beta_{1}=a\alpha_{1}+b\alpha_{2}$,$\beta_{2}=a\alpha_{2}+b\alpha_{3}$,$\beta_{3}=a\alpha_{3}+b\alpha_{1}$. 问: 当$a$, $b$满足什么条件时,$\beta_{1}$,$\beta_{2}$,$\beta_{3}$是线性无关的?
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$线性无关, 且$\beta_{j}=\sum_{i=1}^{s}c_{ij}\alpha_{i}$, $j=1,2,\cdots,s$. 记$C=(c_{ij})_{s\times s}$. 证明$\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{s}$线性无关当且仅当矩阵$C$可逆.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$均为$n$维向量,$\beta_{1}=\alpha_{1}$, $\beta_{2}=\alpha_{1}+\alpha_{2}$, $\beta_{3}=\alpha_{1}+\alpha_{2}+\alpha_{3}$, $\cdots$, $\beta_{s}=\alpha_{1}+\alpha_{2}+\cdots+\alpha_{s}$.证明$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$线性无关当且仅当$\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{s}$线性无关.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $\alpha_{4}$均为$n$维向量,$\beta_{1}=\alpha_{1}+\alpha_{2}$, $\beta_{2}=\alpha_{2}+\alpha_{3}$, $\beta_{3}=\alpha_{3}+\alpha_{4}$, $\beta_{4}=\alpha_{4}+\alpha_{1}$.证明不论$\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $\alpha_{4}$ 是怎样的向量, $\beta_{1}$, $\beta_{2}$, $\beta_{3}$, $\beta_{4}$ 总是线性相关的.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  设$A$是$n \times m$矩阵,$B$是$m \times n$矩阵,满足$AB = E$,证明$B$的列向量组线性无关.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  证明 $r (\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}) = r$ 当且仅当在 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中存在 $r$ 个线性无关的向量, 但任意多于 $r$ 个向量的部分组都是线性相关的.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  设$s>1$, 向量组$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$线性相关, 且$\alpha_{1}\neq0$. 证明存在某个向量$\alpha_{j}$ ($2\leqslant j\leqslant s$), 使得$\alpha_{j}$可以由$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$中前$j-1$个向量$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{j-1}$线性表示.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  已知向量 $\eta$ 可以由向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 线性表示, 证明表示的方式是唯一的当且仅当 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 线性无关.
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  设向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 及 $\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{s}$ 均为 $n$ 维向量. 证明$r \left( \alpha _ { 1 } + \beta _ { 1 } , \alpha _ { 2 } + \beta _ { 2 } , \cdots , \alpha _ { s } + \beta _ { s } \right) \leqslant r \left( \alpha _ { 1 } , \alpha _ { 2 } , \cdots , \alpha _ { s } \right) + r \left( \beta _ { 1 } , \beta _ { 2 } , \cdots , \beta _ { s } \right) .$
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  设向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 的秩为 $r>0$, 证明 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 中任意 $r$ 个线性无关的向量都是 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$ 的极大无关组.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  设 $\alpha_{1}=\begin{pmatrix}a\\1\\1\end{pmatrix}$, $\alpha_{2}=\begin{pmatrix}1\\a\\1\end{pmatrix}$, $\alpha_{3}=\begin{pmatrix}1\\1\\a\end{pmatrix}$, 根据参数 $a$ 的不同的值, 求向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 的一个极大无关组.
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  判断 $\mathbf{R}^{3}$ 的下列子集是否为向量空间.
+
+(1)  $V = \left\{ \left . \begin{pmatrix} x \\ y \\ z \end{pmatrix} \right | \ 2 x + 3 y - 4 z = 1 \right\} ;$
+
+(2) $V=\left\{\left. \begin{pmatrix}x \\ y \\ z\end{pmatrix} \right | x-2y+3z=0 \right\};$
+
+(3) $V=\left\{\left. (x,y,z)^{\mathrm{T}} \right | x^{2}=-2y+3z\right\}$.
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  求下列向量空间的基及维数.
+
+(1) $V=\left\{\left(x,y,z\right)^{\mathrm{T}} \mid x=2y=3z\right\}$;
+
+(2) $V=\left\{\left(x,y,z\right)^{\mathrm{T}} \mid x-2y+3z=0\right\}$.
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  设矩阵 $A=\begin{pmatrix}1&2&3\\3&6&9\\2&4&5\end{pmatrix}$, 分别求 $A$ 的行向量组、列向量组生成的向量空间的基及维数.
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$都是$n$维向量, $V=\mathrm{L}(\alpha_{1},\alpha_{2},\cdots,\alpha_{s})$, 证明向量组$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$的极大无关组是$V$的基, 因此, $\dim V=r\left\{\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\}$.
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+  设$\mathbf{R}^{3}$的子空间 $V=\left\{\left(x, y, z\right)^{\mathrm{T}} \mid 2 x+3 y-z=0\right\}$, 向量 $\boldsymbol{\alpha}=\begin{pmatrix} 1 \\ 1 \\ 5\end{pmatrix}$. 证明 $\boldsymbol{\alpha} \in V$, 并求$V$的一组基, 以及 $\boldsymbol{\alpha}$ 在该基下的坐标.
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  证明 $\alpha_{1}=\begin{pmatrix} 1 \\ 2 \\ 1 \end{pmatrix}$, $\alpha_{2}=\begin{pmatrix} 2 \\ 3 \\ 1 \end{pmatrix}$, $\alpha_{3}=\begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}$ 是 $\mathbf{R}^{3}$ 的基, 并分别求从 $e_{1}, e_{2}, e_{3}$ 到 $\alpha_{1}, \alpha_{2}$, $\alpha_{3}$ 及从 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 到 $e_{1}, e_{2}, e_{3}$ 的过渡矩阵. 若 $\eta=\begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}$, 分别求 $\eta$ 在这两组基下的坐标.
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+  求$\mathbf{R}^{3}$的从基$\alpha_{1}=\begin{pmatrix}1\\1\\1\end{pmatrix}$，$\alpha_{2}=\begin{pmatrix}1\\2\\3\end{pmatrix}$，$\alpha_{3}=\begin{pmatrix}1\\0\\1\end{pmatrix}$到基$\beta_{1}=\begin{pmatrix}2\\1\\2\end{pmatrix}$，$\beta_{2}=\begin{pmatrix}1\\2\\3\end{pmatrix}$，$\beta_{3}=\begin{pmatrix}1\\1\\1\end{pmatrix}$的过渡矩阵.
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  求 $\mathbf{R}^{2}$ 的从基 $\alpha_{1}=\begin{pmatrix}1 \\ 2\end{pmatrix}, \alpha_{2}=\begin{pmatrix}2 \\ 1\end{pmatrix}$ 到基 $\beta_{1}=\begin{pmatrix}3 \\ 2\end{pmatrix}, \beta_{2}=\begin{pmatrix}2 \\ 3\end{pmatrix}$ 的过渡矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  设$\alpha_{1}=\begin{pmatrix}1\\2\\1\end{pmatrix}$，$\alpha_{2}=\begin{pmatrix}1\\3\\2\end{pmatrix}$，$\alpha_{3}=\begin{pmatrix}1\\a\\3\end{pmatrix}$为$\mathbf{R}^{3}$的一个基，$\beta=\begin{pmatrix}1\\1\\1\end{pmatrix}$在基$\alpha_{1}$，$\alpha_{2}$，$\alpha_{3}$下的坐标为$\begin{pmatrix}b\\c\\1\end{pmatrix}$.
+
+(1) 求 $a$, $b$, $c$;
+
+(2) 证明 $\alpha_{2}$, $\alpha_{3}$, $\beta$ 为 $\mathbf{R}^{3}$ 的一个基, 并求从 $\alpha_{2}$, $\alpha_{3}$, $\beta$ 到 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 的过渡矩阵.
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+  证明关于 $n$ 维向量的三角不等式 $\|\alpha + \beta\| \leqslant \|\alpha\| + \|\beta\|.$
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+  用施密特正交化方法求与下列向量组等价的标准正交向量组:
+
+(1) $\alpha_{1}=\begin{pmatrix}1 \\ 1 \\ 1\end{pmatrix}, \alpha_{2}=\begin{pmatrix}0 \\ 1 \\ -1\end{pmatrix}, \alpha_{3}=\begin{pmatrix}1 \\ 2 \\ 1\end{pmatrix};$
+
+(2) $\alpha_{1}=\begin{pmatrix}1 \\ 0 \\ 1 \\ -1\end{pmatrix}, \alpha_{2}=\begin{pmatrix}1 \\ -1 \\ 1 \\ -1\end{pmatrix}, \alpha_{3}=\begin{pmatrix}1 \\ 1 \\ 1 \\ 0\end{pmatrix}.$
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+  试找一个例子, 说明 $A$ 的列向量组两两正交, 但 $A$ 的行向量组不一定两两正交.
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 是$\mathbf{R}^{3}$ 的标准正交基, 证明
+
+$$
+\beta _ { 1 } = \frac { 1 } { 3 } ( 2 \alpha _ { 1 } + 2 \alpha _ { 2 } - \alpha _ { 3 } ) , \; \beta _ { 2 } = \frac { 1 } { 3 } ( 2 \alpha _ { 1 } - \alpha _ { 2 } + 2 \alpha _ { 3 } ) , \; \beta _ { 3 } = \frac { 1 } { 3 } ( \alpha _ { 1 } - 2 \alpha _ { 2 } - 2 \alpha _ { 3 } ) ,
+$$
+
+也是$\mathbf{R}^{3}$的标准正交基.
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  设 $A=\frac{1}{7}\begin{pmatrix}a&-3&2\\2&b&c\\-3&2&d\end{pmatrix}$ 为正交矩阵, 求 $a$, $b$, $c$, $d$.
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+  设$\alpha$为$n$维单位列向量, 证明矩阵$H=E-2\alpha\alpha^{\text{T}}$是正交矩阵.
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+  证明: 若 $A$ 是正交矩阵, 则 $A^{\mathrm{T}}=A^{-1}$ 也是正交矩阵, 并且 $|A|=±1$.
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+  证明: 若 $A, B$ 是正交矩阵, 则 $AB$ 也是正交矩阵.
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+  设$A$为$n$阶正交矩阵. 若$|A|=-1$, 证明$|E+A|=0$
+\end{question}
+\vfill
+\newpage
+
+% 35
+\begin{question}
+  设$A$为$n$阶正交矩阵, $\alpha_{1}$, $\alpha_{2}$是$n$维实列向量, 证明 $\langle A\alpha_{1}, A\alpha_{2}\rangle = \langle \alpha_{1}, \alpha_{2} \rangle$.
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+  设$\alpha$为$n$维单位列向量, 证明存在一个正交矩阵$Q$的第1列为$\alpha$.
+\end{question}
+\vfill
+\newpage
+
+
+\subsection{补充题}
+
+\subsubsection{线性相关(无关)}
+
+% 1
+\begin{question}[index=1]
+  设$a,b$为参数. 讨论下述$n$维向量组的秩, 并判断其线性相关性:
+
+$$
+\alpha _ { 1 } = \begin{pmatrix} { a } \\{ b } \\{ \vdots } \\{ b } \end{pmatrix} , \; \alpha _ { 2 } = \begin{pmatrix} { b } \\{ a } \\{ \vdots } \\{ b } \end{pmatrix} , \; \cdots , \; \alpha _ { n } = \begin{pmatrix} { b } \\{ b } \\{ \vdots } \\{ a } \end{pmatrix} .
+$$
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$是线性无关的$n$维向量,
+
+$$
+\beta _ { 1 } = \alpha _ { 1 } + \alpha _ { 2 } , \ \beta _ { 2 } = \alpha _ { 2 } + \alpha _ { 3 } , \ \cdots , \ \beta _ { s - 1 } = \alpha _ { s - 1 } + \alpha _ { s } , \ \beta _ { s } = \alpha _ { s } + \alpha _ { 1 } .
+$$
+
+问在什么条件下，$\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{s}$ 是线性无关的?
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$线性无关, 且$\beta_{j}=\sum_{i=1}^{s}c_{ij}\alpha_{i}$, $j=1,2,\cdots,t$. 记$C=(c_{ij})_{s\times t}$. 证明$\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{t}$线性无关当且仅当$r(C)=t$.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  设$\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{s}$线性无关, 且$\beta_{j}=\sum_{i=1}^{s}c_{ij}\alpha_{i}$, $j=1,2,\cdots,t$. 记$C=(c_{ij})_{s\times t}$. 证明向量组$\beta_{1}$, $\beta_{2}$, $\cdots$, $\beta_{t}$的秩等于矩阵$C$的秩$r(C)$.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  已知向量组 $\beta_{1}, \beta_{2}, \cdots, \beta_{t}$ 可以由 $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 线性表示. 证明 $r\left(\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}\right)=r\left(\beta_{1}, \beta_{2}, \cdots, \beta_{t}\right)$ 当且仅当这两个向量组等价.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  已知向量组
+
+$$
+\begin{array}{rl} & { \mathrm { I : ~ } \alpha _ { 1 } = \begin{pmatrix} { 1 } \\{ 1 } \\{ 4 } \end{pmatrix} , \; \alpha _ { 2 } = \begin{pmatrix} { 1 } \\{ 0 } \\{ 4 } \end{pmatrix} , \; \alpha _ { 3 } = \begin{pmatrix} { 1 } \\{ 2 } \\{ a ^{2} + 3 } \end{pmatrix} ; } \\& { \mathrm { I I : ~ } \beta _ { 1 } = \begin{pmatrix} { 1 } \\{ 1 } \\{ a + 3 } \end{pmatrix} , \; \beta _ { 2 } = \begin{pmatrix} { 0 } \\{ 2 } \\{ 1 - a } \end{pmatrix} , \; \beta _ { 3 } = \begin{pmatrix} { 1 } \\{ 3 } \\{ a ^{2} + 3 } \end{pmatrix} . } \end{array}
+$$
+
+若向量组I与向量组II等价,求$a$的值,并将$\beta_{3}$用$\alpha_{1}$,$\alpha_{2}$,$\alpha_{3}$线性表示.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设向量组 $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 线性无关, 且 $\beta$, $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 线性相关, $\beta \neq 0$. 证明在向量组 $\beta$, $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 中存在唯一的一个向量可以由前面的向量线性表示.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设$A$是$m \times n$矩阵, 证明$r(A) = r$的充分必要条件是存在$r$个线性无关的$m$维列向量$\alpha_1, \alpha_2, \cdots, \alpha_r$和$r$个线性无关的$n$维列向量$\beta_1, \beta_2, \cdots, \beta_r$使得$A = \alpha_1 \beta_1^{\text{T}} + \alpha_2 \beta_2^{\text{T}} + \cdots + \alpha_r \beta_r^{\text{T}}$.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  设$A, B, C, D$为$n$阶矩阵, 满足$A = BC, B = AD$, 试证存在$n$阶可逆矩阵$P$, 使得$B = AP$.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  设$A=(\alpha_{1},\alpha_{2},\cdots,\alpha_{s})$与$B=(\beta_{1},\beta_{2},\cdots,\beta_{s})$均为$n\times s$矩阵. 如下3条是否等价? 证明或举反例说明.
+
+(1) $A$ 与 $B$ 等价;
+
+(2) $A$ 经过初等列变换化为 $B$;
+
+(3) $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}$ 与 $\beta_{1}, \beta_{2}, \cdots, \beta_{s}$ 等价.
+\end{question}
+\vfill
+\newpage
+
+\subsubsection{极大无关组与基}
+
+% 1
+\begin{question}[index=1]
+  设$a_{1}$, $a_{2}$, $a_{3}$为参数, 求向量组 $\begin{pmatrix}1 \\ a_{1} \\ a_1^2\end{pmatrix}$, $\begin{pmatrix}1 \\ a_{2} \\ a_2^2\end{pmatrix}$, $\begin{pmatrix}1 \\ a_{3} \\ a_3^2\end{pmatrix}$ 的秩及其一个极大无关组.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 是 $\mathbf{R}^{3}$ 的一个基,
+
+$$
+\beta _ { 1 } = 2 \alpha _ { 1 } + 2 k \alpha _ { 3 } ,  \beta _ { 2 } = 2 \alpha _ { 2 } ,  \beta _ { 3 } = \alpha _ { 1 } + ( k + 1 ) \alpha _ { 3 } .
+$$
+
+(1) 证明向量组 $\beta_{1}, \beta_{2}, \beta_{3}$ 为 $\mathbf{R}^{3}$ 的一个基.
+
+(2) 当 $k$ 为何值时, 存在非零向量 $\xi$, 在基 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 与基 $\beta_{1}$, $\beta_{2}$, $\beta_{3}$ 下的坐标相同, 并求所有的 $\xi$.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+  设$\mathbf{R}^{3}$的子空间 $V=\left\{ \left. \begin{pmatrix}x \\ y \\ z\end{pmatrix} \right| x+2 y-3 z=0\right\}, \alpha_{1}=\begin{pmatrix}1 \\ 1 \\ 1\end{pmatrix}, \alpha_{2}=\begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix} . \beta_{1}=\begin{pmatrix}2 \\ -1 \\ 0 \end{pmatrix}, \beta_{2}=\begin{pmatrix}1 \\ -2 \\ 1\end{pmatrix} .$ 试证$\alpha_{1}, \alpha_{2}$及$\beta_{1}, \beta_{2}$都是$V$的基, 并求从$\alpha_{1}, \alpha_{2}$到$\beta_{1}, \beta_{2}$的过渡矩阵.
+\end{question}
+\vfill
+
+\subsubsection{正交矩阵}
+
+% 1
+\begin{question}[index=1]
+  设实矩阵 $A=(a_{ij})_{n\times n}$, $A_{ij}$ 是 $a_{ij}$ 的代数余子式. 证明 $A$ 是正交矩阵当且仅当下述条件之一成立:
+
+(1) $|\boldsymbol{A}|=1$ 且对任意$i$, $j$, $a_{ij}=A_{ij}$;
+
+(2) $|\boldsymbol{A}|=-1$ 且对任意$i$, $j$, $a_{ij}=-A_{ij}$.
+\end{question}
+\vfill
+\newpage
+
+% 2
+\begin{question}
+
+设$A,B$为$n$阶正交矩阵, 并且 $|AB|=-1$, 证明 $|A+B|=0$.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设$A$为$n$阶上三角矩阵. 若$A$是正交矩阵, 证明$A$是对角阵.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+  设$\alpha$，$\beta$均为$n$维非零列向量，$\|\alpha\|=\|\beta\|$, 证明存在正交矩阵$Q$, 使得$Q\alpha=\beta$.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设$A$为$n$阶可逆矩阵, 证明存在正交矩阵$Q$及主对角元均大于0的上三角矩阵$R$, 使得$A=QR$. 而且, 满足上述条件的矩阵$Q$, $R$是唯一的. 此分解称为$A$的$QR$分解.
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+  设矩阵 $A=\begin{pmatrix}1&1&1\\1&-1&0\\0&1&1\end{pmatrix}$, 求满足上题条件的矩阵 $Q$ 和 $R$.
+\end{question}
+\vfill
+\newpage
+

@@ -1,0 +1,452 @@
+\section{概率论的基本概念}
+
+\subsection{A类}
+
+% 1
+\begin{question}[index=1, label=A\arabic*]
+为了解吸烟对人体健康产生的影响,对一社区居民进行抽样调查,分别用0,1,2表示不吸烟、少量吸烟及吸烟较多,再用$a, b, c$ 表示身体健康、一般及患病. 例如, $(0, a)$ 就表示抽到的居民是不吸烟的健康者.
+
+(1) 问试验的样本空间共有多少个样本点?
+
+(2) 设 $A=\{\text{抽到的居民身体健康}\}$, 写出 $A$ 所包含的样本点;
+
+(3) 设 $B=\{\text{抽到的居民不吸烟}\}$, 写出 $B$ 所包含的样本点.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=A\arabic*]
+   写出下列随机试验中的随机事件 $A$ 和 $B$ 所包含的样本点:
+
+(1) 掷一颗骰子,事件 $A=\{\text{点数不大于2}\}$, 事件 $B=\{\text{点数大于3}\}$;
+
+(2) 将一颗骰子掷两次,事件 $A=\{$两次点数之差的绝对值为 2$\}$,事件 $B=\{$第一次点数是第二次点数的 3 倍$\}$;
+
+(3) 在以 $(0,0)$, $(1,0)$, $(0,1)$ 为顶点的三角形内随机取一点, 记其坐标 $(x,y)$,事件 $A=\{$横坐标 $x$ 不大于纵坐标 $y$$\}$,事件 $B=\{$横坐标 $x$ 小于 0.5 且纵坐标 $y$ 大于 0.5$\}$.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}[label=A\arabic*]
+   写出下列随机试验的样本空间:
+
+(1) 一盒中有编号为 1,2,3 的三个球, 依次随机地抽取 2 次,每次取 1 个, 无放回, 观察两个球的编号;
+
+(2) 一盒中有编号为 1,2,3 的三个球, 依次随机地抽取 2 次, 每次取 1 个, 有放回, 观察两个球的编号;
+
+(3) 某超市每天的营业时间为 7:00—22:00, 观察某天进入该超市的人数;
+
+(4) 在以 (0,0), (1,0), (0,1) 为顶点的三角形内 (含边界) 随机取一点, 记录其坐标.
+\end{question}
+\vfill
+
+% 4
+\begin{question}[label=A\arabic*]
+   设 $A, B, C$ 为 3 个随机事件, 请用事件的运算关系式表示:
+
+(1) $A, B, C$ 至少有 2 个发生;
+
+(2) $A, B, C$ 最多有 1 个发生;
+
+(3) $A, B, C$ 恰有 1 个不发生;
+
+(4) $A, B, C$ 至少有 1 个不发生.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}[label=A\arabic*]
+   设 $A, B$ 为两个随机事件, 且 $A, B$ 中至少有一个发生的概率为 0.9.
+
+(1) 若 $B$ 发生的同时 $A$ 不发生的概率为 0.4, 求 $P(A)$;
+
+(2) 若 $P(B) = 0.6$, 求 $A$ 发生的同时 $B$ 不发生的概率.
+\end{question}
+\vfill
+
+% 6
+\begin{question}[label=A\arabic*]
+   设 $A, B$ 为两个随机事件, 已知 $P(A) = 0.5$, $P(B) = 0.4$, 在下列两种情况下分别求 $P(A \cup B)$ 和 $P(A \overline{B})$:
+
+(1) $A$ 与 $B$ 互不相容;
+
+(2) 当 $B$ 发生时必有 $A$ 发生.
+\end{question}
+\vfill
+
+% 7
+\begin{question}[label=A\arabic*]
+   设事件 $A$ 与 $B$ 互不相容, $P(A)=0.3$, $P(B)=0.5$, 求:
+
+(1) $A$ 与 $B$ 至少有一个发生的概率;
+
+(2) $A$ 与 $B$ 都不发生的概率;
+
+(3) $A$ 不发生的同时 $B$ 发生的概率.
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}[label=A\arabic*]
+   设 $A, B$ 为两个随机事件, 已知 $P(A) = 0.5$, $P(B) = 0.4$, $P(A \cup B) = 0.6$, 求:
+
+(1) $P(A\overline{B})$;
+
+(2) $P(\overline{A}\,\overline{B})$;
+
+(3) $P(\overline{A} \cup \overline{B})$.
+\end{question}
+\vfill
+
+% 9
+\begin{question}[label=A\arabic*]
+   已知一宿舍有 6 位学生, 其中有 2 位为统计学专业. 从该宿舍随机选 2 位学生, 求:
+
+(1) 至少有 1 位是统计学专业的概率;
+
+(2) 最多有 1 位是统计学专业的概率.
+\end{question}
+\vfill
+
+% 10
+\begin{question}[label=A\arabic*]
+   同时掷两颗均匀的骰子,
+
+(1) 求两颗骰子点数不同的概率;
+
+(2) 求某一颗骰子点数是另一颗骰子点数 3 倍的概率;
+
+(3) 已知 2 颗骰子的点数不同, 求某一颗骰子点数是另一颗骰子点数 3 倍的概率.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}[label=A\arabic*]
+   假设一个人出生的月份在一年的 12 个月是等概率的, 求一宿舍 6 位学生中至少有 2 人生日在同一个月的概率.
+\end{question}
+\vfill
+
+% 12
+\begin{question}[label=A\arabic*]
+   一袋中有 10 个球, 其中 8 个是红球. 每次摸一球, 共摸 2 次,在有放回抽样与无放回抽样两种抽样方式下分别求:
+
+(1) “两次均为红球” 的概率;
+
+(2) “恰有 1 个红球” 的概率;
+
+(3) “第 2 次是红球” 的概率.
+\end{question}
+\vfill
+
+% 13
+\begin{question}[label=A\arabic*]
+   在一个 30 人的班级中有两个 “王姓” 学生, 现将全班学生随机排成一排, 求:
+
+(1) 两个 “王姓” 学生正好中间隔一个位置的概率;
+
+(2) 两个 “王姓” 学生正好排在最中间的概率.
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}[label=A\arabic*]
+   一个盒子中有 7 个球, 其中 2 个红球, 3 个黑球, 2 个白球. 每次摸一球 (无放回), 共摸 3 次, 求:
+
+(1) 摸到的球恰是 1 红、1 黑、1 白的概率;
+
+(2) 摸到的球全是黑球的概率;
+
+(3) 第 1 次摸到红球、第 2 次摸到黑球且第 3 次摸到白球的概率.
+\end{question}
+\vfill
+
+% 15
+\begin{question}[label=A\arabic*]
+   编号为 $1,2\cdots,9$ 的 9 辆车, 随机地停入编号为 $1,2,\cdots,9$ 的 9 个车位中. 当车号与车位编号一样时称该车配对, 求:
+
+(1) 1 号车配对的概率;
+
+(2) 1 号车配对而 9 号车不配对的概率.
+\end{question}
+\vfill
+
+% 16
+\begin{question}[label=A\arabic*]
+   依次将 5 个不同的球随机放入 3 个不同的盒子中, 盒子容量不限, 求 3 号盒子中恰好有两个球的概率.
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}[label=A\arabic*]
+   设 $A, B$ 为两个随机事件, 已知 $P(A) = 0.5$, $P(B) = 0.4$, $P(A \cup B) = 0.6$, 求:
+
+(1) $P(A|B)$; \quad(2) $P(B|A)$;\quad(3) $P(\overline{A}|\overline{B})$;\quad(4) $P(\overline{B}|\overline{A})$.
+\end{question}
+\vfill
+
+% 18
+\begin{question}[label=A\arabic*]
+   设 $A, B$ 为两个随机事件, 已知 $P(A)=0.6$, $P(B|A)=0.4$, $P(A|B)=0.5$, 求:(1) $P(AB)$;(2) $P(B)$;(3) $P(A \cup B)$.
+\end{question}
+\vfill
+
+% 19
+\begin{question}[label=A\arabic*]
+   设 $A, B$ 为两个随机事件, 已知 $P(A)=0.7, P(\overline{B})=0.6$, $P(A \overline{B})=0.5$, 求:(1) $P(A|A \cup B)$;\quad(2) $P(A|\overline{A} \cup B)$;\quad(3) $P(AB|A \cup B)$.
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}[label=A\arabic*]
+   有甲、乙两个盒子, 甲盒中有 3 个红球、 2 个白球, 乙盒中有 2 个红球、 4 个白球.
+
+(1) 现任选一个盒子, 从中无放回地取 2 球, 求取到的是 1 个红球和 1 个白球的概率;
+
+(2) 从甲盒中取 1 球放入乙盒, 从乙盒中取 1 球, 求从乙盒中取到的球是红球的概率;
+
+(3) 从甲盒中取 1 球放入乙盒, 从乙盒中无放回地取 2 球, 求取到的球是 1 个红球和 1 个白球的概率.
+\end{question}
+\vfill
+
+% 21
+\begin{question}[label=A\arabic*]
+   (垃圾邮件过滤) 某人的邮箱收到正常邮件的概率为 0.4, 收到垃圾邮件的概率为 0.6, 正常邮件里包含词语 “免费” 的概率为 0.005, 垃圾邮件里包含词语 “免费” 的概率为 0.1. 现在此人设置把含有词语 “免费” 的邮件自动过滤到垃圾箱中, 求过滤到垃圾箱中的邮件确实是垃圾邮件的概率.
+\end{question}
+\vfill
+
+% 22
+\begin{question}[label=A\arabic*]
+   某公司从甲、乙、丙三家工厂购进同一型号产品, 数量之比为 6:5:4. 已知三家工厂产品的优质品率分别为 85\%, 90\%, 80\%. 若从全部产品中随机取一件, 发现是优质品, 求该产品来自工厂甲、乙、丙的概率分别是多少, 判断最有可能由哪家工厂生产.
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}[label=A\arabic*]
+   一架子上有 4 把枪, 其中 3 把是调试好的, 1 把未调试. 设某人用调试好的枪射击时命中率为 60\%, 用未调试的枪射击时命中率为 5\%. 此人从 4 把枪中随机取一把进行射击.
+
+(1) 求命中的概率;
+
+(2) 已知此人命中了, 求取到的是未调试的枪的概率.
+\end{question}
+\vfill
+
+% 24
+\begin{question}[label=A\arabic*]
+   在某一时间点对某证券营业点进行统计. 得知入市时间在 1 年以内的股民赢、平、亏的概率分别为 10\%, 20\%, 70\%; 入市时间在 1 年及以上且不大于 4 年的股民赢、平、亏的概率分别为 20\%, 30\%, 50\%; 入市时间大于 4 年的股民赢、平、亏的概率分别为 50\%, 30\%, 20\%. 入市时间少于 1 年、1 年及以上且不大于 4 年、大于 4 年的股民数分别占 40\%, 40\%, 20\%. 现从该营业点随机找一股民,
+
+(1) 求其有赢利的概率;
+
+(2) 若已知其亏损了, 求他为新股民 (入市时间在 1 年以内) 的概率.
+\end{question}
+\vfill
+
+% 25
+\begin{question}[label=A\arabic*]
+   吸烟有害健康是众所周知的事实. 研究结果还发现丈夫每天的吸烟量与胎儿产前的死亡率和先天畸形儿的出生率成正比. 设在父亲不吸烟、每天吸烟 1\textasciitilde 10 支、每天吸烟 10 支以上条件下, 子女先天畸形的概率分别为 0.8\%, 1.4\%, 2.1\%. 设男性吸烟率为 0.6, 在吸烟的男性中每天吸烟 1\textasciitilde 10 支和每天吸烟 10 支以上的概率分别为 0.3 和 0.7, 并假设父亲的吸烟率与男性的吸烟率相同.
+
+(1) 求先天畸形儿出现的概率;
+
+(2) 若某新生儿出现先天畸形, 求他的父亲每天吸烟 10 支以上的概率.
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}[label=A\arabic*]
+   某电视台为吸引观众, 对被打进电话参与的观众设特等奖一名. 设每个参与观众得奖概率相等. 已知参与观众年龄分布如下表:
+\begin{center}
+\begin{tblr}{
+width=0.6\textwidth,
+hlines,
+vlines,
+colspec = {X[2,c] X[2,c] X[2,c] X[2,c]}
+}
+年龄$X$ & $X<20$ & $20 \leqslant X < 40$ & $X \geqslant 40$ \\
+概率 & $20\%$ & $70\%$ & $10\%$
+\end{tblr}
+\end{center}
+且各年龄段中女性比例依次为 60\%, 50\%, 30\%. 现知一名女性观众得奖, 求其小于 20 岁的概率.
+\end{question}
+\vfill
+
+% 27
+\begin{question}[label=A\arabic*]
+   证明: 当 $0 < P(B) < 1$ 时, 两事件 $A, B$ 相互独立的充要条件为$P ( A | B ) = P ( A | \overline { { B } } ) .$
+\end{question}
+\vfill
+
+% 28
+\begin{question}[label=A\arabic*]
+   设 $A, B, C$ 为三个相互独立的随机事件, 已知 $P(A) = 0.5$, $P(B) = P(C) = 0.4$, 求:(1) $P(ABC)$;\,(2) $P(A \cup B \cup C)$;\, (3) $P(AB|AC)$.
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}[label=A\arabic*]
+\textfigure[text-width=0.58\textwidth ,fig-pos=right-top]{
+    一系统由 3 个独立工作的元件 A, B, C 按图 1 方式连接而成. 已知元件 A, B, C 正常工作的概率均为 $p$, 求系统正常工作的概率.
+    }{
+    \includegraphics[width=0.4\textwidth]{pics/p1.a29.png}
+    }
+\end{question}
+\vfill
+
+% 30
+\begin{question}[label=A\arabic*]
+   某人向一目标独立重复射击 3 次, 每次命中率为 0.8, 求:
+
+(1) 前 2 次都命中的概率;\,(2) 至少命中 1 次的概率.
+\end{question}
+\vfill
+
+% 31
+\begin{question}[label=A\arabic*]
+   设 $A, B, C$ 为随机事件, $P(A) > 0$, $P(B) > 0$, $P(C) > 0$. 请说明以下说法对还是错:
+
+(1) 若 $A, B$ 相互独立, 则 $A, B$ 相容;
+
+(2) 若 $P(A)=0.6$, $P(B)=0.7$, 则 $A, B$ 相互独立;
+
+(3) 若 $P(ABC)=P(A) \cdot P(B) \cdot P(C)$, 则 $A, B, C$ 相互独立;
+
+(4) 若 $A, B$ 互不相容, 则 $A, B$ 不独立.
+\end{question}
+\vfill
+\newpage
+
+% 32
+\begin{question}[label=A\arabic*]
+   连续抛掷一枚硬币, $p$ 表示每次出现正面的概率, 记$A_{i}=\{$首次出现正面在第 $i$ 次抛掷$\}, i=1,2,\cdots,$$B_{j}=\{$首次出现连续两次正面在第 $j-1$ 次抛掷和第 $j$ 次抛掷$\}, j=2,3,\cdots.$
+
+(1) 求 $P(A_i)$ 及 $P(B_4)$, $i=1,2,\cdots$;
+
+(2) 求 $P(B_4|A_1)$;
+
+(3) 求 $P(A_1|B_4)$.
+\end{question}
+\vfill
+
+% 33
+\begin{question}[label=A\arabic*]
+   已知一批照明灯管使用寿命大于 1000 h 的概率为 95\%, 大于 2000 h 的概率为 30\%, 大于 4000 h 的概率为 5\%.
+
+(1) 已知一个灯管用了 1000 h 没有坏, 求其使用寿命大于 4000 h 的概率;
+
+(2) 取 10 个灯管独立地装在一大厅内, 过了 2000 h, 求至少有 3 个损坏的概率.
+\end{question}
+\vfill
+
+% 34
+\begin{question}[label=A\arabic*]
+   某玩家独立地向一目标物扔飞镖, 设他命中目标物的概率为 0.05, 问他需要扔多少次才能使至少一次命中目标物的概率超过 0.5?
+\end{question}
+\vfill
+\newpage
+
+
+\subsection{B类}
+
+
+% 1
+\begin{question}[index=1,label=B\arabic*]
+   设 $A, B, C$ 为三个随机事件, $P(A) = P(B) = 0.3$, $P(C) = 0.4$, 且当 $A$ 发生时 $C$ 必然发生, $B$ 与 $C$ 互不相容, 求:
+
+(1) $C$ 发生的同时 $A$ 不发生的概率;
+
+(2) $A$ 与 $B$ 至少有一个发生的概率;
+
+(3) $A, B, C$ 都不发生的概率.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=B\arabic*]
+   在某卫视的一档节目中, 有这样一个项目: 舞台现场摆放了 50 张脸谱, 嘉宾从中随机挑选两张脸谱, 电脑将两张脸谱进行合成产生一张新的脸谱, 挑战者要根据合成的脸谱, 将原先的两张脸谱找出来. 如果靠猜, 求他能够猜中的概率.
+\end{question}
+\vfill
+
+% 3
+\begin{question}[label=B\arabic*]
+   设一社区订 A, B, C 报的家庭分别占 50\%, 30\%, 40\%; 且已知一家庭在订了 A 报的条件下再订 B 报的概率为 20\%, 在订了 C 报的条件下再订 A 报或 B 报的概率为 60\%. 随机找一家庭, 求该家庭至少订 A, B, C 报中的一种的概率.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}[label=B\arabic*]
+   某企业中有 45\% 为女职工, 10\% 的职工在管理 (技术、质量、行政) 岗位, 5\% 的职工为管理岗位的女职工. 在该企业中随机找一位职工.
+
+(1) 已知该职工为女职工, 求该职工在管理岗位的概率;
+
+(2) 已知该职工在管理岗位, 求该职工为男职工的概率.
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=B\arabic*]
+   某产品 12 个一箱, 成箱出售, 某人购买时随机从中取 2 个检查, 如果没有发现次品就买下. 假设一箱中有 0 个、1 个、2 个次品的概率分别为 0.8, 0.15, 0.05, 求他买下的一箱中的确没有次品的概率.
+\end{question}
+\vfill
+
+% 6
+\begin{question}[label=B\arabic*]
+   有两组同类产品, 第一组有 30 件, 其中有 10 件为优质品; 第二组有 20 件, 其中有 15 件为优质品. 今从两组中任选一组,然后从该组中任取 2 次 (每次取 1 件, 无放回抽样).
+
+(1) 求第一次取到的是优质品的概率;
+
+(2) 在已知第 1 次取到的是优质品的条件下, 求第 2 次取到的不是优质品的概率.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}[label=B\arabic*]
+   4 个独立元件组成一个系统, 第 $i$ 个元件正常工作的概率为 $p_{i}$, $i=1,2,3,4$, 且已知至少有 3 个元件正常工作时系统工作正常.
+
+(1) 求系统正常工作的概率 $\alpha$;
+
+(2) 在系统正常工作的条件下求 4 个元件均正常工作的概率 $\beta$;
+
+(3) 对系统独立观察 3 次, 求系统恰有 2 次正常工作的概率 $\gamma$.
+\end{question}
+\vfill
+
+% 8
+\begin{question}[label=B\arabic*]
+   设某地出现雾霾的概率为 0.4, 在雾霾天, 该地居民独立地以 0.2 的概率戴口罩; 在非雾霾天, 该地居民独立地以 0.01 的概率戴口罩.
+
+(1) 在该地随机选一位居民, 求其戴口罩的概率;
+
+(2)若在该地同时选3位居民,求至少有一位居民戴口罩的概率.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}[label=B\arabic*]
+   某班有 $n$ 个士兵, 每个人各有一支枪. 这些枪在外形上是完全一样的. 在一次夜间紧急集合中每个士兵随机取走一支枪, 求至少有一个士兵拿到自己的枪的概率.
+\end{question}
+\vfill
+
+% 10
+\begin{question}[label=B\arabic*]
+   飞机坠落在 A, B, C 三个区域中一个, 营救部门判断其概率分别为 0.7, 0.2, 0.1. 用直升机搜索这些区域, 若有残骸, 残骸被发现的概率分别为 0.3, 0.4, 0.5. 若已用直升机搜索过 A, B 两个区域, 均未发现残骸, 求在这样的搜救现状下飞机坠落在 C 区域的概率.
+\end{question}
+\vfill
+
+% 11
+\begin{question}[label=B\arabic*]
+   甲、乙、丙三人按照下列规则比赛: 第一局甲、乙参加丙轮空,优胜者与丙进行第二轮比赛, 失败者轮空, 一直进行到有人连胜两局为止. 连胜两局者称为整场比赛优胜者. 若甲、乙、丙在每局比赛中获胜的概率为 0.5, 求甲、乙、丙成为比赛优胜者的概率分别是多少?
+\end{question}
+\vfill
+
+\newpage

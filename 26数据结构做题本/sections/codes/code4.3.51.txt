@@ -1,0 +1,4 @@
+typedef struct node {
+    char data[10]; //存储操作数或操作符
+    struct node* left，*right;
+）BTree;

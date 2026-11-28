@@ -1,0 +1,319 @@
+\section{数据通路的功能和基本结构}
+% 1
+\begin{question}[index=1]
+在程序执行过程中，\pp 控制计算机的运行总是处于取指令、分析指令和执行指令的循环之 中
+
+\begin{choices}
+  \item  控制器
+  \item  CPU
+  \item  指令存储器
+  \item  指令译码器
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+CPU的读/写控制信号的作用包括\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  决定数据总线上的数据流方向 
+  \item  控制存储器操作（读/写）的类型 
+  \item  控制流入、流出存储器信息的方向 
+\end{choices}
+\begin{choices}
+  \item  I, II
+  \item  II, III
+  \item  I, III
+  \item I, II, III
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列关于单周期数据通路和多周期数据通路的说法中，正确的是\pp
+\begin{choices}
+
+  \item  单周期处理器的CPI总比多周期处理器的CPI大
+  \item  单周期处理器的时钟周期通常比多周期处理器的时钟周期短
+  \item  在一条指令执行过程中，单周期处理器中的每个控制信号取值一直不变，而多周期处理器中的控制信号可能会发生改变
+    \item 在一条指令执行过程中，单周期数据通路中和多周期数据通路中的每个部件都可使用多次
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+某机器的指令集中包含 R-R 型运算指令、分支指令 Branch、无条件跳转指令 Jump、取数指令 Load 和存数指令 Store。若使用单周期数据通路实现此指令系统，且各主要功能部件的操作时间分别为：指令存储器和数据存储器都是 4ns；ALU 和加法器都是 1ns；通用寄存器组的读和写都是 2ns。若忽略多路选择器、控制单元、程序计数器、符号扩展单元和传输线路等延迟，则该计算机时钟周期至少为\pp
+\begin{choices}
+  \item  7ns
+  \item  9ns
+  \item  11ns
+    \item 13ns 
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ CPU 内部线路通常采用总线连接方式。总线上，信号流动的原则是\pp
+\begin{choices}[label = \Roman*]
+  \item  每个时刻只有1 个器件发出信息 
+  \item  每个时刻有1 个或多个器件发出信息 
+  \item  每个时刻只有1 个器件接收信息 
+  \item  每个时刻有1 个或多个器件接收信息 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、IV
+  \item  II、III
+  \item II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   某计算机字长32位，标志寄存器中的ZF、SF和OF分别是零标志、符号标志和溢出标志，采用定长指令字。假定bgt（大于零转移）指令的第一个字节指明操作码和寻址方式，后三个字节为偏移地址 Imm24，用补码表示。指令功能是：若（ZF+（SF$\oplus$OF）=0），则PC=PC+4+ Imm24×4，否则PC=PC+4。请回答下列问题或完成相应任务。
+
+(1) 该计算机的编址单位是什么?
+
+(2) bgt 指令执行的是无符号整数比较还是有符号整数比较？偏移地址 Imm24 的含义是什么？转移目标地址的范围是什么？
+
+(3) 补全实现下图所示的bgt指令的数据通路
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p5.3.6.png}
+\end{center}
+\end{question}
+\vfill\vfill\vfill
+\newpage
+
+% 7
+\begin{question}
+  如下图所示, 某 CPU 内部使用双总线结构。UPDATE 是更新 PC 的信号, 它使 PC 的内容更新为下一条指令的地址; READ、WRITE 分别是读、写存储器的信号; ADD、SUB 分别是控制 ALU 进行加法操作、减法操作的信号; K1$\sim*$K15 为其它控制信号; K16 是控制总线 B 上的数据输出到总线 A 上的信号; K17 是控制 ALU 运算结果输出到总线 B 上的信号。
+
+(1) 请写出取指令的数据通路 (步骤), 并写出各个步骤需要的控制信号。
+
+(2) 请写出指令“ADD R3, [100]”执行时的步骤, 以及各个步骤需要的控制信号。此指令的功能是把内存地址[100]处的数据与R3保存的数据相加, 并将结果写回R3。
+
+(3) 请写出指令“ADD R1, R2”执行时的步骤, 以及各个步骤所需的控制信号。此指令的功能是把R2与R1保存的数据相加, 并将结果写回R1。
+
+(4) 请写出指令“JMP dst”执行时的步骤, 以及各个步骤需要的控制信号。此指令的功能是指令跳转, 采用相对寻址方式, dst为目的地址相对当前PC的位移。
+
+(5) 假设当一个外部中断发生时, 中断处理需要做的工作是: \circlednumber{1}把PC的值保存在R3; \circlednumber{2}从内存200号地址职数, 作为中断服务程序的入口地址送PC。假定值200存储在R2中, 请写出中断处理的步骤, 以及各个步骤需要的控制信号。
+
+(6) 请写出指令“ADD R1, [R2]200”执行时的步骤, 以及各个步骤需要的控制信号。此指令的功能是把内存地址R2+200处的数据与R1寄存器中的数据相加, 并将结果写回R1
+\begin{center}
+\includegraphics[width=0.66\textwidth]{pics/p5.3.7.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+   某 CPU 内部的数据通路如下图所示，其中包含两个独立的存储器和两条独立的总线。已知指令存储器 IM 最大容量为 32768 字，且指令字长为 30 位；数据存储器 DM 最大容量为 65536 字，且存储字长为 32 位，与机器字长相等。各寄存器、存储器都有“写入”(Rin) 和“读出”(Route) 控制命令，“+”信号表示执行加法操作，但未在图中标出。
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p5.3.8.png}
+\end{center}
+(1) 请计算下列各寄存器的位数：程序计数器 (PC)、指令寄存器 (IR)、指令存储器地址寄存器(IAR)、指令存储器数据寄存器(IDR)、数据存储器地址寄存器(DAR)、数据存储器数据寄存器 (DDR)、累加器 AC$_0$和 AC$_1$、通用寄存器 R0$\sim*$R7。
+
+(2)某加法指令格式为 “ADD X(R$_i$)”，其功能是 “(AC$_0$)+(R$_i$)+X)→AC$_1$”。请写出此加法指令从取指开始到执行结束的操作序列，并给出相应的微操作控制信号（假设“PC+1→PC”这个操作有专门的部件和信号控制）。
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   某模型机的数据通路如图5.10所示。R1和R2为通用寄存器，MDR为内存数据缓冲寄存器，MAR为内存地址寄存器，PC为程序计数器，IR为指令寄存器，M为内存。所有带箭头信号为控制信号。
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p5.3.9.png}
+\end{center}
+(1) 图中的T1和T2是什么部件, 有何作用?
+
+(2) 图中的部件X的名称是什么, 有何作用?
+
+(3) 若二地址RS型指令采用如下格式:
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c}
+}
+操作码 & 寄存器号 & 地址
+\end{tblr}
+\end{center}
+“SUB R1, (R2) ” 指令的操作为: R1$\leftarrow$R1 - (R2) , 其中 R1、 R2为寄存器 , (R2) 表示寄存器R2指示的内存地址。表5.5给出指令取指周期各节拍的功能和控制信号，请按照表5.5的方式表示给出减法 SUB指令执行周期各节拍的功能和控制信号。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[l]Q[l]},
+}
+节拍 & 功能 & 控制信号 \\
+T1 & PC $\rightarrow$ MAR & PC-IB，IB-MAR \\
+T2 & MIR & RD，(DB-MDR，MDR-I)，MDR-IB，IB-IR \\
+T3 & PC+1 & PC+1 \\
+T4 & 指令译码 & 无 \\
+\end{tblr}
+\end{center}
+(4) 如果设计该模型机的操作控制器, 常用的设计方法有几种? 请对比各种设计方法的优缺点
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  某16位模型机的数据通路如下图所示。R1 和 R2 为通用寄存器, ACC 为累加器, MDR 为内存数据缓冲寄存器, PC 为程序计数器。W 是写控制标志, R 是读控制标志。ALU 可以执行算术加 (+) 和加 1(+1) 两种操作, 其中加 1 操作将总线数据加 1 后送入 R2 寄存器。
+
+(1) 图中的X和Y是什么部件, 有何作用?
+
+(2) 若主存地址空间大小为4M字, 则R1、Y、PC三个寄存器的位数各为多少?
+
+(3) 说明该处理器如何实现PC+1操作, 并按顺序给出需要发出的操作控制信号。
+
+(4) 请按顺序给出取指令过程中需要发出的操作控制信号。
+
+(5) 指令 ADD(m) 的功能为：ACC 加上存储单元 m 的内容，将结果送到 ACC 中。请按顺序给出该指令执行阶段需要发出的操作控制信号
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p5.3.10.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  下图为双总线结构机器的数据通路，IR 为指令寄存器，PC 为程序计数器（具有自增功能），M 为主存（受R/W信号控制），AR 为主存地址寄存器，DR 为数据缓冲寄存器。ALU 由加减控制信号决定完成何种操作。控制信号G 控制的是一个门电路。另外，线上标注有控制信号，例如Yi 表示Y寄存器的输入控制信号，Zo 表示寄存器Z 的输出控制信号。未标注的线为直通线，不受控制。现有“Sub R2, R1”指令完成(R2)$-$(R1)→R2 的功能操作，请画出该指令的指令周期流程图，并列出相应的微命令控制信号序列。假设该指令的地址已放入PC中
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p5.3.11.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+(2010)下列选项中，能缩短程序执行时间的措施是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  提高 CPU 时钟频率 
+  \item  优化数据通路结构 
+  \item  对程序进行编译优化 
+\end{choices}
+\begin{choices}
+  \item  仅I和II
+  \item  仅I和III
+  \item  仅II和III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+(2016)单周期处理器中所有指令的指令周期为一个时钟周期。下列关于单周期处理器的叙述 中，错误的是\pp 
+
+\begin{choices}
+  \item  可以采用单总线结构数据通路
+  \item  处理器时钟频率较低
+  \item  在指令执行过程中控制信号不变
+  \item  每条指令的CPI为1
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+(2021)下列关于数据通路的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  数据通路包含 ALU 等组合逻辑（操作）元件
+  \item  数据通路包含寄存器等时序逻辑（状态）元件
+  \item  数据通路不包含用于异常事件检测及响应的电路
+  \item  数据通路中的数据流动路径由控制信号进行控制
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  (2009)某计算机字长为16位，采用16位定长指令字结构，部分数据通路结构如图5.11所示。 图中所有控制信号为1时表示有效、为0时表示无效。例如，控制信号MDRinE 为1表示允许 数据从DB 打入MDR，MDRin 为1表示允许数据从内总线打入MDR。假设MAR 的输出一直 处于使能状态。加法指令“ADD(R1)，R0”的功能为(R0)+(R1))→(R1)，即将R0 中的数据与 R1 的内容所指主存单元的数据相加，并将结果送入R1 的内容所指主存单元中保存。表5.6给出 了上述指令取指和译码阶段每个节拍（时钟周期）的功能和有效控制信号。请按表中描述方式 用表格列出指令执行阶段、每个节拍的功能和有效控制信号
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[l]Q[l]},
+}
+时钟 & 功能 & 有效控制信号 \\
+C1 & MAR$\leftarrow$(PC) & PCout, MARin \\
+C2 & MDR$\leftarrow$M(MAR), PC$\leftarrow$(PC)+1 & MemR, MDRinE, PC+1 \\
+C3 & IR$\leftarrow$(MDR) & MDRout, IRin \\
+C4 & 指令译码 & 无 \\
+\end{tblr}
+\end{center}
+\begin{center}
+\includegraphics[width=0.67\textwidth]{pics/p5.3.15.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  (2015)某16位计算机的主存按字节编址，存取单位为16位；采用16位定长指令字格式；CPU 采用单总线结构，主要部分如图5.12所示。图中R0$\sim*$R3为通用寄存器；T为暂存器；SR为移位 寄存器，可实现直送(mov)、左移一位(left)和右移一位(right)3种操作，控制信号为SRop，SR 的输出由信号SRout控制；ALU可实现直送A(mova)、A加B/add)、A减B(sub)、A与B(and)、 A或B(or)、非A(not)、A加I(in)7种操作，控制信号为ALUop。
+
+请回答下列问题:
+
+(1) 图中哪些寄存器是程序员可见的? 为何要设置暂存器 T?
+
+(2) 控制信号 ALUop 和 SRop 的位数至少各是多少?
+
+(3) 控制信号 SRout 所控制部件的名称或作用是什么?
+
+(4) 端点\circlednumber{1}$\sim*$\circlednumber{9}中, 哪些端点须连接到控制部件的输出端?
+
+(5) 为完善单总线数据通路, 需要在端点\circlednumber{1}$\sim*$\circlednumber{9}中相应的端点之间添加必要的连线。写出连线的起点和终点, 以正确表示数据的流动方向。
+
+(6) 为什么二路选择器 MUX 的一个输入端是2?
+\begin{center}
+\includegraphics[width=0.68\textwidth]{pics/p5.3.16.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  (2015)题16中描述的计算机，其部分指令执行过程的控制信号如图5.13所示。
+\begin{center}
+\includegraphics[width=0.68\textwidth]{pics/p5.3.17.1.png}
+\end{center}
+该机指令格式如图5.14所示，支持寄存器直接和寄存器间接两种寻址方式，寻址方式位分别为0和1，通用寄存器R0$\sim*$R3的编号分别为0、1、2和3。
+
+请回答下列问题:
+
+(1) 该机的指令系统最多可定义多少条指令?
+
+(2) 假定 inc、shl 和 sub 指令的操作码分别为 01H、02H 和 03H, 则以下指令对应的机器代码各是什么?
+
+\circlednumber{1} inc R1            ; (R1) + 1 → R1
+
+\circlednumber{2} shl R2,R1         ; (R1)<<1  → R2
+
+\circlednumber{3} sub R3, (R1), R2  ; ((R1))-(R2)→R3
+
+(3)假设寄存器 X 的输入和输出控制信号分别记为 Xin 和 Xout, 其值为 1 表示有效, 为 0 表示无效 (例如, PCout=1 表示 PC 内容送总线); 存储器控制信号为 MEMop, 用于控制存储器的读 (read) 和写 (write) 操作。写出图 5.13 中标号 \circlednumber{1}$\sim*$\circlednumber{8} 的控制信号或控制信号取值。
+
+(4) 指令 “sub R1, R3, (R2)” 和 “inc R1” 的执行阶段至少各需要多少个时钟周期?
+\begin{center}
+\includegraphics[width=0.68\textwidth]{pics/p5.3.17.2.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+

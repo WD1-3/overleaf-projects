@@ -1,0 +1,5 @@
+do {
+    while (TSL(&lock));
+    critical section;
+    lock = FALSE;
+} while (TRUE);

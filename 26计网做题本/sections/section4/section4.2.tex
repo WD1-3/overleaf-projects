@@ -1,0 +1,115 @@
+\section{路由算法}
+% 1
+\begin{question}[index=1]
+下列关于路由算法的描述中，\pp 是错误的
+
+\begin{choices}
+  \item  静态路由有时也被称为非自适应的算法
+  \item  静态路由所使用的路由选择一旦启动就不能修改
+  \item  动态路由也称自适应算法，会根据网络的拓扑变化和流量变化改变路由决策
+  \item  动态路由算法需要实时获得网络的状态
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下面对路由选择算法描述中，不正确的有\pp 
+
+\begin{choices}
+  \item  可分为静态路由和动态路由选择算法
+  \item  BGP 是边界网关协议
+  \item  OSPF 属于距离向量路由选择算法
+  \item  RIP 属于动态路由选择算法
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+运行距离-向量路由协议的路由器\pp 
+
+\begin{choices}
+  \item  把路由表发送到整个路由域中的所有路由器
+  \item  使用 Dijkstra 最短路径算法确定最佳路由
+  \item  根据邻居发来的信息更新自己的路由表
+  \item  维护整个网络的拓扑数据
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+使用距离-向量路由协议时, 可能会导致路由回路, 造成这个问题的原因有 \pp 
+
+\begin{choices}
+  \item  路由器未能及时将自己的直连链路信息报告给其他路由器
+  \item  由于路由器只与相邻路由器交换信息, 当路由器收到一个路由更新信息时, 将该信息当成新的更新信息发回发送路由更新信息的路由器
+  \item  由于某些原因, 部分路由更新数据报被丢弃
+  \item  距离-向量算法的慢收敛特性使得路由器存在无效路由信息
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+关于链路状态协议的描述，\pp 是错误的
+
+\begin{choices}
+  \item  仅相邻路由器需要交换各自的路由表
+  \item  全网路由器的拓扑数据库是一致的
+  \item  采用洪泛技术更新链路变化信息
+  \item  具有快速收敛的优点
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+使用了链路状态路由算法的路由器都能得到网络的完整拓扑结构，在得到网络的完整拓扑后， 使用\pp 来得到其它路由器的路由
+
+\begin{choices}
+  \item  Prim算法
+  \item  Dijkstra算法
+  \item  Kruskal算法
+  \item 拓扑排序算法
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下列关于分层路由的说法中，错误的是\pp 
+
+\begin{choices}
+  \item  多级的分层路由常应用于大型网络管理
+  \item  自治系统中采用链路状态路由算法的路由器既知道到达内部区域的某地址的完整路由，也知道到达其他区域某一地址的完整路由
+  \item  各自治系统相互独立，内部拓扑结构不必相同，且能够根据实际需求采用不同的内部网关协议
+  \item  分层路由是通过将路由器划分成多个区域实现的
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+  网络拓扑结构如下图所示，若采用基于距离向量的路由选择算法，已知路由器A、I、H、K 的 路由表如下图所示，以及路由器J 到其四个相邻路由器的延迟JA=8，JI=10，JH=12，JK=6。 请写出路由器J 的路由表
+\begin{multifigures}
+\item \includegraphics[width=0.27\textwidth]{pics/p4.2.8.png}
+\item \begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]*{12}{Q[c]}},
+}
+\diagbox[width=5.1em]{Router}{To} & A & B & C & D & E & F & G & H & I & J & K & L \\
+A & 0 & 12 & 25 & 40 & 14 & 23 & 18 & 17 & 21 & 9 & 24 & 29 \\
+I & 24 & 36 & 18 & 27 & 7 & 20 & 31 & 20 & 0 & 11 & 22 & 33 \\
+H & 20 & 31 & 19 & 8 & 30 & 19 & 6 & 0 & 14 & 7 & 22 & 9 \\
+K & 21 & 28 & 36 & 24 & 22 & 40 & 31 & 19 & 22 & 10 & 0 & 9 \\
+\end{tblr}
+\end{multifigures}
+\end{question}
+\vfill
+
+\newpage

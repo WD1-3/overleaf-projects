@@ -1,0 +1,308 @@
+\section{队列}
+
+% 1
+\begin{question}[index=1]
+   栈的特点是（1），队列的特点是（2），栈和队列都是（3）。若进栈序列为1234，则（4）不可能是一个出栈序列（不一定全部进栈后再出栈）；若进队列的序列为1234，则（5）是一个出队列序列\pp
+
+  (1) \begin{choices}
+    \item  先进先出 
+    \item  后进先出 
+    \item  进优于出 
+    \item  出优于进
+  \end{choices}
+   (2)\begin{choices}
+    \item  先进先出 
+    \item  后进先出 
+    \item  进优于出 
+    \item  出优于进
+    \end{choices}
+    (3)\begin{choices}
+    \item  顺序存储的线性结构 
+    \item  链式存储的线性结构 
+    \item  限制存取点的线性结构 
+    \item  限制存取点的非线性结构
+  \end{choices}
+  (4)\begin{choices}
+    \item  4231 
+    \item  1324 
+    \item  3241 
+    \item  3214
+  \end{choices}
+  (5)\begin{choices}
+    \item  4231 
+    \item  1234 
+    \item  3241 
+    \item  3214
+  \end{choices}
+
+\end{question}
+\vfill
+% 2
+\begin{question}
+   若循环队列使用数组 $A[m]$ 存放数据元素，已知头指针 front 指向队首元素，尾指针 rear 指向队尾元素后的空单元，则当前队列中的元素个数为\pp
+
+  \begin{choices}
+    \item  (rear-front+m)\%m
+    \item  rear-front+1
+    \item  rear-front
+    \item  rear-front-1
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   设栈S和队列Q的初始状态为空，元素e1、e2、e3、e4、e5和e6依次通过栈S，一个元素出栈后即进队列Q，若6个元素的出队序列是e2、e4、e3、e6、e5、e1，则栈S的容量至少应该是\pp
+
+  \begin{choices}
+    \item  6
+    \item  4
+    \item  3
+    \item  2
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 4
+\begin{question}
+   已知循环队列存储在C数组$A[m]$中，front指向队头元素的前一个位置，rear指向队尾元素，则当前队列中的元素个数为\pp
+
+  \begin{choices}
+    \item  (rear-front+m) \% m
+    \item  (rear-front-m+1) \% m
+    \item  (rear-front) \% m
+    \item  (rear-front-1) \% m
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   若用一个大小为6的数组来实现循环队列，且当前rear和front的值分别为0和3，当从队列中删除一个元素，再加入两个元素后，rear和front的值分别为\pp
+
+  \begin{choices}
+    \item  1、5
+    \item  2、4
+    \item  4、2
+    \item  5、1
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   假设一个循环队列Q仅由队头指针front，队尾指针rear和最大容量$m$组成，则判断该队列队满的条件是\pp
+
+  \begin{choices}
+    \item  front == (rear+1) \% m
+    \item  front == rear + 1
+    \item  front == rear
+    \item  rear == (front+1) \% m
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+  链队列由非循环单链表表示，队头是表尾，不设表尾指针，进队操作的时间复杂度是\pp
+
+  \begin{choices}
+    \item  O($n^2$)
+    \item  O($\log n$)
+    \item  O(1)
+    \item  O(n)
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+   循环队列与顺序队列的容量都为 MaxSize，其头指针为 front，尾指针为 rear，则空队列的条件分别为\pp
+
+  \begin{choices}
+    \item  (rear+1) \% MaxSize == front
+    \item  rear == front
+    \item  (front+1) \% MaxSize == rear
+    \item  rear == 0
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   设循环队列中数组的下标为 $0 \sim* N-1$，已知其队头指针 $f$ ($f$ 指向队首元素的前一个位置) 和队中元素个数 $n$，则队尾指针 $r$ ($r$ 指向队尾元素的位置) 为\pp
+
+  \begin{choices}
+    \item  $f - n$
+    \item  $(f - n) \% N$
+    \item  $(f + n) \% N$
+    \item  $(f + n + 1) \% N$
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   最不适合用作链式队列的链表是\pp
+
+  \begin{choices}
+    \item  只带队首指针的非循环双链表
+    \item  只带队首指针的循环双链表
+    \item  只带队尾指针的循环双链表
+    \item  只带队尾指针的循环单链表
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   已知循环队列存储在数组 $A[m]$ 中，length 表示循环队列中的元素个数，rear 指向队尾元素，插入元素时执行 rear = (rear + 1)$ \% m$，则 front 所在位置应该是\pp
+
+  \begin{choices}
+    \item  rear - length
+    \item  (rear - length + $m$)$ \% m$
+    \item  (rear + $m$ + 1 - length)$ \% m$
+    \item  (rear + length - 1) $\% m$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   在链队列中，队首指针为 front，队尾指针为 rear，将 x 所指向的结点入队，其操作为\pp
+
+  \begin{choices}
+    \item  front = x; front = front->next;
+    \item  x->next = front->next; front = x;
+    \item  rear->next = x; rear = x;
+    \item  rear->next = x; x->next = null; rear = x;
+  \end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   (多选) 已知输入序列为 abcd，经过输出受限的双向队列后能得到的输出序列有\pp
+
+  \begin{choices}
+    \item  dacb
+    \item  cabd
+    \item  dbca
+    \item  bdac
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   设输入元素序列为 1, 2, 3, 4, 5，利用两个队列，下面哪种排列不可能得到？\pp
+
+  \begin{choices}
+    \item  1, 2, 3, 4, 5
+    \item  5, 2, 3, 4, 1
+    \item  1, 3, 2, 4, 5
+    \item  4, 1, 5, 2, 3
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  (2009)设栈S和队列Q的初始状态均为空，元素a、b、c、d、e、f、g依次进入栈S。若每个元素出栈后立即进入队列Q，且7个元素出队的顺序是b、d、c、f、e、a、g，则栈S的容量至少是\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  (2010)某队列允许在其两端进行入队操作，但仅允许在一端进行出队操作。若元素a、b、c、d、e依次入此队列后再进行出队操作，则不可能得到的出队序列是\pp
+
+  \begin{choices}
+    \item  bacde
+    \item  dbace
+    \item  dbcae
+    \item  ecbad
+  \end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  (2011)已知循环队列存储在一维数组$A[0, 
+\cdots, n-1]$中，且队列非空时front和rear分别指向队头元素和队尾元素。若初始时队列为空，且要求第1个进入队列的元素存储在$A[0]$处，则初始时front和rear的值分别是\pp
+
+  \begin{choices}
+    \item  0, 0
+    \item  0, $n-1$
+    \item  $n-1$, 0
+    \item  $n-1$, $n-1$
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  (2014)循环队列放在一维数组$A[0,\cdots,M-1]$中，endl 指向队头元素，end2 指向队尾元素的后一个位置。假设队列两端均可进行入队和出队操作，队列中最多能容纳$M-1$个元素。初始时为空。下列判断队空和队满的条件中，正确的是\pp
+
+  \begin{choices}
+    \item   队空：end1==end2; 队满：end1==(end2+1) mod $M;$
+    \item   队空：end1==end2; 队满：end2==(end1+1)$\bmod{(M-1)}$;
+    \item  队空: end2 == (end1 + 1) mod $M$; 队满: end1 == (end2 + 1) mod $M$;
+    \item  队空：end1==(end2+1)mod$M$; 队满：end2==(endl+1)mod$(M-1);$
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+  (2018)现有队列 $Q$ 与栈 $S$，初始时 $Q$ 中的元素依次是 1、2、3、4、5、6（1 在队头），$S$ 为空。若仅允许下列三种操作：\cone 出队并输出出队元素；\ctwo 出队并将出队元素入栈；\cthree 出栈并输出出栈元素,则不能得到的输出序列是\pp
+
+  \begin{choices}
+    \item  1、2、5、6、4、3
+    \item  2、3、4、5、6、1
+    \item  3、4、5、6、1、2
+    \item  6、5、4、3、2、1
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+
+% 20
+\begin{question}
+  (2021)已知初始为空的队列 $Q$ 的一端仅能进行入队操作，另外一端既能进行入队操作又能进行出队操作，若 $Q$ 的入队序列是 1、2、3、4、5 则不能得到的出队序列是\pp
+
+  \begin{choices}
+    \item  5、4、3、1、2
+    \item  5、3、1、2、4
+    \item  4、2、1、3、5
+    \item  4、1、3、2、5
+  \end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  (2019)请设计一个队列，要求满足：\cone 初始时队列为空；\ctwo 入队时，允许增加队列占用空间；\cthree 出队后，出队元素所占用的空间可重复使用，即整个队列所占用的空间只增不减；\cfour 入队操作和出队操作的时间复杂度始终保持为O(1)。请回答下列问题：
+
+(1) 该队列应该选择链式存储结构，还是顺序存储结构；
+
+(2) 画出队列的初始状态，并给出判断队空和队满的条件；
+
+(3) 画出第一个元素入队后的队列状态；
+
+(4) 给出入队操作和出队操作的基本过程
+\end{question}
+\vfill\vfill\vfill\vfill\vfill
+\newpage
+

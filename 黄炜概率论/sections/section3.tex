@@ -1,0 +1,706 @@
+\section{多维随机变量及其分布}
+
+\subsection{A类}
+
+% 1
+\begin{question}[index=1,label=A\arabic*]
+   设二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 4}{c}
+}
+$X$ & $Y$ & & & \\
+    & 0 &1 & 2& 3\\
+0 & 0.1 & 0.1 & $2c$ & 0.1 \\
+1 & 0 & 0.1 & 0.1 & 0 \\
+2 & $c$ & 0 & 0& 0.2 
+\end{tblr}
+\end{center}
+(1) 求常数 $c$;
+
+(2) 求 $P\{X \leqslant 1, Y \geqslant 1\}$;
+
+(3) 分别求 $X$ 和 $Y$ 的边际分布律.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=A\arabic*]
+   设二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 3}{c}
+}
+$X$ & $Y$ & & \\
+    & 0 &1 & 2 \\
+0 & 0.1 & $a$ & 0.1 \\
+1 & 0 & 0.1 & $2a$  \\
+2 & $b$ & 0 & 0.2
+\end{tblr}
+\end{center}
+分别在下列条件下求常数 $a$ 和 $b$:
+
+(1) $P\{X \leqslant 1\} = 0.6$;
+
+(2) $P\{X = 0 \mid Y = 0\} = 0.5$;
+
+(3) $P\{X \leqslant 1, Y \geqslant 1\} = 0.35$.
+\end{question}
+\vfill
+
+\newpage
+
+% 3
+\begin{question}[label=A\arabic*]
+   有两个袋子均放着 3 个红球 2 个白球, 今从两个袋子中同时各摸出 1 个球互换 (设每个袋子摸到每个球的概率相等). 记$X,Y$ 分别为两个袋子中互换球后的红球个数, 求 $(X,Y)$ 的联合分布律及 $X$ 的边际分布律.
+\end{question}
+\vfill
+
+% 4
+\begin{question}[label=A\arabic*]
+   盒子中有 3 个红球和 2 个白球, 取 2 次球, 每次取 1 个. 设$X=\begin{cases}1, & \text{若第1次取到红球,}\\0, & \text{若第1次取到白球,}\end{cases}$$Y=\begin{cases}1, & \text{若第2次取到红球,}\\0, & \text{若第2次取到白球,}\end{cases}$分别求在无放回抽样和有放回抽样这两种情况下 $(X,Y)$ 的联合分布律及 $X$ 和 $Y$ 的边际分布律.
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=A\arabic*]
+   设二维离散型随机变量 $(X,Y)$ 的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.3\textwidth,
+colspec = {X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 2}{c}
+}
+$X$ & $Y$ & \\
+    & 0 &1 \\
+0 & 0.3 & $a$\\
+1 & $b$ & 0.2  \\
+\end{tblr}
+\end{center}
+且已知事件 $\{X=0\}$ 与事件 $\{X+Y=1\}$ 相互独立, 求常数 $a, b$ 的值.
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}[label=A\arabic*]
+   设二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 3}{c}
+}
+$X$ & $Y$ & & \\
+    & $-1$ &0 & 1 \\
+1 & $a$ & 0.1 & $b$  \\
+2 & 0.1 & 0.1 & $c$
+\end{tblr}
+\end{center}
+且已知 $P\{Y \leqslant 0 | X < 2\} = 0.5$, $P\{Y = 1\} = 0.5$, 求 $a, b, c$ 的值及 $X, Y$ 的边际分布律.
+\end{question}
+\vfill
+
+% 7
+\begin{question}[label=A\arabic*]
+   设二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 3}{c}
+}
+$X$ & $Y$ & & \\
+     &0 & 1 & 2 \\
+0 & 0.1 & 0.1 & 0 \\
+1 & 0 & 0.2 & 0.2  \\
+2 & 0.2 & 0 & 0.2
+\end{tblr}
+\end{center}
+(1) 求给定 $\{X=1\}$ 的条件下 $Y$ 的条件分布律;
+
+(2) 求给定 $\{Y=1\}$ 的条件下 $X$ 的条件分布律.
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}[label=A\arabic*]
+   设随机变量 $X,Y$ 的概率分布律分别为
+\begin{center}
+\begin{tblr}[baseline=T]{
+width=0.3\textwidth,
+colspec = {X|X|X},
+hlines,
+vlines,
+}
+$X$ & 0 & 1 \\
+$p$ & 0.4 & 0.6
+\end{tblr}
+\begin{tblr}[baseline=T]{
+width=0.3\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$Y$ & 0 & 1 &2 \\
+$p$ & 0.2 & 0.5 & 0.3
+\end{tblr}
+\end{center}
+且已知 $P\{X=0,Y=0\}=P\{X=1,Y=2\}=0.2$.
+
+(1) 写出 $(X,Y)$ 的联合分布律;
+
+(2) 写出给定 $\{X=0\}$ 的条件下 $Y$ 的条件分布律.
+\end{question}
+\vfill
+
+% 9
+\begin{question}[label=A\arabic*]
+   将一枚均匀的骰子抛 2 次, 记 $X$ 为第 1 次出现的点数, $Y$ 为 2 次点数的最大值.
+
+(1) 求 $(X,Y)$ 的联合分布律及边际分布律;
+
+(2) 写出给定 $\{Y=6\}$ 的条件下 $X$ 的条件分布律.
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}[label=A\arabic*]
+   设一大型设备单位时间内发生的故障数 $X$ 具有概率分布律
+\begin{center}
+\begin{tblr}{
+width=0.3\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$X$ & 0 & 1 & 2 \\
+$p$ & 0.6 & 0.3 & 0.1
+\end{tblr}
+\end{center}
+每次故障以概率 $p$ 带来损失 $a$ 万元. 设 $Y$ 为该设备在单位时间内的损失 (单位: 万元).
+
+(1) 求 $(X,Y)$ 的联合分布律;
+
+(2) 在该设备仅发生 1 次故障的条件下, 求 $Y$ 的条件分布律.
+\end{question}
+\vfill
+
+% 11
+\begin{question}[label=A\arabic*]
+   设二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 3}{c}
+}
+$X$ & $Y$ & & \\
+     &0 & 1 & 2 \\
+0 & 0.1 & 0.1 & 0 \\
+1 & 0 & 0.2 & 0.2  \\
+2 & 0.2 & 0 & 0.2
+\end{tblr}
+\end{center}
+记 $F(x,y)$, $F_{X}(x)$ 分别是 $(X,Y)$ 的联合分布函数和 $X$ 的边际分布函数.
+
+(1) 求 $F(0,1)$, $F(1,1.5)$, $F(2.1,1.1)$;
+
+(2) 求 $F_{X}(x)$.
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}[label=A\arabic*]
+   设二维离散型随机变量$(X,Y)$的边际分布函数$F _ { X } ( x ) = \left\{ \begin{array}{ll} { 0 , } & { x < 1 , } \\{ 0 . 3 , } & { 1 \leqslant x < 2 , } \\{ 1 , } & { x \geqslant 2 , } \end{array} \right.  F _ { Y } ( y ) = \left\{ \begin{array}{ll} { 0 , } & { y < 0 , } \\{ 0 . 4 , } & { 0 \leqslant y < 1 , } \\{ 1 , } & { y \geqslant 1 , } \end{array} \right.$且已知 $P\{X=1,Y=0\}=0.1$.
+
+(1) 求 $(X,Y)$ 的联合分布律;
+
+(2) 求给定 $\{Y=0\}$ 的条件下 $X$ 的条件分布函数.
+\end{question}
+\vfill
+
+% 13
+\begin{question}[label=A\arabic*]
+   设 $A, B$ 为两随机事件, 已知 $P(A) = 0.3$, $P(B|\overline{A}) = 0.5$, $P(B) = 0.4$. 引入随机变量 $X, Y$, 分别为$X = \left\{ \begin{array}{ll} { 1 , } & { A \text{发生} } \\{ 0 , } & { A \text {不发生} } \end{array} \right.  Y = \left\{ \begin{array}{ll} { 1 , } & { B \text{发生} } \\{ 0 , } & { B \text{不发生} } \end{array} \right.$
+
+(1) 求 $(X,Y)$ 的联合分布律;
+
+(2) 求 $X$ 的边际分布函数;
+
+(3) 求给定 $\{X=1\}$ 的条件下 $Y$ 的条件分布函数.
+\end{question}
+\vfill
+
+% 14
+\begin{question}[label=A\arabic*]
+   设二维连续型随机变量$(X,Y)$的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { c + x y , } & { 0 < x < 1 , 0 < y < 1 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+
+(1) 求常数 $c$;
+
+(2) 求 $P\{X \leqslant 0.5, Y \leqslant 0.5\}$;
+
+(3) 求 $P\{X + Y \leqslant 1\}$;
+
+(4) 求 $P\{X > 0.5\}$.
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}[label=A\arabic*]
+   设二维连续型随机变量$(X,Y)$的联合密度函数$f ( x , y ) = \left\{ \begin{array}{ll} { x , } & { 0 < x < 1 , 0 < y < 2 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+
+(1) 分别求 $X$ 与 $Y$ 的边际密度函数;
+
+(2) 求 $P\{Y \leqslant 2X\}$.
+\end{question}
+\vfill
+
+% 16
+\begin{question}[label=A\arabic*]
+   二维随机变量 $(X,Y)$ 的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { c ( x - 1 ) , } & { 1 < x < 2 , x < y < 4 - x , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+
+(1) 求常数 $c$;
+
+(2) 分别求 $X$ 与 $Y$ 的边际密度函数 $f_X(x)$ 与 $f_Y(y)$.
+\end{question}
+\vfill
+
+% 17
+\begin{question}[label=A\arabic*]
+   二维随机变量 $(X,Y)$ 的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { \mathrm { e } ^{- x} , } & { 0 < y < x , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+
+(1) 分别求 $X$ 与 $Y$ 的边际密度函数 $f_{X}(x)$ 与 $f_{Y}(y)$;
+
+(2) 求条件密度函数 $f_{Y|X}(y|x)$;
+
+(3) 给定 $\{X = x\}$ 的条件下, $Y$ 的条件分布是均匀分布吗? 为什么?
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}[label=A\arabic*]
+   设二维连续型随机变量$(X,Y)$的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { \frac { 2 x + y } { 4 } , } & { 0 < x < 1 , 0 < y < 2 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+
+(1) 分别求 $X$ 与 $Y$ 的边际密度函数;
+
+(2) 分别求条件密度函数 $f_{X|Y}(x|y)$ 和 $f_{Y|X}(y|x)$;
+
+(3) 分别求 $P\{X \leqslant 0.5|Y = 0.5\}$ 和 $P\{Y \leqslant 0.5|X = 0.5\}$.
+\end{question}
+\vfill
+
+% 19
+\begin{question}[label=A\arabic*]
+   设 $(X,Y)$ 为二维随机变量, $X$ 的密度函数为$f _X ( x ) = \left\{ \begin{array}{ll} { { \lambda ^{2} x \eu^{- \lambda x} , } } & { { x > 0 , } } \\{ { 0 , } } & { { x \leqslant 0 , } } \end{array} \right.$其中 $\lambda>0$. 当 $x>0$ 时, 给定 $\{X=x\}$ 的条件下 $Y$ 的条件密度函数为$f _ { Y | X } ( y | x ) = \left\{ \begin{array}{ll} { \frac { 1 } { x } \mathrm { e } ^{- y / x} , } & { y > 0 , } \\{ 0 , } & { y \leqslant 0 . } \end{array} \right.$
+
+(1) 求 $(X,Y)$ 的联合密度函数;
+
+(2) 求当 $x>0$ 时, 给定 $\{X=x\}$ 的条件下 $Y$ 的条件分布函数;
+
+(3) 求 $P\{Y>1|X=1\}$.
+\end{question}
+\vfill
+
+% 20
+\begin{question}[label=A\arabic*]
+   设二维连续型随机变量$(X,Y)$的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { \frac { 5 } { 4 } x , } & { y ^{2} < x < 1 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+
+(1) 求 $Y$ 的边际密度函数 $f_{Y}(y)$;
+
+(2) 求条件密度函数 $f_{X|Y}(x|y)$;
+
+(3) 求 $P\left\{X>\frac{1}{2}\middle|Y=\frac{1}{2}\right\}$.
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}[label=A\arabic*]
+   设随机变量 $(X,Y)$ 服从以 $(0,0)$, $(2,0)$, $(2,2)$ 为顶点的三角形区域上均匀分布.
+
+(1) 求 $(X,Y)$ 的联合密度函数;
+
+(2) 求 $P\{X+Y>2\}$;
+
+(3) 求 $P\{X<1\}$.
+\end{question}
+\vfill
+
+% 22
+\begin{question}[label=A\arabic*]
+   在区间 $(0,1)$ 内随机取一数 $X$, 在 $\{X=x\}$ 的条件下再在区间 $(x,1)$ 内随机取一数 $Y$.
+
+(1) 求 $(X,Y)$ 的联合密度函数;
+
+(2) 求给定 $\{Y=y\}(0 < y < 1)$ 的条件下 $X$ 的条件密度函数.
+\end{question}
+\vfill
+
+% 23
+\begin{question}[label=A\arabic*]
+   设二维随机变量 $(X,Y)$ 服从分布 $N(\mu_1,\mu_2;\sigma_1^2,\sigma_2^2;\rho)$, 其中 $\mu_1=0$, $\mu_2=1$, $\sigma_1^2=1$, $\sigma_2^2=2$, $\rho=-\frac{1}{2}$.
+
+(1) 写出 $X,Y$ 各自的边际密度函数;
+
+(2) 写出给定 $\{X=0\}$ 的条件下 $Y$ 的条件密度函数;
+
+(3) 求 $P\{Y\leqslant 1|X=0\}$.
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}[label=A\arabic*]
+   二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 3}{c}
+}
+$X$ & $Y$ & & \\
+     &0 & 1 & 2 \\
+0 & 0.1 & 0.1 & 0.1 \\
+1 & 0.2 & 0.2 & 0.2  \\
+2 & 0.1 & 0 & 0
+\end{tblr}
+\end{center}
+判断 $X$ 与 $Y$ 是否相互独立, 并说明理由.
+\end{question}
+\vfill
+
+% 25
+\begin{question}[label=A\arabic*]
+   二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 3}{c}
+}
+$X$ & $Y$ & & \\
+     &0 & 1 & 2 \\
+0 & 0.1 & 0.2 & 0.1 \\
+1 & 0.05 & 0.1 & 0.05  \\
+2 & $a$ & $b$ & $c$
+\end{tblr}
+\end{center}
+已知 $X$ 与 $Y$ 相互独立, 求 $a, b, c$.
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}[label=A\arabic*]
+   二维连续型随机变量$(X,Y)$的联合密度函数为下列各式时,判断对应的 $X$ 与 $Y$ 是否相互独立,并说明理由:
+
+(1) $f(x,y)=\begin{cases}\frac{2x+y}{4},&0<x<1,0<y<2,\\0,&\text{其他;}\end{cases}$
+
+(2) $f(x,y)=\begin{cases}xy, & 0<x<1,0<y<2,\\0,&\text{其他;}\end{cases}$ 
+
+(3) $f(x,y)=\begin{cases}\frac{3x}{4},&0<x<y<2,\\0,&\text{其他.}\end{cases}$
+\end{question}
+\vfill
+
+% 27
+\begin{question}[label=A\arabic*]
+   在半圆 $D=\{(x,y):x^{2}+y^{2}\leqslant1,x>0\}$ 内随机投点 $A$, 设 $A$ 点的坐标为 $(X,Y)$.
+
+(1) 求 $X$ 的边际密度函数 $f_{X}(x)$;
+
+(2) 求 $P\left\{X<\frac{1}{2}\right\}$;
+
+(3) $X$ 与 $Y$ 相互独立吗? 为什么?
+\end{question}
+\vfill
+
+% 28
+\begin{question}[label=A\arabic*]
+   设二维随机变量 $(X,Y)$ 服从分布 $N(0,1;2,4;0)$, 分别求 $X$ 与 $Y$ 的边际密度函数, 并判断 $X$ 与 $Y$ 是否相互独立.
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}[label=A\arabic*]
+   设二维随机变量$(X,Y)$的联合密度函数为$f ( x , y ) = \frac { 1 } { 2 } [ f _ { 1 } ( x , y ) + f _ { 2 } ( x , y ) ] ,$其中 $f_{1}(x,y)$ 与 $f_{2}(x,y)$ 分别为二维正态变量 $(X_{1},Y_{1})$ 与 $(X_{2},Y_{2})$ 的联合密度函数, 且已知 $(X_{i},Y_{i})(i=1,2)$ 的边际分布均为标准正态分布.
+
+(1) 求 $X,Y$ 的边际密度函数 $f_X(x),f_Y(y)$;
+
+(2) 当 $(X_i,Y_i)$ 的分布中的参数 $\rho_i=0(i=1,2)$ 时, $X$ 与 $Y$ 相互独立吗?
+\end{question}
+\vfill
+
+% 30
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 与 $Y$ 相互独立, $X \sim* B(1,0.4)$, $Y \sim* B(2,0.4)$. 令 $Z=X+Y$, 求 $Z$ 的概率分布律.
+\end{question}
+\vfill
+
+% 31
+\begin{question}[label=A\arabic*]
+   某人连续参加 2 场比赛, 第 1,2 场比赛可得的奖金数分别为 $X,Y$, 且已知 $X$ 的概率分布律为
+\begin{center}
+\begin{tblr}{
+width=0.4\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$X$ & 0 & 1000 & 5000 \\
+$p$ & 0.5 & 0.3 & 0.2
+\end{tblr}
+\end{center}
+$Y$ 具有密度函数 $f(y)$, $X$ 与 $Y$ 相互独立, 求被人可得的奖金总数 $Z = X + Y$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 32
+\begin{question}[label=A\arabic*]
+   设随机变量 $X,Y$ 相互独立, 且分别具有概率分布律
+\begin{center}
+\begin{tblr}[baseline=T]{
+width=0.3\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$X$ & 0 & 1 & 2 \\
+$p$ & 0.2 & 0.3 & 0.5
+\end{tblr}
+\begin{tblr}[baseline=T]{
+width=0.3\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$Y$ & 1 & 2 & 3 \\
+$p$ & 0.2 & 0.4 & 0.4
+\end{tblr}
+\end{center}
+设 $Z=X+Y$, $M=\max\{X,Y\}$, $N=\min\{X,Y\}$, 分别求 $Z,M,N$ 的概率分布律.
+\end{question}
+\vfill
+
+% 33
+\begin{question}[label=A\arabic*]
+   设二维离散型随机变量$(X,Y)$的联合分布律为
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+cell{1}{1} = {r=2, c = 1}{c},
+cell{1}{2} = {r=1, c= 3}{c}
+}
+$X$ & $Y$ & & \\
+     &0 & 1 & 2 \\
+1 & 0.2 & 0.1 & 0.3  \\
+2 & 0.2 & 0 & 0.2
+\end{tblr}
+\end{center}
+设 $Z=XY$, $M=\max\{X,Y\}$, $N=\min\{X,Y\}$, 分别求 $Z,M,N$ 的概率分布律.
+\end{question}
+\vfill
+\newpage
+
+% 34
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 与 $Y$ 相互独立且都服从参数为 1 的指数分布. 设 $Z = X + Y$, $M = \max\{X, Y\}$, $N = \min\{X, Y\}$, 分别求 $Z, M, N$ 的密度函数.
+\end{question}
+\vfill
+
+% 35
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 与 $Y$ 相互独立且都服从标准正态分布.
+
+(1) 令 $Z=X+Y$, 求 $Z$ 的密度函数;
+
+(2) 求 $P\{\min\{X,Y\}<1\}$;
+
+(3) 求 $P\{\max\{X,Y\}<1\}$.
+\end{question}
+\vfill
+
+% 36
+\begin{question}[label=A\arabic*]
+   设二维随机变量$(X,Y)$的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { \frac { 1 } { 4 } , } & { 0 < x < 2 , 0 < y < 2 x , } \\{ 0 , } & { \text{其他} } \end{array} \right.$记 $Z=2X-Y$, 求 $Z$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 与 $Y$ 相互独立且都服从分布 $B(1,p)$ ($0 < p < 1$), 定义$Z = \left\{ \begin{array}{ll} { 1 , } & { X + Y = 1 , } \\{ 0 , } & { X + Y \neq 1 . } \end{array} \right.$求 $(X,Z)$ 的联合分布律.
+\end{question}
+\vfill
+
+% 38
+\begin{question}[label=A\arabic*]
+   设随机变量 $X \sim* U(0,1)$, $Y$ 的密度函数为$f _ { Y } ( y ) = \left\{ \begin{array}{ll} { 2 y , } & { 0 < y < 1 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$且 $X$ 与 $Y$ 相互独立. 记 $M = \max\{X,Y\}$, $N = \min\{X,Y\}$, 分别求 $M, N$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+
+\subsection{B类}
+
+% 1
+\begin{question}[index=1,label=B\arabic*]
+   某公司为职工订报, 每位职工可以从 A, B, C 三种报中任订一种, 已知已经有 $\frac{2}{3}$ 的女职工决定订 A 报, 有 $\frac{3}{5}$ 的男职工决定订 B 报, 余下的人在三种报中随机选一种. 公司男、女职工各占一半, 从该公司中随机找一职工, 记
+
+$X=\begin{cases}1, & \text{此人为女职工},\\0, & \text{此人为男职工},\end{cases}$ $Y=\begin{cases}1, & \text{此人订A报},\\2, & \text{此人订B报},\\3, & \text{此人订C报}.\end{cases}$
+
+(1) 写出 $(X,Y)$ 的联合分布律;
+
+(2) 求 $Y$ 的边际分布律;
+
+(3) 求给定 $\{Y=1\}$ 的条件下 $X$ 的条件分布律.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=B\arabic*]
+   设某路段单位时间内发生的交通事故数 $X$ 服从参数为 $\lambda$ 的泊松分布, 其中事故原因是超速的概率为 0.1. 记因超速引发的事故数为 $Y$.
+
+(1) 求 $(X,Y)$ 的联合分布律;
+
+(2) 求 $Y$ 的边际分布律.
+\end{question}
+\vfill
+
+% 3
+\begin{question}[label=B\arabic*]
+   设$(X,Y)$为二维随机变量, 已知$P\{X=0,Y=0\}=P\{X=1,Y=1\}=0.1$. 现知$(X,Y)$落在$D=\{(x,y):0<x<1,0<y<1\}$的任一小区域内的概率与该小区域面积成正比, 且$(X,Y)$只能落在点$(0,0)$, $(1,1)$及$D$内, 求$(X,Y)$的联合分布函数.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}[label=B\arabic*]
+   设二维随机变量$(X,Y)$的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { c ( y - x ) , } & { 0 < x < y < 1 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+
+(1) 求常数 $c$;
+
+(2) 求 $P\{X+Y\leqslant1\}$;
+
+(3) 求 $P\{X<0.5\}$.
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=B\arabic*]
+   有一件工作需要甲、乙两人接力完成, 完成时间不超过 4 h. 设甲先干了 $X$ h, 再由乙完成, 加起来共用 $Y$ h. 若 $X \sim* U(1,2)$, 给定 $\{X=x\}$ 的条件下, $Y$ 的条件密度函数$f _ { Y \mid X } ( y | x ) = \left\{ \begin{array}{ll} { \frac { 2 ( 4 - y ) } { ( 3 - x ) ^{2} } , } & { x + 1 < y < 4 , } \\{ 0 , } & { \text{其他} . } \end{array} \right.$
+
+(1) 求 $(X,Y)$ 的联合密度函数 $f(x,y)$ 及 $P\{Y<3\}$;
+
+(2) 求 $Y$ 的边际密度函数;
+
+(3) 已知两人完成工作共花了 3 h, 求甲的工作时间不超过 1.5 h 的概率.
+\end{question}
+\vfill
+
+% 6
+\begin{question}[label=B\arabic*]
+   在 A 地至 B 地 (距离为 $m \, \text{km}$) 的公路上, 事故发生地在离 A 地 $X \, \text{km}$ 处, 事故处理车在离 A 地 $Y \, \text{km}$ 处. 设 $X$ 与 $Y$ 均服从 $(0,m)$ 上的均匀分布, 且 $X$ 与 $Y$ 相互独立, 求事故车与处理车的距离 $Z$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}[label=B\arabic*]
+\textfigure[text-width=0.48\textwidth ,fig-pos=right-top]{
+   设一系统由三个相互独立的、正常工作时间分别为 $X_{1}, X_{2}, X_{3}$ 的子系统组成 (如图 1 所示), 且 $X_{i}(i=1,2,3)$ 均服从参数为 $\lambda$ 的指数分布, 求该系统正常工作时间 $T$ 的分布函数 $F_{T}(t)$ 及密度函数 $f_{T}(t)$.
+    }{
+    \includegraphics[width=0.5\textwidth]{pics/p3.b7.png}
+    }
+\end{question}
+\vfill
+
+% 8
+\begin{question}[label=B\arabic*]
+   (1) 设随机变量 $X_1, X_2, \cdots, X_n$ 相互独立且均服从参数为 $p(0 < p < 1)$ 的 $0-1$ 分布, 记 $Z = \sum_{i=1}^{n} X_i$, 求 $Z$ 的概率分布律;
+
+(2) 设 $X \sim* B(m,p)$, $Y \sim* B(n,p)$, 且 $X$ 与 $Y$ 相互独立, 记 $W = X + Y$, 求 $W$ 的概率分布律.
+\end{question}
+\vfill
+
+% 9
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 服从区间 $(-a, a)$ 上的均匀分布, 其中 $a > 0$, $Y \sim* N(\mu, \sigma^2)$, 且 $X$ 与 $Y$ 相互独立, 记 $Z = X + Y$, 求 $Z$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}[label=B\arabic*]
+   设二维随机变量$(X,Y)$的联合密度函数为$f ( x , y ) = \left\{ \begin{array}{ll} { \frac { 3 - x - y } { 3 } , } & { 0 < x < 1 , 0 < y < 2 , } \\{ 0 , } & {\text {其他} . } \end{array} \right.$记 $Z=X+Y$, 求 $Z$ 的密度函数.
+\end{question}
+\vfill
+
+% 11
+\begin{question}[label=B\arabic*]
+   已知市场上某种蔬菜的价格 (单位: 元/kg) $X \sim* U(6,8)$ (均匀分布), 设某餐馆近期购买该种蔬菜的数量 $Y$ 为 8 kg 和 10 kg 的概率均为 0.5.
+
+(1) 求购买金额 $Z$ 不大于 60 元的概率 $p$;
+
+(2) 求购买金额 $Z$ 的分布函数 $F_{Z}(z)$.
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}[label=B\arabic*]
+   设一本书每页的错误个数 $X$ 服从参数为 $\lambda$ 的泊松分布, 且各页错误个数相互独立. 现随机选 10 页, 其错误个数分别记为 $X_{1}, X_{2}, \cdots, X_{10}$.
+
+(1) 求 $P\left\{\sum_{i=1}^{10} X_{i} \geqslant 2\right\}$;
+
+(2) 求 $P\left\{\max _{1 \leqslant i \leqslant 10} X_{i} \geqslant 2\right\}$;
+
+(3) 求 $P\left\{\max _{1 \leqslant i \leqslant 10} X_{i} \geqslant 2\right|\min\limits_{1 \leqslant i \leqslant 10} X_{i}=0\}$.
+\end{question}
+\vfill
+
+% 13
+\begin{question}[label=B\arabic*]
+   设一系统由两个独立的子系统组成, 分别以 $X,Y$ 记两个子系统的正常工作时间, 且设 $X,Y$ 分别服从参数为 $\lambda_{1}$ 与 $\lambda_{2}$ 的指数分布. 当这两个子系统 (1) 串联, (2) 并联, (3) 有备份 (当一个损坏时另一个接着工作) 时, 分别求系统正常工作时间 $T$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+

@@ -1,0 +1,14 @@
+Semaphore fork[0] = fork[1] = fork[2] = fork[3] = fork[4] = 1;
+CoBegin{
+    Pi{
+        //第i个哲学家的生活过程
+        While(TRUE){
+            Think for while;
+            P(fork[i]);
+            P(fork[(i + 1) mod 5]);
+            Eat for while;
+            V(fork[i]);
+            V(fork[(i + 1) mod 5]);
+        }
+    }
+} Coend

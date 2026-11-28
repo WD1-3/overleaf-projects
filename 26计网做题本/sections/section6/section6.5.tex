@@ -1,0 +1,282 @@
+\section{万维网(WWW)}
+% 1
+\begin{question}[index=1]
+ URL 的作用是\pp 
+
+\begin{choices}
+  \item  定位主机的地址
+  \item  定位网络资源的地址
+  \item  域名与IP地址的转换
+  \item  表示电子邮件的地址
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ URL主要包含哪几部分\pp 
+
+\begin{choices}
+  \item  符号、字符、类型
+  \item  协议、主机名、类型
+  \item  符号、主机名、路径
+  \item  协议、主机名、端口、路径
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+用户可以通过 http://www.a.com 和 http://www.b.com 访问在同一台服务器上\pp 不同的两个 Web 站点
+
+\begin{choices}
+  \item  IP地址
+  \item  端口号
+  \item  协议
+  \item  虚拟目录
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+在“HTTP协议缺省使用端口80”这句话中端口80是指\pp 
+
+\begin{choices}
+  \item  客户端本地的传输层端口号
+  \item  Web服务器的传输层端口号
+  \item  客户端和Web服务器双方的传输层端口号
+  \item  Web服务器连接的交换机端口号
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+使用WWW服务时需要使用 HTTP 协议传送网页文件，HTTP/1.0的工作模式是\pp 
+
+\begin{choices}
+  \item  使用 TCP 协议传送页面文件，一个 TCP 连接建立后传送所请求的多个页面文件
+  \item  使用 TCP 协议传送页面文件，不需要建立连接
+  \item  使用 TCP 协议传送页面文件，每个页面文件独立建立 UDP 连接传送
+  \item  使用 TCP 协议传送页面文件，每个页面文件独立建立 TCP 连接传送
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列关于 HTTP 请求方法的描述，错误的是\pp 
+
+\begin{choices}
+  \item  GET 方法一般不适合用于向服务器传输大量数据
+  \item  POST 方法向服务器传输的数据大小理论上没有限制
+  \item  HEAD 方法可以让服务器对 HTTP 报文进行响应，但并不返回请求对象
+  \item  PUT 方法可以让服务器返回该资源所支持的 HTTP 请求方法
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下列关于 Cookie 的说法中，错误的是\pp 
+
+\begin{choices}
+  \item  Cookie 存储在服务器端
+  \item  Cookie 是服务器产生的
+  \item  Cookie 会威胁客户的隐私
+  \item  Cookie 的作用是跟踪用户的访问和状态
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下列关于 HTTP 非持续连接和持续连接的描述中, 错误的是\pp 
+
+\begin{choices}
+  \item  HTTP/1.0 版本默认使用非持续连接， HTTP/1.1 版本默认使用持续连接
+  \item  采用持续连接方式时，服务器在发出响应后会继续维持该连接
+  \item  采用非持续连接方式时，针对每次请求/响应都要建立一次 TCP 连接
+  \item  一个服务器中的多个 HTML 面页需要通过多个持续的 TCP 连接来传送
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+浏览器通过 HTTP/1.0 协议请求一个包含三个 HTML 文档需要建立\pp 次 UDP 连接和\pp 次 TCP 连接
+
+\begin{choices}
+  \item  0, 4
+  \item  1, 3
+  \item  0, 2
+  \item  1, 2
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+浏览器采用 HTTP 1.1 持续连接、非流水线工作方式，现通过浏览器访问某个网页，该网页含有5个GIF图像，忽略页面和GIF图像的发送时间，以及建立TCP连接所需时间，且TCP第三次握手时不携带数据，最快要\pp 才能获得完整页面
+
+\begin{choices}
+  \item  1RTT
+  \item  2RTT
+  \item  5RTT
+  \item  6RTT
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   学生A 希望访问网站www taobao.com，A 在其浏览器中输入http://www taobao.com 并按回车， 直到淘宝网站首页显示在其浏览器中。请问：在此过程中，按照TCP/IP参考模型，从应用层到 网络层都用到了哪些协议？
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   计算如下条件下 HTTP 采用非持续连接和持续连接方式请求一个 HTML 文件所需的时间。
+
+(1) 浏览器与服务器之间的 RTT 平均值为 1500ms, 传输一个 GIF 文件时间平均为 3500ms。
+
+(2) 一个 HTML 文件中包含 25 个 GIF 文件。
+
+(3) 持续连接下采用流水线方式进行传输。
+
+(4) TCP 三次握手的第三步可以携带一个 HTTP 请求
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   假定你在浏览器上点击一个URL，但这个URL的IP地址以前并没有缓存在本地主机上。因此 需要用DNS自动查找和解析。假定要解析到所要找的URL的IP地址共经过n个DNS服务器， 所经过的时间分别是RTT$_1$，RTT$_2$，…，RTT$_n$。假定从要找的网页上只需要读取一个很小的图 片（即忽略这个小图片的传输时间）。从本地主机到这个网页的往返时间是RTT$_w$。试问从点击 这个URL开始，一直到本地主机的屏幕上出现所读取的小图片，一共需要经过多少时间？
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  有一个 HTML, URL 地址为 http://cloud.test.edu.cn/graduate.html, 内容如下图所示, 文件大小为 4K 字节, 通过 HTTP/1.1 协议传输, 计算:
+\VerbatimInput[fontsize=\small]{codes/code6.5.14.txt}
+(1) 从浏览器中开始访问到完全打开该页面，客户端一共需要发起多少次 TCP 连接，需要发起 多少次 HTTP 请求？ 
+
+(2) 假定该 URL 以前从未访问过，即不考虑客户端本地缓存信息，网络带宽为1Mbps，链接中 所有图片大小都为8K字节。若解析域名的IP地址需要0.5秒。文件本地处理和显示时间 忽略，客户主机和服务器之间的往返时间都为0.1秒。计算从访问URL开始，到页面完全 展现为止（只考虑传输时延和传播时延，假设请求报文很短，K按1000为单位），一共最 快要经历多长时间
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+   下面分别是Wireshark 俘获到的浏览器向服务器发送的 HTTP GET 请求报文以及服务器返回的 响应报文。
+\VerbatimInput[fontsize=\small]{codes/code6.5.15.1.txt}
+\VerbatimInput[fontsize=\small]{codes/code6.5.15.2.txt}
+请回答下列问题:
+
+(1) 由浏览器请求的文档的 URL 是什么?
+
+(2) 浏览器运行的 HTTP 版本是?
+
+(3) 浏览器请求的是持续连接和非持续连接? 服务器是否同意连接?
+
+(4) 服务器是否成功找到请求的文档? 该文档最后修改时间是什么?
+
+(5) 服务器返回了多少字节的数据?
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+(2014)使用浏览器访问某大学Web网站主页时，不可能使用到的协议是\pp 
+
+\begin{choices}
+  \item  PPP
+  \item  ARP
+  \item  UDP
+  \item  SMTP
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2015)某浏览器发出的 HTTP 请求报文如下:
+\begin{center}
+\begin{tblr}{
+  colspec={Q[l]},
+}
+GET /index.html HTTP/1.1 \\
+Host: www.test.edu.cn \\
+Connection: Close \\
+Cookie: 123456 \\
+\end{tblr}
+\end{center}
+下列叙述中，错误的是\pp
+\begin{choices}
+  \item  该浏览器请求浏览 index.html
+  \item  index.html 存放在 www.test.edu.cn 上
+  \item  该浏览器请求使用持续连接
+  \item  该浏览器曾经浏览过 www.test.edu.cn
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2018)下列 TCP/IP 应用层协议中，可以使用传输层无连接服务的是\pp 
+
+\begin{choices}
+  \item  FTP
+  \item  DNS
+  \item  SMTP
+  \item  HTTP
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  (2011)某主机的MAC地址为00-15-C5-C1-5E-28，IP地址为10.2.128.100（私有地址）。图(a)是网络拓扑，图(b)是该主机进行Web请求的1个以太网数据帧前80B的十六进制及ASCII码内容。
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p6.5.19.png}
+\end{center}
+\begin{center}
+\includegraphics[width=0.8\textwidth]{pics/p6.5.19.2.png}
+\end{center}
+请参考图中的数据回答以下问题。
+
+(1) Web 服务器的IP地址是什么？该主机的默认网关的MAC地址是什么？ 
+
+(2) 该主机在构造图（b）的数据帧时，使用什么协议确定目的MAC地址？封装该协议请求报文 的以太网帧的目的MAC地址是什么？ 
+
+(3) 假设 HTTP/1.1 协议以持续的非流水线方式工作，一次请求\-响应时间为 RTT，rfc.html页面 引用了5 个JPEG 小图像，则从发出图（b）中的Web 请求开始到浏览器收到全部内容为止， 需要多少个RTT？ 
+
+(4) 该帧所封装的IP分组经过路由器R 转发时，需修改IP 分组头中的哪些字段？ 
+
+注：以太网数据帧结构和IP 分组头结构分别如119页图3.36、159页图4.10所示
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+  (2021)网络拓扑如下图所示，以太网交换机S 通过路由器R 与Internet 互联。路由器部分接 口、本地域名服务器、H1、H2 的IP地址和MAC 地址如图中所示。在$t_0$ 时刻H1 的ARP 表和 S 的交换表均为空，H1 在此刻利用浏览器通过域名www.abc.com请求访问Web 服务器，在$t_1$ 时刻（$t_1>t_0$）S 第一次收到了封装HTTP 请求报文的以太网帧，假设从$t_0$ 到$t_1$ 期间网络未发生 任何与此次Web 访问无关的网络通信。 请回答下列问题。
+
+(1)从$t_0$到$t_1$期间，H1除了HTTP之外还运行了哪个应用层协议？从应用层到数据链路层，该应用层协议报文是通过哪些协议进行逐层封装的？
+
+(2)若S的交换表结构为<MAC地址，端口>，则$t_{1}$时刻S交换表的内容是什么?
+
+(3)从$t_0$到$t_1$期间，H2至少会接收到几个与此次Web访问相关的帧？接收到的是什么帧？帧的目的MAC地址是什么？
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p6.5.20.png}
+\end{center}
+\end{question}
+\vfill
+
+\newpage

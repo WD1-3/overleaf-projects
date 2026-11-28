@@ -1,0 +1,513 @@
+\section{虚拟存储器}
+% 1
+\begin{question}[index=1]
+下述有关虚拟存储器的说法中错误的是\pp 
+
+\begin{choices}
+  \item  虚拟存储器的目的是为了给每个用户提供独立的、比较大的编程空间
+  \item  根据虚拟地址访存时，至少要访问两次主存
+  \item  用户在虚拟存储器系统中的编程空间一般都大于实际空间
+  \item  虚拟存储器对应用程序员是透明的
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下述有关 Cache 与虚拟存储器的说法中错误有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  一次访存时，页表不命中，则 Cache 一定也不命中 
+  \item Cache 不命中的损失要大于页表不命中的损失 
+  \item Cache 和 TLB 缺失后的处理都可以由硬件完成
+  \item 虚拟存储器的容量可以大于主存和辅存的容量之和 
+\end{choices}
+\begin{choices}
+  \item  I 和 IV
+  \item  III 和 IV
+  \item  II 和 IV
+  \item  I, II 和 IV
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列说法中，错误的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  虚拟存储器的容量不能超过虚拟地址的表示范围 
+  \item  虚拟存储器加快了计算机的访存速度 
+  \item  缺页处理发生在存储器的主存与辅存层次之间 
+  \item  虚拟地址的长度一般小于物理地址的长度 
+\end{choices}
+\begin{choices}
+  \item  仅II
+  \item  I 和II
+  \item  III和IV
+  \item  II和IV
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+采用虚拟存储器的主要目的是\pp 
+
+\begin{choices}
+  \item  提高主存存取速度
+  \item  提高外存存取速度
+  \item  扩大主存使用空间
+  \item  扩大主存存储空间
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+下列有关页式虚拟存储器的说法中正确的是\pp 
+
+\begin{choices}
+  \item  页面的大小由程序的逻辑结构所决定
+  \item  所有页面的大小都是相同的
+  \item  可以把一些常用的页表项放入 Cache 中
+  \item  程序运行前要将其全部放入主存中
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+某页式虚拟存储系统的虚拟地址为32位，按字节编址，一页的大小为4KB，每个页表项为64位，则该页表的总容量为\pp 
+
+\begin{choices}
+  \item  4KB
+  \item  8KB
+  \item  4MB
+  \item  8MB
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+以下是有关 TLB 的叙述，其中错误的是\pp 
+
+\begin{choices}
+  \item  TLB 由 SRAM 构成
+  \item  TLB 存放的是当前进程的常用页表项
+  \item  TLB 命中时，Cache 也一定命中
+  \item  TLB 称为快表，页表称为慢表
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+下列关于 Cache 与 TLB 的描述中，说法正确的是\pp 
+
+\begin{choices}
+  \item  TLB 存放的是主存信息的副本
+  \item  Cache 存放的是页表内容的副本
+  \item  一次访存过程中，访问 Cache 的时间早于访问 TLB 的时间
+  \item  TLB 和 Cache 都加快了访存速度
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+下列命中组合情况中，一次访存过程中不可能发生的是\pp 
+
+\begin{choices}
+  \item  TLB 未命中, Cache 未命中,Page 命中
+  \item  TLB 未命中,Cache 命中,Page 命中
+  \item  TLB 未命中,Cache 未命中,Page 未命中
+  \item  TLB 未命中, Cache 命中,Page 未命中
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+在主存地址空间大小为 16MB 的计算机中，虚拟地址空间大小为 256MB，采用页式存储管理，按字节编址。若页面大小为 64KB，TLB 采用全相联映射，其内容如下所示
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+}
+有效位 & 标记 & 页框号 & $\cdots$ \\
+0 & 25FH & 20H & $\cdots$ \\
+1 & CADH & 5FH & $\cdots$ \\
+1 & 243H & 06H & $\cdots$ \\
+0 & OBAH & 1AH & $\cdots$ \\
+\end{tblr}
+\end{center}
+则虚拟地址 0BACC63H 的页框号是\pp
+\begin{choices}
+  \item  1AH
+  \item  06H
+  \item  TLB 缺失
+  \item  缺页
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+假定页表有一个控制位C，用来表示对应页面是否可在Cache缓存。C=1表示可在Cache存，C=0表示不可在Cache缓存。以下关于虚实地址转换时对C进行相关处理的描述，其错误的是\pp 
+
+\begin{choices}
+  \item  若装入位为0，则无需考虑C的取值如何
+  \item  若修改位为1，则不管C原来的值如何都将其清0
+  \item  若C=0，则根据转换后的地址直接访问主存而不访问Cache
+  \item  若C=1，则根据转换后的地址先到Cache中进行访问
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+TLB, Page, Cache 这三项的缺失（Miss）、命中（Hit）组合中可以存在的为\pp 
+
+\begin{choices}
+  \item  TLB 命中, Page 缺失, Cache 缺失
+  \item  TLB 命中, Page 命中, Cache 缺失
+  \item  TLB 命中, Page 缺失, Cache 缺中
+  \item  TLB 缺失, Page 缺失, Cache 命中
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+以下虚拟存储器中，以页为单位与主存交换信息的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  页式虚拟存储器 
+  \item  段式虚拟存储器 
+  \item  段页式虚拟存储器 
+\end{choices}
+\begin{choices}
+  \item  仅 I
+  \item  仅 III
+  \item  仅 I, III
+  \item  I, II, III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  某虚拟存储系统的虚拟地址为36位，物理地址为32位，页大小8KB，按字节编址。每个页表 项都有脏位、有效位2个标记位共2位。已知当页表项大小为1B的倍数时能充分利用空间，请 设计系统为每个进程分配的页表大小
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+某计算机虚拟地址空间为 16MB，物理地址 20 位，页大小 4KB，按字节编址。下表为 TLB 内 容，请根据图表内容回答以下问题：
+  
+   (1) 虚拟地址可以划分成哪几个字段？每个字段长度是多少？
+
+(2) TLB 都有哪些映射方式？此计算机采用什么映射方式？
+
+(3) 现要访问虚拟地址 549023H, 01335FH, 43B256H, TLB 是否命中？若命中，物理地址是多少？
+    }{
+    \begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+有效位 & TLB 标记 & 页框号 \\
+1 & 013H & 34H \\
+1 & 43AH & 10H \\
+0 & 549H & AFH \\
+1 & F31H & 1BH \\
+\end{tblr}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  某计算机按字节编址，页大小为 64KB，主存块大小 4KB。以下为 TLB 表和 Cache 表部分内容， 均截取了从头开始的数据。请根据图表内容回答以下问题：
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+(1) 已知 TLB 有 32 行, 该 TLB 采用什么映射方式? 根据 TLB 映射方式划分虚页号。
+
+(2) 虚拟存储器容量为多少? 物理地址长度是多少?
+
+(3) 已知该 Cache 不是组相联映射, 则 Cache 采用什么映射方式? 根据 Cache 映射方式划分物理地址。
+
+(4) 描述根据虚拟地址 1230 1ABCH 读出其所在主存块的过程   
+    }{
+    \begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+有效位 & Cache 标记 & 数据 \\
+0 & 34H & $\cdots$ \\
+1 & 12H & $\cdots$ \\
+\end{tblr}
+    }
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]},
+}
+组号 & 有效位 & TLB 标记 & 页框号 & 有效位 & TLB 标记 & 页框号 \\
+0 & 1 & 123H & 120H &   0 & 535H & 213H \\
+1 & 1 & AFFH & 1B0H &   1 & BC4H & BC1H \\
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  某计算机有30位虚拟地址和28位物理地址，页面大小为16KB，采用一级页表，访问页表时间为5ns。Cache采用直接映射，能存储64KB的数据，块大小为4B，访问Cache时间为5ns，主存访问时间为50ns。访问次序为：访问页表→访问Cache→访问内存。
+
+(1) 已知虚拟页表有脏位1位，有效位1位，则页表大小为多少？
+
+(2) Cache标志位，索引位，块内地址各为多少位？
+
+(3) 计算一次Cache命中访问时间，Cache失效访问时间；当命中率为90%，平均访问时间为多少？
+
+(4) 系统进程切换时以下操作是否需要，请说明原因：\circlednumber{1}清除Cache有效位；\circlednumber{2}将已经调入页表清空
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+(2010)下列命中组合情况中，一次访存过程中不可能发生的是\pp 
+
+\begin{choices}
+  \item  TLB 未命中，Cache 未命中，Page 未命中
+  \item  TLB 未命中，Cache 命中，Page 命中
+  \item  TLB 命中，Cache 未命中，Page 命中
+  \item  TLB 命中，Cache 命中，Page 未命中
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+(2013)某计算机主存地址空间大小为256MB，按字节编址。虚拟地址空间大小为4GB，采用 页式存储管理，页面大小为4KB，TLB（快表）采用全相联映射，有4个页表项，内容如下表 所示。则对虚拟地址03FFF180H进行虚实地址变换的结果是\pp 
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]},
+}
+有效位 & 标记 & 页框号 & $\cdots$ \\
+0 & FF180H & 0002H &  $\cdots$\\
+1 & 3FFF1H & 0035H &  $\cdots$\\
+0 & 02FF3H & 0351H &  $\cdots$\\
+1 & 03FFFH & 0153H &  $\cdots$\\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  0153180H
+  \item  0035180H
+  \item  TLB 缺失
+  \item  缺页
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+(2015)假定编译器将语句“x=x+3;”转换为指令“add xaddr, 3”, 其中, xaddr 是x对应的存储单元地址。若执行该指令的计算机采用页式虚拟存储管理方式, 并配有相应的TLB, 且Cache使用直写(Write Through)方式, 则完成该指令功能需要访问主存的次数至少是\pp 
+
+\begin{choices}
+  \item  0
+  \item  1
+  \item  2
+  \item  3
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+(2019)下列关于缺页处理的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  缺页是在地址转换时CPU检测到的一种异常
+  \item  缺页处理由操作系统提供的缺页处理程序来完成
+  \item  缺页处理程序根据页故障地址从外存读入所缺失的页
+  \item  缺页处理完成后回到发生缺页的指令的下一条指令执行
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+(2020)下列关于 TLB 和 Cache 的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  命中率都与程序局部性有关
+  \item  缺失后都需要去访问主存
+  \item  缺失处理都可以由硬件实现
+  \item  都由DRAM存储器组成
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+  (2009)请求分页管理系统中，假设某进程的页表内容见下表。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+页号 & 页框(Page Frame)号 & 有效位(存在位) \\
+0 & 101H & 1 \\
+1 &  & 0 \\
+2 & 254H & 1 \\
+\end{tblr}
+\end{center}
+页面大小为4KB，一次内存的访问时间为100ns，一次快表（TLB）的访问时间为10ns，处理一 次缺页的平均时间为 $10^{8}$ns（已含更新TLB 和页表的时间），进程的驻留集大小固定为2，采用最 近最少使用置换算法（LRU）和局部淘汰策略。假设：\circlednumber{1}TLB 初始为空；\circlednumber{2}地址转换时先访问 TLB，若TLB 未命中，再访问页表（忽略访问页表之后的TLB 更新时间）；\circlednumber{3}有效位为0 表示页 面不在内存中，产生缺页中断，缺页中断处理后，返回到产生缺页中断的指令处重新执行。设 有虚地址访问序列2362H、1565H、25A5H，请问：
+
+(1) 依次访问上述三个虚地址, 各需多少时间? 给出计算过程。
+
+(2) 基于上述访问序列, 虚地址 1565H 的物理地址是多少? 请说明理由
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+  (2011)某计算机存储器按字节编址，虚拟（逻辑）地址空间大小为16MB，主存（物理）地址空间大小为1MB，页面大小为4KB；Cache采用直接映射方式，共8行；主存与Cache之间交换的块大小为32B。系统运行到某一时刻时，页表的部分内容和Cache的部分内容分别如下表所示，表中页框号及标记字段的内容为十六进制形式。
+
+\begin{multifigures}
+\item \begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]},
+}
+虚页号 & 有效位 & 页框号 & $\cdots$ \\
+0 & 1 & 06 & $\cdots$ \\
+1 & 1 & 04 & $\cdots$ \\
+2 & 1 & 15 & $\cdots$ \\
+3 & 1 & 02 & $\cdots$ \\
+4 & 0 & --- & $\cdots$ \\
+5 & 1 & 2B & $\cdots$ \\
+6 & 0 & --- & $\cdots$ \\
+7 & 1 & 32 & $\cdots$ \\
+\end{tblr}
+\item \begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]},
+}
+行号 & 有效位 & 标记 & $\cdots$ \\
+0 & 1 & 020 & $\cdots$ \\
+1 & 0 & --- & $\cdots$ \\
+2 & 1 & 01D & $\cdots$ \\
+3 & 1 & 105 & $\cdots$ \\
+4 & 1 & 064 & $\cdots$ \\
+5 & 1 & 14D & $\cdots$ \\
+6 & 0 & --- & $\cdots$ \\
+7 & 1 & 27A & $\cdots$ \\
+\end{tblr}
+\end{multifigures}
+
+请回答下列问题:
+
+(1) 虚拟地址共几位, 哪几位表示虚页号? 物理地址共几位, 哪几位表示页框号 (物理页号)? 
+
+(2) 使用物理地址访问 Cache 时, 物理地址应划分成哪几个字段? 要求说明每个字段的位数及在物理地址中的位置。
+
+(3) 虚拟地址001C60H 所在的页面是否在主存中? 若在主存中, 则该虚拟地址对应的物理地址是什么? 访问该地址时是否 Cache 命中? 要求说明理由。
+
+(4) 假定为该机配置一个四路组相联的TLB 共可存放8 个页表项, 若其当前内容(十六进制) 如题下表所示, 则此时虚拟地址024BACH 所在的页面是否存在主存中? 要求说明理由
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]Q[c]},
+}
+组号 & 有效位 & 标记 & 页框号 & 有效位 & 标记 & 页框号 & 有效位 & 标记 & 页框号 & 有效位 & 标记 & 页框号 \\
+0 & 0 & --- & --- & 1 & 001 & 15 & 0 & --- & --- & 1 & 012 & 1F \\
+1 & 1 & 013 & 2D & 0 & --- & --- & 1 & 008 & 7E & 0 & --- & --- \\
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  (2016)某计算机采用页式虚拟存储管理方式，按字节编址，虚拟地址为32位，物理地址为24位，页大小为8KB；TLB采用全相联映射；Cache数据区大小为64KB，按2路组相联方式组织，主存块大小为64B。存储访问过程的示意图如下。
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p3.7.25.png}
+\end{center}
+请回答下列问题:
+
+(1) 图中字段A$\sim*$G的位数各是多少?TLB标记字段B中存放的是什么信息?
+
+(2) 将块号为4099的主存块装入到Cache中时, 所映射的Cache组号是多少?对应的H字段内容是什么?
+
+(3) Cache缺失处理的时间开销大还是缺页处理的时间开销大? 为什么?
+
+(4) 为什么Cache可以采用直写策略, 而修改页面内容时总是采用回写策略?
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+  (2018)某计算机采用页式虚拟存储管理方式，按字节编址。CPU 进行存储访问的过程如下图 所示。
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p3.7.26.png}
+\end{center}
+回答下列问题:
+
+(1) 主存物理地址占多少位?
+
+(2) TLB 采用什么映射方式? TLB 用 SRAM 还是 DRAM 实现?
+
+(3) Cache 采用什么映射方式? 若 Cache 采用 LRU 替换算法和回写 (Write Back) 策略, 则 Cache 每行中除数据 Data、Tag 和有效位外, 还应有哪些附加位? Cache 总容量是多少? Cache 中有效位的作用是什么?
+
+(4) 若 CPU 给出的虚拟地址为 0008 C040H, 则对应的物理地址是多少? 是否在 Cache 中命中?说明理由，若CPU给出的虚拟地址为0007 C260H，则该地址所在主存块映射到的Cache组 号是多少？
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+  (2019)若计算机M的主存地址为32位，采用分页存储管理方式，页大小为4KB，则第1行 push指令和第30行ret指令是否在同一页中(说明理由)？若指令Cache有64行，采用4路组相联映射方式，主存块大小为64B，则32位主存地址中，哪几位表示块内地址？哪几位表示Cache组号？哪几位表示标记 Tag信息？读取第16行call指令时，只可能在指令Cache的哪一组中命中(说明理由)？
+\VerbatimInput[fontsize=\small]{codes/code3.7.27.txt}
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+  (2021)假设计算机M的主存地址为24位，按字节编址；采用分页存储管理方式，虚拟地址为 30位，页大小为4KB；TLB采用2路组相联方式和LRU替换策略，共8组。请回答下列问题：
+
+(1)虚拟地址中哪几位表示虚页号？哪几位表示页内地址？
+
+(2) 已知访问 TLB 时虚页号高位部分用作 TLB 标记, 低位部分用作 TLB 组号, M 的虚拟地址中哪几位是 TLB 标记? 哪几位是 TLB 组号?
+
+(3) 假设 TLB 初始时为空, 访问的虚页号依次为 10, 12, 16, 7, 26, 4, 12 和 20, 在此过程中, 哪一个虚页号对应的 TLB 表项被替换? 说明理由。
+
+(4) 若将 M 中的虚拟地址位数增加到 32 位, 则 TLB 表项的位数增加几位?
+\end{question}
+\vfill
+
+\newpage

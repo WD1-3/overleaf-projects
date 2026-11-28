@@ -1,0 +1,41 @@
+\section{组帧}
+% 1
+\begin{question}[index=1]
+下列有关组帧方法的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  若数据部分由可打印 ASCII 码组成，则不需要对数据部分额外处理
+  \item  使用字符填充法组帧时，若数据部分是一段二进制音频，则需要使用转义字符处理
+  \item  零比特填充法适用于任意类型的二进制数据，其性能通常不如字符填充法
+  \item  违规编码法不需要在数据部分进行额外处理，只需使用特定的编码进行首尾定界
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+假设通信双方使用字符填充法（数据由非ASCII 码组成），SOH 和 EOT 是标志帧开始和结束的 转义字符，ESC 是用于填充的转义字符。若接收方收到序列SOH ESC SOH ESC ESC ESC ESC ESC SOH EOT，那么发送方发送的原始数据（不包括帧定界符）为\pp 
+
+\begin{choices}
+  \item  SOH SOH
+  \item  SOH ESC ESC SOH
+  \item  SOH ESC SOH
+  \item  ESC SOH ESC ESC ESC ESC ECS SOH
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+使用零比特填充法处理数据 1111101011111110, 结果为 \pp 
+
+\begin{choices}
+  \item  111110010111110110
+  \item  11111010111111100
+  \item  11111010111111010
+  \item  11111010111110110
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

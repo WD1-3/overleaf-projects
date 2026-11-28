@@ -1,0 +1,302 @@
+\section{函数、极限、连续}
+
+\subsection{基础题}
+% 1
+\begin{question}
+  函数$f(x)=|x\sin x|e^{\cos x}$, $x\in(-\infty,+\infty)$, 是\pp
+
+  \begin{choices}
+    \item 单调函数.
+    \item 周期函数.
+    \item 偶函数.
+    \item 有界函数.
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设函数$f(x)=\cos(\sin x)$, $g(x)=\sin(\cos x)$, 则当$x\in \left(0,\frac{\pi}{2}\right)$时，\pp
+
+  \begin{choices}
+    \item $f(x)$单调增加, $g(x)$单调减少.
+    \item $f(x)$单调减少, $g(x)$单调增加.
+    \item $f(x)$与$g(x)$都单调增加.
+    \item $f(x)$与$g(x)$都单调减少.
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设函数$f(x)=\sqrt{1+x+x^{2}}-\sqrt{1-x+x^{2}}$, 则\pp
+
+  \begin{choices}
+    \item $f(x)$为偶函数.
+    \item $f(x)$为奇函数.
+    \item $f(x)$为无界函数.
+    \item $\lim_{x\to\infty}f(x)=1$.
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  设当$x \to +\infty$时,$f(x),g(x)$都是无穷大,则当$x \to +\infty$时,下列结论中正确的是\pp
+
+  \begin{choices}
+    \item $f(x)-g(x)$是无穷小.
+    \item $f(x)+g(x)$是无穷大.
+    \item $\frac{g(x)}{f(x)} \to 1$.
+    \item $\frac{f(x)+g(x)}{f(x)g(x)}$是无穷小.
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  当$x \to 0$时,$\frac{1}{x^{2}}\sin\frac{1}{x}$是\pp
+
+  \begin{choices}
+    \item 无穷大.
+    \item 无穷小.
+    \item 有界但非无穷小.
+    \item 无界但非无穷大.
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  已知$\lim_{x\to\infty}\left(\frac{x^{2}}{x+1}-ax-b\right)=0$,则\pp
+
+  \begin{choices}
+    \item $a=1,b=1.$
+    \item $a=-1,b=1.$
+    \item $a=1,b=-1.$
+    \item $a=-1,b=-1.$
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 7
+\begin{question}
+  设当 $x \to 0$ 时，$(x - \sin x) \tan x$ 是比 $\ln (1 + x^n)$ 高阶的无穷小，而 $\ln (1 + x^n)$ 是比 $x^2$ 高阶的无穷小，则 $n =$\pp
+
+  \begin{choices}
+    \item 4.
+    \item 3.
+    \item 2.
+    \item 1.
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  当 $x \to 0$ 时，$e^x - \frac{1 + ax^2}{1 + bx^3}$ 与 $x^3$ 是同阶无穷小，则\pp
+
+  \begin{choices}
+    \item $a = \frac{1}{2}, b = 1$.
+    \item $a = -\frac{1}{2}, b = 1$.
+    \item $a = \frac{1}{2}, b = -1$.
+    \item $a = -\frac{1}{2}, b = -1$.
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  设 $f(x) = \ln^2 x$, $g(x) = x$, $h(x) = e^{\frac{x}{2}} (x > 1)$，则当 $x$ 充分大时，\pp
+
+  \begin{choices}
+    \item $f(x) < g(x) < h(x)$.
+    \item $g(x) < h(x) < f(x)$.
+    \item $h(x) < g(x) < f(x)$.
+    \item $g(x) < f(x) < h(x)$.
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 10
+\begin{question}
+  设 $\lim\limits_{n \to \infty} a_n$ 与 $\lim\limits_{n \to \infty} b_n$ 均不存在，则下列选项中正确的是。\pp
+
+  \begin{choices}
+    \item 若 $\lim\limits_{n \to \infty} (a_n + b_n)$ 不存在，则 $\lim\limits_{n \to \infty} (a_n - b_n)$ 必不存在.
+    \item 若 $\lim\limits_{n \to \infty} (a_n + b_n)$ 不存在，则 $\lim\limits_{n \to \infty} (a_n - b_n)$ 必存在.
+    \item 若 $\lim\limits_{n \to \infty} (a_n + b_n)$ 存在，则 $\lim\limits_{n \to \infty} (a_n - b_n)$ 必不存在.
+    \item 若 $\lim\limits_{n \to \infty} (a_n + b_n)$ 存在，则 $\lim\limits_{n \to \infty} (a_n - b_n)$ 必存在.
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  函数 $f(x) = \frac{2 + e^{\frac{1}{x}}}{1 + e^{\frac{1}{x}}} + \frac{\sin x}{|x|}$ 在 $x = 0$ 处为\pp
+
+  \begin{choices}
+    \item 可去间断点.
+    \item 跳跃间断点.
+    \item 无穷间断点.
+    \item 振荡间断点.
+  \end{choices}
+\end{question}
+\vfill
+
+%1
+\begin{question}[index=1]
+当 $x \rightarrow 0$ 时, $(1+ax^2)^{\frac{1}{3}}-1$ 与 $\cos x-1$ 是等价无穷小, 则 $a=$\blankline.
+\end{question}
+\vfill
+
+\newpage
+
+%2
+\begin{question}
+设 $a>0$, 若 $\lim_{x \rightarrow +\infty} x^p (a^{\frac{1}{x}} - a^{\frac{1}{x+1}})$ 存在, 则 $p$ 的取值范围为\blankline.
+\end{question}
+\vfill
+
+%3
+\begin{question}
+$\lim_{x \rightarrow 0} \frac{e^{x^2} - e^{2-2\cos x}}{e^{x^4} - 1} =$\blankline.
+\end{question}
+\vfill
+
+%4
+\begin{question}
+设 $f(x) = a + bx + cx^2 + dx^3 - \tan x$, 当 $x \rightarrow 0$ 时, $f(x)$ 是比 $x^3$ 高阶的无穷小, 则 $a+b+c+d = $\blankline.
+\end{question}
+\vfill
+
+\newpage
+
+%1
+\begin{question}[index=1]
+设 $f(x)$ 是定义在 $(-a, a)$ 内的函数, 证明: $f(x)$ 可以表示为一个偶函数与一个奇函数之和.
+\end{question}
+\vfill
+
+%2
+\begin{question}
+设函数 $f(x)$ 满足 $af(x) + bf(\frac{1}{x}) = \frac{c}{x}$, 其中 $a, b, c$ 均为常数, 且 $|a| \neq |b|$, 求 $f(x)$ 的表达式, 并证明 $f(x)$ 是奇函数.
+\end{question}
+\vfill
+
+%3
+\begin{question}
+设函数 $f(x)$ 在区间 $(-a, a)$ 内有定义, 其中 $a > 0$, 且对任意 $x_1, x_2 \in (-a, a)$, 有 $|f(x_1) - f(x_2)| \leq |x_1 - x_2|$, 证明: $F(x) = f(x) + x$ 在 $(-a, a)$ 内单调增加.
+\end{question}
+\vfill
+
+\newpage
+
+%4
+\begin{question}
+设数列 $\{x_n\}$ 满足 $\lim_{k \to \infty} x_{2k} = \lim_{k \to \infty} x_{2k+1} = a$, 证明: $\lim_{n \to \infty} x_n = a$.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+求下列极限:
+
+\begin{mcol}
+    (I) $\lim_{x \rightarrow \infty} \frac{x^2 - x \sin x}{x^2 + x \sin \frac{1}{x}}$
+\end{mcol}
+\hfill
+\begin{mcol}
+    (II) $\lim_{x \rightarrow \infty} \left( \frac{a^{\frac{1}{x}} + b^{\frac{1}{x}} + c^{\frac{1}{x}}}{3} \right)^x$ ($a, b, c$ 为正数);
+\end{mcol}
+\vfill
+\begin{mcol}
+    (III) $\lim_{x \rightarrow 0} \frac{\ln(\sin^2 x + e^x) - x}{\ln(e^{2x} - x^2) - 2x}$
+\end{mcol}
+\hfill
+\begin{mcol}
+    (IV) $\lim_{x \rightarrow 0} \frac{(1 + x)^{\frac{3}{x}} - e^3}{x}$
+\end{mcol}
+\vfill
+\begin{mcol}
+    (V) $\lim_{x \rightarrow 0} \frac{e^{\tan x} - e^x}{x^3}$
+\end{mcol}
+\hfill
+\begin{mcol}
+    (VI) $\lim_{x \rightarrow 0} \cot x \left( \frac{1}{\sin x} - \frac{1}{x} \right)$
+\end{mcol}
+\vfill
+
+\begin{mcol}
+    (VII) $\lim_{x \rightarrow 0} (1 - x^2)^{\frac{1}{1 - \sqrt{1 - x^2}}}$
+\end{mcol}
+\hfill
+\begin{mcol}
+    (VIII) $\lim_{x \rightarrow 0^+} x^{\sin x}$
+\end{mcol}
+\vfill
+\end{question}
+
+\newpage
+
+% 6
+\begin{question}
+求下列极限:
+
+(I) $\lim_{n \to \infty} \left( \frac{1}{n^2 + n + 1} + \frac{2}{n^2 + n + 2} + \cdots + \frac{n}{n^2 + n + n} \right)$;
+
+\vfill
+
+(II) $\lim_{n \to \infty} \left[ \sqrt{1 + 2 + \cdots + n} - \sqrt{1 + 2 + \cdots + (n-1)} \right]$;
+
+\vfill
+
+(III) $\lim_{n \to \infty} \sum_{k=1}^{n} \frac{1}{4k^2 - 1}$;
+\vfill
+
+(IV)$\lim_{n\to\infty}\sqrt[n]{1+\frac{1}{2}+\frac{1}{3}+\cdots+\frac{1}{n}}$;
+
+\vfill
+
+(V)$\lim_{n\to\infty}\left(\frac{1+\sqrt{n}{3}}{2}\right)^n$.
+\end{question}
+\vfill
+
+\newpage
+
+%7
+\begin{question}
+求 $f(x)=(1+x)^{\frac x{\tan\left(x-\frac\pi4\right)}}$ 在$(0,2\pi)$ 内的间断点，并指出其类型.
+\end{question}
+\vfill
+
+%8
+\begin{question}
+讨论函数 $f(x)=\lim_{n\to\infty}\frac{x^{n+2}-x^{-n}}{x^n+x^{-n}}$ 的连续性.
+\end{question}
+\vfill
+
+%9
+\begin{question}
+设 $f(x)$ 在 $[a,b]$ 上连续，且 $a < c < d < b$，证明：在 $(a,b)$ 内必存在一点 $\xi$，使得 $mf(c)+nf(d)=(m+n)f(\xi)$，其中 $m,n$ 为任意给定的自然数。
+\end{question}
+\vfill
+
+\newpage
+
+%10
+\begin{question}
+设 $x_1=\sqrt{a}(a>0), x_{n+1}=\sqrt{a+x_n}$，证明：$\lim_{n\to\infty}x_n$ 存在，并求其值。
+\end{question}
+\vfill
+
+%11
+\begin{question}
+设 $x_1=a\geqslant0,y_1=b\geqslant0,a\leqslant b$，$x_{n+1}=\sqrt{x_ny_n}$，$y_{n+1}=\frac{x_n+y_n}{2}(n=1,2,\cdots)$，证明：$\lim_{n\to\infty}x_n=\lim_{n\to\infty}y_n$.
+\end{question}
+\vfill

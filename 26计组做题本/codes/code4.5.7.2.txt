@@ -1,0 +1,19 @@
+    08049166 <fibonacci>:
+1   8049166: 55                 push ebp
+2   8049167: 89 e5              mov ebp,esp
+    ...
+5   804916b: 8b 5d 08           mov ebx,DWORD PTR [ebp+0x8]
+6   804916e: 83 fb 01           cmp ebx,0x1
+7   8049171: 7e 25              jle 8049198 <fibonacci+0x32>
+8   8049173: 83 ec 0c           sub esp,0xc
+9   8049176: 8d 43 ff           lea eax,[ebx-0x1]
+10  8049179: 50                 push eax
+11  804917a: e8 e7 ff ff ff     call 8049166 <fibonacci>
+12  ???????: 89 c6              mov esi,eax
+13  8049181: 83 eb 02           sub ebx,0x2
+14  8049184: 89 1c 24           mov DWORD PTR [esp],ebx
+15  8049187: e8 da ff ff ff     call 8049166 <fibonacci>
+    ...
+22  8049197: c3                 ret
+23  8049198: b8 01 00 00 00     mov eax,0x1
+24  804919d: eb f2              jmp 8049191 <fibonacci+0x2b>

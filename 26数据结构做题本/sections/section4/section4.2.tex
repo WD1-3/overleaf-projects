@@ -1,0 +1,386 @@
+\section{二叉树基础}
+
+% 1
+\begin{question}[index=1]
+   若二叉树非空，具有$n$个结点且深度也是$n$的二叉树有种\pp
+
+  \begin{choices}
+    \item  $2n$
+    \item  $2^n$
+    \item  $2^{n-1}$
+    \item  $2^n-1$
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   在一棵存储于数组的二叉树中，根结点的索引号为0，则索引号为$n$的结点的孩子结点（若存在）的索引号是\pp
+
+  \begin{choices}
+    \item  $2n, 2n+1$
+    \item  $n^2+1, n^2+2$
+    \item  $2n+1, 2n+2$
+    \item  $2^n, 2^n+1$
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   下列说法中，正确的是\pp
+
+  \begin{choices}
+    \item  在不考虑空树的情况下，一颗二叉树就是一颗度为2的有序树
+    \item  含有$n$个结点的二叉树的高度为$\lfloor\log_2 n+1\rfloor$
+    \item  完全二叉树中没有右孩子的结点不一定是叶结点，没有左孩子的结点必定是叶结点。
+    \item  完全二叉树中所有叶结点位于同一层
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   以下说法中，正确的是\pp
+
+  \begin{choices}
+    \item  完全二叉树中，一个叶结点的左侧叔结点有孩子结点，则该左侧叔结点一定不是叶子结点
+    \item  任何一棵非空二叉树内$n_0=n_2-1$（$n_0$为叶子节点个数，$n_2$为度为2的节点个数）
+    \item  除了完全二叉树外，其它任何二叉树都不适合顺序存储结构。
+    \item  结点按完全二叉树层序编号的二叉树中（数组下标编号是从0开始的），第$i$个结点的左孩子（若存在）的编号为$2i$
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   设二叉树共$2n$个结点，且$m<n$，则其中的结点数量不可能存在的情况是\pp
+
+  \begin{choices}
+    \item  $n$个度为0
+    \item  $2m$个度为0
+    \item  $2k$个度为1，$k$取合理值
+    \item  $2m-1$个度为1
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   假设一棵二叉树$T$的结点个数为31，则下列说法中正确的是\pp
+
+  I. $T$的最小高度为5，最大高度为31
+
+II. $T$中最少有1个叶子结点，最多有15个叶子结点
+
+III. 若$T$中分支结点的度均为1，则$T$的所有可能的形态共有231种
+
+IV. 若$T$中分支结点的度均为2，则$T$必为完全二叉树，可能为满二叉树
+
+  \begin{choices}
+    \item  I
+    \item  I, II
+    \item  I, II, IV
+    \item  II, III, IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   一棵有$n(n \geq 1)$个结点的二叉树$T$采用三叉链表存储结点，其中每个结点包含三个指针，分别指向其左孩子、右孩子以及双亲结点(若不存在则置为空)，则下列说法中正确的是\pp
+
+  I. $T$中空指针的数量为$n+2$
+
+II. 所有度为2的结点均被三个指针指向(只考虑指向孩子结点和指向双亲结点的指针)
+
+III. 每个叶子结点均被一个指针所指向(只考虑指向孩子结点的指针和指向双亲结点的指针)
+
+  \begin{choices}
+    \item  I
+    \item  I, II
+    \item  I, III
+    \item  II, III
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   深度为$h$的完全二叉树最少有个结点\pp
+
+  \begin{choices}
+    \item  $2^{h+1}$
+    \item  $2^h$
+    \item  $2^{h-1}$
+    \item  $2^h-1$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   二叉树的根结点在第1层，总共有125个结点，那么在理想情况下，该二叉树的第7层的结点总数最多是\pp
+
+  \begin{choices}
+    \item  62
+    \item  64
+    \item  63
+    \item  不存在第七层
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  拥有 56 个结点的三叉树可能存在的最小高度是\blankline
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  一颗二叉树共有4个结点，那么它的可能有\blankline 种形态
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   有 1001个结点的完全二叉树的叶子结点有\blankline 个
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   假设高度为$h$的二叉树上只有度为 0 和度为 2 的结点，则这棵树上的结点数至少为\pp
+
+  \begin{choices}
+    \item  $2h$
+    \item $2h- 1$
+    \item $2h+1$
+    \item  $h+1$
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   三叉树中，有度为3的结点2个，度为2的结点2个，度为1的结点4个，则度为0的结点有\blankline 个
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   在一个用数组表示的完全二叉树中，根结点下标为1，那么下标为17和19结点的最近公共祖先的下标是\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  4
+    \item  8
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   若二叉树的总结点数为98，其中仅有一个孩子的结点数为48，则该树的叶结点数是\pp
+
+  \begin{choices}
+    \item  25
+    \item  50
+    \item  不确定
+    \item  这样的树不存在
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   一棵完全二叉树共626个结点，则叶子结点的数目为\pp
+
+  \begin{choices}
+    \item  311
+    \item  312
+    \item  313
+    \item  314
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   已知二叉树有 50 个叶结点，则该二叉树的总结点数至少为 \blankline
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   在某棵树中，结点$M$和$N$是结点$P$的第$i$和$i+1$个孩子，则在这棵树的二叉树表示中，结点$M$与$N$的关系是\pp
+
+  \begin{choices}
+    \item  $M$、$N$具有同一双亲
+    \item  $M$是$N$的左孩子
+    \item  $N$是$M$的左孩子
+    \item  $N$是$M$的右孩子
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   具有$2n$个结点的完全二叉树，含有 \blankline 个度为$1$的结点， \blankline 个度为$2$的结点
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+   $n$个结点的$k$叉树（$k \geq 2$）的$k$叉链表中有 \blankline 个空指针
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+   一个具有 2049 个结点的二叉树的高 $h$ 为 \pp
+
+  \begin{choices}
+    \item  12
+    \item  11
+    \item  12至2049之间
+    \item  11至2048之间
+  \end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   已知一个二叉树中叶子数为50，仅有一个孩子的结点数为30，则总结点数为\pp
+
+  \begin{choices}
+    \item  81
+    \item  129
+    \item  130
+    \item  无法确定
+  \end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+   第7层有10个叶结点的完全二叉树不可能有个结点\pp
+
+  \begin{choices}
+    \item  73
+    \item  234
+    \item  235
+    \item  236
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+   对于一棵高度为$h$的满$m$叉树，层次自顶向下，同层自左向右，顺序从1开始对全部结点进行编号，试问：
+
+(1) 树中第$i(i \leq h)$层结点个数为多少？
+
+(2) 编号$i$的结点的$parent$结点(若存在)的编号是什么？
+
+(3) 编号$i$的结点的若存在第$k$个孩子结点，其编号是什么？
+
+(4) 如果编号$i$的结点有右兄弟，需要满足什么条件？其右兄弟结点的编号是什么？
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+   二叉树按顺序存储结构进行存储（从1开始编号），设计算法求数组下标为$i$和$j$的两结点的最近的公共祖先结点的数组下标值
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+  (2009)已知一棵完全二叉树的第6层（设根为第1层）有8个叶结点，则该完全二叉树的结点个数最多是\pp
+
+  \begin{choices}
+    \item  39
+    \item  52
+    \item  111
+    \item  119
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+  (2011)若一棵完全二叉树有768个结点，则该二叉树中叶结点的个数是\pp
+
+  \begin{choices}
+    \item  257
+    \item  258
+    \item  384
+    \item  385
+  \end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+  (2011)已知一棵有2011个结点的树，其叶结点个数为116，该树对应的二叉树中无右孩子的结点个数是\pp
+
+  \begin{choices}
+    \item  115
+    \item  116
+    \item  1895
+    \item  1896
+  \end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  (2018)设一棵非空完全二叉树$T$的所有叶结点均位于同一层，且每个非叶结点都有2个子结点。若$T$有$k$个叶结点，则$T$的结点总数是\pp
+
+  \begin{choices}
+    \item  $2k-1$
+    \item  $2k$
+    \item  $k^2$
+    \item  $2^k-1$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+  (2020)对任意高度为5且有10个结点的二叉树，若采用顺序存储结构保存，每个结点占1个存储单元（仅存放结点的数据信息），则存放该二叉树需存储单元数量至少是\pp
+
+  \begin{choices}
+    \item  31
+    \item  16
+    \item  15
+    \item  10
+  \end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+  (2016)如果一棵非空$k(k\geqslant2)$叉树$T$中每个非叶结点都有$k$个孩子，则称$T$为正则$k$叉树，
+
+回答下列问题并给出推导过程：
+
+(1) 若$T$有$m$ 个非叶结点，则$T$ 中的叶结点有多少个？
+
+(2) 若$T$的高度为$h$ (单结点的树$h=1$ ),则$T$的结点数最多为多少个？最少为多少个？
+\end{question}
+\vfill\vfill\vfill\vfill
+\newpage
+

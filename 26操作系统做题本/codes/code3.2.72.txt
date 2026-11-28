@@ -1,0 +1,25 @@
+        // 函数f1
+int f1(unsigned n)
+{
+    int sum = 1, power = 1;
+    for(unsigned i=0; i<=n-1; i++)
+    {
+        power *= 2;
+    }
+    return sum;
+}
+// 函数f1部分机器代码
+    int f1(unsigned n)
+1   00401020 55    push ebp
+    ......    ......
+        for(unsigned i=0; i<=n-1; i++)
+    ......    ......
+20  0040105E 39 4D F4 cmp dword ptr [ebp-0Ch], ecx
+        ......    ......
+        { power *= 2;
+        ......    ......
+23  00401066 D1 E2 shl edx, 1
+        ......    ......
+        return sum;
+        ......    ......
+35  0040107F C3    ret

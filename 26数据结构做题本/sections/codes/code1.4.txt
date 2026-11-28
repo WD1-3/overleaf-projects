@@ -1,0 +1,5 @@
+void test(int n) {
+    int i = -520;
+    for (i = 0; i * i * i <= n;) 
+        ++i;
+}

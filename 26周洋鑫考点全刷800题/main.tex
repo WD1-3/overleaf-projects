@@ -1,0 +1,101 @@
+\documentclass[twoside]{book}
+
+\usepackage[fontset=ubuntu,heading=true]{ctex}
+\usepackage[
+    a4paper,
+    left=2cm,
+    right=1cm,
+    top=2cm,
+    bottom=2cm,
+    % showframe
+]{geometry}
+\usepackage[bookmarksnumbered]{hyperref}
+\usepackage{exam-zh-chinese-english}
+\usepackage{exam-zh-font}
+\usepackage{exam-zh-symbols}
+\usepackage{exam-zh-question}
+\usepackage{exam-zh-choices}
+\usepackage{exam-zh-textfigure}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{xparse}
+\usepackage{nccmath}
+\usepackage{tocloft}
+\usepackage{multicol}
+\usepackage{titlesec}
+\UseTblrLibrary{diagbox}
+
+\setlength{\cftsecindent}{1.5em}      % section缩进，默认2.2em
+\setlength{\cftsubsecindent}{0em}   % subsection缩进，默认4.4em
+
+\addtocontents{toc}{\protect\setstretch{1.3}} 
+
+\hypersetup{
+    hidelinks,
+}
+\ctexset{
+    chapter = {
+        name   = {},
+        aftername = \quad,
+        format = \huge\bfseries\centering,
+        beforeskip = -60pt,
+        afterskip= 0pt
+    },
+    section = {
+        name   = {第,章},           % 中文：第1节
+        number =  \chinese{section},  % 阿拉伯数字
+        aftername = \quad,          % 名称和标题之间的间距
+        format = \Large\bfseries\centering,
+    },
+    subsection = {
+        name   = {},        % 去掉"节"字
+        number = {},        % 去掉数字
+        aftername = \ ,     % 无内容
+        format = \large\bfseries\centering,
+    }
+}
+
+\NewDocumentEnvironment{mcol}{ O{0.45\textwidth} O{t} }{%
+    \begin{minipage}[#2]{#1}%
+}{%
+    \end{minipage}%
+    \hfill%
+}
+
+\newcommand{\mint}{\medint_{\!}^{\,}}
+
+
+\setstretch{2} 
+\renewcommand{\arraystretch}{0.8}
+
+\everymath{\displaystyle}
+
+\pagestyle{fancy}
+\fancyhf{}  % 清除所有页眉页脚
+\renewcommand{\headrulewidth}{0pt}  % 去掉页眉横线
+\fancyhead[R]{\rightmark}   % 页眉居右显示章和节
+\fancyfoot[C]{\thepage}
+
+\newcommand{\pp}{(\quad)}
+\newcommand{\blankline}{\rule[-1pt]{1.5cm}{0.4pt}}
+
+\title{26周洋鑫考点全刷800题}
+\author{xiaochuan}
+\date{\today}
+
+\renewcommand{\contentsname}{目录}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+
+\tableofcontents
+
+\mainmatter
+
+\input{gaoshu/main}
+\input{xiandai/main}
+\input{gailv/main}
+
+\end{document}

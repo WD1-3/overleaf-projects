@@ -1,0 +1,613 @@
+\chapter{物理层}
+
+\section{通信基础}
+
+% 1
+\begin{question}[index=1]
+利用模拟通信道传输数字信号的方法称为\pp 
+
+\begin{choices}
+  \item  同步传输
+  \item  异步传输
+  \item  基带传输
+  \item  频带传输
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+以下关于信道传输速率的表述，正确的是\pp 
+
+\begin{choices}
+  \item  信道的码元传输速率是有上限的
+  \item  频带宽度越宽的信道，其信息传输速率越大
+  \item  信噪比越大的信道，其信息传输速率越大
+  \item  在信道频带宽度和信噪比不变的情况下，可以通过调制方式提高码元极限传输速率
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+若一个以太网的数据率为 $60\mathrm{Mb/s}$, 则该以太网的波特率为\pp MBaud
+
+\begin{choices}
+  \item  15
+  \item  30
+  \item  60
+  \item  120
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+网络链路的波特率是指该链路\pp 
+
+\begin{choices}
+  \item  每秒传输的比特数
+  \item  每秒传输的字节数
+  \item  每秒传输的周期数
+  \item  每秒传输的波形（码元）数
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+在相隔2000km的两地间通过电缆以4800b/s的速率传送3000比特长的数据包，电缆信道的传 播速率是200km/ms，从开始发送到接收数据需要的时间是\pp 
+
+\begin{choices}
+  \item  480ms
+  \item  645ms
+  \item  630ms
+  \item  635ms
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+已知某通信的信号传输速率为 64kb/s，若一个载波信号码元有 4 个有效的离散值，则该信道的 波特率为\pp 
+
+\begin{choices}
+  \item  16kBaud
+  \item  32kBaud
+  \item  64kBaud
+  \item  128kBaud
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+假设某信道的波特率为 35MBaud，所用信号具有16 种基础的物理状态，则该信号的数据率为 \pp Mb/s
+
+\begin{choices}
+  \item  35
+  \item  70
+  \item  105
+  \item  140
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+某含有噪声的信道的带宽为 5000Hz，且其信噪比为 $63:1$，则数据在该信道的最大传输率为\pp kb/s
+
+\begin{choices}
+  \item  15
+  \item  20
+  \item  30
+  \item  60
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+ 300波特的信道如果采用4种信号状态，则该信道的数据传输率为\pp 
+
+\begin{choices}
+  \item  300bps
+  \item  600bps
+  \item  1200bps
+  \item  2400bps
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+对于一个无噪声的 4kHz 信道进行采样，可以达到的最大数据传输率是\pp 
+
+\begin{choices}
+  \item  2kbit/s
+  \item  4kbit/s
+  \item  8kbit/s
+  \item  无限大
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+一个网络传输信道采用8个状态的码元，已知波特率为600，则最大数据传输率为\pp 
+
+\begin{choices}
+  \item  600bps
+  \item  1200bps
+  \item  1800bps
+  \item  4800bps
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+ 若某通信链路的数据传输速率为 2400b/s, 采用 4 相位调制。则该链路的波特率是\pp 
+
+\begin{choices}
+  \item  600Baud
+  \item  1200Baud
+  \item  4800Baud
+  \item  9600Baud
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+假设某信道中信号的采样量化级为256，若要使数据传输率达到64kbps，所需的无噪声信道的带宽应为\pp 
+
+\begin{choices}
+  \item  8kHz
+  \item  4kHz
+  \item  16kHz
+  \item  2kHz
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+假定数据传输速率为 4800bps. 若采用 8 相调制方式, 则调制速率应为\pp 
+
+\begin{choices}
+  \item  1200 波特
+  \item  1600 波特
+  \item  7200 波特
+  \item  以上都不对
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+在数据通信中使用曼彻斯特编码主要原因是\pp 
+
+\begin{choices}
+  \item  实现对通道过程中传输错误的恢复
+  \item  实现对通道过程中收发双方的数据同步
+  \item  提高对数据的有效传输速率
+  \item  提高传输信号的抗干扰能力
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+下面四种编码方式中属于差分曼彻斯特编码的是\pp 
+
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p2.1.16.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+有关曼彻斯特编码的正确叙述是\pp 
+
+\begin{choices}
+  \item  每个信号起始边界作为时钟信号有利于同步
+  \item  将时钟与数据取值都包含在信号中
+  \item  这种模拟信号的编码机制特别适合于传播声音
+  \item  每位的中间不跳变表示信号的取值为0
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+数据的调制解调技术用来\pp 
+
+\begin{choices}
+  \item  模拟信道传输数字数据
+  \item  模拟信道传输模拟数据
+  \item  数字信道传输数字数据
+  \item  数字信道传输模拟数据
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+(多选) 自身含有同步信号的编码方式是\pp 
+
+\begin{choices}
+  \item  曼彻斯特编码
+  \item  二进制编码
+  \item  归零编码
+  \item  非归零编码
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+在网络中, 有多种交换技术, 下列说法正确的是\pp 
+
+\begin{choices}
+  \item  电路交换通常是面向连接的服务，而分组交换通常不是面向连接服务
+  \item  电路交换通常不是面向连接的服务，而分组交换通常是面向连接服务
+  \item  电路交换一定是面向连接的服务，而分组文换一定不是面向连接服务
+  \item  电路交换通常是面向连接的服务，而分组交换一定是面向连接服务
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+分组交换方式适用于下列哪种负荷情况? \pp 
+
+\begin{choices}
+  \item  间歇式轻负荷
+  \item  传输数据率需固定的负荷
+  \item  持续的实时要求高的负荷
+  \item  中等或大量随时要传送的负荷
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+以下交换技术能够保证有序传输的是\pp 
+
+\begin{choices}
+  \item  数据报交换
+  \item  分组交换
+  \item  电路交换
+  \item  UDP 交换
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+下列关于数据交换方式叙述正确的是\pp 
+
+\begin{choices}
+  \item  报文交换传输延迟最大但服务最可靠
+  \item  电路交换传输延迟最小且服务最可靠
+  \item  分组交换传输延迟最小但服务最不可靠
+  \item  分组交换总延迟最大但服务最可靠
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+有关交换技术的论述，以下哪个是正确的\pp 
+
+\begin{choices}
+  \item  电路交换要求在通信的双方之间建立起一条实际的物理通路，但通信过程中，这条通路可 以与别的通信方共享
+  \item  现有的公用数据网都采用报文交换技术
+  \item  报文交换可以满足实时或交互式的通信要求
+  \item  分组交换将一个大报文分割成分组，并以分组为单位进行存储转发，在接收端再将各分组 重新装成一个完整的报文
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+假定在发送主机和接收主机间只有一台分组交换机。发送主机和交换机间以及交换机和接收主 机间的传输速率分别是 $R_{1}$ 和 $R_{2}$ 。假设该交换机使用存储转发分组交换方式，发送一个长度为 $L$ 的分组的端到端总时延是\pp （忽路排队时延、传播时延和处理时延）
+
+\begin{choices}
+  \item  $L/R_{1}+L/R_{2}$
+  \item  $L/R_{1}+2L/R_{2}$
+  \item  $2L/R_{1}+L/R_{2}$
+  \item  $2L/R_{1}+2L/R_{2}$
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+把网络分为电路交换网、报文交换网、分组交换网属于按\pp 进行分类
+
+\begin{choices}
+  \item  连接距离
+  \item  服务对象
+  \item  拓扑结构
+  \item  数据交换方.
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+下列交换方式中实时性最好的是\pp 
+
+\begin{choices}
+  \item  数据报方式
+  \item  虚电路方式
+  \item  电路交换方式
+  \item  各种方法都一样
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+下列关于虚电路的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  虚电路依赖其他协议实现差错控制
+  \item  虚电路中间节点发生故障后, 可沿另一条路径继续通信, 无需重新建立连接
+  \item  虚电路结合了电路交换的思想, 适合对实时性要求较高的长期通信
+  \item  多站点同时使用一段物理链路实行虚电路交换会产生冲突, 无法正常通信
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+关于基于虚电路网络和数据报网络，在下列阐述中，不正确的是\pp 
+
+\begin{choices}
+  \item  虚电路提供了可靠的通信功能，能保证每个分组正确到达，且保持原来的顺序：而数据报 方式中，数据报不保证数据分组按序到达，数据的丢失也不会被立即发现。
+  \item  虚电路服务和数据报服务本质的差别在于是将顺序控制、差错控制和流量控制等通信功能 交给通信子网完成，还是由端系统自己来完成。
+  \item  数据报方式中，网络结点要为每个分组做路由选择；而虚电路方式中，只需在连接建立时 确定路由。
+  \item  虚电路和数据报都提供了端到端的、可靠的数据传输。
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+关于虚电路与数据报的比较，以下哪种是错误的\pp 
+
+\begin{choices}
+  \item  虚电路需要建立传输连接
+  \item  虚电路的包采用同一个路由
+  \item  虚电路更容易保证服务质量
+  \item  虚电路每个包含有完整的源和目的地址
+\end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+数据报传输方式的特点是\pp 
+
+\begin{choices}
+  \item  同一报文的不同分组可以经过不同的传输路径通过资源子网
+  \item  同一报文的不同分组到达目的节点时顺序确定
+  \item  适合于短报文的通信
+  \item  同一报文的不同分组在路由选择时只需要进行一次
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+以下关于虚电路的说法正确的是\pp 
+
+\begin{choices}
+  \item  虚电路和电路交换一样，在数据传输前要建立物理连接
+  \item  虚电路可以保证分组按序到达
+  \item  虚电路是一种分组交换技术，但不能按照存储转发的方式工作
+  \item  采用虚电路方式发送分组时，分组首部必须包含目的地址
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+  根据所学通信基础知识，回答以下问题：
+
+(1)数据在信道中的传输速率受哪些因素影响?
+
+(2)信噪比能否任意提高? 为什么?
+
+(3)香农公式在数据通信中的意义是什么?
+
+(4)“比特/秒”和“码元/秒”有何区别?
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+  对于带宽为 3kHz 的信道, 若有 8 种不同的物理状态来表示数据, 信噪比为 20dB。问: 按 Nyquist 定理和 Shannon 定理, 最大限制的数据速率分别是多少?
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+  假设主机A 要向主机B 传输一个长度为512KB的报文，数据传输速率为50Mb/s，途中需要经 过8 个路由器。每条链路长度为1000km，信号在链路中的传播速度为200000km/s，并且链路是 可靠的。假定对于报文与分组，每个路由器的排队延迟时间为1ms，数据传输速率也为50Mb/s。 那么，在下列情况下，该报文需要多长时间才能到达主机B？
+
+(1) 采用报文交换方式, 报文头部长为 32B。
+
+(2) 采用分组交换方式每个分组携带的数据为 2KB, 头部长为 32B
+\end{question}
+\vfill
+\newpage
+
+% 36
+\begin{question}
+(2009)在无噪声情况下，若某通信链路的带宽为3kHz，采用4个相位，每个相位具有4种振 幅的QAM调制技术，则该通信链路的最大数据传输速率是\pp 
+
+\begin{choices}
+  \item  12kbps
+  \item  24kbps
+  \item  48kbps
+  \item  96kbps
+\end{choices}
+\end{question}
+\vfill
+
+% 37
+\begin{question}
+(2010)在右图所示的采用“存储-转发”方式的分组交换网络中，所有链路的数据传输速率为 100Mbps，分组大小为 1000B，其中分组头大小为 20B。若主机H1 向主机H2 发送一个大小为 980000B 的文件，则在不考虑分组拆装时间和传播延迟的情况下，从H1 发送开始到H2 接收完为止，需要的时间至少是\pp 
+\begin{center}
+\includegraphics[width=0.3\textwidth]{pics/p2.1.37.png}
+\end{center}
+\begin{choices}
+  \item  80ms
+  \item  80.08ms
+  \item  80.16ms
+  \item  80.24ms
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+(2011)假设某通信链路的数据传输速率为2400bps，采用四相位调制，则该通信链路的波特率 是\pp 
+
+\begin{choices}
+  \item  600 波特
+  \item  1200 波特
+  \item  4800 波特
+  \item  9600 波特
+\end{choices}
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+(2013)下图为10BaseT网卡接收到的信号波形，则该网卡收到的比特串是\pp 
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p2.1.39.png}
+\end{center}
+\begin{choices}
+  \item  0011 0110
+  \item  1010 1101
+  \item  0101 0010
+  \item  1100 0101
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 40
+\begin{question}
+(2013)主机甲通过1个路由器（存储转发方式）与主机乙互连，两段链路的数据传输速率均 为10Mbps，主机甲分别采用报文交换和分组大小为10kb的分组交换向主机乙发送1个大小为 8Mb(1M=$10^{6}$)的报文。若忽略链路传播延迟、分组头开销和分组拆装时间，则两种交换方式完 成该报文传输所需的总时间分别为\pp 
+
+\begin{choices}
+  \item  800ms, 1600ms
+  \item  801ms, 1600ms
+  \item  1600ms, 800ms
+  \item  1600ms, 801ms
+\end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+(2014)下列因素中，不会影响信道数据传输速率的是\pp 
+
+\begin{choices}
+  \item  信噪比
+  \item  频率宽带
+  \item  调制速率
+  \item  信号传播速度
+\end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+(2015)使用两种编码方案对比特流01100111进行编码的结果如下图所示，编码1和编码2分别是\pp 
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p2.1.42.png}
+\end{center}
+\begin{choices}
+  \item  NRZ 和曼彻斯特编码
+  \item  NRZ 和差分曼彻斯特编码
+  \item  NRZI 和曼彻斯特编码
+  \item  NRZI 和差分曼彻斯特编码
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+(2016)如下图，若连接R2和R3链路的频率带宽为8kHz，信噪比为30dB，该链路实际数据传输速率约为理论最大数据传输速率的50\%，则该链路的实际数据传输速率约是\pp 
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p1.2.36.png}
+\end{center}
+\begin{choices}
+  \item  8kbps
+  \item  20kbps
+  \item  40kbps
+  \item  80kbps
+\end{choices}
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+(2017)若信道在无噪声情况下的极限数据传输速率不小于信噪比为30dB条件下的极限数据传输速率，则信号状态数至少是\pp 
+
+\begin{choices}
+  \item  4
+  \item  8
+  \item  16
+  \item  32
+\end{choices}
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+(2020)下列关于虚电路网络的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  可以确保数据分组传输顺序
+  \item  需要为每条虚电路预分配带宽
+  \item  建立虚电路时需要进行路由选择
+  \item  依据虚电路号（VCID）进行数据分组转发
+\end{choices}
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+(2021)若下图为一段差分曼彻斯特编码信号波形，则其编码的二进制位串是\pp 
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p2.1.46.png}
+\end{center}
+\begin{choices}
+  \item  1011 1001
+  \item  1101 0001
+  \item  0010 1110
+  \item  1011 0110
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

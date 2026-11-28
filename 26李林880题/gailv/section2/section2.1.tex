@@ -1,0 +1,186 @@
+\section{随机变量及其分布}
+
+\subsection{基础题}
+
+% 1
+\begin{question}[index=1]
+设随机变量$X_{1}$与$X_{2}$的分布函数分别为$F_{1}(x)$与$F_{2}(x)$,$F(x)=aF_{1}(x)-bF_{2}(x)$是某一随机变量的分布函数,则\pp
+
+\begin{choices}
+  \item  $a=\frac{3}{5}$, $b=-\frac{2}{5}$
+  \item  $a=\frac{2}{3}$, $b=\frac{2}{3}$
+  \item  $a=-\frac{1}{2}$, $b=\frac{3}{2}$
+  \item  $a=\frac{1}{2}$, $b=-\frac{3}{2}$  
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+设随机变量$X$的概率密度为$f(x)$,且$f(-x)=f(x)$,$X$的分布函数为$F(x)$,则对任意实数$k$有\pp
+
+\begin{choices}
+  \item  $F(-k)=1-\int_{0}^{k}f(x)\mathrm{d}x$ 
+  \item  $F(-k)=\frac{1}{2}-\int_{0}^{k}f(x)\mathrm{d}x$
+  \item  $F(-k)=2F(k)-1$
+  \item  $F(-k)=F(k)$  
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列函数中,可作为某一随机变量的分布函数的是\pp
+
+\begin{choices}
+  \item  $F(x)=\frac{1}{1+x^{2}}$
+  \item  $F(x)=\frac{1}{\pi}\arctan x+\frac{1}{2}$
+  \item  $F(x)=\begin{cases}\frac{1}{2}(1-e^{-x}),&x>0,\\0,&x\leqslant0\end{cases}$
+  \item  $F(x)=\int_{-\infty}^{x}f(t)\mathrm{d}t$,且$\int_{-\infty}^{+\infty}f(t)\mathrm{d}t=1$  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+设$X$是随机变量,对任意实数$x$,$P\{X=x\}=0$的充分必要条件是\pp
+
+\begin{choices}
+  \item  $X$ 的概率密度 $f(x)$ 是连续函数
+  \item  $X$ 的分布函数 $F(x)$ 是连续函数
+  \item  $X$ 为离散型随机变量
+  \item  $X$ 是非离散型随机变量  
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+设$X\sim* N(\mu,4^{2})$, $Y\sim* N(\mu,5^{2})$, 记$p_{1}=P\{X\leqslant\mu-4\}$,$p_{2}=P\{Y\geqslant\mu+5\}$, 则\pp
+
+\begin{choices}
+  \item  对任意实数 $\mu$, 有 $p_{1} > p_{2}$
+  \item  对任意实数 $\mu$, $p_{1} < p_{2}$
+  \item  对任意实数 $\mu$, 有 $p_{1} = p_{2}$
+  \item  只对 $\mu = 0$, 有 $p_{1} = p_{2}$  
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+设$X\sim* N(\mu,\sigma^{2})$,则随着$\sigma$的增大,$P\{ |x-\mu|<\sigma\}$\pp
+
+\begin{choices}
+  \item  单调减少
+  \item  单调增加
+  \item  保持不变
+  \item  增减不确定  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+设$f(x)$为随机变量$X$的概率密度,且$f(1-x)=f(1+x),\int_{1}^{2}f(x)\mathrm{d}x=0.4,X$的分布函数为$F(x)$,则$F(0)=$\pp
+
+\begin{choices}
+  \item  0.1
+  \item  0.2
+  \item  0.3
+  \item  0.4  
+\end{choices}
+\end{question}
+\vfill
+
+% 1
+\begin{question}[index=1]
+  设随机变量$X$服从参数为$\lambda(\lambda>0)$的指数分布,则$P\{X>16\mid X>8\}=$\blankline
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设$X\sim* N(2,\sigma^{2})$且$P\{0<X<2\}=0.3$,则$P\{X>0\}=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+  设$X\sim* N(\mu,\sigma^2)$, $f(x)$为$X$的概率密度,当$x=1$时,$f(x)$取得最大值$\frac{1}{2\sqrt{2\pi}}$,则$P\{X<3\}=$\blankline(用标准正态分布函数 $\Phi(x)$ 表示).
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  设自动机床在任何时长为$t$的时间间隔内发生故障的次数$X$服从参数为$\lambda t$的泊松分布,$Y$表示相继两次故障之间的时间间隔,则当$t>0$时,$P\{Y>t\}=$\blankline
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设随机变量$X$服从$N(\mu,\sigma^2)$,$A=\{X>\mu\}$,$B=\{X>\sigma\}$,$C=\{X>\mu+\sigma\}$.若$P(A)=P(B)$,则事件$A,B,C$至多有一个发生的概率为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 1
+\begin{question}[index=1]
+  设离散型随机变量$X$的分布律为
+  \begin{center}
+      \begin{tblr}{width=0.3\textwidth,colspec={X|X|X|X},hlines,vlines,rowsep = 0pt,}
+  X & -1 & 1 & 2 \\
+  $p$ & 0.2 & 0.3 & 0.5
+  \end{tblr}
+  \end{center}
+  求:(I)$X$的分布函数;(II)$P\left\{X>\frac{1}{2}\right\}$;(III)$P\{-1\leqslant X\leqslant2\}$.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设连续型随机变量$X$的分布函数为$F ( x ) = \left\{ \begin{array}{ll} { 0 , } & { x \leqslant - a \, , } \\{ k _ { 1 } + k _ { 2 } \arcsin \frac { x } { a } , } & { - a < x \leqslant a \, , } \\{ 1 , } & { x \geqslant a \, , } \end{array} \right.$其中$a>0$.求:
+
+(I)常数$k_{1},k_{2}$的值;
+
+(II)$X$的概率密度;
+
+(III)$P\left\{\left|X\right|<\frac{a}{2}\right\}$.  
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+  设随机变量$X$服从参数为$\lambda$的指数分布,对$X$进行三次独立重复观察,至少有一次观测值大于3的概率为$\frac{26}{27}$,求$\lambda$的值.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  设随机变量$X$的概率密度为 $f ( x ) = \left\{ \begin{array}{ll} { 3 x ^{2} , } & { 0 < x < 1 , } \\{ 0 , } & { \text{其他 } } \end{array} \right.$求 $Y=\frac{1}{X}$ 的分布函数和概率密度.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设随机变量$X$在$(0,1)$内服从均匀分布,求$Y=-2\ln X$的概率密度.
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+  设随机变量$X$的概率密度为$f(x)=\frac{1}{\pi(1+x^{2})}$, $-\infty<x<+\infty$,求$Y=1-\sqrt[3]{X}$的分布函数和概率密度.
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+  设随机变量$X$服从参数为$\lambda$的指数分布,记$Y=\max\left(X,\frac{1}{X}\right)$,求$Y$的分布函数.
+\end{question}
+\vfill
+

@@ -1,0 +1,4 @@
+//加1操作
+load R1, x //取x到寄存器R1中
+inc R1
+store x, R1 //将R1的内容存入x

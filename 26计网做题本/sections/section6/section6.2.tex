@@ -1,0 +1,204 @@
+\section{域名系统(DNS)}
+% 1
+\begin{question}[index=1]
+ 下列说法正确的是\pp 
+
+\begin{choices}
+  \item  Internet 中的一台主机只能有一个IP地址
+  \item  同样的域名在不同时间可能解析出不同的IP地址
+  \item  Internet 上可访问的主机一定有域名
+  \item  IP地址与主机领域名是一一对应的
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+在以下四个域名中，\pp 不符合书写规范
+
+\begin{choices}
+  \item  www.baidu.com
+  \item  www.123.org.cn
+  \item  www.ust.cn.edu
+  \item  www.gov.cn
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ DNS 系统中，采用迭代查询时发出域名查询请求最多的服务器是\pp 
+
+\begin{choices}
+  \item  本地域名服务器
+  \item  权限域名服务器
+  \item  顶级域名服务器
+  \item  根域名服务器
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+下列域名服务器中，\pp 可以将其管辖下的主机名映射成IP地址
+
+\begin{choices}
+  \item  根域名服务器
+  \item  本地域名服务器
+  \item  权限域名服务器
+  \item  代理域名服务器
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+ DNS服务器进行域名www.a.b.com解析时，如果在本地找不到相关信息，则将解析请求首先发 送到\pp 
+
+\begin{choices}
+  \item  域a.b.com的DNS服务器
+  \item  域b.com的DNS服务器
+  \item  域.com的DNS服务器
+  \item  不发送，报错
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+手机开机后，通过校园网 WiFi 访问 http://www.test.edu.cn，首先发出的是\pp 报文
+
+\begin{choices}
+  \item  DHCP 报文
+  \item  TCP 连接请求
+  \item  DNS 域名查询请求
+  \item  ARP 地址解析请求
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+域名解析过程可以采用递归查询和迭代查询，通常情况下，\pp 采用迭代查询方法
+
+\begin{choices}
+  \item  本地域名服务器
+  \item  授权域名服务器
+  \item  顶级域名服务器
+  \item  根域名服务器
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+在DNS的递归查询中，由\pp 给客户端返回地址
+
+\begin{choices}
+  \item  目的地址所在服务器
+  \item  最开始连接的服务器
+  \item  最后连接的服务器
+  \item  不确定
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+关于 DNS，下列叙述错误的是\pp 
+
+\begin{choices}
+  \item  子结点能识别父结点的IP地址
+  \item  DNS采用客户服务器工作模式
+  \item  域名的命名原则是采用层次结构的命名树
+  \item  域名不能反映计算机所在的物理地址
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+一台主机希望解析域名 www.test.edu.cn, 如果这台主机配置的 DNS 地址为 A (或称为本地域名服务器), Internet 根域名服务器为 B, 而存储域名 www.test.edu.cn 与其 IP 地址对应关系的域名服务器为 C, 那么这台主机通常先查询 \pp 
+
+\begin{choices}
+  \item  域名服务器 A
+  \item  域名服务器 B
+  \item  域名服务器 C
+  \item  不确定
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+下面关于 DNS 的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  域名中的层次关系与IP地址的归属地没有必然的联系
+  \item  采用迭代式策略比递归式策略查询多级域名服务器时，可以减轻本地DNS服务器的压力， 所以因特网上的计算机普遍采用迭代式域名解析策略
+  \item  计算机可缓存域名对应的IP地址，不同域名的缓存失效时间长度可以不同
+  \item  DNS查询通常使用UDP协议
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   什么是域名服务器？若一位用户希望访问城名为 www.ustc.edu.cn的主机，当 Internet 应用程序 接收到用户输入的www.ustc.edu.cn 域名解析请求时，域名解析请求转发到本地域名服务器，请 根据所学的域名解析工作原理，描述本地域名服务器收到请求后的域名解析过程
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   ARP 和 DNS 都采用了高速缓存机制，但是 ARP 高速缓存的记录一般只保存 10 分钟，而 DNS 高速缓存的记录可以保存几天。为什么会存在这种差别？DNS 高速缓存记录的保存时间太长会产生什么影响？
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+(2010)如果本地域名服务器无缓存，当采用递归方法解析另一网络某主机域名时，用户主机、 本地域名服务器发送的域名请求消息数分别为\pp 
+
+\begin{choices}
+  \item  一条、一条
+  \item  一条、多条
+  \item  多条、一条
+  \item  多条、多条
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+(2016)假设所有域名服务器均采用迭代查询方式进行域名解析。当H4访问规范域名为www.abc.xyz.com的网站时，域名服务器201.1.1.1在完成该域名解析过程中，可能发出DNS查询的最少和最多次数分别是\pp 
+\begin{center}
+\includegraphics[width=0.67\textwidth]{pics/p1.2.36.png}
+\end{center}
+\begin{choices}
+  \item  1,3
+  \item  0,3
+  \item  0,4
+  \item  1,4
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+(2020)假设下图所示网络中的本地域名服务器只提供递归查询服务，其他域名服务器均只提 供迭代查询服务；局域网内主机访问Internet上各服务器的往返时间（RTT）均为10ms，忽 略其他各种时延。若主机H通过超链接http://www.abc.com/index.html请求浏览纯文本Web页 index.html，则从点击超链接开始到浏览器接收\allowbreak index.html页面为止，所需的最短时间与最长时 间分别是\pp 
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p6.2.16.png}
+\end{center}
+\begin{choices}
+  \item  10ms、40ms
+  \item  10ms、50ms
+  \item  20ms、40ms
+  \item  20ms、50ms
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

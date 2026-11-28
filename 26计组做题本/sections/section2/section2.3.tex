@@ -1,0 +1,421 @@
+\section{浮点数的表示和运算}
+
+
+% 1
+\begin{question}[index=1]
+十进制数$-9$ 用 IEEE 754 单精度浮点数表示为\pp 
+
+\begin{choices}
+  \item  20000104H
+  \item  82200001H
+  \item  90000082H
+  \item  C1100000H
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+已知IEEE 754 单精度浮点数的十六进制值为42E48000，则它的十进制为\pp 
+
+\begin{choices}
+  \item  114.25
+  \item  57.125
+  \item  50.25
+  \item  28.5625
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+用 IEEE 754 格式表示的一个字为 101111101 001000000000000000000000, 这个字的十进制表示为 \pp
+
+\begin{choices}
+  \item  0.03125
+  \item  $-0.03125$
+  \item  0.28125
+  \item  $-0.28125$
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+采用规格化浮点数主要是为了\pp 
+
+\begin{choices}
+  \item  增加浮点数的表示精度
+  \item  加速浮点数的运算
+  \item  增大浮点数的表示范围
+  \item  防止运算时浮点数溢出
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+下列关于IEEE 754浮点数格式的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  尾数和阶码均用原码表示
+  \item  尾数用补码表示、阶码用原码表示
+  \item  只能表示规范化数
+  \item  可以表示规范化数和非规范化数
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+已知 float 型变量采用 IEEE 754 单精度浮点标准表示。若 $x$、$y$ 为 float 类型，且 $x = -126, y = 15.75$，则执行赋值语句 $z = x + y$ 时，在浮点运算部件中进行对阶操作后的结果是\pp 
+
+\begin{choices}
+  \item  $x$ 不变, $y$ 为0 1000 0101, 0.0011 1111 0…0
+  \item  $x$ 不变, $y$ 为0 1000 0110, 0.0011 1111 0…0
+  \item  $y$ 不变, $x$ 为1 1000 0101, 0.0011 1111 0…0
+  \item  $y$ 不变, $x$ 为1 1000 0110, 0.0011 1111 0…0
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+设某浮点数的阶码采用移码表示，尾数采用原码表示，判断该浮点数是否为规格化数的方法是 \pp 
+
+\begin{choices}
+  \item  尾数的最高位为1，其余位任意
+  \item  尾数的最高位为0，其余位任意
+  \item  尾数最高位和数符相同，其余位任意
+  \item  尾数最高位和数符相异，其余位任意
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+若浮点数尾数用补码表示，则判断运算结果是否为规格化数的方法是\pp 
+
+\begin{choices}
+  \item 阶符与数符相同为规格化数
+  \item 阶符与数符相异为规格化数
+  \item 数符与尾数小数点后第一位数字相异为规格化数
+  \item 数符与尾数小数点后第一位数字相同为规格化数
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+浮点数加减运算中对阶的方法是\pp 
+
+\begin{choices}
+  \item 将加数（减数）的阶码调整到和被加数（被减数）的阶码一致
+  \item 将被加数（被减数）的阶码调整到和加数（减数）的阶码一致
+  \item 将两数中较小的阶码调整到和较大的阶码一致
+  \item 将两数中较大的阶码调整到和较小的阶码一致
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+对于 IEEE 754 单精度浮点数加减运算，若运算结果直接取阶大的数，则两操作数的阶码之差大于等于\pp 
+
+\begin{choices}
+  \item  24
+  \item  25
+  \item  126
+  \item  128
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+十六进制表示的 IEEE 754 标准 32 位单精度浮点数的规格化最大负数的机器数为\pp 
+
+\begin{choices}
+  \item  80C00000H
+  \item  80800000H
+  \item  80000000H
+  \item  80000001H
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+浮点数的表示范围和精度取决于\pp 
+
+\begin{choices}
+  \item 阶码的位数和尾数的机器数形式
+  \item 阶码的机器数形式和尾数的位数
+  \item 阶码的位数和尾数的位数
+  \item 阶码的机器数形式和尾数的机器数形式
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+在 IEEE 754 标准中，非规格化浮点数表示为\pp 
+
+\begin{choices}
+  \item  阶码为0, 尾数为任意非0二进制数
+  \item  阶码为255, 尾数为全0
+  \item  阶码为255, 尾数为任意非0二进制数
+  \item  阶码为0, 尾数为全0
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+在规格化的浮点数中，将阶码部分的$n$位移码表示改为$n$位补码表示，其他不变，已知原来移码的偏置值为 $2^{n-1}$，则数的表示范围\pp 
+
+\begin{choices}
+  \item  增大
+  \item  减小
+  \item  不变
+  \item  都不对
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+某浮点数格式如下：7 位阶码（包含一个符号位），9 位尾数（包含一个符号位）。若阶码用移码 表 示（移码的偏置常数为64）、尾数用补码表示，则规格化浮点数所能表示数的范围是\pp 
+
+\begin{choices}
+  \item  $-2^{63} \sim* (1-2^{-8}) \times 2^{63}$
+  \item  $-2^{64} \sim* (1-2^{-7}) \times 2^{64}$
+  \item  $-(1-2^{-8}) \times 2^{63} \sim* (1-2^{-8}) \times 2^{63}$
+  \item  $-(1-2^{-7}) \times 2^{64} \sim* (1-2^{-8}) \times 2^{63}$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+IEEE 754 标准规定的64位浮点数格式中，符号位为1位，阶码为11位，尾数为52位，则它所能表示的最小规格化负数为\pp 
+
+\begin{choices}
+  \item  $-(2+2^{-52})\times2^{-1023}$
+  \item  $-(2-2^{-52})\times2^{1023}$
+  \item  $-1\times2^{-1024}$
+  \item  $-(1-2^{52})\times2^{2047}$
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+ C 语言中，double 类型变量所能表示的最接近0的规格化负数为\pp 
+
+\begin{choices}
+  \item  $2^{-1075}-2^{-1024}$
+  \item  $2^{-1075}-2^{-1023}$
+  \item  $2^{-1075}-2^{-1022}$
+  \item  $-2^{-1022}$
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+字长相同但格式不同的两种浮点数，假设前者阶码长，尾数短，后者阶码短、尾数长，其他规定均相同，则它们可以表示的数的范围和精度为\pp 
+
+\begin{choices}
+  \item  两者可表示的数的范围和精度相同
+  \item  前者可表示的数的范围大但精度低
+  \item  后者可表示的数的范围大且精度高
+  \item  前者可表示的数的范围大且精度高
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  回答下列有关 IEEE 754 浮点数运算的问题:
+
+(1) 当结果尾数为何种形式时, 需要进行右规, 如何进行右规?
+
+(2) 当结果尾数为何种形式时, 需要进行左规, 如何进行左规?
+
+(3) 浮点数运算结果溢出有哪几种情况? 如何判断浮点数运算结果是否溢出?
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  某机浮点数为16位，阶码8位，尾数8位，各含一位符号位，均以补码表示，格式如下:
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+% colspec = {c c}
+}
+数符(1位) & 阶码(8位) & 尾数数值(7位)
+\end{tblr}
+\end{center}
+(1) 将实数 $X$ 按照上述格式表示为规格化浮点数, 以十六进制表示为81BCH, 请写出 $X$ 的十进制真值。
+
+(2) 有另一实数 $Y=39/128$，请按上述格式将其表示为规格化浮点数，并以十六进制表示
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+  模拟计算机浮点数加减法运算, 计算下列算式, 其中浮点数格式为 IEEE 754 单精度格式 (运算结果以 16 进制表示)。
+
+(1) $x=-8.25$, $y=-68$。计算 $x+y$。
+
+(2) $x=0.75$, $y=-65.25$。计算 $x-y$
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  计算机浮点数不能精确表示所有的小数，在使用中我们要注意浮点数的精度问题。假设某计算机中的计数器每隔0.1s计数一次，程序使用该计数器的值乘以0.1来获得时间。已知0.1的二进制表示为0.00011[0011]…（方括号里的序列无限循环），回答下列问题：
+
+(1) 假设用 float 类型的变量$x$ 来表示0.1, 则变量$x$ 的机器数是什么? (以十六进制表示) 绝对值 $|x-0.1|$ 的值是什么? $(1.5 \times 2^{-28}) \approx 5.59 \times 10^{-9}$
+
+(2) 当该计数器工作了100h, 程序使用该计数器计算出的时间与实际时间的偏差是多少?
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+(2009)浮点数加、减运算过程一般包括对阶、尾数运算、规格化、舍入和判断溢出等步骤。设浮点数的阶码和尾数均采用补码表示，且位数分别为5和7（均含2位符号位）。若有两个数 $X=2^{7}\times29/32$ 和 $Y=2^{5}\times5/8$，则用浮点加法计算 $X+Y$ 的最终结果是\pp 
+
+\begin{choices}
+  \item  00111 1100010
+  \item  00111 0100010
+  \item  01000 0010001
+  \item  发生溢出
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+(2011)float 型数据通常用 IEEE 754 单精度格式表示。若编译器将 float 型变量 $x$ 分配在一个 32 位浮点寄存器 FRI 中，且 $x = -8.25$, 则 FRI 的内容是\pp 
+
+\begin{choices}
+  \item  C104 0000H
+  \item  C242 0000H
+  \item  C184 0000H
+  \item  C1C2 0000H
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+(2012)float类型（即IEEE 754单精度浮点数格式）能表示的最大正整数是\pp 
+
+\begin{choices}
+  \item  $2^{126}-2^{103}$
+  \item  $2^{127}-2^{104}$
+  \item  $2^{127}-2^{103}$
+  \item  $2^{128}-2^{104}$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+(2013)某数采用 IEEE 754 单精度浮点数格式表示为 C640 0000H, 则该数的值是\pp 
+
+\begin{choices}
+  \item  $-1.5 \times 2^{13}$
+  \item  $-1.5 \times 2^{12}$
+  \item  $-0.5 \times 2^{13}$
+  \item  $-0.5 \times 2^{12}$
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+(2014)float 型数据常用 IEEE 754 单精度浮点格式表示。假设两个 float 型变量 $x$ 和 $y$ 分别存在 32 位寄存器 f1 和 f2 中，若 (f1)=CC90 0000H, (f2)=B0C0 0000H，则 $x$ 和 $y$ 之间的关系为\pp 
+
+\begin{choices}
+  \item  $x < y$ 且符号相同
+  \item  $x < y$ 且符号不同
+  \item  $x > y$ 且符号相同
+  \item  $x > y$ 且符号不同
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+(2015)下列有关浮点数加减运算的叙述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  对阶操作不会引起阶码上溢或下溢 
+  \item  右规和尾数舍入都可能引起阶码上溢 
+  \item  左规时可能引起阶码下溢 
+  \item  尾数溢出时结果不一定溢出 
+\end{choices}
+\begin{choices}
+  \item  仅II、III
+  \item  仅I、II、IV
+  \item  仅I、III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+(2018)IEEE754单精度浮点格式表示的数中，最小的规范化正数是\pp 
+
+\begin{choices}
+  \item  $1.0 \times 2^{-126}$
+  \item  $1.0 \times 2^{-127}$
+  \item  $1.0 \times 2^{-128}$
+  \item  $1.0 \times 2^{-149}$
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+(2020)已知带符号整数用补码表示，float 型数据用 IEEE 754 标准表示，假定变量$x$ 的类型只 可能是int 或 float,当x 的机器数为C800 0000H时，$x$ 的值可能是\pp 
+
+\begin{choices}
+  \item  $-7 \times 2^{27}$
+  \item  $-2^{16}$
+  \item  $2^{17}$
+  \item  $25 \times 2^{27}$
+\end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+(2021)下列数值中，不能用 IEEE 754 浮点格式精确表示的是\pp
+
+\begin{choices}
+  \item  1.2
+  \item  1.25
+  \item  2.0
+  \item  2.5
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

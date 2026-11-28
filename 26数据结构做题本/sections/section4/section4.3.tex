@@ -1,0 +1,574 @@
+\section{二叉树的遍历}
+
+% 1
+\begin{question}[index=1]
+   若二叉树有两个结点$p$和$q$，对该树进行中序遍历时，$p$在$q$的前面，则\pp
+
+  \begin{choices}
+    \item  $p$是$q$的祖先
+    \item  $q$是$p$的祖先
+    \item  $p$在$q$的左边
+    \item  $q$在$p$的左边
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   若二叉树所含的结点个数大于1，且每个结点都仅有一个孩子，则是不可能发生的\pp
+
+  \begin{choices}
+    \item  中序与先序相同
+    \item  层序和先序相同
+    \item  中序与后序相同
+    \item  层序和后序相同
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   已知[1 2 3 4 5 6 7 8 9 10]是一棵完全二叉树的顺序存储结构，问该二叉树的后序遍历结果是\pp
+
+  \begin{choices}
+    \item  1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+    \item  1, 2, 4, 8, 9, 5, 10, 3, 6, 7
+    \item  8, 4, 9, 10, 5, 2, 6, 3, 7, 1
+    \item  8, 9, 4, 10, 5, 2, 6, 7, 3, 1
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   对二叉树$T$中的某个结点$x$，它在先序遍历，中序遍历，后序遍历中的序号分别是pre(x)，in(x)，post(x)，$a$和$b$是$T$中的任意两个结点，下列选项一定错误的是\pp
+
+  \begin{choices}
+    \item  $a$是$b$后代且pre(a)<pre(b)
+    \item  $a$是$b$的祖先且post(a)>post(b)
+    \item  $a$是$b$后代且in(a)<in(b)
+    \item  $a$在$b$的左边且in(a)<in(b)
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   二叉树中$n$是$m$的祖先，在中，$n$在$m$前面是不可能的\pp
+
+  \begin{choices}
+    \item  先序序列
+    \item  中序序列
+    \item  后序序列
+    \item  层序序列
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   若一个二叉树的先序序列是$ABCDE$，树深度不超过3，那么其可能的形态有种\pp
+
+  \begin{choices}
+    \item  4
+    \item  6
+    \item  7
+    \item  8
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   一棵二叉树中若结点$A$有左孩子$B$、右孩子$C$，则在该二叉树的先序、中序、后序序列中，下列说法正确的是\pp
+
+  \begin{choices}
+    \item  结点$A$一定排在结点$B$的前面
+    \item  结点$A$一定排在结点$C$的前面
+    \item  结点$B$一定排在结点$C$的前面
+    \item  结点$C$可能排在结点$B$的前面
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   设$n, m$为一棵二叉树上的两个结点，在中序遍历时，$n$在$m$前的条件是\pp
+
+  \begin{choices}
+    \item  $n$在$m$右方
+    \item  $n$是$m$祖先
+    \item  $n$在$m$左方
+    \item  $n$是$m$子孙
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   某二叉树先序遍历序列：$ABCDEFG$，后序遍历序列：$EDCGFBA$，则\pp
+
+  \begin{choices}
+    \item  结点$C$可能是结点$A$的孩子
+    \item  结点$E$可能是内部结点
+    \item  结点$F$可能是结点$G$的兄弟
+    \item  结点$A$必定仅有一个孩子结点
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   通过可找到一个结点到其祖先的路径\pp
+
+  \begin{choices}
+    \item  先序遍历
+    \item  中序遍历
+    \item  后序遍历
+    \item  层次遍历
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   在二叉树的先序序列、中序序列和后序序列中，所有叶子结点的先后顺序\pp
+
+  \begin{choices}
+    \item  都不相同
+    \item  完全相同
+    \item  先序和中序相同，而与后序不同
+    \item  中序和后序相同，而与先序不同
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   先序为$ABC$，后序为$BCA$的二叉树共有\pp
+
+  \begin{choices}
+    \item  1棵
+    \item  2棵
+    \item  3棵
+    \item  4棵
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   一棵非空的二叉树的先序遍历序列与后序遍历序列正好相反，则该二叉树一定满足\pp
+
+  \begin{choices}
+    \item  所有的结点均无左孩子
+    \item  所有的结点均无右孩子
+    \item  只有一个叶结点
+    \item  是任意一棵二叉树
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   设结点$X$和$Y$是二叉树中任意的两个结点。在该二叉树的先序遍历序列中$X$在$Y$之前，而在其后序遍历序列中$X$在$Y$之后，则$X$和$Y$的关系是\pp
+
+  \begin{choices}
+    \item  $X$是$Y$的左兄弟
+    \item  $X$是$Y$的右兄弟
+    \item  $X$是$Y$的祖先
+    \item  $X$是$Y$的后代
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   若二叉树的先序序列中$a$结点在$b$前，中序序列中$b$结点在$a$结点之前，则\pp
+
+  \begin{choices}
+    \item  结点$a$和$b$分别在某结点的右子树和左子树中
+    \item  结点$b$在结点$a$的右子树中
+    \item  结点$b$在结点$a$的左子树中
+    \item  结点$a$和$b$分别在某结点的两棵不同的子树中
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   (多选)下列的中序遍历序列能和先序遍历1234567构成一颗二叉树的是\pp
+
+  \begin{choices}
+    \item  3214567
+    \item  1234567
+    \item  4136527
+    \item  1463527
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   通过的序列组合，不能还原出唯一的二叉树\pp
+
+  \begin{choices}
+    \item  层次序列和中序序列
+    \item  先序序列和中序序列
+    \item  后序序列和中序序列
+    \item  先序序列和后序序列
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   由后序序列：$DABEC$ 和中序序列：$DEBAC$，可以唯一确定一棵二叉树 $T$。则 $T$ 的先序序列为 \blankline
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   由先序序列：$ABCDEF$ 和中序序列：$CBAEDF$，可以唯一确定一棵二叉树 $T$。则 $T$ 的后序序列为\blankline
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   由层次序列：$ABCDEF$ 和中序序列：$BADCFE$，可以唯一确定一棵二叉树 $T$。则 $T$ 的先序序列为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+   一棵二叉树的先序遍历序列和其后序遍历序列正好相反，则该二叉树一定是\pp
+
+  \begin{choices}
+    \item  空树或者只有一个结点
+    \item  完全二叉树
+    \item  二叉排序树
+    \item  高度等于其结点数
+  \end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+   若二叉树的中序序列是 $HFIEJKG$，先序序列是 $EFHIGJK$，那么按NRL次序遍历该二叉树，得到的序列的第2个结点是\blankline
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   中缀表达式：$A + B * C - D / E$ 对应的前缀表达式是 \blankline
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+   在一棵非空二叉树的中序遍历序列中，根结点的左边\pp
+
+  \begin{choices}
+    \item  有右子树上的所有结点
+    \item  只有右子树上的部分结点
+    \item  只有左子树上的部分结点
+    \item  有左子树上的所有结点
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+   某二叉树的先序遍历序列和中序遍历序列正好相反，则该二叉树一定是\pp
+
+  \begin{choices}
+    \item  任一结点无左孩子
+    \item  任一结点无右孩子
+    \item  只有一个根结点
+    \item  不存在
+  \end{choices}
+\end{question}
+\vfill
+% 26
+\begin{question}
+   已知一二叉树的先序遍历的结果是$ABC$。则以下哪个序列是不可能的中序遍历结果\pp
+
+  \begin{choices}
+    \item  $ABC$
+    \item  $BAC$
+    \item  $CAB$
+    \item  以上都有可能
+  \end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+   对二叉树的结点从1开始连续编号，要求每个结点的编号大于其左、右孩子的编号，同一结点的左右孩子中，其左孩子的编号小于其右孩子的编号，可采用实现编号\pp
+
+  \begin{choices}
+    \item  先序遍历
+    \item  中序遍历
+    \item  后序遍历
+    \item  从根开始层序遍历
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+   一棵二叉树的先序遍历结果为$abcdef$，中序遍历结果为$cbaedf$，则后序遍历结果为\pp
+
+  \begin{choices}
+    \item  $cbefda$
+    \item  $fedcba$
+    \item  $cbedfa$
+    \item  不定
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+   （多选）一棵二叉树采用二叉链表表示，若要采用递归的方法将其所有结点的左右子树交换位置，则采用下列遍历的方法比较合适\pp
+
+  \begin{choices}
+    \item  先序
+    \item  中序
+    \item  后序
+    \item  层序
+  \end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+   设计一个算法，统计二叉树中有非空子树的结点个数并给出其时间复杂度
+\end{question}
+\vfill\vfill\vfill\vfill
+\newpage
+
+% 31
+\begin{question}
+   二叉树采用左右链表存储，完成下列算法，要求算法尽可能高效，并分析时间和空间复杂度：
+
+(1) 判断二叉树是否为完全二叉树；
+
+(2) 输出二叉树从右向左数第 $K$ 个叶结点
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+   二叉树以二叉链表为存储结构，设计出在二叉树中查找值为 $X$ 的结点的同时给出 $X$ 所在的结点在树中层数 Level 的算法
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+已知二叉树的存储形式是静态二叉链表。试编写在二叉树的静态二叉链表存储结构上对二叉树进行先序遍历的算法。要求采用非递归的算法，描述算法的基本设计思想，采用程序设计语言描述算法(C、C++语言中的一种实现),关键之处给出注释。静态链表如下： 
+    }{
+
+    \begin{tblr}{colspec={cccc}, hlines,vlines}
+        下标 & Data & lChild & rChild \\
+         0 & A & 1 & 5 \\
+ 1 & B & 2 & 3 \\
+ 2 & C & -1 & -1 \\
+ 3 & D & 4 & -1 \\
+ 4 & E & -1 & -1 \\
+ 5 & F & -1 & 6 \\
+ 6 & G & -1 & -1 \\
+    \end{tblr}
+}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+   二叉树采用二叉链表表示法，并增加一个父结点指针$parent$ 域，以及 $flag$ 域（可以取 0，1，2 三个值，取 0 时表示访问根结点，取 1 表示访问左孩子，取 2 时表示访问右孩子），在该存储结构上，设计一个算法实现非递归不用栈的后序遍历算法
+\end{question}
+\vfill\vfill
+
+\newpage
+% 35
+\begin{question}
+   若非空二叉树的先序序列和后序序列正好相反或相同，则该二叉树的形态分别是什么？
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+   对二叉树的链表存储结构，设计非递归的算法求二叉树的高度（教材部分的代码实现是递归算法，体会与比较两类方法的特点与差异）
+\end{question}
+\vfill
+
+\newpage
+
+% 37
+\begin{question}
+   设二叉树中的先序遍历序列和中序遍历序列分别存于数组 $A[1\cdots n]$ 和 $B[1\cdots n]$ 中，编写建立该二叉树的代码（思路参照教程相关部分，推荐使用递归算法，同时思考其它不同遍历序列组合情况的实现的代码部分有何差异）
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+   给出中序序列$DBAECF$ 和层次序列$ABCDEF$能否唯一确定一棵二叉树？能给出步骤，不能则请构造其中一棵
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+   如果已知二叉树的先序遍历结果和中序遍历结果分别用字符串 $s1$ 和 $s2$ 表示，其中的字符代表树的结点，设计算法求距离指定的两个结点（字符）最近的共同祖先
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+   已知某二叉树的先序是 $\_\ \_CDE\_GAI\_K$、中序是 $CB\_\ \_FH\_JKIG$、后序遍历是 $\_EFDB\_JIA\_H$，其中一部分未标出，试填写空格处的内容，并画出该二叉树
+\end{question}
+\vfill
+\newpage
+
+% 41
+\begin{question}
+   设计算法交换二叉树内所有结点的左右孩子
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+   设计算法删除一棵二叉树内所有根结点数值是$x$的子树
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+   设计算法判断两棵二叉树是否完全相同
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+   设计算法将满二叉树的先序遍历序列的数组改造成后序遍历序列的数组的算法
+\end{question}
+\vfill
+\newpage
+
+% 45
+\begin{question}
+    \textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+    (2009)给定二叉树如右图所示。设$N$表二叉树的根，$L$表根结点的左子树，$R$表根结点的右子树。若遍历后的结点序列是3，1，7，5，6，2，4，则其遍历方式是\pp
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/pic5.png}
+    }
+
+  \begin{choices}
+    \item  LRN
+    \item  NRL
+    \item  RLN
+    \item  RNL
+  \end{choices}
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+  (2011)若一棵二叉树的先序遍历序列和后序遍历序列分别为1,2,3,4和4,3,2,1，则该二叉树的中序遍历序列不会是\pp
+
+  \begin{choices}
+    \item  1,2,3,4
+    \item  2,3,4,1
+    \item  3,2,4,1
+    \item  4,3,2,1
+  \end{choices}
+\end{question}
+\vfill
+
+% 47
+\begin{question}
+  (2012)若一棵二叉树的先序遍历序列为$aebdc$，后序遍历序列为$bcdea$，则根结点的孩子结点\pp
+
+  \begin{choices}
+    \item  只有$e$
+    \item  有$e$、$b$
+    \item  有$e$、$c$
+    \item  无法确定
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 48
+\begin{question}
+  (2015)先序序列为$a$，$b$，$c$，$d$的不同二叉树的个数是\pp
+
+  \begin{choices}
+    \item  13
+    \item  14
+    \item  15
+    \item  16
+  \end{choices}
+\end{question}
+\vfill
+
+% 49
+\begin{question}
+\textfigure[text-width=0.78\textwidth ,fig-pos=right-top]{
+    (2017)已知一棵二叉树的树形如右图所示，其后序序列为$eacbdgf$树中与结点$A$同层的结点是\pp
+    }{
+    \includegraphics[width=0.2\textwidth]{sections/pics/pic6.png}
+    }
+
+  \begin{choices}
+    \item  $c$
+    \item  $d$
+    \item  $f$
+    \item  $g$
+  \end{choices}
+\end{question}
+\vfill
+
+% 50
+\begin{question}
+  (2017)要使一棵非空二叉树的先序序列与中序序列相同，其所有非叶结点须满足\pp
+
+  \begin{choices}
+    \item  只有左子树
+    \item  只有右子树
+    \item 结点的度均为1 
+    \item 结点的度均为 2
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 51
+\begin{question}
+  (2017)设计算法，将给定的表达式树 (二叉树) 转换为等价的中缀表达式 (通过括号反映操作符的计算次序)并输出。例如，当下列两棵表达式树作为输入时，输出的等价中缀表达式分别为$(a+b)*(c*(-d))$和$(a*b)+(-(c-d))$。二叉树结点定义如下：
+    
+\VerbatimInput[fontsize=\small]{sections/codes/code4.3.51.txt}
+    
+要求：
+
+(1)给出算法思路。
+
+(2)用C/C++语言给出算法实现代码。
+
+\begin{multifigures}
+    \item \includegraphics[width = 0.3\textwidth]{sections/pics/pic7.png}
+    \item \includegraphics[width = 0.3\textwidth]{sections/pics/pic8.png}
+\end{multifigures}
+
+\end{question}
+\vfill
+\newpage

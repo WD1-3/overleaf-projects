@@ -1,0 +1,592 @@
+\section{指令流水线}
+% 1
+\begin{question}[index=1]
+下列关于结构冒险的论述中，正确的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  结构冒险指的是有多条指令要同时使用同一个资源 
+  \item 避免结构冒险的基本做法是使每个指令在相同流水段中使用相同的部件 
+  \item 设置重复的功能部件可以避免结构冒险 
+  \item 指令 Cache 和数据 Cache 互相分离可以避免两条指令同时分别访问数据和指令的冒险 
+\end{choices}
+\begin{choices}
+  \item  I、II、III
+  \item  I、II、IV
+  \item  II、III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列关于分支预测的论述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  分支预测技术可用于处理控制冒险和数据冒险 
+  \item  使用静态预测技术时，每次的预测结果是一样的 
+  \item  动态预测技术通常比静态预测技术的预测成功率高 
+  \item  若预测错误，已被错误地放入流水线执行的指令必须被舍弃 
+\end{choices}
+\begin{choices}
+  \item  I、II、III
+  \item  I、II、IV
+  \item  II、III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+以下是一段MIPS指令序列，若使用“取指、译码/取数、执行、访存、写回”的5段流水线方 式，且使用“转发”技术。为了使这段程序不发生数据冒险，需在第3条指令前加入\pp 条 空操作（nop）指令
+\VerbatimInput[fontsize=\small]{codes/code5.6.3.txt}
+\begin{choices}
+  \item  0
+  \item  1
+  \item  2
+  \item  3
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+通过编译程序将多条能够并行操作的指令组合成一条指令，这种技术称做\pp 
+
+\begin{choices}
+  \item  超标量技术
+  \item  超流水线技术
+  \item  超长指令字技术
+  \item  超字长技术
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+(多选)下面关于超流水线的说法中,正确的是\pp 
+
+\begin{choices}
+  \item  超流水线技术能够缩短原来流水线的处理器周期
+  \item  超流水线技术能够在每个时钟周期内同时并发多条指令
+  \item  超流水线技术把能够并行操作的多条指令组合成一条指令，该指令具有多个操作码字段
+  \item  超流水线技术的实质是时间换空间
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下面关于RISC机器的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  指令长度不固定，指令格式种类多，寻址方式多样
+  \item 一定采用流水线技术
+  \item 主要采用微程序控制方式
+  \item 不重视编译优化工作
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+把指令设计为多级流水线的目的，不包括下列选项\pp 
+
+\begin{choices}
+  \item  提高时钟频率
+  \item  解决数据冲突
+  \item  提高指令执行的并行性
+  \item  实现指令部件的复用
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+五级流水线 CPU 正在执行某条指令的第二级流水阶段时，外部设备产生了一个 DMA 请求，则 CPU 对该 DMA 请求响应的时机是\pp 
+
+\begin{choices}
+  \item  立即响应
+  \item  在该指令的第二流水阶段执行完毕后响应
+  \item  在该指令的第三流水阶段执行完毕后响应
+  \item  在该指令执行结束后响应
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+在一个具有四级流水线的浮点加法器中, 假设四个阶段的时间分别是 T1=60ns、T2=50ns. T3=90ns、 T4=80ns, 则加法器流水线的时钟周期至少为 X; 如果采用同样的逻辑电路, 但不是流水线方式, 则浮点加法所需的时间为 Y。那么 X 和 Y 是\pp 
+
+\begin{choices}
+  \item  X=70ns, Y=280ns
+  \item  X=50ns, Y=90ns
+  \item  X=90ns, Y=280ns
+  \item  X=50ns, Y=280ns
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+某计算机中，各种指令的CPI 平均为8，CPU 采用5级流水方式执行指令，流水线每拍为2 个 时钟周期。执行程序A时，共执行了2000 条指令，此时流水线的加速比约为\pp 
+
+\begin{choices}
+  \item  4.0
+  \item  5.0
+  \item  8.0
+  \item  10.0
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+以下情况中会引起指令流水线阻塞的是\pp 
+
+\begin{choices}
+  \item  Cache 缺失
+  \item  访存冲突
+  \item  执行空操作指令
+  \item  指令数据相关
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+假设指令流经某五级流水线的五个功能段的时间依次是80ns，80ns，70ns，90ns和50ns，那么流水线的时钟周期至少是\pp 
+
+\begin{choices}
+  \item  90ns
+  \item  80ns
+  \item  70ns
+  \item  50ns
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+关于流水线，下面说法正确的是\pp 
+
+\begin{choices}
+  \item 流水线实现比单周期实现简单
+  \item 流水线减少了单条指令的执行时间
+  \item 流水线增加了系统的吞吐量
+  \item 在流水线中使用转发逻辑后，可以避免装载—使用指令的阻塞
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+结构冒险、数据冒险和控制冒险通常会引起流水线阻塞。分支预测、指令调度、延迟槽、增加功能单元（比如加法器、ALU）等在处理器流水线层和编译层实现的技术均用于减少或者消除这些冒险引起的阻塞。在这些技术中，能同时减少或者消除结构冒险和数据冒险的技术是\pp 
+
+\begin{choices}
+  \item  分支预测
+  \item  指令调度
+  \item  延迟槽
+  \item  增加为能单元（比如加法器、ALU）
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+考虑一个基本的五级流水线（IF, ID, EX, MEM, WB）其中（IF, ID, EX, MEM, WB）分别表示从内存取指令、指令译码、指令执行、访问内存和将结果写回到寄存器。假定上述每步所需的时间如下表所示：
+\begin{center}
+\begin{tblr}{
+colspec = {Q[l] Q[l] Q[l] Q[l] Q[l]},
+hlines,
+vlines,
+}
+IF & ID & EX & MEM & WB \\
+305ps & 275ps & 280ps & 305ps & 250px
+\end{tblr}
+\end{center}
+表中的时间包括执行操作的时间以及将各个步骤间产生的中间结果存储到寄存器中的时间。假 设不存在冒险或是阻塞需要\pp ps（时间单位）执行一条指令。
+\begin{choices}
+  \item  305
+  \item  1525
+  \item  1415
+  \item  250
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+某计算机的指令流水线由五级流水线组成，一段10条汇编指令的程序，在五级流水线上能完全流水执行，该程序需要消耗的的时钟周期数是\pp 
+
+\begin{choices}
+  \item  10
+  \item  14
+  \item  15
+  \item  50
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+在流水线处理器中，增加流水段数带来的影响是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  减少时钟周期 
+  \item  降低CPI 
+  \item  减少程序包含的指令数 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  III
+  \item  I 和 II
+  \item  II 和 III
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+CPU片上Cache 分别采用独立的指令 Cache 和数据 Cache 的目的是\pp 
+
+\begin{choices}
+  \item  增加 Cache 的容量
+  \item  区分指令和数据
+  \item  缓解流水线中的数据冒险冲突（数据相关冲突）
+  \item  缓解流水线中的结构冒险冲突（资源相关冲突）
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  下面是一段MIPS 汇编指令：
+\VerbatimInput[fontsize=\small]{codes/code5.6.19.txt}
+假定某处理器使用“取指（IF）、译码/取数（ID）、执行（EX）、访存（MEM）、写回（WB）的5段流水线，若在此处理器上运行上面的汇编指令序列，请回答下列问题：
+
+(1) 这段指令序列中，哪些指令之间发生数据相关?
+
+(2) 如果不使用“转发”技术，需要在这段指令序列中哪里加入空操作指令（nop）才能避免发生数据冒险，需要加入几条空操作指令?
+
+(3) 若使用“转发”技术且不插入空操作指令，是否可以解决数据冒险？如果不能，需要在哪里、加入多少条空操作指令才能避免数据冒险?
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  下面是一段 MIPS 指令序列:
+\VerbatimInput[fontsize=\small]{codes/code5.6.20.txt}
+假定某处理器使用“取指、译码/取数、执行、访存、写回”的5段流水线，并在此处理器上运行该汇编指令序列。在此流水线数据通路中，使用双端口寄存器，且寄存器的写操作和读操作分别安排在一个时钟周期内的前半周期和后半周期并独立工作。请回答下列问题：
+
+(1) 此段指令序列中，哪些指令之间存在数据相关？
+
+(2) 如果不采用“转发”技术，为了避免在这段指令序列的执行过程中发生数据冒险，需要在哪 里、加入多少条nop指令？nop指令增加的百分比为多少？执行完成这段指令序列总共需要 多少个时钟周期？
+
+(3) 若仅使用“转发”技术，是否完全可以解决数据冒险？如果不行，需要在哪里、加入多少条 、nop指令才能避免发生数据冒险？ 
+
+(4) 如果通过硬件阻塞解决数据冒险，那么在不使用“转发”和使用“转发”两种情况下，执行 序列中的4条指令的CPI分别是多少？
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+  某C语言程序中的有一条语句 “while (arr[i] == t) i += 1;”, 在对其编译时, 编译器将i和t分别存在寄存器\$s0和\$s2中, 数组arr的基址存放在\$s3中, 生成的MIPS汇编代码段如下所示:
+\VerbatimInput[fontsize=\small]{codes/code5.6.21.txt}
+在流水线数据通路中，各主要功能单元的操作时间如下：通用寄存器组50ps、ALU 和加法器 100ps、存储器200ps。请回答下列问题：
+
+(1)若不考虑流水段寄存器、控制单元、程序计数器PC、扩展器、多路选择器和硬件线路等延迟 ，使用5段流水线的处理器的最小时钟周期为多少？ 
+
+(2)请写出循环体中指令之间存在哪些数据相关。 
+
+(3)如果使用“转发”技术，并且对控制冒险采用“一位动态预测”（初始预测为转移）方式， 条件检测以及分支目标地址修改这两个操作都在Ex段进行，j指令目标地址修改在ID段进行，则在此处理器上执行10次循环所用的时间为多少？对于同样的10次循环执行，若单 周期处理器需要30ns，多周期处理器需要33ns，流水线处理器的速度快了多少倍？
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+  某使用5段流水线的CPU，时钟频率是100MHz。使用此CPU运行一个有10万条指令的程序， 假设流水线在理想状态下运行，并且每个时钟周期有1条指令进入流水线。请回答下列问题：
+
+(1) 流水方式运行该程序需要的时间是多少?
+
+(2) 相比于非流水方式, 加速比是多少?
+
+(3) 流水线的吞吐率是多少?
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  对于下面2条指令I1、I2，每条指令的处理分为4个步骤：取指、译码、执行、保存结果。
+\VerbatimInput[fontsize=\small]{codes/code5.6.23.txt}
+请画出解决掉数据冲突后的运行情况
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+  一段 C 语言程序代码如下所示。
+\VerbatimInput[fontsize=\small]{codes/code5.6.24.1.txt}
+上述C 语言程序在采用小端对齐方式存储的32位计算机M上的部分反汇编代码如下：
+\VerbatimInput[fontsize=\small]{codes/code5.6.24.2.txt}
+(提示)上述汇编代码中\$表示常量，加\%表示寄存器。 
+
+请回答下列问题：
+
+(1) 数组 arr 的首地址为 0x080497ab, 那么 0x080497ab、0x080497ad 这两个存储单元存储的内容分别是多少? (用十六进制表示)
+
+(2) get\_sum 函数对应的机器代码有多少字节? 0804845d 处的指令是什么类型的指令? 此指令对于指令流水线有何影响?
+
+(3) 如果页表大小为 4KB, 那么 get\_sum 函数对应的机器代码占据几页? 页号分别为多少?
+
+(4) 在执行 get\_sum 函数的过程中, 访问指令和访问数据时各出现了几次缺页?
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  某计算机使用“取指令（IF）、译码/读寄存器（ID）、执行/有效地址计算（EX）、存储器访问（MEM）、结果写回寄存器（WB）五段流水线。现在有下列指令序列进入该流水线：
+\VerbatimInput[fontsize=\small]{codes/code5.6.25.txt}
+请回答下列问题：
+
+(1) 如果不处理指令之间的数据相关, 允许这些指令直接进入流水线, 请问哪几条指令会从寄存器 R1 中读取到不正确的操作数?
+
+(2) 如果使用 “将指令 2 推迟到所需操作数被写回到寄存器后再执行” 的方式来避免数据相关的问题, 那么处理器需使用多少个时钟周期才能执行完此指令序列?
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+(2009)某计算机的指令流水线由四个功能段组成，指令流经各功能段的时间（忽略各功能段之间的缓存时间）分别为90ns、80ns、70ns、和60ns，则该计算机的CPU时钟周期是\pp 
+
+\begin{choices}
+  \item  90ns
+  \item  80ns
+  \item  70ns
+  \item  60ns
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+(2010)下列选项中，不会引起指令流水线阻塞的是\pp 
+
+\begin{choices}
+  \item  数据旁路（转发）
+  \item  数据相关
+  \item  条件转移
+  \item  资源冲突
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+(2011)下列给出的指令系统特点中，有利于实现指令流水线的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  指令格式规整且长度一致 
+  \item  指令和数据按边界对齐存放 
+  \item  只有 Load/Store 指令才能对操作数进行存储访问 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅II、III
+  \item  仅I、III
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+(2013)某CPU主频为1.03GHz，采用4级指令流水线，每个流水段的执行需要1个时钟周期。 假定CPU执行了100条指令，在其执行过程中，没有发生任何流水线阻塞，此时流水线的吞吐 率为\pp 
+
+\begin{choices}
+  \item  $0.25 \times 10^{9}$ 条指令/秒
+  \item  $0.97 \times 10^{9}$ 条指令/秒
+  \item  $1.0 \times 10^{9}$ 条指令/秒
+  \item  $1.03 \times 10^{9}$ 条指令/秒
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}
+(2016)在无转发机制的五段基本流水线(取指、译码/读寄存器、运算、访存、写回寄存器)中 下列指令序列存在数据冒险的指令对是\pp 
+\VerbatimInput[fontsize=\small]{codes/code5.6.30.txt}
+\begin{choices}
+  \item  I1 和 I2
+  \item  I2 和 I3
+  \item  I2 和 I4
+  \item  I3 和 I4
+\end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+(2017)下列关于超标量流水线特性的叙述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  能缩短流水线功能段的处理时间 
+  \item  能在一个时钟周期内同时发射多条指令 
+  \item  能结合动态调度技术提高指令执行并行性 
+\end{choices}
+\begin{choices}
+  \item  仅II
+  \item  仅I、III
+  \item  仅II、III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+(2017)下列关于指令流水线数据通路的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  包含生成控制信号的控制部件
+  \item  包含算术逻辑运算部件（ALU）
+  \item  包含通用寄存器组和取指部件
+  \item  由组合逻辑电路和时序逻辑电路组
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+(2018)若某计算机最复杂指令的执行需要完成5个子功能，分别由功能部件A$\sim*$E实现，各功能部件所需时间分别为80ps、50ps、50ps、70ps和50ps，采用流水线方式执行指令，流水段寄存器延时为20ps，则CPU时钟周期至少为\pp 
+
+\begin{choices}
+  \item  60 ps
+  \item  70 ps
+  \item  80 ps
+  \item  100 ps
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+(2019)在采用“取指、译码/取数、执行、访存、写回”5段流水线处理器中，执行如下指令序 列，其中s0、s1、s2、s3和t2表示寄存器编号。下列指令对中，不存在数据冒险的是\pp 
+\VerbatimInput[fontsize=\small]{codes/code5.6.34.txt}
+\begin{choices}
+  \item  I1 和 I3
+  \item  I2 和 I3
+  \item  I2 和 I4
+  \item  I3 和 I4
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+(2020)下列给出的处理器类型中，理想情况下，CPI为1的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  单周期 CPU 
+  \item  CPU 
+  \item  基本流水线 CPU 
+  \item  超标量流水线 CPU 
+\end{choices}
+\begin{choices}
+  \item  仅 I、II
+  \item  仅 I、III
+  \item  仅 II、IV
+  \item  仅 III、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 36
+\begin{question}
+  (2012)某16位计算机中，带符号整数用补码表示，数据Cache 和指令 Cache 分离。下表给出了指令系统中部分指令格式，其中Rs 和 Rd 表示寄存器，mem 表示存储单元地址，（x）表示寄存器 x 或存储单元 x 的内容。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[l]Q[l]Q[l]},
+}
+名称 & 指令的汇编格式 & 指令功能 \\
+加法指令 & ADD Rs, Rd & (Rs)+(Rd)$\rightarrow$Rd \\
+算术/逻辑左移 & SHL Rd & 2*(Rd)$\rightarrow$Rd \\
+算术右移 & SHR Rd & (Rd)/2$\rightarrow$Rd \\
+取数指令 & LOAD Rd, mem & (mem)$\rightarrow$Rd \\
+存数指令 & STORE Rs, mem & (Rs)$\rightarrow$mem \\
+\end{tblr}
+\end{center}
+该计算机采用5段流水方式执行指令，各流水段分别是取指（IF）、译码/读寄存器（ID）、执 行/计算有效地址（EX）、访问存储器（M）和结果写回寄存器（WB），流水线采用“按序发射， 按序完成”方式，没有采用转发技术处理数据相关，并且同一个寄存器的读和写操作不能在同 一个时钟周期内进行。请回答下列问题：
+
+(1)若 int 型变量 x 的值为$-513$，存放在寄存器 R1 中，则执行指令“SHR R1”后，R1 的内容是 多少？（用十六进制表示） 
+
+(2)若某个时间段中，有连续的4 条指令进入流水线，在其执行过程中没有发生任何阻塞，则 执行这4 条指令所需的时钟周期数为多少？ 
+
+(3)若高级语言程序中某赋值语句为x=a+b，x、a 和b 均为int 型变量，它们的存储单元地址分 别表示为［x］、［a］和［b］。该语句对应的指令序列及其在指令流水线中的执行过程如下图所示。
+\VerbatimInput[fontsize=\small]{codes/code5.6.36.txt}
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]*{14}{Q[c]}},
+}
+时钟 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 \\
+I1 & IF & ID & EX & M & WB & & & & & & & & & \\
+I2 & & IF & ID & EX & M & WB & & & & & & & & \\
+I3 & & & IF & & & & ID & EX & M & WB & & & & \\
+I4 & & & & & & & IF & & & & ID & EX & M & WB \\
+\end{tblr}
+\end{center}
+则这4条指令执行过程中，I3的ID段和I4的IF段被阻塞的原因各是什么?
+
+(4)若高级语言程序中某赋值语句为x=x*2+a，x和a均为unsigned int类型变量，它们的存储单元地址分别表示为[x]、[a]，则执行这条语句至少需要多少个时钟周期？要求模仿上表画出这条语句对应的指令序列及其在流水线中的执行过程示意图
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+  (2014)某程序中有如下循环代码段p：“for(int i=0; i<N; i++) sum+=A[i]”。假设编译时变量sum和i分别分配在寄存器R1和R2中。常量N在寄存器R6中，数组A的首地址在寄存器R3中。程序段P起始地址为0804 8100H，对应的汇编代码和机器代码如下表所示。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[l]Q[c]Q[l]Q[l]},
+}
+编号 & 地址 & 机器代码 & 汇编代码 & 注释 \\
+1 & 08048100H & 00022080H & loop: sll R4,R2,2 & (R2) $<<$ 2 $\rightarrow$ R4 \\
+2 & 08048104H & 00083020H & add R4,R4,R3 & (R4)+(R3) $\rightarrow$ R4 \\
+3 & 08048108H & 8C850000H & load R5,0(R4) & ((R4)+0) $\rightarrow$ R5 \\
+4 & 0804810CH & 00250820H & add R1,R1,R5 & (R1)+(R5) $\rightarrow$ R1 \\
+5 & 08048110H & 20420001H & addi R2,R2,1 & (R2)+1 $\rightarrow$ R2 \\
+6 & 08048114H & 1446FFFAH & bne R2,R6,loop & if(R2) != (R6) goto loop \\
+\end{tblr}
+\end{center}
+执行上述代码的计算机M采用32位定长指令字，其中分支指令bne采用如下格式：
+\begin{center}
+\includegraphics[width=0.45\textwidth]{pics/p5.3.37.png}
+\end{center}
+OP 为操作码；Rs 和 Rd 为寄存器编号；OFFSET 为偏移量，用补码表示。请回答下列问题，并说明理由。
+
+(1)若M采用如下“按序发射、按序完成”的5级指令流水线：IF（取指）、ID（译码及取数）、 EXE（执行）、MEM（访存）、WB（写回寄存器），且硬件不采取任何转发措施，分支指令 的执行均引起3个时钟周期的阻塞，则P中哪些指令的执行会由于数据相关而发生流水线 阻塞？哪条指令的执行会发生控制冒险？为什么指令1的执行不会因为与指令5的数据相关而发生阻塞？
+\end{question}
+\vfill
+
+\newpage

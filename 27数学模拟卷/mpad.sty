@@ -1,0 +1,125 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{mpad}[2025/01/01]
+
+% 依赖包
+\RequirePackage{fontspec}
+\RequirePackage[fontset=ubuntu,heading=true,zihao=-4]{ctex}
+
+\RequirePackage[landscape,
+    width = 250mm,
+    height=178mm,
+    margin=1.8cm,      % 均匀边距
+    includefoot,
+    footskip=0.8cm,
+    headheight=15pt]{geometry}
+\RequirePackage[bookmarksnumbered]{hyperref}
+\RequirePackage{exam-zh-chinese-english}
+\RequirePackage{exam-zh-font}
+\RequirePackage{exam-zh-symbols}
+\RequirePackage{exam-zh-question}
+\RequirePackage{exam-zh-choices}
+\RequirePackage{exam-zh-textfigure}
+\RequirePackage{setspace}
+\RequirePackage{fancyhdr}
+\RequirePackage{xparse}
+\RequirePackage{pifont}
+\RequirePackage{nccmath}
+\RequirePackage{tocloft}
+\RequirePackage{multicol}
+\RequirePackage{titlesec}
+\UseTblrLibrary{diagbox}
+
+
+% 目录设置
+\addtocontents{toc}{\protect\setstretch{1.3}}
+
+% 超链接设置
+\hypersetup{
+    hidelinks,
+}
+
+% 中文章节设置
+\ctexset{
+    chapter = {
+        name = {},
+        number = {},
+        aftername = {},   % 名称和编号后不添加空格
+        format = \Large\bfseries\centering,
+        beforeskip = 10pt,     % ★ 减少标题上方的空白（默认约50pt）
+        afterskip = 5pt,      % ★ 减少标题下方的空白（默认约40pt）
+        fixskip = true 
+    },
+    section = {
+        name   = {,},
+        aftername = \quad,
+        format = \Large\bfseries\centering\clearpage,
+    },
+    subsection = {
+        name   = {第,节},
+        number = {\arabic{subsection}},
+        aftername = \ ,
+        format = \large\bfseries\centering\clearpage
+    }
+}
+\makeatletter
+\let\old@section\section
+\renewcommand{\section}{%
+    \@ifstar{\@section@star}{\@section@no@star}%
+}
+\newcommand{\@section@no@star}[1]{%
+    \old@section{#1}%
+    \newpage
+}
+\newcommand{\@section@star}[1]{%
+    \old@section*{#1}%
+}
+\makeatother
+
+% 多列环境
+\NewDocumentEnvironment{mcol}{ O{0.45\textwidth} O{t} }{%
+    \begin{minipage}[#2]{#1}%
+}{%
+    \end{minipage}%
+    \hfill%
+}
+\setcounter{tocdepth}{0}
+% 行间距设置
+\setstretch{1.5}
+\let\oldvfill\vfill  % 保存原来的\vfill命令
+\renewcommand{\vfill}{\newpage}
+% 数学公式显示设置
+\everymath{\displaystyle}
+
+% 页眉页脚设置
+\pagestyle{fancy}
+\fancyhf{}  % 清除所有页眉页脚
+\renewcommand{\headrulewidth}{0pt}  % 去掉页眉横线
+\fancyhead[L]{\leftmark}   % 页眉居右显示章和节
+\fancyhead[R]{\thepage}   % 页眉居右显示章和节
+% \fancyhead[R]{\rightmark}   % 页眉居右显示章和节
+% \fancyfoot[C]{\thepage}
+
+% 自定义命令
+\newcommand{\pp}{(\quad)}
+\newcommand{\blankline}{\rule[-1pt]{1.5cm}{0.4pt}}
+
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\grad}{grad}
+\DeclareMathOperator{\rot}{rot}
+\DeclareMathOperator{\divop}{div}
+
+% 目录名称设置
+\renewcommand{\contentsname}{目录}
+
+% 前页设置
+\newcommand{\makefrontmatter}{%
+    \maketitle
+    \begin{multicols*}{2}
+        \setlength{\columnsep}{0pt}
+        \renewcommand{\cftbeforetoctitleskip}{0pt}
+        \renewcommand{\cftaftertoctitleskip}{0pt}
+        \tableofcontents
+    \end{multicols*}
+}
+
+\endinput

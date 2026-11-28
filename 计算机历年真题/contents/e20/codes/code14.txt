@@ -1,0 +1,4 @@
+struct record {
+    short x1;
+    int x2;
+} a;

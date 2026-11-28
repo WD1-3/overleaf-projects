@@ -1,0 +1,12 @@
+// 进程P2
+int x = 0;
+Thread3() {
+    int a;
+    a = x;
+    x += 3;
+}
+Thread4() {
+    int b;
+    b = x;
+    x += 4;
+}

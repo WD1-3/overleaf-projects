@@ -1,0 +1,62 @@
+\documentclass[twoside]{book}
+\usepackage[fontset=ubuntu,heading=true]{ctex}
+\usepackage[
+    a4paper,
+    left=2cm,
+    right=1cm,
+    top=2cm,
+    bottom=2cm,
+    % showframe
+]{geometry}
+\usepackage[bookmarksnumbered]{hyperref}
+\usepackage{exam-zh-chinese-english}
+\usepackage{exam-zh-font}
+\usepackage{exam-zh-symbols}
+\usepackage{exam-zh-question}
+\usepackage{exam-zh-choices}
+\usepackage{exam-zh-textfigure}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{xparse}
+\usepackage{pifont}
+\usepackage{nccmath}
+\usepackage{tocloft}
+\usepackage{multicol}
+\usepackage{titlesec}
+\usepackage{fancyvrb}
+\usepackage{tabularray}
+\usepackage{setspace}
+
+\hypersetup{
+    hidelinks,
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[R]{\leftmark}
+\fancyfoot[C]{\thepage} 
+
+\newcommand{\pp}{(\quad)}
+\newcommand{\blankline}{\rule[-1pt]{1.5cm}{0.4pt}}
+
+\let\oldgeq\geq
+\renewcommand{\geq}{\geqslant}
+\let\oldleq\leq
+\renewcommand{\leq}{\leqslant}
+
+\title{26计组做题本}
+\author{xiaochuan}
+\date{}
+
+\begin{document}
+
+\frontmatter
+
+\maketitle
+\tableofcontents
+
+\mainmatter
+\input{sections/main}
+
+\end{document}

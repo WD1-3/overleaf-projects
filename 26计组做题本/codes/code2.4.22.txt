@@ -1,0 +1,2 @@
+unsigned short x = 65530;
+unsigned int y = x;

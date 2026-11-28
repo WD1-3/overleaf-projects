@@ -1,0 +1,8 @@
+unsigned short us1 = 300;
+unsigned short us2 = 65336;
+short s1 = us1;
+short s2 = us2;
+unsigned short m1 = us1 + us2;
+unsigned short m2 = us1 - us2;
+short n1 = s1 + s2;
+short n2 = s1 - s2;

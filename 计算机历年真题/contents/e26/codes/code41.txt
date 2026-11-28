@@ -1,0 +1,5 @@
+typedef struct BSTNode{             //二叉搜索树结点
+    int data;                       //保存结点的关键字值
+    struct BSTNode *left,*right;    // 指向左孩子、右孩子的指针
+} BSTNode;
+typedef BSTNode BTNode;             // 二叉搜索树

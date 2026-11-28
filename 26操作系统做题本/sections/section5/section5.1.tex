@@ -1,0 +1,292 @@
+\chapter{I/O管理}
+
+\section{I/O管理基础}
+
+% 1
+\begin{question}[index=1]
+ 下列关于设备属性的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  在同一时刻允许多个进程同时访问的设备即为共享设备
+  \item  共享设备必须是既可以寻址，又支持随机读写的设备
+  \item  字符设备能指定输入的源地址以及输出的目标地址，因此其基本特征是可寻址到字节
+  \item  在分配共享设备时会导致进程死锁
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 下列各项中，属于I/O接口功能的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  数据缓冲与格式转换 
+  \item  错误与状态检测 
+  \item  I/O操作的控制与定时 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  I、III
+  \item  I、II
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 下列关于I/O端口和接口的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  采用独立编址方式时，通过地址线来区别存储单元和I/O设备
+  \item  采用独立编址方式时，需要设置专门的I/O指令访问端口
+  \item  采用数据传送格式，接口可以分为同步传送接口和异步传送接口
+  \item  采用统一编址方式时，通过指令格式来区别存储单元和I/O设备
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ 主机和外设只能串行工作的I/O控制方式有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  程序查询方式 
+  \item  程序中断方式 
+  \item  DMA方式 
+  \item  通道方式 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  I、II
+  \item  II、III、IV
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ 已知每个打印页面有20行，每行50个字符，若某打印机的打印速度为30页/分钟，向打印机的输出寄存器中写字符的时间忽略不计。每打印一个字符都需要花费50μs的中断处理时间，使用中断驱动I/O方式运行这台打印机，中断的系统开销占CPU的百分比为\pp 
+
+\begin{choices}
+  \item  2.5\%
+  \item  15\%
+  \item  20\%
+  \item  50\%
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 引起I/O中断的事件有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  数据传输完毕
+  \item 设备出错
+  \item 缺页
+  \item 指令出错 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、II、III
+  \item  I、II、III、IV
+  \item  以上都错
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ 在DMA方式中，描述正确的是\pp 
+
+\begin{choices}
+  \item  DMA是一个专门负责输入/输出的处理机
+  \item  I/O过程由DMA控制器进行完成，CPU只需要在预处理和后处理阶段进行干预
+  \item  CPU通过程序的方式给出DMA可以解释的程序
+  \item  DMA不需要CPU指出所取数据的地址与长度
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ DMA在\pp 建立一条直接数据通路
+
+\begin{choices}
+  \item  I/O设备和主存之间
+  \item  I/O设备之间
+  \item  I/O设备和CPU之间
+  \item  CPU和主存之间
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+ 如果I/O花费的时间比CPU处理时间短得多，则缓冲区\pp 
+
+\begin{choices}
+  \item  最有效
+  \item  几乎无效
+  \item  均衡
+  \item  以上都不是
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+ 下列可以将系统调用参数翻译成设备操作命令的是\pp 
+
+\begin{choices}
+  \item  用户层I/O软件
+  \item  设备独立软件
+  \item  中断处理程序
+  \item  设备驱动程序
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+ 下列关于设备驱动程序的说法中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  设备驱动程序负责处理与设备相关的中断处理过程 
+  \item  驱动程序全部使用汇编语言编写，没有使用高级语言编写 
+  \item  设备驱动程序负责处理磁盘调度 
+  \item  一个计算机系统配置了1台扫描仪和2台同型号的打印机，系统应该提供3个设备驱动程序才能正确驱动这些设备 
+\end{choices}
+\begin{choices}
+  \item  仅II、III
+  \item  仅I
+  \item  仅I、III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+ 下面不属于驱动程序功能的是\pp 
+
+\begin{choices}
+  \item  接收进程发来的I/O命令和参数，并检查其合法性
+  \item  查询I/O设备的状态
+  \item  发出I/O命令，启动I/O设备
+  \item  对I/O设备传回的数据进行分析和缓冲
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+以下是I/O子系统提供的服务的是\pp 
+
+\begin{choices}
+  \item 文件系统空间分配 
+  \item 设备分配
+  \item I/O调度 
+  \item 以上都是
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  请说明下列操作分别是由I/O软件层次结构中的什么程序完成的。
+
+(1)向设备寄存器写命令；
+
+(2)对用户的设备使用权限进行检查；
+
+(3)将二进制整数转换成ASCII码的格式打印；
+
+(4)缓冲区管理
+\end{question}
+\vfill\vfill
+\newpage
+
+% 15
+\begin{question}
+  假设某通信接口中设有一个8位寄存器，在利用该接口进行通信时，其通信速率为9.6Kb/s。请回答：
+
+(1)每隔多久需中断一次CPU？
+
+(2)如果中断处理时间为0.7ms，CPU必须在多长时间内予以响应？
+\end{question}
+\vfill\vfill
+
+% 16
+\begin{question}
+(2010)本地用户通过键盘登录系统时，首先获得键盘输入信息的程序\pp 
+
+\begin{choices}
+  \item  命令解释程序
+  \item  中断处理程序
+  \item  系统调用服务程序
+  \item  用户登录程序
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+(2011)用户程序发出磁盘I/O请求后，系统的正确处理流程是\pp 
+
+\begin{choices}
+  \item  用户程序→系统调用处理程序→中断处理程序→设备驱动程序
+  \item  用户程序→系统调用处理程序→设备驱动程序→中断处理程序
+  \item  用户程序→设备驱动程序→系统调用处理程序→中断处理程序
+  \item  用户程序→设备驱动程序→中断处理程序→系统调用处理程序
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2012)操作系统的I/O子系统通常由四个层次组成，每一层明确定义了与邻近层次的接口。其合理的层次组织排列顺序是\pp 
+
+\begin{choices}
+  \item  用户级I/O软件、设备无关软件、设备驱动程序、中断处理程序
+  \item  用户级I/O软件、设备无关软件、中断处理程序、设备驱动程序
+  \item  用户级I/O软件、设备驱动程序、设备无关软件、中断处理程序
+  \item  用户级I/O软件、中断处理程序、设备无关软件、设备驱动程序
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+(2013)用户程序发出磁盘I/O请求后，系统的处理流程是：用户程序→系统调用处理程序→设备驱动程序→中断处理程序。其中，计算数据所在磁盘的柱面号、磁头号、扇区号的程序是\pp 
+
+\begin{choices}
+  \item  用户程序
+  \item  系统调用处理程序
+  \item  设备驱动程序
+  \item  中断处理程序
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+(2017)系统将数据从磁盘读到内存的过程包括以下操作：\circlednumber{1}DMA控制器发出中断请求；\circlednumber{2} 初始化DMA控制器并启动磁盘；\circlednumber{3} 从磁盘传输一块数据到内存缓冲区；\circlednumber{4} 执行“DMA结束”中断服务程序。正确的执行顺序是\pp 
+
+\begin{choices}
+  \item  \circlednumber{3}→\circlednumber{1}→\circlednumber{2}→\circlednumber{4}
+  \item  \circlednumber{2}→\circlednumber{3}→\circlednumber{1}→\circlednumber{4}
+  \item  \circlednumber{2}→\circlednumber{1}→\circlednumber{3}→\circlednumber{4}
+  \item  \circlednumber{1}→\circlednumber{2}→\circlednumber{4}→\circlednumber{3}
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

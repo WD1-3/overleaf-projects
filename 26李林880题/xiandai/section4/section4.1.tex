@@ -1,0 +1,150 @@
+\section{线性方程组}
+
+\subsection{基础题}
+% 1
+\begin{question}[index=1]
+已知$\eta_{1},\eta_{2}$是非齐次线性方程组$Ax=b$的两个不同解,$\xi_{1},\xi_{2}$是对应齐次线性方程组$Ax=0$的基础解系,$k_{1},k_{2}$为任意常数,则$Ax=b$的通解为\pp
+
+\begin{choices}
+  \item  $k_{1}\xi_{1}+k_{2}(\xi_{1}+\xi_{2})+\frac{\eta_{1}-\eta_{2}}{2}$
+  \item  $k_{1}\xi_{1}+k_{2}(\xi_{1}-\xi_{2})+\frac{\eta_{1}+\eta_{2}}{2}$
+  \item  $k_{1}\xi_{1}+k_{2}(\eta_{1}+\eta_{2})+\frac{\eta_{1}-\eta_{2}}{2}$
+  \item  $k_{1}\xi_{1}+k_{2}(\eta_{1}-\eta_{2})+\frac{\eta_{1}+\eta_{2}}{2}$  
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+设$A$是$n$阶矩阵,对方程组(I)$Ax=0$和(II)$A^{\mathrm{T}}Ax=0$,必有\pp
+
+\begin{choices}
+  \item  (II)的解是(I)的解, (I)的解也是(II)的解
+  \item  (II)的解是(I)的解, 但(I)的解不是(II)的解
+  \item  (I)的解不是(II)的解, (II)的解也不是(I)的解
+  \item  (I)的解是(II)的解, 但(II)的解不是(I)的解  
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+设$A$是$n$阶矩阵,若对任意的$n$维列向量$\alpha$,有$A^*\alpha=0$,则$Ax=0$的基础解系所含解向量的个数$k$满足\pp
+
+\begin{choices}
+  \item  $k=0$
+  \item  $k=1$
+  \item  $k>1$
+  \item  $k=n$  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+设方程组$\begin{cases}\lambda x_{1}+x_{2}+\lambda^{2}x_{3}=0,\\x_{1}+\lambda x_{2}+x_{3}=0, \\ x_1+x_2+\lambda x_3 = 0\end{cases}$的系数矩阵为$A$,若存在3阶矩阵$B \neq O$,使得$AB=O$,则必有\pp
+
+\begin{choices}
+  \item  $\lambda = -2$ 且 $|B| = 0$
+  \item  $\lambda = -2$ 且 $|B| \neq 0$
+  \item  $\lambda = 1$ 且 $|B| = 0$
+  \item  $\lambda = 1$ 且 $|B| \neq 0$  
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+设矩阵$A_{m\times n}$,$B_{n\times m}$,则\pp
+
+\begin{choices}
+  \item 当$m>n$时,$AB$必可逆
+  \item 当$m>n$时,必有$|AB|=0$
+  \item 当$n>m$时,必有$r(AB)<m$
+  \item 当$n>m$时,$ABx=0$必有唯一解  
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+设矩阵$A_{m\times n}$,$B_{n\times m}$满足$AB=E$,其中$E$是单位矩阵,$\alpha$与$\beta$为非零列向量,则下列选项中正确的是\pp
+
+\begin{choices}
+  \item  方程组 $AX=\alpha$ 有唯一解, 方程组 $BX=\beta$ 有唯一解
+  \item  方程组 $AX=\alpha$ 有无穷多解, 方程组 $BX=\beta$ 有无穷多解
+  \item  方程组 $AX=0$ 仅有零解, 方程组 $BX=\beta$ 有解
+  \item  方程组 $AX=\alpha$ 有解, 方程组 $BX=0$ 仅有零解  
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 1
+\begin{question}[index=1]
+  设方程组$\begin{cases}x_{1}+2x_{2}+x_{3}=3,\\2x_{1}+(k+4)x_{2}-5x_{3}=6,\\-x_{1}-2x_{2}+kx_{3}=-3\end{cases}$有无穷多解,则k=\blankline .
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设$A=\begin{bmatrix}1&2&1\\2&3&a+2\\1&a&-2\end{bmatrix}$,$\boldsymbol{\beta}_{1}=(1,3,4)^{\mathrm{T}}$,$\boldsymbol{\beta}_{2}=(0,1,2)^{\mathrm{T}}$,若方程组$Ax=\boldsymbol{\beta}_{1}$有解,且$Ax=\boldsymbol{\beta}_{2}$无解,  则$a=$\blankline
+\end{question}
+\vfill
+
+% 1
+\begin{question}[index=1]
+  求方程组$\begin{cases}2x_{1}-x_{2}+4x_{3}-3x_{4}=-4,\\x_{1}+x_{3}-x_{4}=-3,\\3x_{1}+x_{2}+x_{3}=1,\\7x_{1}+7x_{3}-3x_{4}=3\end{cases}$的通解.
+\end{question}
+\vfill
+\newpage
+
+% 2
+\begin{question}
+  设方程组$\begin{cases}2x_{1}+\lambda x_{2}-x_{3}=1,\\\lambda x_{1}-x_{2}+x_{3}=2,\\ 4x_1+5x_2-5x_3 = -1\end{cases}$问$\lambda$为何值时,方程组无解、有唯一解、有无穷多解?当有无穷多解时,求其通解.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设有方程组 \circlednumber{1}$\begin{cases}x_{1}+x_{2}=0,\\x_{2}-x_{4}=0\end{cases}$ 与 \circlednumber{2}$\begin{cases}x_{1}-x_{2}+x_{3}=0,\\x_{2}-x_{3}+x_{4}=0.\end{cases}$ 求:
+
+(I) 方程组 \circlednumber{1} 与 \circlednumber{2} 的基础解系;
+
+(II) 方程组 \circlednumber{1} 与 \circlednumber{2} 的非零公共解.  
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+  设有方程组 (I) $\left\{\begin{array}{l}x_{1}+x_{2}=0, \\ x_{2}-x_{4}=0, \end{array}\right.$ (II) $Ax=0$,其中 (II) 的基础解系为  $\pmb { \alpha } _ { 1 } = ( - 1 , 2 , 2 , 1 ) ^{\mathrm { T} } , \; \pmb { \alpha } _ { 2 } = ( 0 , -1 , - 1 , 0 ) ^{\mathrm { T} } ,$ 求方程组(I)与(II)的非零公共解.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设有方程组
+
+\circlednumber{1}$\left\{\begin{array}{l}x_{1}-x_{4}=-2, \\ x_{2}-x_{4}=-4, \\-4x_{2}-x_{3}+6x_{4}=21,\end{array}\right.$ \circlednumber{2}$\left\{\begin{array}{l}x_{1}+ax_{2}-x_{3}-x_{4}=-5, \\bx_{2}-x_{3}-2x_{4}=-11, \\ x_{3}-2x_{4}=-c+1.\end{array}\right.$  
+
+(I) 求方程组 \circlednumber{1} 的通解;  
+
+(II)当$a,b,c$为何值时,方程组\circlednumber{1}与\circlednumber{2}同解.  
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+  设$n$阶矩阵$A$满足$|A|=0$, $A_{ij}$为$|A|$的元素$a_{ij}$对应的代数余子式, 且$A_{11}\neq0$, 求方程组$A^{*}x=0$的基础解系和通解.
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+  已知$4\times3$矩阵$A=(\boldsymbol{\alpha}_{1},\boldsymbol{\alpha}_{2},\boldsymbol{\alpha}_{3})$,非齐次线性方程组$Ax=\boldsymbol{\beta}$的通解为$(1,2,-1)^{\mathrm{T}}+k(1,-2,3)^{\mathrm{T}},k$为任意常数,令$B=(\boldsymbol{\alpha}_{1},\boldsymbol{\alpha}_{2},\boldsymbol{\alpha}_{3},\boldsymbol{\beta}+\boldsymbol{\alpha}_{3})$,求方程组$By=\boldsymbol{\alpha}_{1}-\boldsymbol{\alpha}_{2}$的通解.
+\end{question}
+\vfill
+

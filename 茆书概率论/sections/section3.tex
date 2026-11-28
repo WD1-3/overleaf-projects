@@ -1,0 +1,1147 @@
+\section{多维随机变量及其分布}
+
+\subsection{多维随机变量及其联合分布}
+
+
+% 1
+\begin{question}[index=1]
+   100 件产品中有 50 件一等品、30 件二等品、20 件三等品.从中任取 5 件，以$X,Y$分别表示取出
+
+的5件中一等品、二等品的件数，在以下情况下求$\left(X,Y\right)$的联合分布列：
+
+(1) 不放回抽取；(2)有放回抽取.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   盒子里装有3个黑球、2个红球、2个白球，从中任取4个，以$X$表示取到黑球的个数，以$Y$表示取到红球的个数，试求$P(X=Y)$
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   口袋中有5个白球、8个黑球，从中不放回地一个接一个取出3个。如果第$i$次取出的是白球，则令$X_{i}=1$，否则令$X_{i}=0$，$i=1,2,3$.求：
+
+（1）$(X_{1},X_{2},X_{3})$的联合分布列；
+
+（2）$(X_{1},X_{2})$的联合分布列
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   设随机变量$X_{i}$, $i=1,2$，的分布列如下，且满足$P(X_{1}X_{2}=0)=1$，试求$P(X_{1}=X_{2})$。
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines}
+$X_i$ & -1 & 0 & 1 \\
+$P$ & 0.25 & 0.5 & 0.25
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   设随机变量$(X,Y)$的联合密度函数为$p(x,y)=\begin{cases}k(6-x-y), &0<x<2, 2<y<4, \\0, &\text{其他}.\end{cases}$试求：
+
+（1）常数$k$；
+
+（2）$P(X<1,Y<3)$；
+
+（3）$P(X<1.5)$；
+
+（4）$P(X+Y\leq4)$
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+   设随机变量$(X,Y)$的联合密度函数为$p(x,y)=\begin{cases}k\eu^{-(3x+4y)}, &x>0, y>0, \\0, &\text{其他}.\end{cases}$
+
+试求：
+
+（1）常数$k$；
+
+（2）$(X,Y)$的联合分布函数$F(x,y)$；
+
+（3）$P(0<X\leq1,0<Y\leq2)$
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   设二维随机变量 $(X, Y)$ 的联合密度函数为$p(x, y) = \begin{cases}
+4xy, & 0 < x < 1, \quad 0 < y < 1, \\
+0, & \text{其他.}
+\end{cases}$试求:
+
+(1) $P(0 < X < 0.5, 0.25 < Y < 1)$;
+
+(2) $P(X = Y)$;
+
+(3) $P(X < Y)$;
+
+(4) $(X, Y)$ 的联合分布函数.
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+   设二维随机变量 $(X, Y)$ 在边长为 2, 中心为 $(0, 0)$ 的正方形区域内服从均匀分布, 试求 $P(X^2 + Y^2 \leq 1)$.
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   设二维随机变量 $(X, Y)$ 的联合密度函数为$p(x, y) = \begin{cases}
+k, & 0 < x^2 < y < x < 1, \\
+0, & \text{其他.}
+\end{cases}$
+
+(1) 试求常数 $k$;
+
+(2) 求 $P(X > 0.5)$ 和 $P(Y < 0.5)$.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   设二维随机变量 $(X, Y)$ 的联合密度函数为$p(x, y) = \begin{cases}
+6(1 - y), & 0 < x < y < 1, \\
+0, & \text{其他.}
+\end{cases}$
+
+(1) 求 $P(X > 0.5, Y > 0.5)$;
+
+(2) 求 $P(X < 0.5)$ 和 $P(Y < 0.5)$;
+
+(3) 求 $P(X + Y < 1)$.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+   设随机变量 $Y$ 服从参数为 $\lambda = 1$ 的指数分布, 定义随机变量 $X_k$ 如下:$X_k = \begin{cases}
+0, & Y \leqslant k, \\
+1, & Y > k,
+\end{cases} \quad k = 1,2.$求 $X_1$ 和 $X_2$ 的联合分布列.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   设二维随机变量 $(X, Y)$ 的联合密度函数为$p(x, y) = \begin{cases}
+x^2 + \frac{xy}{3}, & 0 < x < 1, \quad 0 < y < 2, \\
+0, & \text{其他}.
+\end{cases}$求 $P(X + Y \geqslant 1)$.
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   设二维随机变量 $(X, Y)$ 的联合密度函数为$p(x, y) = \begin{cases}
+\eu^{-y}, & 0 < x < y, \\
+0, & \text{其他}.
+\end{cases}$试求 $P(X + Y \leqslant 1)$.
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+   设二维随机变量 $(X, Y)$ 的联合密度函数为$p(x, y) = \begin{cases}
+\frac{1}{2}, & 0 < x < 1, \quad 0 < y < 2, \\
+0, & \text{其他}.
+\end{cases}$求 $X$ 与 $Y$ 中至少有一个小于 0.5 的概率.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   从 $(0,1)$ 中随机地取两个数, 求其积不小于 $\frac{3}{16}$, 且其和不大于 1 的概率.
+\end{question}
+\vfill
+\newpage
+
+
+\subsection{边际分布与随机变量的独立性}
+
+
+% 1
+\begin{question}[index=1]
+   设二维离散随机变量 $(X,Y)$ 的可能取值为$(0,0), \quad (-1,1), \quad (-1,2), \quad (1,0),$且取这些值的概率依次为 1/6, 1/3, 1/12, 5/12, 试求 $X$ 与 $Y$ 各自的边际分布列.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设二维随机变量 $(X,Y)$ 的联合分布函数为$F(x,y)=
+\begin{cases}
+1-\eu^{-\lambda_{1}x}-\eu^{-\lambda_{2}y}+\eu^{-\lambda_{1}x-\lambda_{2}y-\lambda_{12}\max\{x,y\}}, & x>0,\ y>0, \\
+0, & \text{其他.}
+\end{cases}$
+试求 $X$ 与 $Y$ 各自的边际分布函数.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   试求以下二维均匀分布的边际分布:$p(x,y)=\begin{cases}
+\frac{1}{\pi}, & x^{2}+y^{2}\leqslant 1, \\0, & \text{其他.}\end{cases}$
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   设平面区域 $D$ 由曲线 $y=1/x$ 及直线 $y=0, x=1, x=\eu^{2}$ 所围成, 二维随机变量 $(X,Y)$ 在区域 $D$ 上服从均匀分布, 试求 $X$ 的边际密度函数.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   求以下给出的 $(X,Y)$ 的联合密度函数的边际密度函数 $p_{X}(x)$ 和 $p_{Y}(y)$:
+
+(1) $
+p(x,y)=
+\begin{cases}
+\eu^{-y}, & 0<x<y, \\
+0, & \text{其他};
+\end{cases}$
+
+(2) $
+p(x,y)=
+\begin{cases}
+\frac{5}{4}(x^{2}+y), & 0<y<1-x^{2}, \\
+0, & \text{其他};
+\end{cases}$
+
+(3) $
+p(x,y)=
+\begin{cases}
+\frac{1}{x}, & 0<y<x<1, \\
+0, & \text{其他}.
+\end{cases}$
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+   设二维随机变量 $(X,Y)$ 的联合密度函数为$p(x,y)=\begin{cases}
+6, & 0<x^2<y<x<1, \\
+0, & \text{其他.}
+\end{cases}$
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   试验证: 以下给出的两个不同的联合密度函数,它们有相同的边际密度函数.
+
+$p(x,y)=\begin{cases}
+x+y, & 0\leqslant x\leqslant 1,\ 0\leqslant y\leqslant 1, \\
+0, & \text{其他};
+\end{cases}$
+$g(x,y)=\begin{cases}
+(0.5+x)(0.5+y), & 0\leqslant x\leqslant 1,\ 0\leqslant y\leqslant 1, \\
+0, & \text{其他.}
+\end{cases}$
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   设随机变量$X$和$Y$独立同分布,且$P(X=-1)=P(Y=-1)=P(X=1)=P(Y=1)=\frac{1}{2}.$试求$P(X=Y)$.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   甲、乙两人独立地各进行两次射击,假设甲的命中率为0.2,乙的命中率为0.5,以$X$和$Y$分别表示甲和乙的命中次数,试求$P(X\leq Y)$.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   设随机变量$X$与$Y$相互独立,其联合分布列为
+
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines}
+& $y_1$ & $y_2$ & $y_3$ \\
+$x_1$ & $a$ & $\frac{1}{9}$ & $c$ \\
+$x_2$ & $\frac{1}{9}$ & $b$ & $\frac{1}{3}$
+\end{tblr}
+\end{center}
+试求联合分布列中的$a,b,c$.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   设$X$与$Y$是两个相互独立的随机变量,$X\sim* U(0,1),Y\sim* Exp(1)$.试求:
+
+(1) $X$与$Y$的联合密度函数; (2) $P(Y\leq qX)$; (3) $P(X+Y\leq 1)$.
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   设随机变量$(X,Y)$的联合密度函数为$p(x,y)=\begin{cases}
+3x, & 0<y<x<1, \\
+0, & \text{其他.}
+\end{cases}$试求：
+
+(1) 边际密度函数 $p_x(x)$ 和 $p_y(y)$；
+
+(2) $X$ 与 $Y$ 是否独立？
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   设随机变量$(X,Y)$的联合密度函数为$p(x,y)=\begin{cases}
+1, & |x|<y, \\
+0, & \text{其他,}
+\end{cases}$试求：
+
+(1) 边际密度函数 $p_x(x)$ 和 $p_y(y)$；
+
+(2) $X$ 与 $Y$ 是否独立？
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+   设二维随机变量$(X,Y)$的联合密度函数如下，试问 $X$ 与 $Y$ 是否相互独立？
+
+(1) $p(x,y)=\begin{cases}
+x\eu^{-(x+y)}, & x>0, \quad y>0, \\
+0, & \text{其他};
+\end{cases}$
+
+(2) $p(x,y)=\frac{1}{\pi^2(1+x^2)(1+y^2)}, \quad -\infty<x,y<\infty$;
+
+(3) $p(x,y)=\begin{cases}
+2, & 0<x<y<1, \\
+0, & \text{其他};
+\end{cases}$
+
+(4) $p(x,y)=\begin{cases}
+24xy, & 0<x<1, \quad 0<y<1, \quad 0<x+y<1, \\
+0, & \text{其他};
+\end{cases}$
+
+(5) $p(x,y)=\begin{cases}12xy(1-x), & 0<x<1, \quad 0<y<1,\\0, & \text{其他;}\end{cases}$
+
+(6) $p(x,y)=\begin{cases}\frac{21}{4}x^2y, & x^2<y<1,\\0, & \text{其他.}\end{cases}$
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+   在长为$a$的线段的中点的两边随机地各选取一点, 求两点间的距离小于$a/3$的概率.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   设二维随机变量$(X,Y)$服从区域$D=\{(x,y):a\leqslant x\leqslant b, c\leqslant y\leqslant d\}$上的均匀分布, 证试$X$与$Y$相互独立.
+\end{question}
+\vfill
+\newpage
+
+\subsection{多维随机变量函数的分布}
+
+% 1
+\begin{question}[index=1]
+   设二维随机变量$(X,Y)$的联合分布列为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines,
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r = 1, c = 3}{c}
+}
+$X$ & $Y$ & & \\
+  & 1 & 2 & 3 \\ 
+ 0 & 0.05 & 0.15 & 0.20  \\
+1 & 0.07 & 0.11 & 0.22 \\
+ 2 & 0.04 & 0.07 & 0.09 \\
+\end{tblr}
+\end{center}
+试分别求 $U=\text{max}\{X,Y\}$和$V=\text{min}\{X,Y\}$的分布列.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设 $X$和$Y$ 是相互独立的随机变量, 且$X\sim* Exp(\lambda), Y\sim* Exp(\mu)$, 如果定义随机变量$Z = \begin{cases} 1, & \text{当 } X \leqslant Y, \\ 0, & \text{当 } X > Y. \end{cases}$求 $Z$ 的分布列.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+   设随机变量 $X$和$Y$ 的分布列分别为
+
+\begin{tblr}[baseline=T]{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines} 
+$X$ & -1 & 0 & 1 \\
+$P$ & 1/4 & 1/2 & 1/4
+\end{tblr}
+\begin{tblr}[baseline=T]{width=0.4\textwidth,colspec={|X|X|X|},hlines,vlines} 
+$Y$ & 0 & 1  \\
+$P$ & 1/2 & 1/2
+\end{tblr}
+
+已知 $P(XY=0)=1$, 试求 $Z=\text{max}\{X,Y\}$的分布列.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   设随机变量 $X,Y$ 独立同分布, 在以下情况下求随机变量 $Z=\text{max}\{X,Y\}$的分布列:
+
+(1) $X$ 服从 $p=0.5$ 的 $0-1$ 分布;
+
+(2) $X$ 服从几何分布, 即 $P(X=k)=(1-p)^{k-1}p, k=1,2,\cdots$
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   设 $X$和$Y$ 为两个随机变量, 且$P(X \geqslant 0, Y \geqslant 0) = \frac{3}{7}, \quad P(X \geqslant 0) = P(Y \geqslant 0) = \frac{4}{7}.$试求 $P(\text{max}\{X,Y\} \geqslant 0)$.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   设 $X$ 与 $Y$ 的联合密度函数为$p(x,y) = \begin{cases} \eu^{-(x+y)}, & x > 0, \quad y > 0, \\ 0, & \text{其他.} \end{cases}$试求以下随机变量的密度函数:
+
+(1) $Z=(X+Y)/2$; (2) $Z=Y-X$.
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   设 $X$ 与 $Y$ 的联合密度函数为$p(x, y) = \begin{cases}
+3x, & 0 < x < 1, \quad 0 < y < x, \\
+0, & \text{其他.}
+\end{cases}$试求 $Z = X - Y$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+   某种商品一周的需要量是一个随机变量, 其密度函数为$p_1(t) = \begin{cases}
+t\eu^{-t}, & t > 0, \\
+0, & t \leqslant 0.
+\end{cases}$设各周的需要量是相互独立的, 试求:
+
+(1) 两周需要量的密度函数 $p_2(x)$;
+
+(2) 三周需要量的密度函数 $p_3(x)$.
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 相互独立, 试在以下情况下求 $Z = X + Y$ 的密度函数:
+
+(1) $X \sim* U(0,1), Y \sim* U(0,1)$;
+
+(2) $X \sim* U(0,1), Y \sim* Exp(1)$.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 相互独立, 试在以下情况下求 $Z = X / Y$ 的密度函数:
+
+(1) $X \sim* U(0,1), Y \sim* Exp(1)$;
+
+(2) $X \sim* Exp(\lambda_1), Y \sim* Exp(\lambda_2)$.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+   设 $X_1, X_2, X_3$ 为相互独立的随机变量, 且都服从 $(0,1)$ 上的均匀分布, 求三者中最大者大于其他两者之和的概率.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   设随机变量 $X_1$ 与 $X_2$ 相互独立同分布, 其密度函数为$p(x) = \begin{cases}
+2x, & 0 < x < 1, \\
+0, & \text{其他.}
+\end{cases}$试求 $Z = \text{max} |X_1, X_2| - \text{min} |X_1, X_2|$ 的分布.
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   设某一设备装有 3 个同类的电器元件, 元件工作相互独立, 且工作时间都服从参数为 λ 的指数分布. 当 3 个元件都正常工作时, 设备才正常工作. 试求设备正常工作时间 $T$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+   设二维随机变量 $(X, Y)$ 在矩形$G = \{(x, y) : 0 \leqslant x \leqslant 2, \quad 0 \leqslant y \leqslant 1\}$上服从均匀分布, 试求边长分别为 $X$和$Y$ 的矩形面积 $Z$ 的密度函数.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   设二维随机变量 $(X, Y)$ 服从圆心在原点的单位圆内的均匀分布, 求极坐标$R = \sqrt{X^2 + Y^2}, \quad \theta = \arctan(Y/X)$的联合密度函数.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 独立同分布, 其密度函数为$p(x) = \begin{cases}
+\eu^{-x}, & x > 0, \\
+0, & x \leqslant 0.
+\end{cases}$
+
+(1) 求 $U = X + Y$ 与 $V = X / (X + Y)$ 的联合密度函数 $p(u, v)$;
+
+(2) 以上的 $U$ 与 $V$ 独立吗?
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 独立同分布，且都服从标准正态分布 $N(0, 1)$，试证：$U = X^2 + Y^2$ 与 $V = X / Y$ 相互独立
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 相互独立，且 $X \sim* Ga(\alpha_1, \lambda)$，$Y \sim* Ga(\alpha_2, \lambda)$，试证：$U = X + Y$ 与 $V = X / (X + Y)$ 相互独立，且 $V \sim* Be(\alpha_1, \alpha_2)$
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   设随机变量 $U_1$ 与 $U_2$ 相互独立，且都服从 $(0, 1)$ 上的均匀分布，试证明：
+
+(1) $Z_1 = -2 \ln U_1 \sim* Exp(1/2)$，$Z_2 = 2\pi U_2 \sim* U(0, 2\pi)$；
+
+(2) $X = \sqrt{Z_1} \cos Z_2$ 和 $Y = \sqrt{Z_1} \sin Z_2$ 是相互独立的标准正态随机变量
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+   设随机变量 $X_1, X_2, \cdots, X_n$ 相互独立，且 $X_i \sim* Exp(\lambda_i)$，试证：
+
+$P(X_i = \min \{X_1, X_2, \cdots, X_n\}) = \frac{\lambda_i}{\lambda_1 + \lambda_2 + \cdots + \lambda_n}$
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   设连续随机变量 $X_1, X_2, \cdots, X_n$ 独立同分布，试证：
+
+$P(X_n > \max \{X_1, X_2, \cdots, X_{n-1}\}) = \frac{1}{n}$
+\end{question}
+\vfill
+\newpage
+
+\subsection{多维随机变量的特征数}
+
+% 1
+\begin{question}[index=1]
+   掷一颗均匀的骰子2次，其最小点数记为$X$，求$E(X)$
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   求掷$n$颗骰子出现点数之和的数学期望与方差
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   从数字0，1，…，$n$中任取两个不同的数字，求这两个数字之差的绝对值的数学期望
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   设在区间$(0，1)$上随机地取$n$个点，求相距最远的两点间的距离的数学期望
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   盒中有$n$个不同的球，其上分别写有数字1，2，…，$n$.每次随机抽出一个，记下其号码，放回去再抽直到抽到有两个不同的数字为止.求平均抽球次数
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   设随机变量$(X,Y)$的联合分布列为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X},hlines,vlines,
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r = 1, c = 2}{c}
+}
+$X$ & $Y$ & \\
+  & 0 & 1  \\ 
+ 0 & 0.1 & 0.15  \\
+1 & 0.25 & 0.2 \\
+ 2 & 0.15 & 0.15 \\
+\end{tblr}
+\end{center}
+试求 $Z = \sin\left[\frac{\pi}{2}(X+Y)\right]$ 的数学期望.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+   随机变量 $(X,Y)$ 服从以点 $(0,1)$, $(1,0)$, $(1,1)$ 为顶点的三角形区域上的均匀分布, 试求 $E(X+Y)$ 和 $\operatorname{Var}(X+Y)$.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   设 $X, Y$ 为 $(0,1)$ 上独立的均匀随机变量, 试证:$E(|X-Y|^\alpha) = \frac{2}{(\alpha+1)(\alpha+2)}, \quad \alpha > 0.$
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   设 $X$ 与 $Y$ 是独立同分布的随机变量, 且$P(X = i) = \frac{1}{m}, \quad i = 1, 2, \cdots, m.$试证:$E(|X-Y|) = \frac{(m-1)(m+1)}{3m}.$
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 独立同分布, 且 $E(X) = \mu$, $\operatorname{Var}(X) = \sigma^2$. 试求 $E(X-Y)^2$.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   设随机变量 $(X,Y)$ 的联合密度函数为$p(x,y) = \begin{cases}
+\frac{x(1+3y^2)}{4}, & 0 < x < 2, \quad 0 < y < 1, \\
+0, & \text{其他}.
+\end{cases}$试求 $E(Y/X)$.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   设 $X_1, X_2, \cdots, X_n$ 是独立同分布的随机变量, 其共同的密度函数$p(x) = \begin{cases}
+2x, & 0 < x < 1, \\
+0, & \text{其他}.
+\end{cases}$试求 $Y = \max\{X_1, X_2, \cdots, X_n\}$ 的密度函数、数学期望和方差.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   系统由 $n$ 个部件组成. 记 $X_i$ 为第 $i$ 个部件能持续工作的时间, 如果 $X_1, X_2, \cdots, X_n$ 独立同分布, 且 $X_i \sim* Exp(\lambda)$, 试在以下情况下求系统持续工作的平均时间:
+
+(1) 如果有一个部件停止工作, 系统就不工作了;
+
+(2) 如果至少有一个部件在工作, 系统就工作.
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   设 $X, Y$ 独立同分布, 都服从标准正态分布 $N(0,1)$, 求 $E(\max\{X,Y\})$.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   设随机变量 $X_1, X_2, \cdots, X_n$ 相互独立, 且都服从 $(0,\theta)$ 上的均匀分布, 记$Y = \max\{X_1, X_2, \cdots, X_n\}, \quad Z = \min\{X_1, X_2, \cdots, X_n\}.$试求 $E(Y)$ 和 $E(Z)$.
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+   设随机变量 $U$ 服从 $(-2,2)$ 上的均匀分布，定义 $X$ 和 $Y$ 如下：$X = \begin{cases}
+-1, & \text{若 } U < -1, \\
+1, & \text{若 } U \geqslant -1,
+\end{cases}
+\quad
+Y = \begin{cases}
+-1, & \text{若 } U < 1, \\
+1, & \text{若 } U \geqslant 1.
+\end{cases}$试求 $\text{Var}(X+Y)$.
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+   一商店经销某种商品，每周进货量 $X$ 与顾客对该种商品的需求量 $Y$ 是相互独立的随机变量，且都服从区间 $(10,20)$ 上的均匀分布。商店每售出一单位商品可得利润 $1000$ 元；若需求量超过了进货量，则可从其他商店调剂供应，这时每单位商品获利润为 $500$ 元。试求此商店经销该种商品每周的平均利润.
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   设随机变量$X$与$Y$独立, 都服从正态分布$N(a, \sigma^2)$, 试证:$E(\max\{X, Y\}) = a + \frac{\sigma}{\sqrt{\pi}}.$
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+   设二维随机变量$(X, Y)$的联合分布列为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines,
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r = 1, c = 3}{c}
+}
+$X$ & $Y$ & & \\
+  & -1 & 0 & 1 \\ 
+ 0 & 0.07 & 0.18 & 0.15  \\
+1 & 0.08 & 0.32 & 0.20 \\
+\end{tblr}
+\end{center}
+试求$X^2$与$Y^2$的协方差.
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   把一颗骰子独立地掷$n$次, 求1点出现的次数与6点出现次数的协方差及相关系数.
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   掷一颗骰子两次, 求其点数之和与点数之差的协方差.
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+   某箱装100件产品, 其中一、二和三等品分别为80, 10和10件. 现从中随机取一件, 定义两个随机变量$X_1, X_2$如下$X_i = \begin{cases} 1, & \text{若抽到$i$等品}, \\ 0, & \text{其他}, \end{cases} \quad i = 1, 2.$试求随机变量$X_1$和$X_2$的相关系数$Corr(X_1, X_2)$.
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   将一枚硬币重复掷$n$次, 以$X$和$Y$分别表示正面向上和反面向上的次数, 试求$X$和$Y$的协方差及相关系数.
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+   设随机变量$X$和$Y$独立同服从参数为$\lambda$的泊松分布, 令$U = 2X + Y, \quad V = 2X - Y.$求$U$和$V$的相关系数$Corr(U, V)$.
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+   在一个有$n$个人参加的晚会上, 每个人带了一件礼物, 且假定各人带的礼物都不相同. 晚会期间各人从放在一起的$n$件礼物中随机抽取一件, 试求抽中自己礼品的人数$X$的均值和方差.
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+   设随机变量$X$和$Y$的数学期望分别为-2和2, 方差分别为1和4, 而它们的相关系数为$-0.5$. 试根据切比雪夫不等式, 估计$P(|X + Y| \geq  6)$的上限.
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+   设二维随机变量$(X, Y)$的联合密度函数为$p(x, y) = \begin{cases} 1, & |y| < x, \quad 0 < x < 1, \\ 0, & \text{其他}. \end{cases}$求$E(X), E(Y), \text{Cov}(X, Y)$.
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+   设二维随机变量 $(X, Y)$ 的联合密度函数为$p(x, y) = \begin{cases} 3x, & 0 < y < x < 1 \\ 0, & \text{其他.} \end{cases}$求 $X$ 与 $Y$ 的相关系数.
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+   已知随机变量 $X$ 与 $Y$ 的相关系数为 $\rho$, 求 $X_1 = aX + b$ 与 $Y_1 = cY + d$ 的相关系数, 其中 $a, b, c, d$ 均为非零正常数.
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+   设随机变量 $X_1$ 与 $X_2$ 独立同分布, 其共同分布为 $Exp(\lambda)$. 试求 $Y_1 = 4X_1 - 3X_2$ 与 $Y_2 = 3X_1 + X_2$ 的相关系数.
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+   设随机变量 $X_1$ 与 $X_2$ 独立同分布, 其共同分布为 $N(\mu, \sigma^2)$. 试求 $Y = aX_1 + bX_2$ 与 $Z = aX_1 - bX_2$ 的相关系数, 其中 $a$ 与 $b$ 为非零常数.
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+   设二维随机变量 $(X, Y)$ 服从二维正态分布 $N(0, 0, 1, 1, \rho)$.
+
+(1) $E(\max\{X, Y\})$
+
+(2) 求 $X-Y$ 与 $XY$ 的协方差及相关系数.
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+   设二维随机变量 $(X,Y)$ 服从区域 $D=\{(x,y)|0<x<1,0<x<y<1\}$ 上的均匀分布, 求 $X$ 与 $Y$ 的协方差及相关系数.
+\end{question}
+\vfill
+\newpage
+
+% 34
+\begin{question}
+   设二维随机变量 $(X,Y)$ 的联合密度函数为$p(x,y)=\begin{cases}
+\frac{6}{7}\left(x^{2}+\frac{xy}{2}\right), & 0<x<1, \quad 0<y<2, \\
+0, & \text{其他.}
+\end{cases}$求 $X$ 与 $Y$ 的协方差及相关系数.
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+   设二维随机变量 $(X,Y)$ 在矩形$G=\{(x,y)|0 \leqslant x \leqslant 2, \quad 0 \leqslant y \leqslant 1\}$上服从均匀分布, 记$U=\begin{cases}
+1, & X>Y, \\
+0, & X \leqslant Y,
+\end{cases} \quad V=\begin{cases}
+1, & X>2Y, \\
+0, & X \leqslant 2Y.
+\end{cases}$求 $U$ 和 $V$ 的相关系数.
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+   设二维随机变量 $(X,Y)$ 的联合密度函数如下, 试求 $(X,Y)$ 的协方差矩阵:
+
+(1) $p_{1}(x,y)=\begin{cases}
+
+6x y^{2}, & 0<x<1, \quad 0<y<1, \\
+
+0, & \text{其他};
+
+\end{cases}$
+
+(2) $p_{2}(x,y)=\begin{cases}
+
+\frac{x+y}{8}, & 0<x<2, \quad 0<y<2, \\
+
+0, & \text{其他}.
+
+\end{cases}$
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+   设 $a$ 为区间 $(0,1)$ 上的一个定点, 随机变量 $X$ 服从区间 $(0,1)$ 上的均匀分布, 以 $Y$ 表示点 $X$ 到 $a$ 的距离. 问 $a$ 为何值时 $X$ 与 $Y$ 不相关.
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+   设随机向量 $(X_{1}, X_{2}, X_{3})$ 满足条件$a X_{1}+b X_{2}+c X_{3}=0,$$E\left(X_{1}\right)=E\left(X_{2}\right)=E\left(X_{3}\right)=d,$$\operatorname{Var}\left(X_{1}\right)=\operatorname{Var}\left(X_{2}\right)=\operatorname{Var}\left(X_{3}\right)=\sigma^{2}.$其中 $a, b, c, d, \sigma^{2}$ 均为常数, 求相关系数 $\rho_{12}, \rho_{23}, \rho_{13}$.
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 都只能取两个值, 试证: $X$ 与 $Y$ 独立与不相关是等价的.
+\end{question}
+\vfill
+\newpage
+
+% 40
+\begin{question}
+   设随机变量 $X$ 服从区间 $(-0.5, 0.5)$ 上的均匀分布, $Y = \cos X$, 则 $X$ 与 $Y$ 有函数关系. 试求 $\operatorname{Cov}(X, Y)$.
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+   设二维随机变量 $(X, Y)$ 服从单位圆内的均匀分布, 其联合密度函数为$p(x, y)=\begin{cases}
+\frac{1}{\pi}, & x^{2}+y^{2}<1, \\
+0, & x^{2}+y^{2} \geqslant 1 .
+\end{cases}$试证 $X$ 与 $Y$ 不独立且 $X$ 与 $Y$ 不相关.
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+   设随机向量 $\left(X_{1}, X_{2}, X_{3}\right)$ 的相关系数分别为 $\rho_{12}, \rho_{23}, \rho_{31}$, 证明$\rho_{12}^{2}+\rho_{23}^{2}+\rho_{31}^{2} \leqslant 1+2 \rho_{12} \rho_{23} \rho_{31} .$
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+   设随机向量 $\left(X_{1}, X_{2}, X_{3}\right)$ 的相关系数分别为 $\rho_{12}, \rho_{23}, \rho_{31}$, 且$E\left(X_{1}\right)=E\left(X_{2}\right)=E\left(X_{3}\right)=0, \quad \operatorname{Var}\left(X_{1}\right)=\operatorname{Var}\left(X_{2}\right)=\operatorname{Var}\left(X_{3}\right)=\sigma^{2},$令$Y_{1}=X_{1}+X_{2}, \quad Y_{2}=X_{2}+X_{3}, \quad Y_{3}=X_{3}+X_{1},$证明: $Y_{1}, Y_{2}, Y_{3}$ 两两不相关的充要条件为 $\rho_{12}+\rho_{23}+\rho_{31}=-1$.
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+   设随机变量 $X \sim* N(0, 1)$, $Y$ 各以 $0.5$ 的概率取值 $\pm 1$, 且假定 $X$ 与 $Y$ 相互独立. 令 $Z=X \cdot Y$.
+
+证明：
+
+(1) $Z \sim* N(0,1)$;
+
+(2) $X$ 与 $Z$ 不相关，但不独立
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+   设随机变量 $X$ 有密度函数 $p(x)$，且密度函数 $p(x)$ 是偶函数，假定 $E(|X|^3)<+\infty$。证明 $X$ 与 $Y=X^2$ 不相关，但不独立
+\end{question}
+\vfill
+\newpage
+
+% 46
+\begin{question}
+   设二维随机向量 $(X,Y)$ 服从二维正态分布，且$E(X) = E(Y) = 0, \quad E(XY) < 0.$证明：对任意正常数 $a,b$ 有$P(X \geqslant a, Y \geqslant b) \leqslant P(X \geqslant a)P(Y \geqslant b).$
+\end{question}
+\vfill
+
+% 47
+\begin{question}
+   设随机向量 $(X,Y)$ 满足$E(X) = E(Y) = 0, \quad \text{Var}(X) = \text{Var}(Y) = 1, \quad \text{Cov}(X,Y) = \rho.$证明：$E(\max\{X^2,Y^2\}) \leqslant 1 + \sqrt{1-\rho^2}$.
+\end{question}
+\vfill
+\newpage
+
+% 48
+\begin{question}
+   设随机变量 $X_1,X_2,\cdots,X_n$ 中任意两个的相关系数都是 $\rho$，证 试：$\rho \geqslant -1/(n-1)$.
+\end{question}
+\vfill
+% 49
+\begin{question}
+   设 $X_1,X_2,\cdots,X_n$ 是独立同分布的正值随机变量。证明$E\left(\frac{X_1+X_2+\cdots+X_k}{X_1+X_2+\cdots+X_n}\right) = \frac{k}{n}, \quad k \leqslant n.$
+\end{question}
+\vfill
+\newpage
+
+\subsection{条件分布与条件期望}
+
+% 1
+\begin{question}[index=1]
+   以 $X$ 记某医院一天内诞生婴儿的个数, 以 $Y$ 记其中男婴的个数. 设 $X$ 与 $Y$ 的联合分布列为
+$$P(X=n,Y=m)=\frac{\eu^{-14}(7.14)^{m}(6.86)^{n-m}}{m!(n-m)!},\quad m=0,1,\cdots,n,\quad n=0,1,2,\cdots.$$
+试求条件分布列 $P(Y=m|X=n)$.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   一射手单发命中目标的概率为 $p(0<p<1)$, 射击进行到命中目标两次为止. 设 $X$ 为第一次命中目标所需的射击次数, $Y$ 为总共进行的射击次数, 求 $(X,Y)$ 的联合分布和条件分布.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+   已知 $(X,Y)$ 的联合分布列如下:$P(X=1,Y=1)=P(X=2,Y=1)=\frac{1}{8},$$P(X=1,Y=2)=\frac{1}{4},P(X=2,Y=2)=\frac{1}{2}.$试求:
+
+(1) 已知 $Y=i$ 的条件下, $X$ 的条件分布列, $i=1,2$;
+
+(2) $X$ 与 $Y$ 是否独立?
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 独立同分布, 试在以下情况下求 $P(X=k|X+Y=m)$:
+
+(1) $X$ 与 $Y$ 都服从参数为 $p$ 的几何分布;
+
+(2) $X$ 与 $Y$ 都服从参数为 $(n, p)$ 的二项分布.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   设二维连续随机变量 $(X, Y)$ 的联合密度函数为$p(x, y)=\left\{\begin{array}{ll}
+3 x, & 0<x<1, \quad 0<y<x, \\
+0, & \text { 其他. }
+\end{array}\right.$试求条件密度函数 $p(y \mid x)$.
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+   设二维连续随机变量 $(X, Y)$ 的联合密度函数为$p(x, y)=\left\{\begin{array}{ll}
+1, & |y|<x, \quad 0<x<1, \\
+0, & \text { 其他. }
+\end{array}\right.$求条件密度函数 $p(x \mid y)$.
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   设二维连续随机变量 $(X, Y)$ 的联合密度函数为$p(x, y)=\left\{\begin{array}{ll}
+\frac{21}{4} x^{2} y, & x^{2} \leqslant y \leqslant 1, \\
+0, & \text { 其他. }
+\end{array}\right.$求条件概率 $P(Y \geqslant 0.75 \mid X=0.5)$.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   已知随机变量 $Y$ 的密度函数为$p_{Y}(y)=\left\{\begin{array}{ll}
+5 y^{4}, & 0<y<1, \\
+0, & \text { 其他. }
+\end{array}\right.$在给定 $Y=y$ 条件下，随机变量 $X$ 的条件密度函数为$p(x \mid y)=\left\{\begin{array}{ll}
+\frac{3 x^{2}}{y^{3}}, & 0<x<y<1, \\
+0, & \text { 其他. }
+\end{array}\right.$求概率 $P(X>0.5)$.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   设随机变量$X$服从$(1,2)$上的均匀分布, 在$X=x$的条件下, 随机变量$Y$的条件分布是参数为$x$的指数分布, 证明: $XY$服从参数为1的指数分布.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+设二维离散随机变量$(X,Y)$的联合分布列为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|X|},hlines,vlines,
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r = 1, c = 4}{c},
+rowsep = 0pt,
+}
+$X$ & $Y$ &  &  & \\
+    & 0 & 1 & 2 & 3 \\ 
+ 0 & 0 & 0.01 & 0.01 & 0.01  \\
+1 & 0.01 & 0.02 & 0.03 & 0.02 \\
+2 & 0.03 & 0.04 & 0.05 & 0.04 \\
+3 & 0.05 & 0.05 & 0.05 & 0.06 \\
+4 & 0.07 & 0.06 & 0.05 & 0.06 \\
+5 & 0.09 & 0.08 & 0.06 & 0.05
+\end{tblr}
+\end{center}
+
+试求$E(X|Y=2)$和$E(Y|X=0)$.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+   设随机变量$X$与$Y$相互独立, 分别服从参数为$\lambda_1$和$\lambda_2$的泊松分布, 试求$E(X|X+Y=n)$.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   设二维连续随机变量$(X,Y)$的联合密度函数为$p(x,y) = \begin{cases}
+x + y, & 0 < x, y < 1, \\
+0, & \text{其他}.
+\end{cases}$试求$E(X|Y=0.5)$.
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   设二维连续随机变量$(X,Y)$的联合密度函数为$p(x,y)=
+\begin{cases}
+24(1-x)y, & 0<y<x<1, \\
+0, & \text{其他.}
+\end{cases}$试在 $0<y<1$ 时, 求 $E(X|Y=y)$.
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+   设 $E(Y), E(h(Y))$ 存在, 试证 $E(h(Y)|Y)=h(Y)$.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   设以下所涉及的数学期望均存在, 试证:
+
+(1) $E(g(X)Y|X)=g(X)E(Y|X)$;
+
+(2) $E(XY)=E(XE(Y|X))$;
+
+(3) $\text{Cov}(X,E(Y|X))=\text{Cov}(X,Y)$.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   设随机变量 $X$ 与 $Y$ 独立同分布, 都服从参数为 $\lambda$ 的指数分布. 令$Z=\begin{cases}
+3X+1, & X\geqslant Y, \\
+6Y, & X<Y.
+\end{cases}$求 $E(Z)$.
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   设随机变量 $X\sim* N(\mu,1), Y\sim* N(0,1)$, 且 $X$ 与 $Y$ 相互独立, 令$I=\begin{cases}
+1, & Y<X, \\
+0, & X\leqslant Y.
+\end{cases}$
+
+试证明:
+
+(1) $E(I \mid X=x) = \varPhi(x)$
+
+(2) $E(\varPhi(X))=P(Y<X)$;
+
+(3) $E(\varPhi(X))=\varPhi(\mu/\sqrt{2})$.
+
+(提示: $X-Y$ 的分布是什么?)
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   设 $X_1,X_2,\cdots$ 为独立同分布的随机变量序列, 且方差存在. 随机变量 $N$ 只取正整数值, $\text{Var}(N)$ 存在, 且 $N$ 与 $|X_n|$ 独立. 证明
+$$\text{Var}\left(\sum_{i=1}^{N}X_i\right)=\text{Var}(N)[E(X_1)]^2+E(N)\text{Var}(X_1).$$
+\end{question}
+\vfill
+\newpage
+

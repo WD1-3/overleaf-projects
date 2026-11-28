@@ -1,0 +1,21 @@
+    int f1(int n){
+1   00401000  55                push ebp
+    ...  ...
+    if(n > 1)
+11  00401018    83 7D 08 01     cmp dword ptr [ebp+8],1
+12  0040101C    7E 17           jle f1 + 35h (00401035)
+        return n * f1(n-1);
+13  0040101E    B8 45 08        mov eax,dword ptr [ebp+8]
+14  00401021    83 E8 01        sub eax,1
+15  00401024    50              push eax
+16  00401025    E8 D6 FF FF FF  call f1(00401000)
+    ...         ...             ...
+19  00401030    OF AF C1        imul eax,ecx
+20  00401033    EB 05           jmp f1 + 3Ah (0040103a)
+    else return 1;
+21  00401035    B8 01 00 00 00  mov eax,1
+    }
+    ...         ...             ...
+26  00401040    3B EC           cmp ebp,esp
+    ...         ...             ...
+30  0040104A    C3              ret

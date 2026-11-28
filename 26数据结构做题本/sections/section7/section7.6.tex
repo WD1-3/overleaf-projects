@@ -1,0 +1,155 @@
+\section{外部排序}
+
+% 1
+\begin{question}[index=1]
+   下列关于小顶堆和败者树的说法正确的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item 败者树是从下往上维护，每上一层，只需和败者节点比较1次即可
+  \item 堆在维护时从上往下，每下一层，需和左右子节点都比较，需要比较2次
+  \item 败者树内的结点存储的内容是对应元素数值
+\end{choices}
+  \begin{choices}
+    \item  I, III
+    \item  II, III
+    \item  I, II, III
+    \item  I, II
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  下列关于小顶堆和败者树的说法正确的是\pp
+\begin{choices}[label = \Roman*]
+  \item 败者树每一次维护，必定要从叶子结点一直走到根结点，不可能从中间停止
+  \item 堆维护一个结点位置的过程中必定要从根结点一直走到叶结点，不可能从中间停止
+  \item 对于相同规模的处理对象，败者树的构建需要的空间是小顶堆的2倍
+\end{choices}
+  \begin{choices}
+    \item  I, III
+    \item  II, III
+    \item  I, II, III
+    \item  I, II
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  下列关于选择-置换排序的说法正确的是\pp
+\begin{choices}[label = \Roman*]
+  \item 创建初始段文件过程中，需要不断地在内存工作区中选择不小于旧的MINIMAX的最小值，此过程需利用败者树实现
+  \item 不断选择新的MINIMAX记录时，为防止新加入的关键字值更小，每个叶结点都附加一个序号位，当进行关键字比较时，先比较序号，序号大的为胜者；序号相同的关键字值小的为胜者
+  \item 置换选择排序算法得到的初始归并段的长度可以超过内存容量限制，且获得的归并段的平均长度为内存工作区大小的两倍
+\end{choices}
+  \begin{choices}
+    \item  I, III
+    \item  II, III
+    \item  I, II, III
+    \item  I, II
+  \end{choices}
+\end{question}
+\vfill
+
+
+
+\newpage
+
+% 4
+\begin{question}
+  设内存工作区能容纳$m$个记录，那么对磁盘上的$n$个记录进行$k$路平衡归并排序，需要做多少趟归并排序\pp
+
+  \begin{choices}
+    \item  $\log_k n/m$
+    \item  $kmn$
+    \item  $log_k mn$
+    \item  $nm/k$
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  若初始归并段大小分别为：5, 9, 12, 13, 14, 16, 17, 18, 20, 28, 30, 37, 42，采用四路归并，那么最佳归并树的带权路径长度WPL是\pp
+
+  \begin{choices}
+    \item  460
+    \item  472
+    \item  480
+    \item  486
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  下列说法中正确的是\pp
+\begin{choices}[label = \Roman*]
+  \item 置换选择排序的作用是生成初始归并段
+  \item 最佳归并树的作用是设计多路归并排序的优化方案
+  \item 外部排序是指排序前后记录在外存，排序时记录调入内存的排序算法
+\end{choices}
+  \begin{choices}
+    \item  I, II, III
+    \item  I
+    \item  I, II
+    \item  II, III
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+  下面关于外部排序的说法中正确的是\pp
+
+  \begin{choices}
+    \item  外部排序之前应该生成归并段
+    \item  外部排序不需要使用内存
+    \item  置换选择排序的作用是完成归并排序
+    \item  最佳归并树用来生成初始归并段
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+  下列关于外部排序的说法中正确的是\pp
+
+  \begin{choices}
+    \item  置换选择排序得到的初始归并段的长度一定相等
+    \item  内存与外存交换信息的时间只占一小部分
+    \item  败者树是一颗完全二叉树
+    \item  外部排序适合小数据量
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  (2016)对 10TB 的数据文件进行排序，应使用的方法是\pp
+
+  \begin{choices}
+    \item  希尔排序
+    \item  堆排序
+    \item  快速排序
+    \item  归并排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  (2019)设外存上有 120 个初始归并段，进行 12 路归并时，为实现最佳归并，需要补充的虚段个数是\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

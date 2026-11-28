@@ -1,0 +1,5 @@
+I1 add S2, S1, S0 // R[S2] ← R[S1] + R[S0]
+I2 load S3, 0(S2) // R[R[s2]] + 0
+I3 beq t2, S3, L1 // if R[t2] = R[S3] jump to L1
+I4 addi t2, t2, 20 // R[t2] ← R[t2] + 20
+L1: ...

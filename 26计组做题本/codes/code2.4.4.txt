@@ -1,0 +1,2 @@
+unsigned char x = 254;
+unsigned short usi = x;

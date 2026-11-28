@@ -1,0 +1,147 @@
+\section{线性表的顺序存储}
+
+% 1
+\begin{question}[index=1]
+   线性表的顺序存储结构是一种的存储结构\pp
+
+  \begin{choices}
+    \item  随机存取
+    \item  散列存取
+    \item  索引存取
+    \item  顺序存取
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   (多选)一个顺序表占用存储空间的大小与有关\pp
+
+  \begin{choices}
+    \item  表容量capacity
+    \item  单个元素的长度
+    \item  表中元素数量
+    \item  元素的物理位置
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   在$n$个结点的线性表的数组实现中，算法的时间复杂性是O(1)的操作是\pp
+
+  \begin{choices}
+    \item  访问第$i(1 \leq i \leq n)$个结点和求第$i(2 \leq i \leq n)$个结点的直接前驱
+    \item  在第$i(1 \leq i \leq n)$个结点后插入一个新结点
+    \item  删除第$i(1 \leq i \leq n)$个结点
+    \item  以上都不对
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+   采用动态分配存储空间的顺序表，若已存放$n$个元素并存满存储空间，需要再存放$m$个元素，此时申请空间成功是说明线性表至少有个地址连续可分配的空闲空间\pp
+
+  \begin{choices}
+    \item  $m$
+    \item  $m-n$
+    \item  $n+m$
+    \item  $n$
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   对于长度为$n$的顺序表，删除其中任何一个位置元素的概率相等。则删除一个元素时，平均需要移动个元素\pp
+
+  \begin{choices}
+    \item  $(n+1)/2$
+    \item  $n/2$
+    \item  $(n-1)/2$
+    \item  $(n-2)/2$
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   向一个有$n$个元素的顺序表中插入一个新元素，平均要移动个元素\pp
+
+  \begin{choices}
+    \item  1
+    \item  0
+    \item  $n/2$
+    \item  $(n-1)/2$
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 7
+\begin{question}
+  (2010)设将 $n(n > 1)$ 个整数存放到一维数组 $R$ 中。试设计一个在时间和空间两方面都尽可能高效的算法。将 $R$ 中保存的序列循环左移 $p(0 < p < n)$ 个位置，即将 $R$ 中的数据由 $(X_{0}, X_{1}, \cdots, X_{n-1})$ 变换为 $(X_{p}, X_{p+1}, \cdots X_{n-1}, X_{0}, X_{1}, \cdots, X_{p-1})$。要求：
+  
+  (1) 给出算法的基本设计思想；
+  
+  (2) 根据设计思想，采用 C 或 C++ 或 Java 语言描述算法，关键之处给出注释；
+  
+  (3) 说明你所设计算法的时间复杂度和空间复杂度
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  (2011)一个长度为 $L(L \geq 1)$ 的升序序列 $S$，处在第 $\lceil L/2\rceil$ 个位置的数称为 $S$ 中位数。例如，若序列 $S_{1} = (11, 13, 15, 17, 19)$，则 $S_{1}$ 的中位数是 15。两个序列的中位数是含它们所有元素的升序序列的中位数。例如，若 $S_{2} = (2, 4, 6, 8, 20)$，则 $S_{1}$ 和 $S_{2}$ 的中位数是 11。现有两个等长的升序序列 $A$ 和 $B$，试设计一个在时间和空间两方面都尽可能高效的算法，找出两个序列 $A$ 和 $B$ 的中位数。要求：
+  
+  (1) 给出算法的基本设计思想；
+  
+  (2) 根据设计思想，采用 C 或 C++ 或 Java 语言描述算法，关键处给出注释；
+  
+  (3) 说明你所设计算法的时间复杂度和空间复杂度
+\end{question}
+\vfill
+
+\newpage
+
+% 9
+\begin{question}
+  (2013)已知一个整数序列$A=(a_0,a_1,a_2,\cdots,a_{n-1})$,其中$0\leqslant a_i<n(0\leqslant i<n)$。若存在$a_{p1}=a_{p2}=\cdots=a_{pm}=x$ 且$m>n/2(0\leqslant p_k<n,1\leqslant k\leqslant m)$,则称$x$ 为$A$ 的主元素。例如$A=(0,5,5,3,5,7,5,5)$,则 5 为主元素；又如$A=(0,5,5,3,5,1,5,7)$,则$A$中没有主元素。假设$A$中的$n$个元素保存在一个一维数组中，请设计一个尽可能高效的算法，找出$A$的主元素。若存在主元素，则输出该元素；否则输出$-1$。要求：
+  
+  (1) 给出算法的基本设计思想；
+  
+  (2)根据设计思想，采用C或 C++或 Java 语言描述算法，关键之处给出注释；
+  
+  (3)说明你所设计算法的时间复杂度和空间复杂度
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  (2018)给定一个含$n(n\geqslant 1)$个整数的数组，请设计一个在时间上尽可能高效的算法，找出数组中未出现的最小正整数。例如，数组$\{-5,3,2,3\}$中未出现的最小正整数是1；数组$\{1,2,3\}$中未出现的最小正整数是4。要求：
+
+(1) 给出算法的基本设计思想；
+
+(2) 根据设计思想，采用C或C++语言描述算法，关键之处给出注释；
+
+(3) 说明你所设计算法的时间复杂度和空间复杂度
+\end{question}
+\vfill
+\newpage
+% 11
+\begin{question}
+  (2020)定义三元组$(a,b,c)$（$a,b,c$均为整数）的距离$D=|a-b|+|b-c|+|c-a|$。给定3个非空整数集合$S_1,S_2,S_3$，按升序分别存储在3个数组中。请设计一个尽可能高效的算法，计算并输出所有可能的三元组$(a,b,c)$（$a\in S_1,b\in S_2,c\in S_3$）中的最小距离。例如$S_1=(-1,0,9)$，$S_2=(-25,-10,10,11)$，$S_3=(2,9,17,30,41)$，则最小距离为2，相应的三元组为$(9,10,9)$。要求：
+
+(1) 给出算法的基本设计思想；
+
+(2) 根据设计思想，采用C或C++语言描述算法，关键之处给出注释；
+
+(3) 说明你所设计算法的时间复杂度和空间复杂度。
+
+\end{question}
+\vfill
+
+\newpage

@@ -1,0 +1,765 @@
+\section{向量与方程组}
+% 645
+\begin{question}[index=645]
+向量组$\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$线性无关的充分条件是\pp
+
+\begin{choices}
+  \item  $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{\mathrm{s}}$ 均不为零向量
+  \item  $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{\mathrm{s}}$ 中任意两个向量的分量不成比例
+  \item  $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{\mathrm{s}}$ 中任意一个向量均不能由其余 $s-1$ 个向量线性表示
+  \item  $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{\mathrm{s}}$ 中部分向量线性无关
+\end{choices}
+\end{question}
+\vfill
+
+% 646
+\begin{question}
+设$a_{1},a_{2},\cdots,a_{m}$均为$n$维向量,那么下列结论正确的是\pp
+
+\begin{choices}
+  \item  若 $k_{1}\alpha_{1}+k_{2}\alpha_{2}+\cdots+k_{m}\alpha_{m}=0$，则 $\alpha_{1},\alpha_{2},\cdots,\alpha_{m}$ 线性相关
+  \item  若对任意一组不全为零的数 $k_{1},k_{2},\cdots,k_{m}$，都有 $k_{1}\alpha_{1}+k_{2}\alpha_{2}+\cdots+k_{m}\alpha_{m}\neq0$，则 $\alpha_{1},\alpha_{2},\cdots,\alpha_{m}$ 线性无关
+  \item  若 $\alpha_{1},\alpha_{2},\cdots,\alpha_{m}$ 线性相关，则对任意一组不全为零的数 $k_{1},k_{2},\cdots,k_{m}$，都有 $k_{1}\alpha_{1}+k_{2}\alpha_{2}+\cdots+k_{m}\alpha_{m}=0$
+  \item  若 $0\alpha_{1}+0\alpha_{2}+\cdots+0\alpha_{m}=0$，则 $\alpha_{1},\alpha_{2},\cdots,\alpha_{m}$ 线性无关
+\end{choices}
+\end{question}
+\vfill
+
+% 647
+\begin{question}
+设向量组 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性无关, 则下列向量组中, 线性无关的是\pp
+
+\begin{choices}
+  \item  $\alpha_{1}+\alpha_{2},\alpha_{2}+\alpha_{3},\alpha_{3}-\alpha_{1}$
+  \item  $\alpha_{1}+\alpha_{2},\alpha_{2}+\alpha_{3},\alpha_{1}+2\alpha_{2}+\alpha_{3}$
+  \item  $\alpha_{1}+2\alpha_{2},2\alpha_{2}+3\alpha_{3},3\alpha_{3}+\alpha_{1}$
+  \item  $\alpha_{1}+\alpha_{2}+\alpha_{3},2\alpha_{1}-3\alpha_{2}+22\alpha_{3},3\alpha_{1}+5\alpha_{2}-5\alpha_{3}$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 648
+\begin{question}
+已知向量组 $a_{1}, a_{2}, a_{3}, a_{4}$ 线性无关,则向量组 \pp
+
+\begin{choices}
+  \item  $\alpha_{1}+\alpha_{2},\alpha_{2}+\alpha_{3},\alpha_{3}+\alpha_{4},\alpha_{4}+\alpha_{1}$ 线性无关
+  \item  $\alpha_{1}-\alpha_{2},\alpha_{2}-\alpha_{3},\alpha_{3}-\alpha_{4},\alpha_{4}-\alpha_{1}$ 线性无关
+  \item  $\alpha_{1}+\alpha_{2},\alpha_{2}+\alpha_{3},\alpha_{3}+\alpha_{4},\alpha_{4}-\alpha_{1}$ 线性无关
+  \item  $\alpha_{1}+\alpha_{2},\alpha_{2}+\alpha_{3},\alpha_{3}-\alpha_{4},\alpha_{4}-\alpha_{1}$ 线性无关
+\end{choices}
+\end{question}
+\vfill
+
+% 649
+\begin{question}
+  设3阶矩阵$A=\begin{bmatrix}1&2&-2\\2&1&2\\3&0&4\end{bmatrix}$,3维列向量$\alpha=[a,1,1]^{\mathrm{T}}$.已知$A\alpha$与$\alpha$线性相关,则$a=$\blankline.
+\end{question}
+\vfill
+
+% 650
+\begin{question}
+  设行向量组$[2,1,1,1]$,$[2,1,a,a]$,$[3,2,1,a]$,$[4,3,2,1]$线性相关,且$a\neq1$,则$a=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 651
+\begin{question}
+  设向量组$\alpha_{1}=[a,0,c],\alpha_{2}=[b,c,0],\alpha_{3}=[0,a,b]$线性无关，则$a,b,c$必满足关系式\blankline
+\end{question}
+\vfill
+
+% 652
+\begin{question}
+  设$\alpha_{1}=[1,1,1],\alpha_{2}=[1,2,3],\alpha_{3}=[1,3,t]$.
+
+(1)当$t$为何值时,向量组$\alpha_{1},\alpha_{2},\alpha_{3}$线性无关?
+
+(2) 当 $t$ 为何值时, 向量组 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性相关?
+
+(3)当向量组$\alpha_{1},\alpha_{2},\alpha_{3}$线性相关时,将$\alpha_{3}$表示为$\alpha_{1}$和$\alpha_{2}$的线性组合.
+\end{question}
+\vfill
+\newpage
+
+% 653
+\begin{question}
+  设$A$是$n\times m$矩阵,$B$是$m\times n$矩阵,其中$n<m$,$E$是$n$阶单位矩阵,若$AB=E$,证明$B$的列向量组线性无关.
+\end{question}
+\vfill
+
+% 654
+\begin{question}
+  已知向量组 $\alpha_{1}, \alpha_{2}, \cdots, \alpha_{s}(s \geqslant 2)$ 线性无关, 设 $\beta_{1}=\alpha_{1}+\alpha_{2}, \beta_{2}=\alpha_{2}+\alpha_{3}, \cdots, \beta_{s-1}=\alpha_{s-1}+\alpha_{s}, \beta_{s}= \alpha_{s}+\alpha_{1},$ 讨论向量组 $\beta_{1}, \beta_{2}, \cdots, \beta_{s}$ 的线性相关性.
+\end{question}
+\vfill
+
+% 655
+\begin{question}
+设$A,B$为满足$AB=O$的任意两个非零矩阵,则必有\pp
+
+\begin{choices}
+  \item  $A$的列向量组线性相关,$B$的行向量组线性相关
+  \item  $A$的列向量组线性相关,$B$的列向量组线性相关
+  \item  $A$的行向量组线性相关,$B$的行向量组线性相关
+  \item  $A$的行向量组线性相关,$B$的列向量组线性相关
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 656
+\begin{question}
+设$\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$均为$n$维列向量,$A$是$m\times n$矩阵，下列选项正确的是\pp
+
+\begin{choices}
+  \item  若$\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$线性相关, 则$A\alpha_{1},A\alpha_{2},\cdots,A\alpha_{s}$线性相关
+  \item  若$\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$线性相关, 则$A\alpha_{1},A\alpha_{2},\cdots,A\alpha_{s}$线性无关
+  \item  若$\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$线性无关, 则$A\alpha_{1},A\alpha_{2},\cdots,A\alpha_{s}$线性相关
+  \item  若$\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$线性无关, 则$A\alpha_{1},A\alpha_{2},\cdots,A\alpha_{s}$线性无关
+\end{choices}
+\end{question}
+\vfill
+
+% 657
+\begin{question}
+设向量组I:$\alpha_{1}$,$\alpha_{2}$,...,$\alpha_{r}$可由向量组II:$\beta_{1}$,$\beta_{2}$,...,$\beta_{s}$线性表示,则\pp
+
+\begin{choices}
+  \item  当$r<s$时, 向量组II必线性相关
+  \item  当$r>s$时, 向量组II必线性相关
+  \item  当$r<s$时, 向量组I必线性相关
+  \item  当$r>s$时, 向量组I必线性相关
+\end{choices}
+\end{question}
+\vfill
+
+% 658
+\begin{question}
+设向量组 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性无关, 向量 $\beta_{1}$ 可由 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性表示, 而向量 $\beta_{2}$ 不能由 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性表示, 则对于任意常数 $k$, 必有 \pp
+
+\begin{choices}
+  \item  $\alpha_{1}, \alpha_{2}, \alpha_{3}, k\beta_{1} + \beta_{2}$ 线性无关
+  \item  $\alpha_{1}, \alpha_{2}, \alpha_{3}, k\beta_{1} + \beta_{2}$ 线性相关
+  \item  $\alpha_{1}, \alpha_{2}, \alpha_{3}, \beta_{1} + k\beta_{2}$ 线性无关
+  \item  $\alpha_{1}, \alpha_{2}, \alpha_{3}, \beta_{1} + k\beta_{2}$ 线性相关
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 659
+\begin{question}
+设$n$维列向量组$\alpha_{1},\cdots,\alpha_{m}(m<n)$线性无关,则$n$维列向量组$\beta_{1},\cdots,\beta_{m}$线性无关的充分必要条件为\pp
+
+\begin{choices}
+  \item  向量组 $\alpha_{1}, \cdots, \alpha_{m}$ 可由向量组 $\beta_{1}, \cdots, \beta_{m}$ 线性表示
+  \item  向量组 $\beta_{1}, \cdots, \beta_{m}$ 可由向量组 $\alpha_{1}, \cdots, \alpha_{m}$ 线性表示
+  \item  向量组 $\alpha_{1}, \cdots, \alpha_{m}$ 与向量组 $\beta_{1}, \cdots, \beta_{m}$ 等价
+  \item  矩阵 $A=\left[\alpha_{1}, \cdots, \alpha_{m}\right]$ 与矩阵 $B=\left[\beta_{1}, \cdots, \beta_{m}\right]$ 等价
+\end{choices}
+\end{question}
+\vfill
+
+% 660
+\begin{question}
+设$\lambda_{1},\lambda_{2}$是矩阵$A$的两个不同的特征值,对应的特征向量分别为$\alpha_{1},\alpha_{2}$,则$\alpha_{1},A(\alpha_{1}+\alpha_{2})$线性无关的充分必要条件是\pp
+
+\begin{choices}
+  \item  $\lambda_{1}\neq0$ 
+  \item  $\lambda_{2}\neq0$ 
+  \item  $\lambda_{1}=0$ 
+  \item  $\lambda_{2}=0$
+\end{choices}
+\end{question}
+\vfill
+
+% 661
+\begin{question}
+  设$A$是$n$阶矩阵,若存在正整数$k$,使线性方程组$A^{k}x=0$有解向量$\alpha$,且$A^{k-1}\alpha\neq0$.证明:向量组$\alpha$, $A\alpha,\cdots,A^{k-1}\alpha$是线性无关的.
+\end{question}
+\vfill
+\newpage
+
+% 662
+\begin{question}
+  设$A$为3阶矩阵,$\alpha_{1}$,$\alpha_{2}$为$A$的分别属于特征值$-1,1$的特征向量,向量$\alpha_{3}$满足$A\alpha_{3}=\alpha_{2}+\alpha_{3}$,证明$\alpha_{1}$,$\alpha_{2}$,$\alpha_{3}$线性无关.
+\end{question}
+\vfill
+
+% 663
+\begin{question}
+  设向量$\alpha_{1},\alpha_{2},\cdots,\alpha_{t}$是齐次线性方程组$Ax=0$的一个基础解系, 向量$\beta$不是方程组$Ax=0$的解, 即$A\beta\neq0$.试证明: 向量组$\beta,\beta+\alpha_{1},\beta+\alpha_{2},\cdots,\beta+\alpha_{t}$线性无关.
+\end{question}
+\vfill
+
+% 664
+\begin{question}
+  设$\alpha_{i}=[a_{i1},a_{i2},\cdots,a_{in}]^{\mathrm{T}}(i=1,2,\cdots,r;r<n)$是$n$维实向量,且$\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$线性无关.已知$\beta=[b_{1},b_{2},\cdots,b_{n}]^{\mathrm{T}}$是线性方程组$\begin{cases}a_{11}x_{1}+a_{12}x_{2}+\cdots+a_{1n}x_{n}=0,\\a_{21}x_{1}+a_{22}x_{2}+\cdots+a_{2n}x_{n}=0,\\\cdots,\\ a_{r1}x_{1}+a_{r2}x_{2}+\cdots+a_{rn}x_{n}=0 \end{cases}$的非零解向量.试判断向量组$\alpha_{1},\alpha_{2},\cdots,\alpha_{r},\beta$的线性相关性.
+\end{question}
+\vfill
+\newpage
+
+% 665
+\begin{question}
+  试证明$n$维列向量组$\alpha_{1},\alpha_{2},\cdots,\alpha_{n}$线性无关的充分必要条件是$D=\begin{vmatrix}\alpha_{1}^{\mathrm{T}}\alpha_{1}&\alpha_{1}^{\mathrm{T}}\alpha_{2}&\cdots&\alpha_{1}^{\mathrm{T}}\alpha_{n}\\\alpha_{2}^{\mathrm{T}}\alpha_{1}&\alpha_{2}^{\mathrm{T}}\alpha_{2}&\cdots&\alpha_{2}^{\mathrm{T}}\alpha_{n}\\\vdots&\vdots&&\vdots\\\alpha_{n}^{\mathrm{T}}\alpha_{1}&\alpha_{n}^{\mathrm{T}}\alpha_{2}&\cdots&\alpha_{n}^{\mathrm{T}}\alpha_{n}\end{vmatrix}\neq0,$其中$\alpha_{i}^{\mathrm{T}}$表示列向量$\alpha_{i}$的转置,$i=1,2,\cdots,n$.
+\end{question}
+\vfill
+
+% 666
+\begin{question}
+  设向量组 $\alpha_{1}=[1,2,3,4], \alpha_{2}=[2,3,4,5], \alpha_{3}=[3,4,5,6], \alpha_{4}=[4,5,6,7]$, 则该向量的秩是 \blankline
+\end{question}
+\vfill
+
+% 667
+\begin{question}
+  设向量组 $\alpha_{1}=[1,2,-1,1], \alpha_{2}=[2,0,t,0], \alpha_{3}=[0,-4,5,-2]$ 的秩为 2, 则 $t=$ \blankline
+\end{question}
+\vfill
+\newpage
+
+% 668
+\begin{question}
+设有向量组$\alpha_{1}=[1,-1,2,4]^{\mathrm{T}}$,$\alpha_{2}=[0,3,1,2]^{\mathrm{T}}$,$\alpha_{3}=[3,0,7,14]^{\mathrm{T}}$,$\alpha_{4}=[1,-2,2,4]^{\mathrm{T}}$,$\alpha_{5}=[2,1,5,10]^{\mathrm{T}}$,则该向量组的极大线性无关组是\pp
+
+\begin{choices}
+  \item  $\alpha_{1},\alpha_{2},\alpha_{3}$
+  \item  $\alpha_{1},\alpha_{2},\alpha_{4}$
+  \item  $\alpha_{1},\alpha_{2},\alpha_{5}$
+  \item  $\alpha_{1},\alpha_{2},\alpha_{4},\alpha_{5}$.
+\end{choices}
+\end{question}
+\vfill
+
+% 669
+\begin{question}
+  设向量组$\alpha_{1}=[1,1,1,3]^{\mathrm{T}}$,$\alpha_{2}=[-1,-3,5,1]^{\mathrm{T}}$,$\alpha_{3}=[3,2,-1,p+2]^{\mathrm{T}}$,$\alpha_{4}=[-2,-6,10,p]^{\mathrm{T}}$.
+
+(1) $p$ 为何值时, 该向量组线性无关;
+
+(2) $p$ 为何值时, 该向量组线性相关, 并求出它的秩和一个极大线性无关组.
+\end{question}
+\vfill
+
+% 670
+\begin{question}
+  已知向量组 $(\text{I}) \alpha_{1}, \alpha_{2}, \alpha_{3}; (\text{II}) \alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{4}; (\text{III}) \alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{5},$ 如果各向量组的秩分别为 $r(\text{I})=r(\text{II})=3, r(\text{III})=4$. 则向量组 $\alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{5}-\alpha_{4}$ 的秩为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 671
+\begin{question}
+  设有向量组 $\alpha_{1}=[1,-1,2,4]^{\mathrm{T}}, \alpha_{2}=[0,3,1,2]^{\mathrm{T}}, \alpha_{3}=[3,0,7,14]^{\mathrm{T}}, \alpha_{4}=[1,-2,2,0]^{\mathrm{T}}, \alpha_{5}=[2,1,5,10]^{\mathrm{T}}$, 求该向量组的一个极大线性无关组, 并表示其余向量.
+\end{question}
+\vfill
+
+% 672
+\begin{question}
+  设向量组$\alpha_{1}=\begin{bmatrix}2\\1\\4\\3\end{bmatrix}$,$\alpha_{2}=\begin{bmatrix}-1\\1\\-6\\6\end{bmatrix}$,$\alpha_{3}=\begin{bmatrix}-1\\-2\\2\\9\end{bmatrix}$,$\alpha_{4}=\begin{bmatrix}1\\1\\-2\\7\end{bmatrix}$,$\alpha_{5}=\begin{bmatrix}2\\4\\4\\9\end{bmatrix}$,求该向量组的一个极大线性无关组,并表示其余向量.
+\end{question}
+\vfill
+\newpage
+
+% 673
+\begin{question}
+  设$n$维向量组$\alpha_{1}=[1+a,1,1,\cdots,1]^{\mathrm{T}},\alpha_{2}=[2,2+a,2,\cdots,2]^{\mathrm{T}},\alpha_{3}=[3,3,3+a,\cdots,3]^{\mathrm{T}},\cdots,\alpha_{n}=[n,n,n,\cdots,n+a]^{\mathrm{T}}$, 问$a$为何值时$\alpha_{1},\alpha_{2},\alpha_{3},\cdots,\alpha_{n}$线性相关? 当$\alpha_{1},\alpha_{2},\alpha_{3},\cdots,\alpha_{n}$线性相关时, 求其一个极大线性无关组, 并将其余向量用该极大线性无关组线性表出.
+\end{question}
+\vfill
+
+% 674
+\begin{question}
+  求解下列齐次线性方程组:
+
+\begin{mcol}
+(1) 设$A=\begin{bmatrix}1&-1&-1\\-1&1&1\\0&-4&-2\end{bmatrix}$,求解$Ax=0$;
+\end{mcol}
+\hfill
+\begin{mcol}
+(2)$\begin{cases}-2x_{2}-2x_{3}=0,\\x_{1}+2x_{2}+2x_{3}=0,\\x_{1}+x_{2}+3x_{3}=0;\end{cases}$
+\end{mcol}
+\vfill
+
+\begin{mcol}
+(3)$\begin{cases}x_{1}+2x_{2}+2x_{3}+x_{4}=0,\\2x_{1}+x_{2}-2x_{3}-2x_{4}=0,\\x_{1}-x_{2}-4x_{3}-3x_{4}=0;\end{cases}$    
+\end{mcol}
+\hfill
+\begin{mcol}
+(4) 四元齐次线性方程 $x_{2}-x_{4}=0$
+\end{mcol}
+\end{question}
+\vfill
+\newpage
+
+% 675
+\begin{question}
+  齐次线性方程组 $\left\{\begin{array}{l} \lambda x_{1}+x_{2}+x_{3}=0, \\ x_{1}+\lambda x_{2}+x_{3}=0, \text{只有零解}, \text{则} \lambda \text{应满足的条件是 } \\ x_{1}+x_{2}+x_{3}=0\end{array}\right.$\blankline
+\end{question}
+\vfill
+
+% 676
+\begin{question}
+设$A$为$m\times n$矩阵,齐次线性方程组$Ax=0$仅有零解的充分条件是\pp
+
+\begin{choices}
+  \item  $A$ 的列向量线性无关
+  \item  $A$ 的列向量线性相关
+  \item  $A$ 的行向量线性无关
+  \item  $A$ 的行向量线性相关
+\end{choices}
+\end{question}
+\vfill
+
+% 677
+\begin{question}
+设$A,B$分别为$m\times n$、$n\times m$矩阵,且$AB=O$,则齐次方程组$Ax=0\pp$
+
+\begin{choices}
+  \item  当 $A \neq O$ 时, 仅有零解
+  \item  当 $A \neq O$ 时, 必有非零解
+  \item  当 $B = O$ 时, 仅有零解
+  \item  当 $B \neq O$ 时, 必有非零解
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 678
+\begin{question}
+  设线性方程组$\begin{cases}x_{1}+2x_{2}-2x_{3}=0,\\2x_{1}-x_{2}+\lambda x_{3}=0,\\3x_1+x_2-x_3=0\end{cases}$的系数矩阵为$A,3$阶矩阵$B\neq O$,且$AB=O$,则$\lambda=$\blankline
+\end{question}
+\vfill
+
+% 679
+\begin{question}
+  已知3阶非零矩阵$A$,矩阵$B=\begin{bmatrix}1&2&3\\2&4&6\\3&6&0\end{bmatrix}$($k$为常数),且$AB=O$,试写出$Ax=0$的一个基础解系,并写出通解.
+\end{question}
+\vfill
+
+% 680
+\begin{question}
+  设矩阵 $A$ 是 $3 \times 4$ 矩阵, $r(A) \geqslant 2$, 矩阵 $B=\left[\begin{array}{llll}1 & 2 & 3 \\ 2 & 4 & 6 \\ 3 & 6 & 0 \\ 0 & 0 & 0\end{array}\right]$ 的列向量均是 $Ax=0$ 的解, 试写出 $Ax=0$ 的一个基础解系, 并写出通解.
+\end{question}
+\vfill
+\newpage
+
+% 681
+\begin{question}
+齐次线性方程组 $\left\{\begin{array}{l}\lambda x_{1}+x_{2}+\lambda^{2} x_{3}=0, \\ x_{1}+\lambda x_{2}+x_{3}=0, \\ x_1+x_2+\lambda x_3 = 0\end{array}\right.$的系数矩阵记为$A$ .若存在3阶矩阵$B \neq O$使得$AB=O$,则\pp . 
+
+\begin{choices}
+  \item  $\lambda=-2$ 且 $|B|=0$ 
+  \item  $\lambda=-2$ 且 $|B|\neq0$ 
+  \item  $\lambda=1$ 且 $|B|=0$ 
+  \item  $\lambda=1$ 且 $|B|\neq0$
+\end{choices}
+\end{question}
+\vfill
+
+% 682
+\begin{question}
+设线性方程组 $Ax=\beta$ 有 3 个不同的解 $\gamma_{1}, \gamma_{2}, \gamma_{3}, r(A)=n-2, n$ 为未知数的个数, 则下列选项正确的是\pp
+
+\begin{choices}
+  \item  对任何数 $k_{1}, k_{2}, k_{3}, k_{1} \gamma_{1}+k_{2} \gamma_{2}+k_{3} \gamma_{3}$ 都是 $Ax=0$ 的解
+  \item  $\gamma_{1}, \gamma_{2}, \gamma_{3}$ 线性无关
+  \item  $\gamma_{1}, \gamma_{2}, \gamma_{3}$ 是 $Ax=\beta$ 的一个基础解系
+  \item  $\gamma_{1}-\gamma_{2}, \gamma_{2}-\gamma_{3}$ 是 $Ax=0$ 的解
+\end{choices}
+\end{question}
+\vfill
+
+% 683
+\begin{question}
+设$n$阶矩阵$A$的伴随矩阵$A^*\neq O$,若$\xi_1,\xi_2,\xi_3,\xi_4$是非齐次线性方程组$Ax=b$的互不相等的解,则对应的齐次线性方程组$Ax=0$的基础解系\pp
+
+\begin{choices}
+  \item  不存在
+  \item  仅含一个非零解向量
+  \item  含有两个线性无关的解向量
+  \item  含有三个线性无关的解向量
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 684
+\begin{question}
+  设有齐次线性方程组$\begin{cases}(1+a)x_{1}+x_{2}+x_{3}+x_{4}=0,\\2x_{1}+(2+a)x_{2}+2x_{3}+2x_{4}=0,\\3x_{1}+3x_{2}+(3+a)x_{3}+3x_{4}=0,\\4x_{1}+4x_{2}+4x_{3}+(4+a)x_{4}=0,\end{cases}$ 试问 $a$ 取何值时, 该方程组有非零解, 并求出其通解.
+\end{question}
+\vfill
+
+% 685
+\begin{question}
+  设$\alpha_{1},\alpha_{2},\cdots,\alpha_{4}$为线性方程组$Ax=0$的一个基础解系,$\beta_{1}=\alpha_{1}+ta_{2},\beta_{2}=\alpha_{2}+ta_{3},\beta_{3}=\alpha_{3}+ta_{4},\beta_{4}=\alpha_{4}+ta_{1}$, 试问实数$t$为何值时,$\beta_{1},\beta_{2},\beta_{3},\beta_{4}$也为$Ax=0$的一个基础解系.
+\end{question}
+\vfill
+\newpage
+
+% 686
+\begin{question}
+  求解下列非齐次线性方程组:
+
+\begin{mcol}
+(1) $\begin{cases}x_{1}-2x_{2}+2x_{3}-x_{4}=1,\\2x_{1}-4x_{2}+8x_{3}=2,\\-2x_{1}+4x_{2}-2x_{3}+3x_{4}=3,\\3x_{4}-6x_{2}-6x_{4}=4;\end{cases}$
+\end{mcol}
+\hfill
+\begin{mcol}
+(2)设$A=\begin{bmatrix}1&-1&-1\\-1&1&1\\0&-4&-2\end{bmatrix}$,$b=\begin{bmatrix}-1\\1\\-2\end{bmatrix}$,求$Ax=b$;    
+\end{mcol}
+\vfill
+
+\begin{mcol}
+(3) $\left\{\begin{array}{l}x_{1}-x_{2}-x_{3}=2, \\ 2x_{1}-x_{2}-3x_{3}=1, \\ 3x_{1}+2x_{2}-5x_{3}=0;\end{array}\right.$ 
+\end{mcol}
+\hfill
+\begin{mcol}
+(4) $\left\{\begin{array}{l}x_{1}+x_{2}=5, \\ 2x_{1}+x_{2}+x_{3}+2x_{4}=1, \\ 5x_{1}+3x_{2}+2x_{3}+2x_{4}=3;\end{array}\right.$
+\end{mcol}
+\vfill
+\newpage
+
+(5) $\left\{\begin{array}{l}x_{1}-x_{2}-x_{3}+x_{4}=0, \\ x_{1}-x_{2}+x_{3}-3x_{4}=1, \\ x_{1}-x_{2}-2x_{3}+3x_{4}=-\frac{1}{2}.\end{array}\right.$
+\end{question}
+\vfill
+
+% 687
+\begin{question}
+设$A$是$m\times n$矩阵,$Ax=0$是非齐次线性方程组$Ax=b$所对应的齐次线性方程组,则下列结论正确的是\pp
+
+\begin{choices}
+  \item 若 $Ax=0$ 仅有零解，则 $Ax=b$ 有唯一解
+  \item 若 $Ax=0$ 有非零解，则 $Ax=b$ 有无穷多个解
+  \item 若 $Ax=b$ 有无穷多个解，则 $Ax=0$ 仅有零解
+  \item 若 $Ax=b$ 有无穷多个解，则 $Ax=0$ 有非零解
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 688
+\begin{question}
+  已知方程组$\begin{bmatrix}1&2&1\\2&3&a+2\\1&a&-2\end{bmatrix}\begin{bmatrix}x_1\\x_2\\x_3\end{bmatrix}=\begin{bmatrix}1\\3\\0\end{bmatrix}$无解，则$a=$\blankline
+\end{question}
+\vfill
+
+% 689
+\begin{question}
+  设方程$\begin{bmatrix}a&1&1\\1&a&1\\1&1&a\end{bmatrix}\begin{bmatrix}x_1\\x_2\\x_3\end{bmatrix}=\begin{bmatrix}1\\1\\-2\end{bmatrix}$有无穷多个解,则$a=$\blankline
+\end{question}
+\vfill
+
+% 690
+\begin{question}
+  设$A=\begin{bmatrix}1&1&1&\cdots&1\\a_{1}&a_{2}&a_{3}&\cdots&a_{n}\\a_{1}^{2}&a_{2}^{2}&a_{3}^{2}&\cdots&a_{n}^{2}\\ \vdots & \vdots & \vdots & & \vdots \\ a_1^{n-1} & a_{2}^{n-1} & a_3^{n-1} & \cdots & a_n^{n-1}\end{bmatrix}$,$x=\begin{bmatrix}x_{1}\\x_{2}\\x_{3}\\ \vdots \\ x_n\end{bmatrix}$,$B=\begin{bmatrix}1\\1\\1\\\vdots\\1\end{bmatrix}$,其中$a_{i}\neq a_{j}(i\neq j;\mathrm{i},j=1,2,\cdots,n)$.则线性方程组 $A^{\mathrm{T}}x=B$ 的解是 \blankline
+\end{question}
+\vfill
+\newpage
+
+% 691
+\begin{question}
+  设$A=\begin{bmatrix}\lambda&1&1\\0&\lambda-1&0\\1&1&\lambda\end{bmatrix}$,$b=\begin{bmatrix}a\\1\\1\end{bmatrix}$.已知线性方程组$Ax=b$存在两个不同的解.
+
+(1)求$\lambda$,$a$;
+
+(2)求方程组$Ax=b$的通解.
+\end{question}
+\vfill
+
+% 692
+\begin{question}
+  设$A=\begin{bmatrix}1&-1&-1\\-1&1&1\\0&-4&-2\end{bmatrix}$,$\xi_1=\begin{bmatrix}-1\\1\\-2\end{bmatrix}$,求满足$A\xi_2=\xi_1$, $A^2\xi_3=\xi_1$的所有向量$\xi_2$,$\xi_3$.
+\end{question}
+\vfill
+\newpage
+
+% 693
+\begin{question}
+  设矩阵$A=\begin{bmatrix}1&1&1\\1&2&a\\1&4&a^{2}\end{bmatrix}$,$x=\begin{bmatrix}x_{1}\\x_{2}\\x_{3}\end{bmatrix}$,$b=\begin{bmatrix}1\\d\\d^{2}\end{bmatrix}.$
+
+(1) 计算行列式 $|A|$;
+
+(2) 当实数 $a$ 为何值时, 方程组 $Ax=b$ 有唯一解, 并求 $x_{1}$.
+\end{question}
+\vfill
+
+% 694
+\begin{question}
+  已知线性方程组$\begin{cases}x_{1}+x_{2}+2x_{3}+3x_{4}=1,\\x_{1}+3x_{2}+6x_{3}+x_{4}=3,\\3x_{1}-x_{2}-k_{1}x_{3}+15x_{4}=3,\\x_{1}-5x_{2}-10x_{3}+12x_{4}=k_{2},\end{cases}$问$k_{1}$和$k_{2}$各取何值时,方程组无解?有唯一解?有无穷解?当方程组有无穷多解时,试求出通解.
+\end{question}
+\vfill
+\newpage
+
+% 695
+\begin{question}
+  已知线性方程组 $\begin{cases}x_{1}+x_{2}+x_{3}+x_{4}+x_{5}=a,\\3x_{1}+2x_{2}+x_{3}+x_{4}-3x_{5}=0,\\x_{2}+2x_{3}+2x_{4}+6x_{5}=b,\\5x_{1}+4x_{2}+3x_{3}+3x_{4}-x_{5}=2.\end{cases}$
+
+(1)当$a,b$为何值时,方程组有解?
+
+(2)当方程组有解时,求出方程组的全部解.
+\end{question}
+\vfill
+
+% 696
+\begin{question}
+非齐次线性方程组 $Ax=b$ 中未知量个数为 $n$, 方程个数为 $m$, 系数矩阵 $A$ 的秩为 $r$, 则 \pp
+
+\begin{choices}
+  \item  当$r=m$时, 方程组$Ax=b$有解
+  \item  当$r=n$时, 方程组$Ax=b$有唯一解
+  \item  当$m=n$时, 方程组$Ax=b$有唯一解
+  \item  当$r<n$时, 方程组$Ax=b$有无穷多解
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 697
+\begin{question}
+设矩阵 $A=\begin{bmatrix}1&1&1\\1&2&a\\1&4&a^{2}\end{bmatrix}$, $b=\begin{bmatrix}1\\d\\d^{2}\end{bmatrix}$, 若集合 $\Omega=\{1,2\}$, 则线性方程组 $Ax=b$ 有无穷多解的充分必 要条件为 \pp
+
+\begin{choices}
+  \item  $a\notin\Omega,d\notin\Omega$ 
+  \item  $a\notin\Omega,d\in\Omega$ 
+  \item  $a\in\Omega,d\notin\Omega$ 
+  \item  $a\in\Omega,d\in\Omega$
+\end{choices}
+\end{question}
+\vfill
+
+% 698
+\begin{question}
+  若线性方程组$\begin{cases}x_{1}+x_{2}=-a_{1},\\x_{2}+x_{3}=a_{2},\\x_{3}+x_{4}=-a_{3},\\x_{4}+x_{1}=a_{4}\end{cases}$有解,则常数$a_{1},a_{2},a_{3},a_{4}$应满足条件\blankline
+\end{question}
+\vfill
+
+% 699
+\begin{question}
+  问$\lambda$为何值时, 线性方程组$\begin{cases}x_{1}+x_{3}=\lambda,\\4x_{1}+x_{2}+2x_{3}=\lambda+2,\\6x_1+x_2+4x_3=2\lambda + 3\end{cases}$有解, 并求出解的一般形式.
+\end{question}
+\vfill
+\newpage
+
+% 700
+\begin{question}
+  $k$为何值时, 线性方程组 $\begin{cases}
+      x_1+x_2+kx_3 = 4 \\
+      -x_1+kx_2+x_3 = k^2 \\
+      x_1-x_2+2x_3=-4
+  \end{cases}$有唯一解,无解,有无穷多组解,有解情况下,求出其全部解.
+\end{question}
+\vfill
+
+% 701
+\begin{question}
+  已知线性方程组 $\begin{cases}x_{1}+x_{2}-2x_{3}+3x_{4}=0,\\2x_{1}+x_{2}-6x_{3}+4x_{4}=-1,\\3x_{1}+2x_{2}+px_{3}+7x_{4}=-1,\\x_{1}-x_{2}-6x_{3}-x_{4}=t,\end{cases}$ 讨论参数 $p,t$ 取何值时, 方程组有解? 无解? 当有解时,试用其导出组的基础解系表示通解.
+\end{question}
+\vfill
+\newpage
+
+% 702
+\begin{question}
+  设$\alpha=\begin{bmatrix}1\\2\\1\end{bmatrix}$,$\beta=\begin{bmatrix}1\\\frac{1}{2}\\0\end{bmatrix}$,$\gamma=\begin{bmatrix}0\\0\\8\end{bmatrix}$,$A=\alpha \beta^{\mathrm{T}},b=\beta^{\mathrm{T}}\alpha.$其中$\beta^{\mathrm{T}}$是$\beta$的转置,求解方程$2b^{2}A^{2}x=A^{4}x+b^{4}x$ $+\gamma$.
+\end{question}
+\vfill
+
+% 703
+\begin{question}
+  写出一个非齐次方程线性方程组的一个解
+
+(1) 已知4阶方阵 $A=\left[\alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{4}\right], \alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{4}$ 均为4维列向量. 如果 $\beta=\alpha_{1}+\alpha_{2}+\alpha_{3}+\alpha_{4}$, 求试写出线性方程组 $Ax=\beta$ 的一个解;
+
+(2) 已知 $A=\left[\alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{4}\right]$, 又 $\alpha_{1}+\alpha_{2}+\alpha_{3}=b, \alpha_{2}+\alpha_{3}+2b=0$, 试写出 $Ax=b$ 的两个解.
+\end{question}
+\vfill
+\newpage
+
+% 704
+\begin{question}
+  设3阶矩阵$A=[\alpha_{1},\alpha_{2},\alpha_{3}]$有3个不同的特征值,$\alpha_{3}=\alpha_{1}+2\alpha_{2}$.
+
+(1) 证明 $r(A)=2$;
+
+(2) 若 $\beta=\alpha_{1}+\alpha_{2}+\alpha_{3}$, 求方程组 $Ax=\beta$ 的解.
+\end{question}
+\vfill
+
+% 705
+\begin{question}
+  设$A=\begin{bmatrix}4&1&-2\\2&2&1\\3&1&-1\end{bmatrix}$,$B=\begin{bmatrix}1&-3\\2&2\\3&-1\end{bmatrix}$,求$X$使$AX=B$.
+\end{question}
+\vfill
+
+% 706
+\begin{question}
+  设$A=\begin{bmatrix}0&2&1\\2&-1&3\\-3&3&-4\end{bmatrix}$,$B=\begin{bmatrix}1&2&3\\2&-3&1\end{bmatrix}$,求$X$使$XA=B$.
+\end{question}
+\vfill
+\newpage
+
+% 707
+\begin{question}
+  设矩阵$A=\begin{bmatrix}1&-2&3&-4\\0&1&-1&1\\1&2&0&-3\end{bmatrix}$,$E$为3阶单位矩阵.
+
+(1)求方程组 $Ax=0$ 的一个基础解系;
+
+(2)求满足 $AB=E$ 的所有矩阵 $B$.
+\end{question}
+\vfill
+
+% 708
+\begin{question}
+  设$A=\begin{bmatrix}1&a\\1&0\end{bmatrix}$,$B=\begin{bmatrix}0&1\\1&b\end{bmatrix}$.当$a,b$为何值时,存在矩阵$C$使得$AC-CA=B$,并求所有矩阵$C$.
+\end{question}
+\vfill
+\newpage
+
+% 709
+\begin{question}
+设$A$是4阶矩阵, 且$A$的行列式$|A|=0$, 则$A$中\pp
+
+\begin{choices}
+  \item  必有一列元素全为0
+  \item  必有两列元素对应成比例
+  \item  必有一列向量是其余列向量的线性组合
+  \item  任一列向量是其余列向量的线性组合
+\end{choices}
+\end{question}
+\vfill
+
+% 710
+\begin{question}
+  设$\alpha_{1}=[1,4,0,2]^{\mathrm{T}}$,$\alpha_{2}=[3,1,7,2]^{\mathrm{T}}$,$\alpha_{3}=[0,-1,1,0]^{\mathrm{T}}$,$\beta=[4,b,10,3]^{\mathrm{T}}$,若$\beta$不能由$\alpha_{1},\alpha_{2},\alpha_{3}$线性表出,则$b$满足的条件为\blankline
+\end{question}
+\vfill
+
+% 711
+\begin{question}
+  设$\alpha_{1}=[1,2,0]^{\mathrm{T}}$,$\alpha_{2}=[-3a,a+2,1]^{\mathrm{T}}$,$\alpha_{3}=[a,-2,-1]^{\mathrm{T}}$,$\beta=[-3,3,1]^{\mathrm{T}}$,若$\beta$不能由$\alpha_{1}$,$\alpha_{2}$,$\alpha_{3}$线性表示,则$a$满足的条件为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 712
+\begin{question}
+  设$\alpha_{1}=[1,2,0]^{\mathrm{T}}$,$\alpha_{2}=[1,3,-3]^{\mathrm{T}}$,$\alpha_{3}=[-1,-b-2,1+2b]^{\mathrm{T}}$,$\beta=[1,3,-3]^{\mathrm{T}}$,若$\beta$能由$\alpha_{1},\alpha_{2},\alpha_{3}$线性表示,则$b$满足的条件为\blankline
+\end{question}
+\vfill
+
+% 713
+\begin{question}
+  已知$\alpha_{1}=[1,4,0,2]^{\mathrm{T}}$,$\alpha_{2}=[2,7,1,3]^{\mathrm{T}}$,$\alpha_{3}=[0,1,-1,a]^{\mathrm{T}}$,$\beta=[3,10,b,4]^{\mathrm{T}}$,则
+
+(1) $a, b$ 取何值时, $\beta$ 不能由 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性表出;
+
+(2) $a, b$ 取何值时, $\beta$ 可由 $a_{1}, a_{2}, a_{3}$ 线性表出, 并写出此表达式.
+\end{question}
+\vfill
+\newpage
+
+% 714
+\begin{question}
+  已知$\alpha_{1}=\begin{bmatrix}1\\0\\2\\3\end{bmatrix}$,$\alpha_{2}=\begin{bmatrix}1\\1\\3\\5\end{bmatrix}$,$\alpha_{3}=\begin{bmatrix}1\\-1\\a+2\\1\end{bmatrix}$,$\alpha_{4}=\begin{bmatrix}1\\2\\4\\a+8\end{bmatrix}$,且$\beta=\begin{bmatrix}1\\1\\b+3\\5\end{bmatrix}$,
+
+(1) $a, b$ 为何值时, $\beta$ 不能表示成 $\alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{4}$ 的线性组合;
+
+(2) $a, b$ 为何值时, $\beta$ 有 $a_{1}, a_{2}, a_{3}, a_{4}$ 的唯一线性表出式, 并写出该表出式.
+\end{question}
+\vfill
+
+% 715
+\begin{question}
+  已知$\alpha_{1}=[1,0,2,3],\alpha_{2}=[1,1,3,5],\alpha_{3}=[1,-1,a+2,1],\alpha_{4}=[1,2,4,a+8]$及$\beta=[1,1,b+3,5]$,则
+
+(1) $a, b$ 为何值时, $\beta$ 不能表示成 $\alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{4}$ 的线性组合;
+
+(2) $a, b$ 为何值时, $\beta$ 有 $\alpha_{1}, \alpha_{2}, \alpha_{3}, \alpha_{4}$ 的唯一的线性表达式, 并写出该表示式.
+\end{question}
+\vfill
+\newpage
+
+% 716
+\begin{question}
+  设向量组,$\alpha_{1}=[a,2,10]^{\mathrm{T}}$,$\alpha_{2}=[-2,1,5]^{\mathrm{T}}$,$\alpha_{3}=[-1,1,4]^{\mathrm{T}}$,$\beta=[1,b,c]^{\mathrm{T}}$,试问$a,b,c$满足什么条件时,
+
+(1) $\beta$ 可由 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性表出, 且表示唯一;
+
+(2) $\beta$ 不能由 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性表出;
+
+(3) $\beta$ 可由 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性表出, 但表示不唯一, 并求出一般表达式.
+\end{question}
+\vfill
+
+% 717
+\begin{question}
+  设向量组$\alpha_{1}=[1,0,1]^{\mathrm{T}},\alpha_{2}=[0,1,1]^{\mathrm{T}},\alpha_{3}=[1,3,5]^{\mathrm{T}}$不能由向量组$\beta_{1}=[1,1,1]^{\mathrm{T}},\beta_{2}=[1,2,3]^{\mathrm{T}},\beta_{3}=[2,3,a]^{\mathrm{T}}$线性表示，则$a$满足的条件为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 718
+\begin{question}
+  设向量组$\alpha_{1}=[1,0,1]^{\mathrm{T}},\alpha_{2}=[0,1,1]^{\mathrm{T}},\alpha_{3}=[1,3,5]^{\mathrm{T}}$能由向量组$\beta_{1}=[1,1,1]^{\mathrm{T}},\beta_{2}=[1,2,3]^{\mathrm{T}},\beta_{3}=[2,3,a]^{\mathrm{T}}$线性表示，则$a$满足的条件为\blankline
+\end{question}
+\vfill
+
+% 719
+\begin{question}
+  设有向量组 (I): $\alpha_{1}=\left[1,0,2\right]^{\mathrm{T}}, \alpha_{2}=\left[1,1,3\right]^{\mathrm{T}}, \alpha_{3}=\left[1,-1, a+2\right]^{\mathrm{T}}$ 和向量组 (II): $\beta_{1}=\left[1,2, a+3\right]^{\mathrm{T}}, \beta_{2}= \left[2,1, a+6\right]^{\mathrm{T}}, \beta_{3}=\left[2,1, a+4\right]^{\mathrm{T}}$. 试问: 当 $a$ 为何值时, 向量组 (I) 与 (II) 等价? 当 $a$ 为何值时, 向量组 (I) 与 (II) 不等价?
+\end{question}
+\vfill
+
+% 720
+\begin{question}
+  设向量组$\alpha_{1},\alpha_{2},\alpha_{3}$线性无关, 向量$\beta_{1}$可由$\alpha_{1},\alpha_{2},\alpha_{3}$线性表示, 而向量$\beta_{2}$不能由$\alpha_{1},\alpha_{2},\alpha_{3}$线性表示, 求$r(\alpha_{1},\alpha_{2},\alpha_{3},\beta_{1}),r(\alpha_{1},\alpha_{2},\alpha_{3},\beta_{2}),r(\alpha_{1},\alpha_{2},\alpha_{3},2\beta_{1}+\beta_{2}),r(\alpha_{1},\alpha_{2},\alpha_{3},2\beta_{1}-\beta_{2}).$
+\end{question}
+\vfill
+\newpage
+
+% 721
+\begin{question}
+  设向量组 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性相关, 设向量组 $\alpha_{2}, \alpha_{3}, \alpha_{4}$ 线性无关, 问:
+
+(1) $\alpha_{1}$ 能否由 $\alpha_{2}, \alpha_{3}$ 线性表出? 证明你的结论;
+
+(2) $\alpha_{4}$ 能否由 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性表出? 证明你的结论.
+\end{question}
+\vfill
+
+% 722
+\begin{question}
+  设四元线性齐次方程组 (I) 为 $\left\{\begin{array}{l}x_{1}+x_{2}=0, \\ x_{2}-x_{4}=0,\end{array}\right.$ 又已知某线性齐次方程组 (II) 的通解为 $k_{1}[0,1,1,0]^{\mathrm{T}}+k_{2}[-1,2,2,1]^{\mathrm{T}}$;
+
+(1)求线性方程组(I)的基础解系;
+
+(2)问线性方程组(I)和(II)是否有非零公共解?若有,则求出所有的非零公共解.若没有,则说明理由.
+\end{question}
+\vfill
+\newpage
+
+% 723
+\begin{question}
+  设四元齐次线性方程组(I)为$\begin{cases}2x_{1}+3x_{2}-x_{3}=0,\\x_{1}+2x_{2}+x_{3}-x_{4}=0,\end{cases}$且已知另一四元齐次线性方程组
+
+(II) 的一个基础解系为 $\alpha_{1}=[2,-1,a+2,1]^{\mathrm{T}},\alpha_{2}=[-1,2,4,a+8]^{\mathrm{T}}$.
+
+(1)求方程组(I)的一个基础解系;
+
+(2)当$a$为何值时,方程组(I)与方程组(II)有非零公共解,并求出全部非零公共解.
+\end{question}
+\vfill
+
+% 724
+\begin{question}
+  设线性方程组$\begin{cases}x_{1}+\lambda x_{2}+\mu x_{3}+x_{4}=0,\\2x_{1}+x_{2}+x_{3}+2x_{4}=0, \\ 3x_1+(2+\lambda)x_2+(4+\mu)x_3+4x_4=1\end{cases}$已知$\alpha=[1,-1,1,-1]^{\mathrm{T}}$是该方程组的一个解.
+
+(1) 试求方程组的全部解;
+
+(2) 该方程组满足 $x_{2}=x_{3}$ 的全部解.
+\end{question}
+\vfill
+\newpage
+

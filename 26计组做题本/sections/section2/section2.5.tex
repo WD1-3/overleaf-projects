@@ -1,0 +1,283 @@
+\section{运算方法和运算电路}
+% 1
+\begin{question}[index=1]
+运算器由多个部件组成，核心部件是\pp 
+
+\begin{choices}
+  \item  累加寄存器
+  \item  ALU
+  \item  数据总线
+  \item  Cache
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+算术逻辑部件 ALU 的核心部件是\pp 
+
+\begin{choices}
+  \item  多路选择器
+  \item  加法器
+  \item  寄存器
+  \item  移位器
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+数值数据和逻辑数据在形式上没有任何差别，计算机区别数值数据和逻辑数据的主要方法是\pp 
+
+\begin{choices}
+  \item  将数值数据和逻辑数据分开存放在不同的寄存器中
+  \item  在数据中用专门的标识位指出是数值数据还是逻辑数据
+  \item  用不同的指令操作码来区分本指令处理的是哪种数据
+  \item  用不同的时间段来区分当时处理的是哪种数据
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+关于计算机中的运算方法，以下说法正确的是
+
+\begin{choices}
+  \item  在补码加减运算中， $[x-y]_{\text{补}} = [x]_{\text{补}} + [-y]_{\text{补}}$
+  \item  在定点整数符号扩展中，需要扩展的位高位补0
+  \item  在浮点加减运算中，对阶时需要将两个操作数中阶码较大的操作数的阶码调整到和阶码较 小的操作数的阶码一致
+  \item  算术右移的规则是：操作数的各位按位右移，最低位向右移出，最高位空位填“0”
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+有关计算机中的数据运算，以下概念正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  定点和浮点运算的结果都可能发生溢出 
+  \item  只有定点运算的结果才可能溢出，浮点运算的结果不可能溢出 
+  \item  在进行补码加法时，只有同号数据的运算才可能出现溢出 
+  \item  采用双符号位补码的定点加减运算不会发生溢出 
+  \item  在进行补码乘法时，被乘数和乘数的符号均参与运算 
+  \item  在进行浮点除法运算时，需要判断被除数的尾数是否大于除数的尾 
+\end{choices}
+\begin{choices}
+  \item  I, III, IV, V
+  \item  I, III, V, VI
+  \item  II, III, IV, V
+  \item  III, IV, V, VI
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+在补码加/减运算部件中，必须有\pp 电路，它一般用异或门来实现
+
+\begin{choices}
+  \item  译码
+  \item  编码
+  \item  溢出判断
+  \item  移位
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+在定点二进制运算中，减法运算一般通过\pp 来实现
+
+\begin{choices}
+  \item  原码运算的十进制加法器
+  \item  补码运算的二进制加法器
+  \item  原码运算的二进制加法器
+  \item  补码运算的二进制减法器
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+下列说法正确的是\pp 
+
+\begin{choices}
+  \item 采用变形补码进行加减运算可以避免溢出
+  \item 只有定点数运算才有可能溢出，浮点数运算不会产生溢出
+  \item 只有带符号数的运算才有可能产生溢出
+  \item 将两个正数相加有可能产生溢出
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+某 CPU 中，若进位/借位标志位 CF、零标志位 ZF、符号标志位 SF（0 表示正）、溢出标志为 OF，A、B 为无符号整数，则判定 A 小于等于 B 的条件是\pp 
+
+\begin{choices}
+  \item  SF=1
+  \item  SF+ZF=1
+  \item  CF=1
+  \item  CF+ZF=1
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+加法器的输入包括两端操作数的输入和低位进位输入 Cin。已知无符号数 $A=74$、$B=21$。如果在8位加法器中计算$A-B$，那么加法器的两端输入和低位进位输入分别是\pp 
+
+\begin{choices}
+  \item  01001010、00010101、0
+  \item  01001010、00010101、1
+  \item  01001010、11101010，1
+  \item  01001010、11101011、0
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+已知有符号数A=74、B=-21。如果在8位加法器中计算A+B，那么加法器的两端输入和低位进位输入分别是\pp 
+
+\begin{choices}
+  \item  01001010、00010101、0
+  \item  01001010、00010101、1
+  \item  01001010、11101010，1
+  \item  01001010、11101011、0
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+已知带符号整数$A$、$B$用补码表示，$[A]_{\text{补}}$ = BCH、$[B]_{\text{补}}$ = 71H。如果在8位加法器中计算$A-B$， 那么加法器的低位进位输入Cin以及运算后溢出标志OF、最高位进位Cout、最高数值位进位 分别是\pp 
+
+\begin{choices}
+  \item  0、0、0、1
+  \item  0、1、0、0
+  \item  1、0、1、1
+  \item  1、1、1、0
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+已知无符号整数$A$、$B$的机器数分别是BCH、71H。如果在8位加法器中计算$A-B$，那么加法 器的低位进位输入Cin以及运算后进/借位标志CF、最高位进位Cout分别是\pp 
+
+\begin{choices}
+  \item  1, 0, 1
+  \item  0, 1, 1
+  \item  1, 1, 1
+  \item  0, 0, 0
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+采用 Booth 一位乘算法实现 $X \cdot Y$，则当乘数 $Y$ 的最后两位为 10 时，算法当前对部分积的操作为\pp 
+
+\begin{choices}
+  \item  右移 1 位
+  \item  $+[X]_{\text{补}}$, 右移 1 位
+  \item  $+[-X]_{\text{补}}$, 右移 1 位
+  \item  $+[-X]_{\text{补}}$, 左移 1 位
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  某计算机机器字长为32位，使用补码表示有符号数，使用IEEE 754标准表示浮点数。寄存器A和B的内容分别为4080 0000H和8000 0010H，运算指令的操作数为寄存器A和B的内容，请回答以下问题：
+
+(1) 运算指令为无符号加法指令时, 两操作数的真值是什么?
+
+(2) 运算指令为带符号乘法指令时, 两操作数的真值是什么?
+
+(3) 运算指令为单精度浮点数加法指令时, 寄存器 A 中操作数的真值是什么?
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  某计算机的机器字长为8位，数$x$和$y$存放在寄存器A和B中，它们的真值为$x=70$，$y=80$。 请回答下列问题：
+
+(1)若$x$，$y$为无符号整数，寄存器A和B中的内容是什么？把$x$，$y$改为有符号整数时，寄存 器A和B中的内容又是什么？ 
+
+(2)将无符号整数$x$，$y$相加结果存在放在寄存器C中，C中内容是什么？运算结果是否正确？把 $x$，$y$改为有符号整数时，C中内容是什么？运算结果是否正确？ 
+
+(3)将（2）中加法运算改成减法运算，分别讨论C中的值以及运算结果是否正确。 
+
+(4)综合（2）和（3）的四种情况，写出无符号加减法的CF、ZF标志位以及加法器最高位进位Cout 的值；写出有符号加减法中OF、ZF、SF标志位的值。
+
+(5) 综合本题内容, 分别简述如何利用标志位判断无符号数 $x<y$ 和有符号数 $x<y$ 。(提示: 根据本题 $x-y$ 运算后标志位的值进行判断。)
+
+\end{question}
+\vfill\vfill
+\newpage
+
+% 17
+\begin{question}
+某计算机 M 执行一次整数加减法和一次移位操作都仅需要一个时钟周期，现需要使用该计算 机实现整数乘法$x*y$，回答下列问题：
+
+(1)若该计算机无乘法指令,当$x=50$时,给出一种实现$x*y$的方式,该方式使用的时钟周期是多少?
+
+(2)若该计算机有8位无符号乘法指令,当$x=50$、$y=3$时,计算得到的16位乘积是什么?截取8位乘积后是否溢出?
+
+(3)若该计算机有8位带符号乘法指令,当$x=50$、$y=-3$时,计算得到的16位乘积是什么?截取8位乘积后是否溢出?
+
+(4)如何判断无符号整数和有符号整数乘法在截断后的溢出情况?
+\end{question}
+\vfill\vfill
+
+% 18
+\begin{question}
+(2011)某机器有一个标志寄存器，其中有进位/借位标志CF、零标志ZF、符号标志SF和溢出标志OF，条件转移指令bgt(无符号整数比较大于时转移)的转移条件是\pp 
+
+\begin{choices}
+  \item  CF+OF = 1
+  \item  $\overline{\mathrm{SF}}$+ZF = 1
+  \item  $\overline{\mathrm{CF}+\mathrm{ZF}}$ = 1
+  \item  $\overline{\mathrm{CF}+\mathrm{SF}}$ = 1
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+(2018)减法指令“sub R1, R2, R3”的功能为"(R1)$-$(R2)→R3", 该指令执行后将生成进位/借位标志 CF 和溢出标志 OF。若 (R1)="FFFF FFFFH, (R2)=FFFF FFF0H, 则该减法指令执行后, CF 与 OF 分别为\pp 
+
+\begin{choices}
+  \item  CF = 0, OF = 0
+  \item  CF = 1, OF = 0
+  \item  CF = 0, OF = 1
+  \item  CF = 1, OF = 1
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  (2020)有实现$x*y$的两个C语言函数如下:
+\VerbatimInput[fontsize=\small]{codes/code2.5.20.txt}
+假定某计算机M中ALU只能进行加减运算和逻辑运算。请回答：
+
+(1)若M的指令系统中没有乘法指令，但有加法、减法和位移等指令，则在M上也能实现上述 两个函数中的乘法运算，为什么？ 
+
+(2)若M的指令系统中有乘法指令，则基于ALU、位移器、寄存器以及相应控制逻辑实现乘法 指令时，控制逻辑的作用是什么？ 
+
+(3)针对以下3种情况：\circlednumber{1}没有乘法指令；\circlednumber{2}有使用ALU和位移器实现的乘法指令；\circlednumber{3}有使 使用阵列乘法器实现的乘法指令。函数umul()在哪种情况下执行时间最长？哪种情况下执行 的时间最短？说明理由。 
+
+(4)$n$位整数乘法指令可保存 $2n$ 位乘积，当仅取低$n$位作为乘积时，其结果可能会发生溢出。 当$n=32$，$x=2^{31}-1$，$y=2$ 时，带符号整数乘法指令和无符号整数乘法指令得到的$x*y$ 的$2n$位乘积分别是什么（用十六进制表示）？此时函数umul()和imul()的返回结果是否溢 出？对于无符号整数乘法运算，当仅取乘积的低$n$位作为乘法结果时，如何用$2n$位乘积进 行溢出判断？
+\end{question}
+\vfill\vfill\vfill
+
+\newpage

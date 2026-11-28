@@ -1,0 +1,4 @@
+int count = 0; i, j;
+for( i=l; i*i <= n; i++ )
+    for( j=l; j<=i; j++ )
+        count++;

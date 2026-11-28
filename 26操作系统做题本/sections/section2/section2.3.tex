@@ -1,0 +1,732 @@
+\section{进程同步}
+
+
+% 1
+\begin{question}[index=1]
+下列关于并发进程的说法中,错误的是\pp
+
+\begin{choices}
+  \item 并发进程是异步的
+  \item 并发进程可以提高资源的利用率
+  \item 并发进程可以提高系统的吞吐量
+  \item 并发进程独立运行,所以它们彼此之间没有任何联系
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+有两个并发进程$P_1$和$P_2$,它们的程序代码如下（其中$x$为$P_1$, $P_2$的共享变量）:
+\VerbatimInput[fontsize=\small]{codes/code2.3.2.txt}
+可能打印出的$z$和$c$的值有\pp
+\begin{choices}
+  \item $z=0$或-3;$c=0$或9
+  \item $z=0$或3;$c=0$或9
+  \item $z=0$或3或1;$c=9$
+  \item $z=0$;$c=0$或9
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列关于临界区和临界资源的说法中,正确的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item 临界资源一次只允许一个进程使用 
+  \item 临界资源是互斥共享资源 
+  \item 临界区是指进程中用于访问临界资源的那段代码 
+  \item 临界区是指进程中用于实现进程同步、互斥的那段代码 
+\end{choices}
+\begin{choices}
+  \item I和IV
+  \item I和III
+  \item I,II和III
+  \item I,II和IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+一个正在访问临界资源的进程突然被操作系统阻塞，那么它\pp
+
+\begin{choices}
+  \item  允许其他进程抢占处理器，且允许其他进程进入该进程的临界区
+  \item  允许其他进程抢占处理器，但不允许其他进程进入该进程的临界区
+  \item  不允许其他进程抢占处理器，但允许其他进程进入该进程的临界区
+  \item  不允许其他进程抢占处理器，且不允许其他进程进入该进程的临界区
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+以下不属于临界资源的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item 打印机 
+  \item 非共享数据 
+  \item 磁盘 
+  \item 共享缓冲区 
+\end{choices}
+\begin{choices}
+  \item  仅 II
+  \item  I、II 和 IV
+  \item  II 和 III
+  \item  I、III 和 IV
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+系统中的变量$A$是临界资源，有4个并发进程使用了该变量，那么该系统中与该变量相关的临界区的个数是\pp
+
+\begin{choices}
+  \item  1
+  \item  3
+  \item  4
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+一组生产者和一组消费者同时工作，它们通过一个大小为$n$的缓冲区来生产和消费。每个缓冲区可以容纳一件产品，其中生产者负责投放产品，消费者负责消费产品，则该过程中的制约关系有\pp
+
+\begin{choices}
+  \item  仅互斥关系
+  \item  仅同步关系
+  \item  互斥和同步关系
+  \item  不存在制约关系
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+以下选项中，不属于同步机制应遵循的准则的是\pp
+
+\begin{choices}
+  \item  空闲让进
+  \item  请求并保持
+  \item  忙则等待
+  \item  有限等待
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+ 如果取款机的门是锁着的，而且有人正在使用取款机，那么下一个希望使用取款机的人就要排队等候，这就是所谓的\pp
+
+\begin{choices}
+  \item  空闲让进
+  \item  忙则等待
+  \item  有限等待
+  \item  让权等待
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+ 两个进程互斥的 Peterson 算法描述如下：
+ 
+\vspace{8pt}
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.10.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.10.2.txt}
+\end{minipage}
+\vspace{8pt}
+
+其中，(1) 和 (2) 处的代码分别为\pp
+\begin{choices}
+  \item  turn = 0, turn = 0
+  \item  turn = 0, turn = 1
+  \item  turn = 1, turn = 0
+  \item  turn = 1, turn = 1
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+ 若一个信号量的初始值为 4，经过多次 P/V 操作后，该信号量的值为 $-2$，那么等待进入临界区的进程数是\pp
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+ 有 4 个进程共享同一程序段，每次只允许 2 个进程进入该程序段，若使用 P/V 操作来实现同步机制，则信号量 $S$ 的取值范围是\pp
+
+\begin{choices}
+  \item  2, 1, 0, -1, -2
+  \item  4, 3, 2, 1, 0
+  \item  2, 1, 0, -1
+  \item  4, 3, 2, 1, 0, -1, -2
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+ 对于 3 个并发进程，设互斥信号量为 mutex，并令其初值为 1，若 mutex = -1，则等待进入临界区的进程数为\pp
+
+\begin{choices}
+  \item  3
+  \item  2
+  \item  1
+  \item  0
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+ 若某进程执行V(mutex)操作会唤醒另一个进程，则V操作执行前信号量mutex的值\pp
+
+\begin{choices}
+  \item  大于0
+  \item  小于0
+  \item  小于等于0
+  \item  大于等于0
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+ 有一个信号量$S$，假如若干进程对$S$执行36次P操作和26次V操作后，信号量$S$的值变为0。假设未执行上述P/V操作，若干进程对信号量$S$执行16次P操作和1次V操作后，在信号量$S$的等待队列中等待的进程数为\pp
+
+\begin{choices}
+  \item  2
+  \item  3
+  \item  5
+  \item  7
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+ 若有11个进程共享同一程序段，每次允许5个进程同时进入，若用P/V操作来实现互斥机制，则该信号量的最大值是\pp
+
+\begin{choices}
+  \item  5
+  \item  11
+  \item  6
+  \item  1
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+ 有两个优先级相同的并发进程$P_1$和$P_2$，它们的执行过程如下。假设当前信号量$s1=0$，$s2=0$，并假设$z=1$，那么进程运行完毕后，$x$、$y$和$z$的值分别是\pp
+
+\vspace{8pt}
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.17.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.17.2.txt}
+\end{minipage}
+\vspace{8pt}
+
+\begin{choices}
+  \item  6, 16, 7
+  \item  4, 11, 3
+  \item  6, 11, 7
+  \item  6, 16, 3
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+ 对计数型信号量 $S$ 执行 V 操作后，下列选项正确的是\pp
+
+\begin{choices}
+  \item  当 $S.value < 0$ 时，唤醒一个阻塞队列进程
+  \item  当 $S.value \leq 0$ 时，唤醒一个阻塞队列进程
+  \item  当 $S.value \leq 0$时，唤醒一个就绪队列进程
+  \item  当 $S.value < 0$ 时，唤醒一个就绪队列进程
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+ 下列不属于管程的组成部分的是\pp
+
+\begin{choices}
+  \item  程序名称
+  \item  对管程内数据结构进行操作的一组过程
+  \item  对管程内资源分配给多个进程的方式的说明
+  \item  对受限于管程的数据结构设置初始值的语句
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+ 下列关于管程的叙述中，错误的是\pp
+
+\begin{choices}
+  \item  管程引入了面向对象的思想
+  \item  管程一次只允许一个进程进入
+  \item  管程中 signal 操作的作用和信号量机制中的 V 操作完全相同，可以互换
+  \item  管程是一个基本程序单位，可以被单独编译
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+ 下列关于管程的说法中，错误的是\pp
+
+\begin{choices}
+  \item  允许进入管程的进程数目与临界资源的个数有关
+  \item  管程内部定义了函数的具体实现，它在外部是不可见的
+  \item  管程机制可以便于集中管理分散于不同进程的临界区
+  \item  管程是进程同步工具，避免了信号量机制中大量且分散的同步操作
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+ 在 9 个生产者、6 个消费者共享 8 个单元缓冲区的生产者 - 消费者问题中，互斥使用缓冲区信号量的初始值为\pp
+
+\begin{choices}
+  \item  1
+  \item  6
+  \item  8
+  \item  9
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+ 生产者-消费者问题用于解决\pp
+
+\begin{choices}
+  \item  多个并发进程共享一个数据对象的问题
+  \item  多个进程之间的同步和互斥问题
+  \item  多个进程共享资源的死锁与饥饿问题
+  \item  利用信号量实现多个进程并发的问题
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+   某寺庙有小和尚、老和尚若干，有一水缸，由小和尚提水入缸供老和尚饮用。水缸可容 10 桶水，水取自同一井中。水井径窄，每次只能容一个桶取水。水桶总数为3个。每次入缸取水仅为 1 桶水，且不可同时进行。试用信号量和 P/V 操作给出有关从缸取水、入水的算法描述
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+   某双车道公路中一小段因发生塌方事故，变成了单车道(对向行驶的车辆无法同时通行),如下图所示。为保证车辆顺利通行，必须对经过塌方路段的车辆予以控制。请用信号量描述此控制过程，并说明信号量含义
+
+\begin{center}
+    \includegraphics[width=0.5\textwidth]{pics/p2.3.25.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+   银行负责办理业务有 3个柜台，每个柜台有一名银行职员负责相关业务，有$N$ 个供用户等待的椅子。如果没有顾客，那么银行职员便休息；当有顾客到来时，唤醒银行职员。每位顾客进入银行后，如果还有空椅子，那么顾客到取号机领取一个号并且坐在椅子上等待，如果顾客进入银行后发现没有空椅子就离开银行。请用信号量和 P、V操作正确编写银行职员进程和顾客进程并发的程序
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+   一组合作进程，执行顺序如图2.24所示。请用 P/V 操作实现进程间的同步操作
+    }{
+    \includegraphics[width=0.3\textwidth]{pics/p2.3.27.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+   设有8个进程$M_{1}, M_{2}, \ldots, M_{8}$，它们有如图2.25所示的优先关系，试用P/V操作实现这些进程间的同步
+    }{
+    \includegraphics[width=0.3\textwidth]{pics/p2.3.28.png}
+    }
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+  某工厂有两个生产车间和一个装配车间，两个生产车间分别生产A和B两种零件，装配车间的任务是把A和B两种零件组装成产品。两个生产车间每生产一个零件后都要分别把他们送到装配车间的货架$F_{1}, F_{2}$上。$F_{1}$存放零件A，$F_{2}$存放零件B，$F_{1}$和$F_{2}$的容量均可以存放10个零件。装配工人每次从货架上取一个A零件和一个B零件后组装成产品。请用P/V操作进行正确管理
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}
+  三个进程$P_{0}, P_{1}, P_{2}$互斥使用一个仅包含一个单元的缓冲区。$P_{0}$每次用produce()生成一个正整数，并用put()送入缓冲区。对于缓冲区中的每个数据，$P_{1}$用get1()取出一次并用compute1()计算其平方值，$P_{2}$用get2()取出一次并用compute2()计算其立方值。请用信号量机制实现进程$P_{0}, P_{1}, P_{2}$之间的同步与互斥关系，并说明所定义信号量的含义，要求用伪代码描述
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+  桌上有一只盘子，最多可容纳两个水果，每次只能放入或取出一个水果。爸爸专向盘中放苹果，妈妈专向盘中放橘子；两个儿子专等盘中的橘子，两个女儿专等盘中的苹果。请用P/V操作来实现爸爸、妈妈、儿子、女儿之间的同步与互斥关系
+\end{question}
+\vfill
+\newpage
+
+% 32
+\begin{question}
+  设有$P_{1}, P_{2}, P_{3}$三个进程共享某一资源F，$P_{1}$对F只读不写，$P_{2}$对F只写不读，$P_{3}$对F先读后写。当一个进程写F时，其他进程对F不能进行读写，但多个进程同时读F是允许的。试用P/V操作正确实现$P_{1}$、$P_{2}$、$P_{3}$的同步互斥。要求：
+
+(1) 正常运行时不产生死锁。
+
+(2) 使用F的并发度要高
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+  分析下面信号量，解决哲学家进餐问题的同步算法是否满足同步机制的准则。若不满足，说明为什么，并给出满足同步机制准则的同步算法
+\VerbatimInput[fontsize=\small]{codes/code2.3.33.txt}
+
+\end{question}
+\vfill
+\newpage
+
+% 34
+\begin{question}
+\textfigure[text-width=0.58\textwidth ,fig-pos=right-top]{
+    哲学家甲请哲学家乙、丙、丁到某处讨论问题，约定全体到齐后开始讨论；在讨论的间隙四位哲学家进餐，每人进餐时都需使用刀、叉各一把，餐桌上的布置如下图所示。请用信号量及 P/V操作说明这四位哲学家的同步、互斥过程
+    }{
+    \includegraphics[width=0.4\textwidth]{pics/p2.3.34.png}
+    }
+
+\end{question}
+\vfill\vfill\vfill
+
+% 35
+\begin{question}
+(2010)进程 $P_0$ 和 $P_1$ 的共享变量定义及其初值为:
+\VerbatimInput[fontsize=\small]{codes/code2.3.35.txt}
+
+若进程 $P_0$ 和 $P_1$ 访问临界资源的类 C 伪代码实现如下:
+
+\vspace{8pt}
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.35.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.35.2.txt}
+\end{minipage}
+\vspace{8pt}
+
+则并发执行进程 $P_0$ 和 $P_1$ 时产生的情形是\pp
+\begin{choices}
+  \item  不能保证进程互斥进入临界区，会出现“饥饿”现象
+  \item  不能保证进程互斥进入临界区，不会出现“饥饿”现象
+  \item  能保证进程互斥进入临界区，会出现“饥饿”现象
+  \item  能保证进程互斥进入临界区，不会出现“饥饿”现象
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 36
+\begin{question}
+(2010)设与某资源关联的信号量初值为 3，当前值为 1。若 $M$ 表示该资源的可用个数，$N$ 表示等待该资源的进程数，则 $M$、$N$ 分别是\pp
+
+\begin{choices}
+  \item  0, 1
+  \item  1, 0
+  \item  1, 2
+  \item  2, 0
+\end{choices}
+\end{question}
+\vfill
+
+% 37
+\begin{question}
+(2011)有两个并发执行的进程 $P_{1}$ 和 $P_{2}$，共享初值为1的变量 $x$。$P_{1}$ 对 $x$ 加1，$P_{2}$ 对 $x$ 减1
+
+\vspace{8pt}
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.37.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.37.2.txt}
+\end{minipage}
+\vspace{8pt}
+
+两个操作完成后，$x$ 的值\pp
+\begin{choices}
+  \item  可能为 $-1$ 或 3
+  \item  只能为 1
+  \item  可能为 0、1 或 2
+  \item  可能为 $-1$、0、1 或 2
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+(2016)使用 TSL(Test and Set Lock) 指令实现进程互斥的伪代码如下所示
+
+\VerbatimInput[fontsize=\small]{codes/code2.3.38.txt}
+
+下列与该实现机制相关的叙述中，正确的是\pp
+\begin{choices}
+  \item  退出临界区的进程负责唤醒阻塞态进程
+  \item  等待进入临界区的进程不会主动放弃 CPU
+  \item  上述伪代码满足“让权等待”的同步准则
+  \item  while (TSL(\&lock)) 语句应在关中断状态下执行
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+(2016)进程 $P_1$ 和 $P_2$ 均包含并发执行的线程，部分伪代码描述如下所示
+
+\vspace{8pt}
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.39.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.39.2.txt}
+\end{minipage}
+\vspace{8pt}
+
+下列选项中，需要互斥执行的操作是（）。
+\begin{choices}
+  \item  $a = 1$ 与 $a = 2$
+  \item  $a = x$ 与 $b = x$
+  \item  $x += 1$ 与 $x += 2$
+  \item  $x += 1$ 与 $x += 3$
+\end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+(2016)下列关于管程的叙述中，错误的是\pp
+
+\begin{choices}
+  \item  管程只能用于实现进程的互斥
+  \item  管程是由编程语言支持的进程同步机制
+  \item  任何时候只能有一个进程在管程中执行
+  \item  管程中定义的变量只能被管程内的过程访问
+\end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+(2018)属于同一进程的两个线程thread1和thread2并发执行，共享初值为0的全局变量$x$。thread1和thread2实现对全局变量$x$加1的机器级代码描述如下
+
+\vspace{8pt}
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.41.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.45\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.41.2.txt}
+\end{minipage}
+\vspace{8pt}
+
+
+在所有可能的指令执行序列中，使$x$的值为2的序列个数是\pp
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 42
+\begin{question}
+(2018)若$x$是管程内的条件变量，则当进程执行$x$.wait时所做的工作是\pp
+
+\begin{choices}
+  \item  实现对变量$x$的互斥访问
+  \item  唤醒一个在$x$上阻塞的进程
+  \item  根据$x$的值判断该进程是否进入阻塞状态
+  \item  阻塞该进程，并将之插入$x$的阻塞队列中
+\end{choices}
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+(2018)下列同步机制中，可以实现让权等待的是\pp
+
+\begin{choices}
+  \item  Peterson方法
+  \item  swap指令
+  \item  信号量方法
+  \item  TestAndSet指令
+\end{choices}
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+(2020)下列准则中，实现临界区互斥机制必须遵循的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  两个进程不能同时进入临界区 
+  \item  允许进程访问空闲的临界资源 
+  \item  进程等待进入临界区的时间是有限的 
+  \item  不能进入临界区的执行态进程立即放弃CPU 
+\end{choices}
+\begin{choices}
+  \item  仅I、IV
+  \item  仅II、III
+  \item  仅I、II、III
+  \item  仅I、III、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 45
+\begin{question}
+  (2009)三个进程$P_1$、$P_2$、$P_3$互斥使用一个包含$N(N>0)$个单元的缓冲区。$P_1$每次用produce()生成一个正整数并用put()送入缓冲区某一空单元中；$P_2$每次用getodd()从该缓冲区中取出一个奇数并用countodd()统计奇数个数；$P_3$每次用geteven()从该缓冲区中取出一个偶数并用counteven()统计偶数个数。请用信号量机制实现这三个进程的同步与互斥活动，并说明所定义信号量的含义（要求用伪代码描述）
+\end{question}
+\vfill\vfill
+
+% 46
+\begin{question}
+  (2011)某银行提供1个服务窗口和10个供顾客等待的座位。顾客到达银行时，若有空座位，则到取号机上领取一个号，等待叫号。取号机每次仅允许一位顾客使用。当营业员空闲时，通过叫号选取一位顾客，并为其服务。顾客和营业员的活动过程描述如下：
+\VerbatimInput[fontsize=\small]{codes/code2.3.46.txt}
+请添加必要的信号量和P/V（或wait()、signal()）操作，实现上述过程中的互斥与同步。要求写出完整的过程，说明信号量的含义并赋初值
+\end{question}
+\vfill
+\newpage
+
+% 47
+\begin{question}
+  (2013)某博物馆最多可容纳500人同时参观，有一个出入口，该出入口一次仅允许通过一个人。参观者的活动描述如下：
+\VerbatimInput[fontsize=\small]{codes/code2.3.47.txt}
+请添加必要的信号量和P/V(或wait(), signal())操作，以实现上述过程中的互斥与同步。要求写出完整的过程，说明信号量的含义并赋初值
+\end{question}
+\vfill
+
+% 48
+\begin{question}
+  (2014)系统中有多个生产者进程和多个消费者进程，共享一个能存放1000件产品的环形缓冲区(初始为空)。当缓冲区未满时，生产者进程可以放入其生产的一件产品，否则等待；当缓冲区未空时，消费者进程可以从缓冲区取走一件产品，否则等待。要求一个消费者进程从缓冲区连续取出10件产品后，其他消费者进程才可以取产品。请使用信号量P/V(wait()/signal())操作实现进程间的互斥与同步，要求写出完整的过程，并说明所用信号量的含义和初值
+\end{question}
+\vfill
+\newpage
+
+% 49
+\begin{question}
+  (2015)有$A$、$B$两人通过信箱进行辩论，每个人都从自己的信箱中取得对方的问题。将答案和向对方提出的新问题组成一个邮件放入对方的邮箱中。假设A的信箱最多放$M$个邮件，$B$的信箱最多放$N$个邮件。初始时$A$的信箱中有$x$个邮件$(0<x<M)$。$B$的信箱中有$y$个$(0<y<N)$。辩论者每取出一个邮件，邮件数减1。$A$和$B$两人的操作过程描述如下：
+\VerbatimInput[fontsize=\small]{codes/code2.3.49.txt}
+当信箱不为空时，辩论者才能从信箱中取邮件，否则需要等待。当信箱不满时，辨论者才能将新邮件放入信箱，否则需要等待。请添加必要的信号量和 P、V(或 wait、signal)操作，以实现上述过程的同步。要求写出完整过程，并说明信号量的含义和初值
+\end{question}
+\vfill
+
+% 50
+\begin{question}
+  (2019)有 $n(n \geqslant 3)$ 位哲学家围坐在一张圆桌边, 每位哲学家交替地就餐和思考。在圆桌中心有 $m(m \geqslant 1)$ 个碗, 每两位哲学家之间有一根筷子。每位哲学家必须取到一个碗和两侧的筷子后, 才能就餐, 进餐完毕, 将碗和筷子放回原位, 并继续思考。为使尽可能多的哲学家同时就餐, 且防止出现死锁现象, 请使用信号量的 P/V 操作 [wait(), signal()] 操作描述上述过程中的互斥与同步, 并说明所用信号量及初值的含义
+\end{question}
+\vfill
+\newpage
+
+% 51
+\begin{question}
+  (2020)现有 5 个操作 A、B、C、D 和 E, 操作 C 必须在 A 和 B 完成后执行, 操作 E 必须在 C 和 D 完成后执行, 请使用信号量的 wait()、signal() 操作 (P/V 操作) 描述上述操作之间的同步关系, 并说明所用信号量及其初值
+\end{question}
+\vfill
+
+% 52
+\begin{question}
+  (2017)某进程中有 3 个并发执行的线程 thread1、thread2 和 thread3, 其伪代码如下所示:
+
+\vspace{8pt}
+\begin{minipage}{0.3\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.52.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.3\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.52.2.txt}
+\end{minipage}
+\begin{minipage}{0.3\textwidth}
+\VerbatimInput[fontsize=\small]{codes/code2.3.52.3.txt}
+\end{minipage}
+\vspace{8pt}
+
+请添加必要的信号量和 P、V(或 wait()、signal())操作，要求确保线程互斥访问临界资源，并且最大限度地并发执行
+\end{question}
+\vfill
+\newpage
+
+% 53
+\begin{question}
+  (2021)下表给出了整型信号量S的wait()和signal()操作的功能描述,以及采用开/关中断指令实现信号量操作互斥的两种方法。回答以下问题:
+
+(1)为什么在wait()和signal()操作中对信号量S的访问必须互斥执行?
+
+(2)分别说明方法1和方法2是否正确。若不正确,请说明理由。
+
+(3)用户程序能否使用开/关中断指令实现临界区互斥?为什么?
+
+\vspace{8pt}
+\begin{minipage}{0.3\textwidth}
+功能描述
+
+\VerbatimInput[fontsize=\small]{codes/code2.3.53.1.txt}
+\end{minipage}
+\hfill  % 填充水平空间
+\begin{minipage}{0.3\textwidth}
+方法1
+\VerbatimInput[fontsize=\small]{codes/code2.3.53.2.txt}
+\end{minipage}
+\begin{minipage}{0.3\textwidth}
+方法2
+\VerbatimInput[fontsize=\small]{codes/code2.3.53.3.txt}
+\end{minipage}
+\vspace{8pt}
+
+\end{question}
+\vfill
+\newpage
+

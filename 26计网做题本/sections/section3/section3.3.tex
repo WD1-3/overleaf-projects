@@ -1,0 +1,121 @@
+\section{差错控制}
+% 1
+\begin{question}[index=1]
+下列有关比特差错的描述中，正确的是\pp 
+
+\begin{choices}
+  \item  进行差错控制的主要目的就是解决比特差错导致的问题
+  \item  提高信噪比，发生随机差错的概率也会随之提高
+  \item  现实中大部分比特差错都是随机差错
+  \item  突发差错主要是由信道中的热噪声引起的
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列有关数据链路层差错控制的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  自动重传请求 ARQ 协议中，接收方收到错误数据时，可以直接找到错误位置并加以纠正
+  \item  在海明码中，若信息有 10 位，则校验码至少需要 4 位
+  \item  奇偶校验码通常比 CRC 校验码可靠
+  \item  奇偶校验码既可以检错又可以纠错
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列有关奇偶校验码的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  奇偶校验码能检查出偶数个比特错误
+  \item  对于偶校验码，在进行校验时，可以对所有码字逐个求异或，若结果为1，认为发生错误
+  \item  奇偶校验码可以检查1个比特错误，纠正1个比特错误
+  \item  使用奇校验，原数据为10110101，则校验位为1
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+以下关于纠错码和检错码的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  纠错码可以在接收端纠正传输错误，而检错码只能检查出差错
+  \item  当线路误码率极低时，实现可靠数据传输用纠错码比检错码效率更高
+  \item  因为仅使用了检错码，以太网不能保证发送帧一定能成功交付接收方
+  \item  检错码无法检查出线路传输中的所有可能错误
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+字符S的ASCII编码从低到高依次为1100101，采用奇校验，在下述收到的传输后字符中，哪 一个错误编码不能检测？\pp 
+
+\begin{choices}
+  \item  11000011
+  \item  11001010
+  \item  11001100
+  \item  11010011
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列关于循环冗余校验的说法中，\pp 是错误的
+
+\begin{choices}
+  \item  带$r$ 个校验位的多项式编码可以检测到所有长度小于等于$r$ 的突发性错误
+  \item  通信双方可以无须商定就直接使用多项式编码
+  \item  CRC 校验可以使用硬件来完成
+  \item  有一些特殊的多项式，因为其有很好的特性，而成了国际标准
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+数据链路层采用 CRC 进行校验, 生成多项式 $G(x)=x^{3}+1$, 待发送比特流为 10101010, 则校验信息为 \pp 
+
+\begin{choices}
+  \item  101
+  \item  110
+  \item  100
+  \item  010
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+为了检测5比特的错误，编码的海明距离应该为\pp 
+
+\begin{choices}
+  \item  10
+  \item  6
+  \item  11
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+采用海明码纠正1个比特（1位）。差错，若信息位为6位，则冗余位至少应为\pp 位
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  4
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+\newpage
+

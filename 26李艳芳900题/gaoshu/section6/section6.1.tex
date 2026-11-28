@@ -1,0 +1,280 @@
+\section{重积分及其应用}
+
+\subsection{A类}
+
+% 1
+\begin{question}
+  设 $D = \{(x,y) | x^2 + y^2 \leqslant a^2\}$, $f(x,y) = \begin{cases} \frac{\sin(x^2 + y^2)}{x^2 + y^2}e^{x^2 + y^2}, & (x,y) \neq (0,0), \\ 1, & (x,y) = (0,0), \end{cases}$ 则 $\lim_{a \to 0} \frac{1}{a^2} \iint\limits_D f(x,y) \, dx \, dy =$ \pp
+
+  \begin{choices}
+    \item 不一定存在. 
+    \item 1. 
+    \item $\pi$. 
+    \item $\frac{1}{\pi}$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设$D_{1}=\{(x,y)\mid x^{2}+y^{2}\leqslant1\}$,$D_{2}=\{(x,y)\mid x^{2}+y^{2}\leqslant4\}$,$D_{3}=\{(x,y)\mid 4x^{2}+y^{2}\leqslant4\}$,$D_{4}=\{(x,y)\mid x^{2}+4y^{2}\leqslant4\}$.令$I_{i}=\iint\limits_{D_{i}}(1-x^{2}-\frac{y^{2}}{4})\mathrm{d}x\mathrm{d}y$,则$\max_{i\in\{1,2,3,4\}}I_{i}=$\pp
+
+  \begin{choices}
+    \item $I_{1}$.
+    \item $I_{2}$.
+    \item $I_{3}$.
+    \item $I_{4}$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设平面区域 $D=\left\{(x, y)\Bigl | \mid x \mid+\mid y \mid \leqslant \frac{\pi}{4}\right\}$. 记 $I_{1}=\iint\limits_{D} \sqrt{x^{2}+y^{2}} \mathrm{d} x \mathrm{d} y$, $I_{2}=\iint\limits_{D}(\sqrt{x^{2}+y^{2}}-\sin \sqrt{x^{2}+y^{2}}) \mathrm{d} x \mathrm{d} y$, $I_{3}=\iint\limits_{D}(\tan \sqrt{x^{2}+y^{2}}-\sqrt{x^{2}+y^{2}}) \mathrm{d} x \mathrm{d} y$, 则\pp
+
+  \begin{choices}
+    \item $I_{3} < I_{2} < I_{1}$.
+    \item $I_{2} < I_{1} < I_{3}$.
+    \item $I_{1} < I_{3} < I_{2}$.
+    \item $I_{2} < I_{3} < I_{1}$.  
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  设$D$是$xOy$平面上以$(1,1)$，$(-1,1)$和$(-1,-1)$为顶点的三角形区域,$D_1$是$D$在第一象限的部分，则$\iint\limits_D (xy + |x| \arctan y) \mathrm{d}x\mathrm{d}y = $\pp
+
+  \begin{choices}
+    \item  $2\iint\limits_{D_{1}}x\arctan\ y\mathrm{d}x\mathrm{d}y.$
+    \item  $2\iint\limits_{D_{1}}xy\mathrm{d}x\mathrm{d}y.$
+    \item  $4\iint\limits_{D_{1}}(xy+x\arctan\ y)\mathrm{d}x\mathrm{d}y.$
+    \item 0.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设区域 $D=\{(x, y) \mid x^{2}+y^{2} \leqslant 4, x \geqslant 0, y \geqslant 0\}, f(x)$ 为 $D$ 上的正值连续函数, 则 $\iint\limits_{D} \frac{\sqrt{f(x)}+2 \sqrt{f(y)}}{\sqrt{f(x)}+\sqrt{f(y)}} \mathrm{d} x \mathrm{d} y=$ \pp
+
+  \begin{choices}
+    \item  $\frac{\pi}{2}$.
+    \item  $\pi$.
+    \item  $\frac{3\pi}{2}$.
+    \item  $2\pi$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  设区域$D=\{(x,y)\mid x^{2}+y^{2}\leqslant1\}$,函数$f(x,y)$在$D$上连续,$D_{1}$是$D$在第一象限的部分,则下列说法中,错误的是\pp
+
+  \begin{choices}
+    \item  若 $f(-x,-y)=-f(x,y)$, 则 $\iint\limits_{D} f(x,y) \mathrm{d} x \mathrm{d} y=0$.
+    \item  若 $f(-x,y)=f(x,-y)=-f(x,y)$, 则 $\iint\limits_{D} f(x,y) \mathrm{d} x \mathrm{d} y=0$.
+    \item  若 $f(-x,-y)=f(x,y)$, 则 $\iint\limits_{D} f(x,y) \mathrm{d} x \mathrm{d} y=4 \iint\limits_{D_{1}} f(x,y) \mathrm{d} x \mathrm{d} y$.
+    \item  若 $f(-x,y)=f(x,-y)=f(x,y)$, 则 $\iint\limits_{D} f(x,y) \mathrm{d} x \mathrm{d} y=4 \iint\limits_{D_{1}} f(x,y) \mathrm{d} x \mathrm{d} y$.  
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设函数$f(x,y)$连续, 则$\int_{1}^{3}\mathrm{d}y\int_{\frac{y}{2}}^{3}f(x,y)\mathrm{d}x+\int_{3}^{5}\mathrm{d}x\int_{1}^{6-x}f(x,y)\mathrm{d}y=$\pp
+
+  \begin{choices}
+    \item  $\int_{1}^{3} \mathrm{d}y \int_{\dfrac{y}{2}}^{5} f(x, y) \, \mathrm{d}x$.
+    \item  $\int_{1}^{3} \mathrm{d}y \int_{\dfrac{y}{2}}^{6-y} f(x, y) \, \mathrm{d}x$.
+    \item  $\int_{\frac{1}{2}}^{5} \mathrm{d}x \int_{1}^{6-x} f(x, y) \, \mathrm{d}y$.
+    \item  $\int_{\frac{1}{2}}^{5} \mathrm{d}x \int_{1}^{2x} f(x, y) \, \mathrm{d}y$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设函数$f(x,y)$连续,则二次积分$\int_{\pi}^{\frac{3\pi}{2}}\mathrm{d}x\int_{0}^{\cos x}f(x,y)\,\mathrm{d}y=$\pp
+
+  \begin{choices}
+    \item  $\int_{-1}^{0} \mathrm{d}y \int_{\pi}^{2\pi-\arccos y} f(x, y) \, \mathrm{d}x$.
+    \item  $-\int_{-1}^{0} \mathrm{d}y \int_{\pi}^{2\pi-\arccos y} f(x, y) \, \mathrm{d}x$.
+    \item  $\int_{-1}^{0} \mathrm{d}y \int_{\pi}^{2\pi+\arccos y} f(x, y) \, \mathrm{d}x$.
+    \item  $-\int_{-1}^{0} \mathrm{d}y \int_{\pi}^{2\pi+\arccos y} f(x, y) \, \mathrm{d}x$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  设函数$f(t)$连续,则二次积分$\int_{\frac{\pi}{4}}^{\frac{\pi}{2}}\mathrm{d}\theta\int_{2\sin\theta}^{4\sin\theta}f(r^{2})\mathrm{d}r=$\pp
+
+  \begin{choices}
+    \item  $\int_{0}^{1} \mathrm{d} x \int_{2}^{2+\sqrt{4-x^{2}}}$ $f(x^{2}+y^{2}) \mathrm{d} y+\int_{1}^{2} \mathrm{d} x \int_{x}^{2+\sqrt{4-x^{2}}}$ $f(x^{2}+y^{2}) \mathrm{d} y$.
+    \item  $\int_{1}^{2} \mathrm{d} y \int_{\sqrt{2y-y^{2}}}^{y} f(x^{2}+y^{2}) \mathrm{d} x+\int_{2}^{4} \mathrm{d} y \int_{0}^{\sqrt{4y-y^{2}}}$ $f(x^{2}+y^{2}) \mathrm{d} x$.
+    \item  $\int_{0}^{1} \mathrm{d} x \int_{2}^{2+\sqrt{4-x^{2}}} \frac{f(x^{2}+y^{2})}{\sqrt{x^{2}+y^{2}}} \mathrm{d} y+\int_{1}^{2} \mathrm{d} x \int_{x}^{2+\sqrt{4-x^{2}}} \frac{f(x^{2}+y^{2})}{\sqrt{x^{2}+y^{2}}} \mathrm{d} y$.
+    \item  $\int_{1}^{2} \mathrm{d} y \int_{\sqrt{2y-y^{2}}}^{y} \frac{f(x^{2}+y^{2})}{\sqrt{x^{2}+y^{2}}} \mathrm{d} x+\int_{2}^{4} \mathrm{d} y \int_{0}^{\sqrt{4y-y^{2}}} \frac{f(x^{2}+y^{2})}{\sqrt{x^{2}+y^{2}}} \mathrm{d} x$.  
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  设函数$f(x)$连续,$F(t)=\int_{1}^{t}\mathrm{d}y\int_{y}^{t}f(x)\,\mathrm{d}x$,则$F'(a)=$\pp
+
+  \begin{choices}
+    \item  $af(a)$.
+    \item $(a-1)f(a).$ 
+    \item $-f(a).$ 
+    \item 0.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  设$a,b,c$为常数,$\Omega=\{(x,y,z)\mid x^{2}+y^{2}+z^{2}\leqslant a^{2}\}$,则$\iint\limits_{\Omega}[(b+2c)x^{2}+(c-2b)y^{2}+(b+c+1)z^{2}]dv$\pp
+
+  \begin{choices}
+    \item  与 $c$ 有关但与 $a, b$ 无关.
+    \item  与 $a, c$ 有关但与 $b$ 无关.
+    \item  与 $b$ 有关但与 $a, c$ 无关.
+    \item  与 $b, c$ 有关但与 $a$ 无关.  
+  \end{choices}
+\end{question}
+\vfill
+
+
+% 12
+\begin{question}
+  设$a>0$，$f(x)=g(x)=\begin{cases}\frac{1}{a},&0\leqslant x\leqslant a,\\0,&\text{其他，}\end{cases}$而$D$表示全平面，则$I=\iint\limits_{D}f(x)g(y-x)\mathrm{d}x\mathrm{d}y$ = \blankline
+\end{question}
+\vfill
+
+\newpage
+% 13
+\begin{question}
+  $\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}} \mathrm{d}x \int_{-\frac{\pi}{2}}^{x} \sin x \cos x \sqrt{1 - \sin^{2}x + \sin^{2}y} \mathrm{d}y = \blankline$.
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  $\int_{1}^{4} \mathrm{d} x \int_{\dfrac{1}{\sqrt{x}}}^{\dfrac{1}{\sqrt[3]{x}}} \mathrm{e}^{x y^{2}} \mathrm{d} y + \int_{4}^{8} \mathrm{d} x \int_{\dfrac{1}{2}}^{\dfrac{1}{\sqrt[3]{x}}} \mathrm{e}^{x y^{2}} \mathrm{d} y =\blankline$.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  $\int_{0}^{1} \mathrm{d} x \int_{0}^{x} \sin (1-y) \sin (x-y) \mathrm{d} y=$\blankline.
+\end{question}
+\vfill
+\newpage
+% 16
+\begin{question}
+  设函数$f(u)$连续，$f(0)=1$，$D=\{(x,y)\mid x^{2}+y^{2}\leqslant t\}$, $F(t) = \begin{cases}
+      \iint\limits_{D}(x^2+y^2)f(x^2+y^2)\mathrm{d}x\mathrm{d}y, & t \geq 0\\
+      0, & t < 0
+  \end{cases}$ 则 $F''_{+}(0)=$ \blankline
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  设有两个沙堆. 沙堆 A 的外形为底面半径 2, 高 $h$ 的圆锥. 沙堆 B 的外形为钟形, 如果以其底面中心为原点建立坐标系, 那么其侧面为函数 $f(x, y)=2-\frac{x^{2}+y^{2}}{2}$ 的图形位于 $xOy$ 面上方的部分. 已知两个沙堆的体积相等, 则 $h=$\blankline
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  设一物体占有区域 $\Omega=\{(x, y, z) \mid x^{2}+y^{2}+z^{2} \leqslant a^{2}, x \geqslant 0, y \geqslant 0, z \geqslant 0\}(a \geqslant 0)$, 其内部点 $(x, y, z)$ 处的密度 $\rho(x, y, z)=x^{2}+y^{2}+z^{2}$, 则该物体的质心的竖坐标 $\bar{z}=$\blankline
+\end{question}
+\vfill
+
+\newpage
+% 19
+\begin{question}
+  求极限$\displaystyle 
+\lim_{x \to 0^+} 
+\frac{\displaystyle\int_0^{\sqrt{x}} \Bigl[ \displaystyle\int_0^{u^2} \ln(1 + \cos t) \, \mathrm{d}t \Bigr] \mathrm{d}u}
+{\sin x (e^{\sqrt{x}} - 1)}$.
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+
+    \textfigure[text-width=0.7\textwidth ,fig-pos=right-top]{
+      设区域 $D$ 如图所示,其边界分别为 $x=-1, y=1, y=-1+\sqrt{1-x^2}$ 在第三象限的部分以及 $y=1-\sqrt{1-x^2}$ 在第一象限的部分. $f(x)$ 是定义在 $[-a, a]$ ($a \geqslant 1$) 上的连续函数, 求$\iint\limits\limits_{D} y[ ( x + 1) f(x) + (x - 1) f( - x ) ]\mathrm{d}x\mathrm{d}y.$
+    }{
+    \includegraphics[width=0.3\textwidth]{pics/pic10.png}
+    }
+\end{question}
+\vfill
+
+\newpage
+
+% 21
+\begin{question}
+  计算二重积分$\iint\limits_{D}(x^{2}+2xy+\sqrt{3}y)\mathrm{d}x\mathrm{d}y$,其中$D=\{(x,y)|x^{2}+y^{2}\leqslant4,y\geqslant\sqrt{3}x^{2}\}$.
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  设平面区域$D=\{(x,y)|1\leqslant x^{2}+y^{2}\leqslant4,x\geqslant0,y\geqslant0\}$.计算$\iint\limits_{D}\frac{x\ln(x^{2}+y^{2})}{x+y}\mathrm{d}x\mathrm{d}y$.
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  设区域$D$由曲线$(x^{2}+y^{2})^{\frac{3}{2}}=x^{2}-y^{2}(0\leqslant y\leqslant x)$,直线$y=x$及$x=1$所围成,计算二重积分$I=\iint\limits_{D}(x^{4}-y^{4})\mathrm{d}x\mathrm{d}y$.
+\end{question}
+\vfill
+
+\newpage
+
+% 24
+\begin{question}
+  计算$\iint\limits_{D}\min\{x^{2}y,1\}\mathrm{d}x\mathrm{d}y$,其中$D=\{(x,y)\mid0\leqslant x\leqslant4,0\leqslant y\leqslant4\}$.
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+  设区域 $D$ 为由圆 $x^{2}+y^{2}=1, x^{2}+y^{2}=9$ 以及直线 $y=\frac{\sqrt{3}}{3}x, y=\sqrt{3}x$ 围成的区域在第一象限的部分, $[\sqrt{x^{2}+y^{2}}]$ 表示不超过 $\sqrt{x^{2}+y^{2}}$ 的最大整数, 计算二重积分 $\iint\limits_{D} \frac{y}{x}[\sqrt{x^{2}+y^{2}}]dxdy$.
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+  设区域 $D=\{(x,y) \mid x \geqslant 0, y \geqslant 0, x+y \leqslant 2\pi\}$, 计算二重积分 $I=\iint\limits_{D}|\sin(x+y)|\mathrm{d}x\mathrm{d}y$
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+  设函数$f(x)$在区间$[0,1]$上连续,且$\int_{0}^{1}f(x)\mathrm{d}x=\frac{1}{2}$,$\int_{0}^{1}xf(x)\mathrm{d}x=\frac{1}{3}$.求  $\int _ { 0 } ^{1}  \mathrm { d } x \int _ { x } ^{1} [ f ( x ) \, + \, 1 ] f ( y ) \, \mathrm { d } y .$
+\end{question}
+\vfill
+
+\newpage
+% 28
+\begin{question}
+  设曲线$L$的方程为$y=\frac{1}{2}x^{2}-\ln x(1\leqslant x\leqslant e^{2})$,$D$是由曲线$L$,直线$x=1$,$x=e^{2}$及$x$轴所围平面图形,求$D$的形心的横坐标.
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+  设$\Omega$是由平面$x+y+z=2$,$x+y=1$以及三个坐标平面所围成的包含原点的空间闭区域,求$\iiint\limits_{\Omega}(x^{2}+2y)\mathrm{d}x\mathrm{d}y\mathrm{d}z$.
+\end{question}
+\vfill
+
+\newpage

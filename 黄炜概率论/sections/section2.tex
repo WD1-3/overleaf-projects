@@ -1,0 +1,574 @@
+\section{随机变量及其概率分布}
+
+\subsection{A类}
+
+% 1
+\begin{question}[index=1,label=A\arabic*]
+   写出下列离散型随机变量 $X$ 的概率分布律:
+
+(1) 从编号为 $1,2,3,4$ 的四个球中, 无放回地取球 2 次, 每次取 1 个球, 令 $X$ 表示取到的两个球中最小的编号;
+
+(2) 将一枚骰子掷 3 次, 令 $X$ 表示出现点数大于 4 的次数;
+
+(3) 一盒子有 2 个红球 3 个白球, 无放回地取球 2 次, 每次取 1 个球, 令 $X$ 表示取到的红球个数;
+
+(4) 一盒子有 2 个红球 3 个白球, 有放回地取球, 每次取 1 个球, 取到红球或取球 3 次就停止取球, 令 $X$ 表示取球次数.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 的取值为 1,2,3,4,且 $P\{X=i\}=c(5-i)$, $i=1,2,3,4$, 求常数 $c$ 的值及 $P\{1.5<X\leqslant3\}$.
+\end{question}
+\vfill
+
+% 3
+\begin{question}[label=A\arabic*]
+   设某人一次投篮的命中率是 0.4, 现他独立投篮 3 次, 求:
+
+(1) 他至少投中 2 次的概率;
+
+(2) 他最多投中 2 次的概率.
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}[label=A\arabic*]
+   设某人独立重复投篮 4 次, 已知他至少投中 1 次的概率为 0.9375, 求他每次投篮的命中率.
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=A\arabic*]
+   设某人一次投篮的命中率是 0.3, 问他至少要独立投篮多少次,才能使他至少投中 1 次的概率不小于 0.9?
+\end{question}
+\vfill
+
+% 6
+\begin{question}[label=A\arabic*]
+   设 $X$ 服从参数为 2 的泊松分布, 求 $P\{X \leqslant 2\}$, $P\{X \geqslant 2\}$ 及 $P\{X \leqslant 1|X \leqslant 2\}$.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}[label=A\arabic*]
+   设某商店某种商品一天的销售量 $X$ (单位: 件) 服从参数为 3 的泊松分布, 求:
+
+(1) 一天至少售出 4 件的概率;
+
+(2) 一天售出不少于 2 件且不超过 4 件的概率.
+\end{question}
+\vfill
+
+% 8
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 的概率分布律为 $P\{X=0\}=0.4$, $P\{X=2\}=0.5$, $P\{X=3\}=0.1$, 求 $X$ 的分布函数及 $P\{1\leqslant X<3\}$.
+\end{question}
+\vfill
+
+% 9
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 的分布函数$F ( x ) = \left\{ \begin{array}{ll} { 0 , } & { x < - 1 , } \\{ 0 . 3 , } & { - 1 \leqslant x < 1 , } \\{ 0 . 7 , } & { 1 \leqslant x < 3 , } \\{ 1 , } & { x \geqslant 3 , } \end{array} \right.$求 $X$ 的概率分布律.
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 的密度函数为 $f(x)=\begin{cases}c(2-x), & 0<x<2,\\0,&\text{其他.}\end{cases}$ 
+
+(1) 求常数 $c$;
+
+(2) 求 $X$ 的分布函数 $F(x)$;
+
+(3) 求 $P\{0.5 < X \leq 1\}$.
+\end{question}
+\vfill
+
+% 11
+\begin{question}[label=A\arabic*]
+   设连续型随机变量 $X$ 的分布函数为 $F(x)=\begin{cases}1-\frac{c}{x}, & x\geqslant2,\\0,&x<2.\end{cases}$
+
+(1) 求常数 $c$;
+
+(2) 求 $X$ 的密度函数 $f(x)$;
+
+(3) 求 $P\{X \leqslant 4\}$.
+\end{question}
+\vfill
+
+% 12
+\begin{question}[label=A\arabic*]
+   设随机变量 $X \sim* U(0,4)$, 求 $\{X^2 - 2X - 3 < 0\}$ 的概率.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}[label=A\arabic*]
+   从区间 $(-1,3)$ 中随机取一个数 $X$, 写出 $X$ 的密度函数. 若在该区间随机取 $n(n \geqslant 1)$ 个数, 设其中有 $Y$ 个数大于 0, 求 $P\{Y=k\}$, $k=0,1,\cdots,n$.
+\end{question}
+\vfill
+
+% 14
+\begin{question}[label=A\arabic*]
+   设某种产品的寿命 $X$ (单位: 年) 服从参数为 0.2 的指数分布.
+
+(1) 求 $X$ 的分布函数;
+
+(2) 求 $P\{X > 5\}$;
+
+(3) 求 $P\{X \leqslant 10|X > 5\}$.
+\end{question}
+\vfill
+
+% 15
+\begin{question}[label=A\arabic*]
+   设随机变量 $X \sim* N(1,4)$.
+
+(1) 求 $P\{X \leqslant 0\}$ 和 $P\{|X-1| \leqslant 2\}$;
+
+(2) 若 $P\{X>a\} = P\{X<a\}$, 求 $a$;
+
+(3) 求 $P\{|X| \leqslant 2\}$.
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}[label=A\arabic*]
+   设随机变量 $X \sim* N(2, \sigma^2)$. 若要求 $P\{0 \leqslant X \leqslant 4\} \geqslant 0.95$, 问 $\sigma$ 最大取何值?
+\end{question}
+\vfill
+
+% 17
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 的概率分布律为 $P\{X = -1\} = 0.3$, $P\{X = 0\} = 0.1$, $P\{X = 1\} = 0.2$, $P\{X = 2\} = 0.4$. 令 $Y = 2X-1$, $Z = X^2$.
+
+(1) 分别求 $Y, Z$ 的概率分布律;
+
+(2) 求 $Z$ 的分布函数.
+\end{question}
+\vfill
+
+% 18
+\begin{question}[label=A\arabic*]
+   设随机变量 $X$ 的密度函数为$f ( x ) = \left\{ \begin{array}{ll} { \frac { x } { 4 } , } & { 1 < x < 3 , } \\{ 0 , } &\text{其他}  \end{array} \right.$在下面三种情况下分别求随机变量 $Y$ 的密度函数:
+
+(1) $Y=2X$;
+
+(2) $Y=2-X$;
+
+(3) $Y=X^{2}$.
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}[label=A\arabic*]
+   设随机变量 $X \sim* N(1,4)$, 问 $Y = \frac{X-1}{2}$ 和 $Z = 2-X$ 的概率分布分别是什么?
+\end{question}
+\vfill
+
+\subsection{B类}
+% 1
+\begin{question}[index=1,label=B\arabic*]
+   从 1,2,3,4,5,6,7 这 7 个数中随机抽取 3 个数 (无放回抽样), 并将其从小到大排列, 设排在中间的数为 $X$, 求 $X$ 的概率分布律.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=B\arabic*]
+   某电脑小游戏要依次通过 3 关, 游戏规定过第 1 关和第 2 关各得 1 分, 过第 3 关可得 2 分; 并且规定若其中一关没有通过,后续关卡仍可进行, 但无论通关与否均不得分. 各个关卡分数累计为游戏总得分. 假设各个关卡的进行是相互独立的 (即各个关卡是否通过是相互独立的), 且一玩家通过各关的概率均为 20\%.
+
+(1) 写出该玩家的游戏总得分 $X$ 的概率分布律;
+
+(2) 求该玩家的游戏总得分大于 2 的概率;
+
+(3) 已知该玩家的游戏总得分不低于 2, 求他得 4 分的概率.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}[label=B\arabic*]
+   一袋中有 6 个球, 其中 3 个是红球, 2 个是白球, 1 个是黑球. 从中摸 2 次, 每次摸 1 个球 (无放回抽样). 设摸到每一球的概率相等, 记 $X$ 为摸到的红球个数, 写出 $X$ 的概率分布律.
+\end{question}
+\vfill
+
+% 4
+\begin{question}[label=B\arabic*]
+   有人买一种数字型体育彩票, 每一注号码中大奖的概率为 $10^{-7}$.
+
+(1) 若每期买 1 注, 共买了 $n$ 期, 求他没有中大奖的概率;
+
+(2) 若每期买 10 注 (号码不同), 共买了 $n$ 期, 求他没有中大奖的概率.
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=B\arabic*]
+   某医院男婴的出生率为 0.51, 如果在该医院随机找 3 名新生儿, 求:
+
+(1) 至少有 1 名男婴的概率;
+
+(2) 恰有 1 名男婴的概率;
+
+(3) 第 1, 第 2 名是男婴, 第 3 名是女婴的概率;
+
+(4) 第 1, 第 2 名是男婴的概率.
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}[label=B\arabic*]
+   一系统由 5 个独立的同类元件组成, 每个元件正常工作的概率为 0.8, 求:
+
+(1) 恰有 3 个元件正常工作的概率;
+
+(2) 至少有 4 个元件正常工作的概率;
+
+(3) 至多有 2 个元件正常工作的概率.
+\end{question}
+\vfill
+
+% 7
+\begin{question}[label=B\arabic*]
+   一车辆从 A 地到 B 地要经过 3 个特殊地段, 经过这 3 个地段时车辆发生故障的概率分别为 $p_{1}, p_{2}, p_{3}$. 设在其他地段车辆不发生事故, 且记 $X$ 为车辆从 A 地到 B 地发生故障的地段数, $Y$ 为首次发生故障时已通过的特殊地段数 (若没有发生故障, 则记 $Y=3$), 分别写出 $X$ 和 $Y$ 的概率分布律.
+\end{question}
+\vfill
+
+% 8
+\begin{question}[label=B\arabic*]
+   从一批不合格率为 $p(0 < p < 1)$ 的产品中随机抽查产品, 如果查到不合格品就停止检查, 且最多检查 5 件产品. 设停止时已检查了 $X$ 件产品, 求:
+
+(1) $X$ 的概率分布律;
+
+(2) $P\{X \leqslant 2.5\}$.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}[label=B\arabic*]
+   设银行自动取款机在单位时间内服务的顾客数 $X$ 服从参数为 1 的泊松分布.
+
+(1) 求单位时间内至少有 2 位顾客接受服务的概率;
+
+(2) 若已知单位时间内至少有 2 位顾客接受服务, 求至多有 3 位顾客接受服务的概率.
+\end{question}
+\vfill
+
+% 10
+\begin{question}[label=B\arabic*]
+   设某地每年生吃鱼胆的人数 $X$ 服从参数为 10 的泊松分布, 吃鱼胆而中毒致死的人数 $Y$ 服从参数为 0.5 的泊松分布, 求明年该地:
+
+(1) 至少有 2 人生吃鱼胆的概率;
+
+(2) 没有人因生吃鱼胆致死的概率.
+\end{question}
+\vfill
+
+% 11
+\begin{question}[label=B\arabic*]
+   某公交车站单位时间内候车人数服从参数为 $\lambda$ 的泊松分布.
+
+(1) 若已知单位时间内至少有 1 人候车的概率为 $(1 - \eu^{-4.5})$，求单位时间内至少有 2 人候车的概率；
+
+(2) 若 $\lambda = 3.2$，且已知至少有 1 人在此候车，求该车站只有他 1 人候车的概率.
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}[label=B\arabic*]
+   设某手机在早上 9:00 至晚上 9:00 的任意长度为 $t$ (单位: min) 的时间区间内收到的短信数 $X$ 服从参数为 $\lambda t$ 的泊松分布, $\lambda = \frac{1}{20}$, 且与时间起点无关.
+
+(1) 求 10:00 到 12:00 期间恰好收到 6 条短信的概率;
+
+(2) 已知在 10:00 到 12:00 期间至少收到 5 条短信, 求在该时段恰好收到 6 条短信的概率.
+\end{question}
+\vfill
+
+% 13
+\begin{question}[label=B\arabic*]
+   某大学每年 5 月份组织教职工体检, 根据以往的情况, 通过体检发现千分之一的被检者患有重大疾病. 已知有 3000 人参加今年的体检, 求至少有 2 人被检出重大疾病的概率的近似值 (用泊松分布来近似计算).
+\end{question}
+\vfill
+
+% 14
+\begin{question}[label=B\arabic*]
+   一袋中有 10 个球, 编号为 $0,1,\cdots,9$.
+
+(1) 采用无放回抽样取 3 次, 每次取 1 球, $X$ 表示所取球的号码大于 6 的个数, 求 $X$ 的概率分布律;
+
+(2) 采用有放回抽样取 3 次, 每次取 1 球, $Y$ 表示所取球的号码为偶数的个数, 求 $Y$ 的概率分布律;
+
+(3) 采用有放回抽样取球, 直到取到号码 9 为止, $Z$ 表示取球次数, 求 $Z$ 的概率分布律;
+
+(4) 采用有放回抽样取球, 求第 5 次恰好取到第 3 个奇数号码球的概率.
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}[label=B\arabic*]
+   小王租到一所房子, 房东给了他 5 把钥匙, 其中只有一把能打开大门. 计算在以下两种方式下, 他打开大门所需的试钥匙次数的概率分布律:
+
+(1) 每次都从全部 5 把钥匙中任选一把试开;
+
+(2) 每次试开失败后, 将该把钥匙单独放置, 从剩余的钥匙中任选一把试开.
+\end{question}
+\vfill
+
+% 16
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 具有以下性质:$\begin{array}{rl} & { \text{当} \ 0 \leqslant x \leqslant 1 \ \text{时}, \ P \{ 0 \leqslant X \leqslant x \} = \frac { x } { 2 } ; } \\& { \text{当} \ 2 \leqslant x \leqslant 3 \ \text{时}, \ P \{ 2 \leqslant X \leqslant x \} = \frac { x - 2 } { 2 } . } \end{array}$
+
+(1) 写出 $X$ 的分布函数;
+
+(2) 求 $P\{X \leqslant 2.5\}$.
+\end{question}
+\vfill
+
+% 17
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 的密度函数为$f(x) = \left\{ \begin{array}{ll} c(4 - x^2), & 0 < x < 2, \\0, & \text{其他.} \end{array} \right.$
+
+(1) 求常数 $c$;
+
+(2) 求 $X$ 的分布函数 $F(x)$;
+
+(3) 求 $P\{-1 < X < 1\}$;
+
+(4) 对 $X$ 独立观察 5 次, 求事件 $\{-1 < X < 1\}$ 恰好发生 2 次的概率.
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}[label=B\arabic*]
+   设连续型随机变量 $X$ 的分布函数为$F ( x ) = \left\{ \begin{array}{ll} { 0 , } & { x < 0 , } \\{ a x ^{2} , } & { 0 \leqslant x < 1 , } \\{ b x , } & { 1 \leqslant x < 2 , } \\{ 1 , } & { x \geqslant 2 . } \end{array} \right.$
+
+(1) 求常数 $a, b$;
+
+(2) 求 $X$ 的密度函数 $f(x)$;
+
+(3) 求 $P\{0.5 < X < 1.5\}$.
+\end{question}
+\vfill
+
+% 19
+\begin{question}[label=B\arabic*]
+   已知在早上 7:00—8:00 有两班车从 A 校区到 B 校区, 出发时间分别是 7:30 和 7:50, 一学生在 7:20—7:45 随机到达车站乘这两班车.
+
+(1) 求该学生等车时间小于 10 min 的概率;
+
+(2) 求该学生等车时间大于 5 min 且小于 15 min 的概率;
+
+(3) 已知该学生等车时间大于 5 min 的条件下, 求他能赶上 7:30 这班车的概率.
+\end{question}
+\vfill
+
+% 20
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 服从正态分布 $N(\mu, \sigma^2)$, 其中 $\mu = 5, \sigma = 1$. 求:
+
+(1) $P\{X > 2.5\}$;
+
+(2) $P\{X < 3.52\}$;
+
+(3) $P\{4 < X < 6\}$;
+
+(4) $P\{|X - 5| > 2\}$.
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}[label=B\arabic*]
+   设某人的年收入扣除日常花费后的余额 (单位: 万元) $X$ 服从正态分布 $N(6.5,1)$, 且往年没有积蓄, 也不打算借贷, 今年他计划至少花 7 万元买家电, 求他能实现自己计划的概率.
+\end{question}
+\vfill
+
+% 22
+\begin{question}[label=B\arabic*]
+   设一地区的青年男子身高 (单位: cm) $X$ 服从正态分布 $N(170, 5.0^{2})$. 现在该地区随机找一青年男子测身高, 求:
+
+(1) 身高大于 170 cm 的概率;
+
+(2) 身高大于 165 cm 且小于 175 cm 的概率;
+
+(3) 身高小于 172 cm 的概率.
+\end{question}
+\vfill
+
+% 23
+\begin{question}[label=B\arabic*]
+   设某群体的 BMI (体重指数) 值 (单位: kg/m²) $X \sim* N(22.5, 2.5^2)$. 医学研究发现身体肥胖者患高血压的可能性增大: 当 $X \leqslant 25$ 时, 患高血压的概率为 10\%; 当 $25 < X \leqslant 27.5$ 时, 患高血压的概率为 15\%; 当 $X > 27.5$ 时, 患高血压的概率为 30\%.
+
+(1) 从该群体中随机选出 1 人, 求他患高血压的概率;
+
+(2) 若他患有高血压, 求他的 BMI 值超过 25 的概率;
+
+(3) 随机独立地选出 3 人, 求至少有 1 人患高血压的概率.
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}[label=B\arabic*]
+   设系统电压 (单位: V) 在小于 200, 在区间 [200,240] 上和超过 240 这三种情况下, 系统中某种电子元件不能正常工作的概率分别为 0.1, 0.001, 0.2. 设系统电压 $X$ 服从 $N(220,25^2)$.
+
+(1) 求该电子元件不能正常工作的概率 $\alpha$;
+
+(2) 若该电子元件不能正常工作, 求此时系统电压超过 240 V 的概率 $\beta$;
+
+(3) 设某系统有 3 个这种元件, 且若至少有 2 个正常时系统才运行正常, 求该系统运行正常的概率 $\theta$.
+\end{question}
+\vfill
+
+% 25
+\begin{question}[label=B\arabic*]
+   设一高速公路某处双休日一天车流量 $X \sim* N(\mu, \sigma^2)$, 有 30\% 的天数车流量小于 12 800 辆, 有 95\% 的天数车流量大于 10 000 辆, 求 $\mu, \sigma$.
+\end{question}
+\vfill
+
+% 26
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 服从 $N(15,4)$, $X$ 落在区间 $(-\infty,x_1]$, $(x_1,x_2]$, $(x_2,+\infty)$ 中的概率之比为 50:34:16, 求 $x_1,x_2$ 的值.
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 的密度函数为$f ( x ) = a \cdot \mathrm { e } ^{- x ^ { 2} } ,  - \infty < x < + \infty .$
+
+(1) 求常数 $a$; (2) 求 $P \left\{X > \frac{1}{2}\right\}$.
+\end{question}
+\vfill
+
+% 28
+\begin{question}[label=B\arabic*]
+   设银行某一柜台一位顾客的服务时间（单位：min）服从参数为 $\lambda=\frac{1}{8}$ 的指数分布. 若在顾客 A 到达时恰好有 1 人正在接受服务, 且无其他人排队, 设 A 的等待时间为 $X$.
+
+(1) 求 $X$ 的密度函数;
+
+(2) 求 A 等待时间超过 10 min 的概率;
+
+(3) 求等待时间大于 8 min 且小于 16 min 的概率.
+\end{question}
+\vfill
+
+% 29
+\begin{question}[label=B\arabic*]
+   设甲、乙两厂生产的同类型产品寿命（单位：年）分别服从参数为 $\frac{1}{3}$ 和 $\frac{1}{6}$ 的指数分布, 将两厂的产品混在一起, 其中甲厂的产品数占 40\%. 现从这批混合产品中随机取一件.
+
+(1) 求该产品寿命大于 6 年的概率;
+
+(2) 若已知取到的是甲厂产品, 在已用了 4 个月没有坏的条件下, 求其用到 1 年还不坏的概率;
+
+(3) 在该产品已用了 4 个月没有坏的条件下, 求其用到 1 年还不坏的概率.
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}[label=B\arabic*]
+   以 $X$ 表示某商店早晨开门后直到第一个顾客到达的等待时间 (单位: min), $X$ 的分布函数为$F ( x ) = \left\{ \begin{array}{ll} { 1 - \mathrm { e } ^{- 0 . 2 x} , } & { x \geqslant 0 , } \\{ 0 , } & { x < 0 . } \end{array} \right.$
+
+(1) 求 $X$ 的密度函数 $f(x)$;
+
+(2) 求 $P\{5 < X < 10\}$;
+
+(3) 求某一周 (7 天) 至少有 6 天等待时间不超过 5 min 的概率.
+\end{question}
+\vfill
+
+% 31
+\begin{question}[label=B\arabic*]
+   设一批电子元件寿命 $X$ (单位: h) 的密度函数为$f ( x ) = \left\{ \begin{array}{ll} { 0 . 01 \mathrm { e } ^{- 0 . 01 x} , } & { x > 0 , } \\{ 0 , } & { x \leqslant 0 . } \end{array} \right.$某人买了 3 个元件试用, 若至少有 2 个寿命大于 $150 \mathrm{h}$, 则下次再买此类元件.
+
+(1) 求这 3 个元件中恰好有 2 个寿命大于 $150 \mathrm{h}$ 的概率;
+
+(2) 求这个人会再买的概率.
+\end{question}
+\vfill
+
+% 32
+\begin{question}[label=B\arabic*]
+   某次游戏向每个玩家发 5 个球, 向目标投掷, 投中 2 次就结束投球. 若每次投中的概率均为 $p=0.7$, 且每次投掷是相互独立的. 设 $X$ 为结束时的投球次数, 规定当 $X=2$ 时得 10 分, 当 $X=3$ 时得 8 分, 当 $X \geqslant 4$ 时得 2 分, 记 $Y$ 为所得分数, 写出 $Y$ 的概率分布律.
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}[label=B\arabic*]
+   已知随机变量 $X$ 的密度函数为$f ( x ) = \left\{ \begin{array}{ll} { c ( 4 - x ^{2} ) , } & { - 1 < x < 2 , } \\{ 0 , } & { \text { 其他} } \end{array} \right.$
+
+(1) 求常数 $c$;
+
+(2) 设 $Y=3X$, 求 $Y$ 的密度函数;
+
+(3) 设 $Z=|X|$, 求 $Z$ 的分布函数及密度函数.
+\end{question}
+\vfill
+
+% 34
+\begin{question}[label=B\arabic*]
+   设在时间区间 $(0, t]$ 内进入某商店的顾客数 $N(t)$ 服从参数为 $\lambda t$ 的泊松分布, 且设第 1 个顾客到达时间为 $T$.
+
+(1) 求 $T$ 的分布函数;
+
+(2) 求 $P\{T > t_0 + t | T > t_0\}$, 其中 $t > 0, t_0 > 0$.
+\end{question}
+\vfill
+
+% 35
+\begin{question}[label=B\arabic*]
+   从区间 (0,1) 上随机取一数 $X$, 记 $Y = X^n$ ($n > 1$, $n$ 为整数), 求 $Y$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 36
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 服从 $\left(0, \frac{3 \pi}{2}\right)$ 上的均匀分布, $Y=\cos X$, 求 $Y$ 的分布函数.
+\end{question}
+\vfill
+
+% 37
+\begin{question}[label=B\arabic*]
+   设随机变量 $X \sim* N(\mu, \sigma^2)$, 求 $Y = X^2$ 的密度函数.
+\end{question}
+\vfill
+\newpage
+
+% 38
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 的密度函数为$f ( x ) = \left\{ \begin{array}{ll} { a x + b , } & { 0 < x < 2 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$且已知 $P\{X<1\}=\frac{1}{3}$.
+
+(1) 求常数 $a, b$;
+
+(2) 设 $Y = \sqrt{X}$, 求 $Y$ 的密度函数 $f_Y(y)$.
+\end{question}
+\vfill
+
+% 39
+\begin{question}[label=B\arabic*]
+   设随机变量 $X \sim* N(0,1)$, 记 $Y = \eu^{X}$, $Z = \ln |X|$.
+
+(1) 求 $Y$ 的密度函数;
+
+(2) 求 $Z$ 的密度函数.
+\end{question}
+\vfill
+
+
+\newpage
+

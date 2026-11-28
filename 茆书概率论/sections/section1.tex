@@ -1,0 +1,1036 @@
+\section{随机事件与概率}
+
+\subsection{随机事件及其运算}
+
+
+% 1
+\begin{question}[index=1]
+写出下列随机试验的样本空间：
+
+(1) 抛三枚硬币；
+
+(2) 抛三颗骰子；
+
+(3) 连续抛一枚硬币，直至出现正面为止；
+
+(4) 口袋中有黑、白、红球各一个，先从中任取出一个，放回后再任取出一个。
+
+(5) 口袋中有黑、白、红球各一个，先从中任取出一个，不放回后再任取出一个
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   先抛一枚硬币，若出现正面（记为$Z$），则再掷一颗骰子，试验停止；若出现反面（记为$F$），则再抛一枚硬币，试验停止。那么该试验的样本空间$\Omega$是什么？
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+   设$A$，$B$，$C$为三事件，试表示下列事件：
+
+(1) $A$，$B$，$C$都发生或都不发生；
+
+(2) $A$，$B$，$C$中不多于一个发生；
+
+(3) $A$，$B$，$C$中不多于两个发生；
+
+(4) $A$，$B$，$C$中至少有两个发生
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   指出下列事件等式成立的条件：
+
+(1) $A\cup B=A$；
+
+(2) $AB=A$；
+
+(3) $A-B=A$
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   设$X$为随机变量，其样本空间为$\Omega=\{0\leqslant X\leqslant 2\}$，记事件$A=\{0.5\leqslant X\leqslant 1\}$，$B=\{0.25\leqslant X<1.5\}$，写出下列各事件：
+
+(1) $\overline{A}B$；
+
+(2) $\overline{A}\cup B$；
+
+(3) $\overline{A}\overline{B}$；
+
+(4) $\overline{A\cup B}$
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   检查三件产品，只区分每件产品是合格品（记为0）与不合格品（记为1），设$X$为三件产品中的不合格品数，指出下列事件所含的样本点：
+
+$$A=\text{"} X=1\text{"}, B=\text{"}X>2\text{"}, C=\text{"}X=0\text{"}, D=\text{"}X=4\text{"}$$
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+   试问下列命题是否成立？
+
+(1) $A-(B-C)=(A-B)-C$；
+
+(2) 若$AB=\varnothing$且$C\subset A$，则$BC=\varnothing$；
+
+(3) $(A\cup B)-B=A$；
+
+(4) $(A-B)\cup B=A$
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   若事件$ABC=\varnothing$，是否一定有$AB=\varnothing$？
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   请叙述下列事件的对立事件：
+
+(A) $A=$“掷两枚硬币，皆为正面”
+
+(B) $B=$“射击三次，皆命中目标”
+
+(C) $C=$“加工四个零件，至少有一个合格品”
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   证明下列事件的运算公式：
+
+(A) $A=AB\cup A\overline{B}$
+
+(B) $A\cup B=A\cup\overline{A}B$
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+   设 $\mathscr{F}$ 为一事件域，若 $A_n\in\mathscr{F}$，$n=1,2,\cdots$，试证：
+
+(1) $\varnothing\in\mathscr{F}$
+
+(2) 有限并 $\bigcup_{i=1}^{n} A_n \in \mathscr{F}$, $n \geqslant 1$;
+
+(3) 有限交 $\bigcap_{i=1}^{n} A_n \in \mathscr{F}$, $n \geqslant 1$;
+
+(4) 可列交 $\bigcap_{i=1}^{\infty} A_n \in \mathscr{F}$;
+
+(5) 差运算 $A_1 - A_2 \in \mathscr{F}$.
+\end{question}
+\vfill
+
+\subsection{概率的定义及其确定方法}
+% 1
+\begin{question}[index=1]
+   对于组合数${n }{ r}$，证明：
+
+(1) $\binom{n}{r} = \binom{n}{n-r}$;
+
+(2) $\binom{n}{r} = \binom{n-1}{ r-1} + \binom{n-1}{r}$;
+
+(3) $\binom{n}{0} + \binom{n }{ 1} + \cdots + \binom{n }{ n} = 2^n$;
+
+(4) $\binom{n }{ 1} + 2\binom{n }{ 2} + \cdots + n\binom{n }{ n} = n2^{n-1}$;
+
+(5) $\binom{a }{ 0}\binom{b }{ n} + \binom{a }{ 1}\binom{b }{ n-1} + \cdots + \binom{a }{ n}\binom{b }{ 0} = \binom{a+b }{ n}$, $n = \min\{a, b\}$;
+
+(6) $\binom{n }{ 0}^2 + \binom{n }{ 1}^2 + \cdots + \binom{n }{ n}^2 = \binom{2n }{ n}$.
+\end{question}
+\vfill
+\newpage
+
+% 2
+\begin{question}
+   抛三枚硬币，求至少出现一个正面的概率.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   任取两个正整数，求它们的和为偶数的概率.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   掷两颗骰子，求下列事件的概率：
+
+(1) 点数之和为 6;
+
+(2) 点数之和不超过 6;
+
+(3) 至少有一个 6 点.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   考虑一元二次方程 $x^2 + Bx + C = 0$，其中 $B, C$ 分别是将一颗骰子接连掷两次先后出现的点数，求该方程有实根的概率 $p$ 和有重根的概率 $q$.
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+   从一副 52 张的扑克牌中任取 4 张，求下列事件的概率：
+
+(1) 全是黑桃;
+
+(2) 同花;
+
+(3) 没有两张同一花色;
+
+(4) 同色.
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   设 9 件产品中有 2 件不合格品，从中不返回地任取 2 件，求取出的 2 件中全是合格品、仅有一件合格品和没有合格品的概率各为多少?
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+   口袋中有 7 个白球、3 个黑球，从中任取两个，求取到的两个球的颜色
+
+(1) 相同的概率;
+
+(2) 不同的概率.
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   甲口袋有5个白球、3个黑球，乙口袋有4个白球、6个黑球。从两个口袋中各取一球，求取到的两个球颜色相同的概率是多少？
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+   从$n$个数$1,2,\cdots,n$中任取2个，问其中一个小于$k(1<k<n)$，另一个大于$k$的概率是多少？
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   口袋中有10个球，分别标有号码1到10，现从中不回地任取4个，记下取出球的号码，试求：
+
+(1) 最小号码为5的概率；
+
+(2) 最大号码为5的概率
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   掷三颗骰子，求以下事件的概率：
+
+(1) 所得的最大点数小于等于5;
+
+(2) 所得的最大点数等于5.
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   把10本书任意地放在书架上,求其中指定的4本书放在一起的概率.
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+   $n$个人随机地围一圈桌而坐,求甲、乙两人相邻而坐的概率.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   同时掷5枚骰子,观察点数,试证明:
+
+(1) $P$(每枚都不一样)=0.0926;
+
+(2) $P$(一对)=0.4630;
+
+(3) $P$(两对)=0.2315;
+
+(4) $P$(三枚一样)=0.1543;
+
+(5) $P$(四枚一样)=0.0193;
+
+(6) $P$(五枚一样)=0.0008.
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+   一个人把六根草紧握在手中,仅露出它们的头和尾,然后随机地把六个头两两相接,六个尾也两两相接.求放开手后六根草恰巧连成一个环的概率.
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+   把$n$个“0”与$n$个“1”随机地排列,求没有两个“1”连在一起的概率.
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+   设10件产品中有2件不合格品,从中任取4件,设其中不合格品数为$X$,求$X$的概率分布.
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   $n$个男孩$m$个女孩$(m\leq n+1)$随机地排成一排,求试任意两个女孩都不相邻的概率.
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+   将3个球随机地放入4个杯子中去,求中球中的最大个数$X$的概率分布.
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   将12个球随机地放入3个盒子中,试求第一个盒子中有3个球的概率.
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+   将$n$个完全相同的球(这时也称球是不可辨的)随机地放入$N$个盒子中,试求:
+
+(1) 某个指定的盒子中恰好有$k$个球的概率;
+
+(2) 恰好有$m$个空盒的概率;
+
+(3) 某指定的$m$个盒子中恰好有$j$个球的概率.
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   在区间$(0,1)$中随机地取两个数,求事件“两数之和小于$7/5$”的概率.
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+   甲乙两艘轮船驶向一个不能同时停泊两艘轮船的码头,它们在一昼夜内到达的时间是等可能的.如果甲船的停泊时间是一小时,乙船的停泊时间是两小时,求它们中任何一艘都不需要等候码头空出的概率是多少?
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+   在平面上画有间隔为$d$的等距平行线,向平面任意投掷一个边长为$a,b,c$(均小于$d$)的三角形,求三角形与平行线相交的概率.
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+   在半径为$R$的圆内画平行弦,如果这些弦与垂直于弦的直径的交点在该直径上的位置是等可能的,即交点在直径上一个区间的可能性与此区间的长度成比例,求任意画弦的长度大于$R$的概率.
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+   设一个质点落在 $xOy$ 平面上由 $x$ 轴、$y$ 轴及直线 $x+y=1$ 所围成的三角形内,而落在此三角形内各点处的可能性相等,即落在此三角形内任何区域上的概率与该区域的面积成正比,试求此质点的位置满足 $y<2x$ 的概率是多少.
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+   设 $a>0$, 任意两数 $x,y$, 且 $0<x<a$, $0<y<a$, 试求 $xy<a^2/4$ 的概率.
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+   用主观方法确定,大学生中戴眼镜的概率是多少?
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+   用主观方法确定,学生中考试作弊的概率是多少?
+\end{question}
+\vfill
+\newpage
+
+
+
+\subsection{概率的性质}
+% 1
+\begin{question}[index=1]
+   设事件$A$和$B$互不相容,且$P(A)=0.3,P(B)=0.5$,求以下事件的概率:
+
+(1) $A$与$B$中至少有一个发生;
+
+(2) $A$和$B$都发生;
+
+(3) $A$发生但$B$不发生.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设$P(AB)=0$,则下列说法哪些是正确的?
+
+(1) $A$和$B$不相容;
+
+(2) $A$和$B$相容;
+
+(3) $AB$是不可能事件;
+
+(4) $AB$不一定是不可能事件;
+
+(5) $P(A)=0$,或$P(B)=0$;
+
+(6) $P(A-B)=P(A)$.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+   一批产品分一、二、三级,其中一级品是二级品的三倍,三级品是二级品的一半,从这批产品中随机地抽取一件,试求取到三级品的概率.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   从0,1,2,……,9等十个数字中任意选出三个不同的数字,试求下列事件的概率:
+
+(1) $A_1=\{\text{三个数字中不含0和5}\}$;
+
+(2) $A_2=\{\text{三个数字中不含0或5}\}$;
+
+(3) $A_3=\{\text{三个数字中含0但不含5}\}$.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   某城市中共发行3种报纸A, B, C.在这城市的居民中有25\%订阅A报、20\%订阅B报、15\%订阅C报、10\%同时订阅A报B报、8\%同时订阅A报C报、5\%同时订阅B报C报、3\%同时订阅A, B, C报.求以下事件的概率:
+
+(1) 只订阅A报的;
+
+(2) 只订阅一种报纸的;
+
+(3) 至少订阅一种报纸的;
+
+(4) 不订阅任何一种报纸的.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   某工厂一个班组共有男工9人、女工5人,现要选出3个代表,问选的3个代表中至少有1个女工的概率是多少?
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+   一赌徒认为掷一颗骰子4次至少出现一次6点与掷两颗骰子24次至少出现一次双6点的机会是相等的, 你认为如何?
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   从数字 $1,2, \cdots, 9$ 中可重复地任取 $n$ 次, 求 $n$ 次所取数字的乘积能被 10 整除的概率.
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   口袋中有 $n-1$ 个黑球和 1 个白球, 每次从口袋中随机地摸出一球, 并换入一个黑球.问第 $k$ 次摸球时, 摸到黑球的概率是多少?
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+   若 $P(A)=1$, 证明: 对任一事件 $B$, 有 $P(A B)=P(B)$.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   掷 $2 n+1$ 次硬币, 求出现的正面数多于反面数的概率.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   有三个人, 每个人都以同样的概率 $1 / 5$ 被分配到 5 个房间中的任一间中, 试求:
+
+(1) 三个人都分配到同一个房间的概率;
+
+(2) 三个人分配到不同房间的概率.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   一间宿舍内住有 5 位同学, 求他们之中至少有 2 个人的生日在同一个月份的概率.
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   某班 $n$ 名战士各有 1 支枪供个人保管使用的枪, 这些枪的外形完全一样, 在一次夜间紧急集合中, 每人随机地取了 1 支枪, 求至少有 1 人拿到自己的枪的概率.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   设 $A, B$ 是两事件, 且 $P(A)=0.6, P(B)=0.8$, 问:
+
+(1) 在什么条件下 $P(A B)$ 取到最大值, 最大值是多少?
+
+(2) 在什么条件下 $P(A B)$ 取得最小值, 最小值是多少?
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+   已知事件 $A, B$ 满足 $P(A B)=P(\bar{A} \cap \bar{B})$, 记 $P(A)=p$, 试求 $P(B)$.
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+   已知 $P(A)=0.7, P(A-B)=0.4$, 试求 $P(\overline{AB})$.
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   设 $P(A)=\alpha, P(B)=1-\alpha$, 试证 $P(A B)=P(\overline{A} \cap \overline{B})$.
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+   对任意的事件 $A, B, C$, 证明:
+
+(1) $P(A B)+P(A C)-P(B C) \leqslant P(A)$;
+
+(2) $P(A B)+P(A C)+P(B C) \geqslant P(A)+P(B)+P(C)-1$.
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   设 $A, B, C$ 为三个事件, 且 $P(A)=a, P(B)=2 a, P(C)=3 a, P(A B)=P(A C)=P(B C)=b$. 证明: $a \leqslant 1 / 4, b \leqslant 1 / 4$.
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+   设事件 $A, B, C$ 的概率都是 $1 / 2$, 且 $P(A B C)=P(\overline{A} \cap \overline{B} \cap \overline{C})$, 证明:$2 P(A B C)=P(A B)+P(A C)+P(B C)-\frac{1}{2}$.
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+   证明:
+
+(1) $P(A B) \geqslant P(A)+P(B)-1$;
+
+(2) $P\left(A_{1} A_{2} \cdots A_{n}\right) \geqslant P\left(A_{1}\right)+P\left(A_{2}\right)+\cdots+P\left(A_{n}\right)-(n-1)$.
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   证明:
+
+$\left|P(A B)-P(A) P(B)\right| \leqslant \frac{1}{4} .$
+\end{question}
+\vfill
+\newpage
+
+
+\subsection{条件概率}
+
+
+% 1
+\begin{question}[index=1]
+   某班级学生的考试成绩数学不及格的占8\%，语文不及格的占5\%，这两门都不及格的占2\%。
+
+(1) 已知一学生数学不及格，他语文也不及格的概率是多少？
+
+(2) 已知一学生语文不及格，他数学也不及格的概率是多少？
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设一批产品中一、二、三等品各占60\%，35\%，5\%，从中任意取出一件，结果不是三等品，求取到的是一等品的概率
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   掷两颗骰子，以$A$记事件“两颗点数之和为10”，以$B$记事件“第一颗点数小于第二颗点数”，试求条件概率$P(A|B)$和$P(B|A)$
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   设某种动物由出生到10岁的概率为0.8，而活到15岁的概率为0.5。问现年为10岁的这种动物能活到15岁的概率是多少？
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   设10件产品中有3件不合格品，从中任取两件，已知其中一件是不合格品，求另一件也是不合格品的概率
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   设$n$件产品中有$m$件不合格品，从中任取两件，已知两件中有一件是合格品，求另一件也是合格品的概率
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+   掷一颗骰子两次，以$x$，$y$分别表示先后掷出的点数，记$A=\{x+y<10\},B=\{x>y\}$,求$P(B|A)$，$P(A|B)$
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   已知$P(A)=1/3$，$P(B|A)=1/4$，$P(A|B)=1/6$，求$P(A\cup B)$
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   已知$P(\overline{A})=0.3$，$P(B)=0.4$，$P(A\overline{B})=0.5$，求$P(B|A\cup\overline{B})$
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+   设$A,B$为两事件,$P(A)=P(B)=1/3,P(A|B)=1/6$,求$P(\overline{A}|\overline{B})$.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   口袋中有1个白球,1个黑球.从中任取1个,若取出白球,则试验停止.若取出黑球,则把取出的黑球放回的同时,再加入1个黑球,如此下去,直到取出的是白球为止,试求下列事件的概率:
+
+(1) 取到第$n$次,试验没有结束;
+
+(2) 取到第$n$次,试验恰好结束.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   一盒晶体管中有8只合格品、2只不合格品.从中不返回地一只一只取出,试求第二次取出的是合格品的概率.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   甲口袋有$a$个白球、$b$个黑球,乙口袋有$n$个白球、$m$个黑球.
+
+(1) 从甲口袋任取1个球放入乙口袋,再从乙口袋任取1个球.试求最后从乙口袋取出的是白球的概率;
+
+(2) 从甲口袋任取2个球放入乙口袋,再从乙口袋任取1个球.试求最后从乙口袋取出的是白球的概率.
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   有$n$个口袋,每个口袋中均有$a$个白球、$b$个黑球.从第一个口袋中任取一球放入第二个口袋,再从第二个口袋中任取一球放入第三个口袋,如此下去,从第$n-1$个口袋中任取一球放入第$n$个口袋,最后从第$n$个口袋中任取一球,求此时取到的是白球的概率.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   钥匙掉了,掉在宿舍里、教室里、路上的概率分别是50\%、30\%和20\%,而掉在上述三处地方被找到的概率分别是0.8、0.3和0.1.试求找到钥匙的概率.
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+   两台车床加工同样的零件,第一台出现不合格品的概率是0.03,第二台出现不合格品的概率是0.06,加工出来的零件放在一起,并且已知第一台加工的零件比第二台加工的零件多一倍.
+
+(1) 求任取一个零件是合格品的概率;
+
+(2) 如果取出的零件是不合格品,求它是由第二台车床加工的概率.
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+   有两箱零件,第一箱装50件,其中20件是一等品.第二箱装30件,其中18件是一等品.现从两箱中随意挑出一箱,然后从该箱中先后任取两个零件,试求:
+
+(1) 第一次取出的零件是一等品的概率;
+
+(2) 在第一次取出的是一等品的条件下,第二次取出的零件仍然是一等品的概率.
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   学生在做一道有4个选项的单项选择题时,如果他不知道问题的正确答案,就作随机猜测.现从卷面上看题是答对了,试在以下情况下求学生确实知道正确答案的概率:
+
+(1) 学生知道正确答案和胡乱猜测的概率都是1/2;
+
+(2) 学生知道正确答案的概率是0.2.
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+   已知男人中有5\%是色盲患者,女人中有0.25\%是色盲患者,今从男女比例为22:21的人群中随机地挑选一人,发现恰好是色盲患者,问此人是男性的概率是多少?
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   口袋中有一个球,不知它的颜色是黑的还是白的.现再往口袋中放入一个白球,然后从口袋中任意取出一个,发现取出的是白球,试问口袋中原来那个球是白球的可能性为多少?
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   将$n$根绳子的$2n$个头任意两两相接,求恰好结成$n$个圈的概率.
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+   $m$ 个人相互传球，球从甲手中开始传出，每次传球时，传球者等可能地把球传给其余 $m-1$ 个人中的任何一个。求第 $n$ 次传球时仍由甲传出的概率
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   甲、乙两人轮流掷一颗骰子，甲先掷。每当某人掷出 1 点时，则交给对方掷，否则此人继续掷。试求第 $n$ 次由甲掷的概率
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+   甲口袋有 1 个黑球、2 个白球，乙口袋有 3 个白球。每次从两口袋中各任取一球，交换后放入另一口袋。求交换 $n$ 次后，黑球仍在甲口袋中的概率
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+   假设只考虑天气的两种情况：有雨或无雨。若已知今天的天气情况，明天天气保持不变的概率为 $p$，变的概率为 $1-p$.设第一天无雨，试求第 $n$ 天也无雨的概率
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+   设罐中有 $b$ 个黑球，$r$ 个红球，每次随机取出一个球，取出后将原球放回，再加入 $c$ ($c > 0$) 个同色的球.试证:第$k$次取到黑球的概率为$\frac{b}{b+r},k=1,2,\cdots$
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+  口袋中有$a$个白球,$b$个黑球和$n$个红球,现从中一个一个不返回地取球.试证白球比黑球出现得早的概率为$\frac{a}{a+b}$,与$n$无关.
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+  设$P(A)>0$,证明:$P(B|A)\geqslant 1-\frac{P(\overline{B})}{P(A)}$
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+  若事件$A$与$B$互不相容,且$P(\overline{B})\neq 0$,证明:$P(A|\overline{B})=\frac{P(A)}{1-P(B)}$
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  设$A,B$为任意两个事件,且$A\subset B,P(B)>0$,证明$P(A)\leqslant P(A|B)$.
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+  若$P(A|B)>P(A|\overline{B})$,证明$P(B|A)>P(B|\overline{A})$.
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+  设$P(A)=p$,$P(B)=1-\varepsilon$,证明:$\frac{p-\varepsilon}{1-\varepsilon}\leqslant P(A|B)\leqslant\frac{p}{1-\varepsilon}$
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+  若$P(A|B)=1$,证明:$P(\overline{B}|\overline{A})=1$.
+\end{question}
+\vfill
+\newpage
+
+\subsection{独立性}
+
+% 1
+\begin{question}[index=1]
+   三人独立地破译一个密码，他们能单独译出的概率分别为 $1/5$，$1/4$，$1/3$，求此密码被译出的概率
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   有甲乙两批种子，发芽率分别为 $0.8$ 和 $0.9$，在两批种子中各任取一粒，求：
+
+(1) 两粒种子都能发芽的概率；
+
+(2) 至少有一粒种子能发芽的概率；
+
+(3) 恰好有一粒种子能发芽的概率
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   甲、乙两人独立地对同一目标射击一次，其命中率分别为 $0.8$ 和 $0.7$，现已知目标被击中，求它是甲射中的概率
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   设电路由$A$,$B$,$C$三个元件组成，若元件$A$,$B$,$C$发生故障的概率分别是$0.3$,$0.2$,$0.2$,且各元件独立工作，试在以下情况下，求此电路发生故障的概率:
+
+(1) $A$,$B$,$C$三个元件串联；
+
+(2) $A$,$B$,$C$三个元件并联；
+
+(3) 元件$A$与两个并联的元件$B$及$C$串联
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   在一周内，甲，乙，丙三台机床需维修的概率分别是$0.9$,$0.8$和$0.85$,求一周内
+
+(1) 没有一台机床需要维修的概率；
+
+(2) 至少有一台机床不需要维修的概率；
+
+(3) 至多只有一台机床需要维修的概率
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   设$A_{1}$,$A_{2}$,$A_{3}$相互独立，且$P(A_{i})=2/3$,$i=1,2,3$.试求$A_{1}$,$A_{2}$,$A_{3}$中
+
+(1) 至少出现一个的概率；
+
+(2) 恰好出现一个的概率；
+
+(3) 最多出现一个的概率
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+   若事件$A$与$B$相互独立且互不相容，试求$\text{min}\{P(A),P(B)\}$
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   假设$P(A)=0.4$,$P(A\cup B)=0.9$,在以下情况下求$P(B)$:
+
+(1) $A$,$B$不相容；
+
+(2) $A$,$B$独立；
+
+(3) $A\subset B$
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   设$A$,$B$,$C$两两独立，且$ABC=\emptyset$.
+
+(1) 如果$P(A)=P(B)=P(C)=x$,试求$x$的最大值；
+
+(2) 如果$P(A)=P(B)<1/2$,且$P(A\cup B\cup C)=9/16$,求$P(A)$
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+   事件$A$,$B$独立，两个事件仅$A$发生的概率或仅$B$发生的概率都是$1/4$,求$P(A)$及$P(B)$
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   一实习生使用同一台机器接连独立地制造$3$个同种零件，第$i$个零件是不合格品的概率为$p_{i}=1/(i+1)$,$i=1,2,3$,以$X$表示$3$个零件中合格品的个数，求$P(X\leq2)$
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   每门高射炮击中飞机的概率为$0.3$,独立同时射击时，要以$99\%$的把握击中飞机，需要几门高射炮？
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   投掷一枚骰子，问需要投掷多少次，才能保证至少有一次出现点数为$6$的概率大于$1/2$？
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   一射手对同一目标独立地进行四次射击，若至少命中一次的概率为$80/81$,试求该射手进行一次射击的命中率
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   每次射击命中率为$0.5$,试求：射击多少次才能使至少击中一次的概率不小于$0.95$？
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+   设猎人在距离猎物$100$米处对猎物打第一枪，命中猎物的概率为$0.5$.若第一枪未命中，则猎人继续打第二枪，此时猎物与猎人相距$150$米.若第二枪仍未命中，则猎人继续打第三枪，此时猎物与猎人相距$200$米.若第三枪还未命中，则猎物逃脱.假如该猎人命中猎物的概率与距离成反比，试求该猎物被击中的概率
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+   某血库急需AB型血，要从身体合格的献血者中获得，根据经验，每百名身体合格的献血者中只有2名是AB型血的。
+
+（1）求在20名身体合格的献血者中至少有一人是AB型血的概率；
+
+（2）若要以95\%的把握至少能获得一份AB型血，需要多少位身体合格的献血者？
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   一个人的血型为A型，B型，AB型，O型的概率分别为0.37，0.21，0.08，0.34。现任意挑选四个人，试求：
+
+（1）此四人的血型全不相同的概率；
+
+（2）此四人的血型全部相同的概率
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+   甲、乙两选手进行乒乓球单打比赛，已知在每局中甲胜的概率为0.6，乙胜的概率为0.4。比赛可采用三局二胜制或五局三胜制，问哪一种比赛制度对甲更有利？
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   甲、乙、丙三人进行比赛，规定每局两个人比赛，胜者与第三人比赛，依次循环，直至有一人连胜两次为止，此人即为冠军；而每次比赛双方取胜的概率都是1/2，现假定甲、乙两人先比，试求各人得冠军的概率
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   甲、乙两个赌徒在每一局获胜的概率都是1/2。两人约定谁先赢得一定的局数就获得全部赌本。但赌博在中途被打断了，请问在以下各种情况下，应如何合理分配赌本。
+
+（1）甲、乙两个赌徒都各需赢k局才能获胜；
+
+（2）甲赌徒还需赢2局才能获胜，乙赌徒还需赢3局才能获胜；
+
+（3）甲赌徒还需赢$n$局才能获胜，乙赌徒还需赢$m$局才能获胜
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+   一辆重型货车去边远山区送货。修理工告诉司机，由于车上六个轮胎都是旧的，前面两个轮胎损坏的概率都是0.1，后面四个轮胎损坏的概率都是0.2。你能告诉司机，此车在途中因轮胎损坏而发生故障的概率是多少吗？
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   设$0<P(B)<1$，试证事件$A$与$B$独立的充要条件是$P(A | B)=P(A | \overline{B}$)
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+   设$0<P(A)<1$，$0<P(B)<1$，$P(A | B)+P(\overline{A} |\overline{B}) = 1$，试证$A$与$B$独立
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+   若$P(A)>0$，$P(B)>0$，如果$A, B$相互独立，试证$A, B$相容
+\end{question}
+\vfill
+
+\newpage

@@ -1,0 +1,614 @@
+\section{Cache}
+% 1
+\begin{question}[index=1]
+下列对 Cache 的表述中，通常是正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  指令 Cache 往往比数据 Cache 具备更强的空间局部性 
+  \item  由于空间局部性，增加 Cache 块大小通常会导致更高的命中率 
+  \item  写回 Cache 的写操作少于写直达 Cache 
+\end{choices}
+\begin{choices}
+  \item  III
+  \item  I、II
+  \item  II、III
+  \item  I、II 和 III
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下面关于计算机 Cache 的论述中，正确的是\pp 
+
+\begin{choices}
+  \item  Cache 位于主辅存之间，缓存辅存数据
+  \item  Cache 替换时的单位为字节
+  \item  无论何时，Cache 中的信息一定与主存中的信息一致
+  \item  Cache 的命中率必须很高，一般要达到90\%以上
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列场景下, Cache 的作用发挥较好的是\pp 
+
+\begin{choices}
+  \item  不含有过多的中断操作
+  \item  访问的数据大多在外存中
+  \item  有大量循环语句和数组顺序访问
+  \item  各指令相关度不高
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+设CPU发送指令和数据地址到存储器需1 个时钟周期，存储器收到CPU信息到传出数据需7 个时钟周期，总线上每传送1 次数据需1 个时钟周期。若Cache 块大小为32B，存取宽度和总 线宽度都为4B，则读一次Cache 块至少要\pp 个时钟周期
+
+\begin{choices}
+  \item  40
+  \item  64
+  \item  72
+  \item  160
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+Cache 采用全相联映射方式，共 16 行，能存放 8MB 的数据，主存容量为 128MB。Cache 的读写时间为 5ns，主存读写时间为 100ns，平均访问时间为 6ns，则 Cache 的命中率为\pp 
+
+\begin{choices}
+  \item  99\%
+  \item  98\%
+  \item  97\%
+  \item  96\%
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+在CPU执行一段程序的过程中，共访存1000次，其中Cache 命中950次。设Cache存取周期 为10ns，主存存取周期为120ns，则Cache-主存系统的效率是\pp 
+
+\begin{choices}
+  \item  62\%
+  \item  62.5\%
+  \item  90\%
+  \item  90.5\%
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+假设 Cache 的读写速度是主存的10倍，命中率为90\%，则使用 Cache 能使存储器的读写速度 提高\pp 倍
+
+\begin{choices}
+  \item  9
+  \item  10
+  \item  1.19
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+Cache 的存储时间是 50ns，主存的存储时间是 800ns，若平均访问时间不超过 70ns，则 Cache 的命中率至少为\pp 
+
+\begin{choices}
+  \item  99\%
+  \item  97.5\%
+  \item  95.5\%
+  \item  90\%
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+以下方法中对于提高 Cache 命中率没有效果的是\pp 
+
+\begin{choices}
+  \item  增加 Cache容量
+  \item  增加主存容量
+  \item  对程序优化编译
+  \item  采用合适的地址映像方式
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+一台计算机有两级 Cache，在访问中依次通过两级 Cache，某程序在执行过程中访存1000次， 其中访问第1级Cache时有40次不命中，接着再通过第2级Cache，仍然有10次不命中，则 总命中率是\pp 
+
+\begin{choices}
+  \item  99\%
+  \item  90\%
+  \item  96\%
+  \item  75\%
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+某计算机主存地址32位，按字节编址，采用二级Cache，L1为数据Cache，L2为指令Cache。 主存块大小64B，Cache与主存为直接映射方式，采用写回法和随机替换策略，每个Cache都 有64行，两个Cache大小与映射方式均相同。此二级Cache的容量至少有\pp 
+
+\begin{choices}
+  \item  8512B
+  \item  8544B
+  \item  8512bit
+  \item  8544bit
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+某计算机主存地址 32 位, 按字节编址, Cache 与主存为全相联映射方式。主存块大小为 4B, 采用写回法(WriteBack)和随机替换策略, 则能存放 64KB 数据的 Cache 的总容量至少有 \pp  位
+
+\begin{choices}
+  \item  512K
+  \item  1024K
+  \item  2048K
+  \item  64K
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+Cache 采用 8 路组相联映射方式，共有 64 块。若主存有 16K 块，按字节编址，主存块大小为 256B，则 Cache 标记的位数为\pp 
+
+\begin{choices}
+  \item  7
+  \item  8
+  \item  10
+  \item  11
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+在同一个 Cache 里，有 3 种映射方式可以采用，总体上发生冲突概率最小的是\pp 
+
+\begin{choices}
+  \item  直接映射
+  \item  全相联映射
+  \item  组相联映射
+  \item  都一样
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+若主存按字节编址，主存块大小为32B，Cache 共有64 行，主存和 Cache 间采用直接映射方式， 编号都从0 开始。则主存第2123 号单元（十进制）对应的Cache 行号是\pp 
+
+\begin{choices}
+  \item  0
+  \item  1
+  \item  2
+  \item  3
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+某计算机 Cache 容量为 1KB, 采用 4 路组相联映射方式, 主存容量为 1MB, 每个主存块大小为 32 字节, 按字节编址。若 CPU 访问主存地址 819A7H 单元且 Cache 命中, 则该单元位于 Cache 组号是\pp 
+
+\begin{choices}
+  \item  2
+  \item  5
+  \item  10
+  \item  13
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+假设在一个 Cache 中共有 $M$ 块，每 $K$ 块组成一个组，那么以下叙述正确的是\pp 
+
+\begin{choices}
+  \item  如果 $K=1$，则该 Cache 是直接映射 Cache
+  \item  如果 $K=1$，则该 Cache 是全相联映射 Cache
+  \item  如果 $K=M$，则该 Cache 是直接映射 Cache
+  \item  如果 $K>1$ 且 $K<M$，那么这是 $M/K$-路的组相联映射 Cache
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+一个八路组相联 Cache 共有64 块，主存共有8192 块，每块64 个字节，按字节编址，那么主存 地址的标记$x$、组号$y$ 和块内地址$z$ 分别是\pp 
+
+\begin{choices}
+  \item  $x=4$, $y=3$, $z=6$
+  \item  $x=1$, $y=6$, $z=6$
+  \item  $x=10$, $y=3$, $z=6$
+  \item  $x=7$, $y=6$, $z=6$
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+命中率高且电路实现简单的 Cache 与内存映射方式的是\pp 
+
+\begin{choices}
+  \item  全相联映射
+  \item  直接映射
+  \item  组相联映射
+  \item  哈希映射
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+保持 Cache 块大小和数量不变的前提下，将 Cache 相联度提高一倍，可能会发生的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  减少 Cache 访问时间 
+  \item  增加 Cache 块偏移量需要的位数 
+  \item  减少索引需要的位数 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  III
+  \item  I、II
+  \item  II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+组相联映射和全相联映射通常适合于\pp 
+
+\begin{choices}
+  \item  小容量 Cache
+  \item  大容量 Cache
+  \item  小容量 ROM
+  \item  大容量 ROM
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+假设有一个块数为 4 的 Cache, 采取全相联映射。起初 Cache 中内容为空, 接下来 CPU 连续访问了以下主存块 (均为十进制): 1, 2, 3, 4, 5, 4, 2, 3, 5, 1。当 Cache 采取 LRU 替换策略时, 命中率为 \pp 
+
+\begin{choices}
+  \item  20\%
+  \item  30\%
+  \item  40\%
+  \item  50\%
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+在不同情况下，需要采用适合的 Cache 写策略。（1）主要运行访问密集型应用，其中包含写操作。（2）安全性要求很高，不允许有任何数据不一致的情况发生。这两种情况中，更适合的写策略分别是\pp 
+
+\begin{choices}
+  \item  写回法，全写法
+  \item  全写法，写回法
+  \item  写回法，写回法
+  \item  全写法，全写法
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+关于 Cache 的全写法（写直达法）和写回法这两种写策略，以下说法正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  采用写回法时，只有在第一次写入 Cache 时需要写入主存 
+  \item  采用全写法时，写命中时则同时写 Cache 和辅存 
+  \item  采用写回法时，每块 Cache 都需要多加一位辅助位 
+\end{choices}
+\begin{choices}
+  \item  仅I、III
+  \item  仅II
+  \item  仅III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+写直达法可以有效地保持主存和 Cache 一致性，但是写操作将花费大量的时间，这个问题的一 种解决方法是\pp 
+
+\begin{choices}
+  \item  采用写回机制
+  \item  采用写缓冲
+  \item  采用 victim Cache
+  \item  采用组相联映射
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+  某16位计算机存储器按字节编址，主存容量为16MB，Cache容量为32KB，采用4路组相联映射方式。Cache 和主存间的块大小为32B，请回答下列问题：
+
+(1) 为了实现映射，主存地址应划分为哪几个字段？各字段长度分别为多少位？
+
+(2) CPU 访问主存单元 053070H 时，可能命中的 Cache 组号是多少？所命中的 Cache 行标记字段的值是多少？
+
+(3) 若 int 型一维数组 A 存放在主存单元 000050H 开始的连续的 4KB 空间中，CPU 依次读出数组 A 中的所有元素，此时 Cache 的命中率是多少？
+
+(4) 相对于全写法写策略，简述写回法写策略的优点
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+  设某32位计算机存储器按字节编址，主存容量为16MB，Cache的容量为16KB，每块为16个 字。已知Cache速度是主存速度的5倍，现要设计一个2路组相联的Cache，请回答下列问题： 
+
+(1) 写出主存地址字段中各段的位数。 
+
+(2) 设Cache 初态为空，主存依次从0，1，2，…，159号字中读出160个字（一次读出一个 字），按此次序重复读5次，系统的效率是多少？ 
+
+(3) 该Cache采用LRU替换算法和写回法，一行Cache需要多少辅助位？
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+  设32位计算机的主存容量为1GB，存储器按字节编址，Cache容量32KB，每块32B，Cache按照4路组相联方式组织。请回答下列问题：
+
+(1) 写出访问 Cache 时, 主存的地址格式划分。
+
+(2) 假设 CPU 访问主存地址 234567H, 请说明该地址对应的组号和块内地址。
+
+(3) 若 Cache 的每一行 (块) 有 1 位有效位, 1 位修改位, 不考虑替换位, 则计算 Cache 存储器的总容量
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+  一个直接映射的 Cache 有 128 个字块，主机内存包含 16K 个字块，每个块有 16 个字，访问 Cache 的时间是 10ns，填充一个 Cache 字块的时间是 200ns，Cache 的初始状态为空。
+
+(1) 如果按字寻址, 请定义主存地址字段格式, 给出各字段的位宽。
+
+(2) CPU 从主存中依次读取位置 16$\sim* $210 的字, 循环读取 10 次, 则访问 Cache 的命中率是多少?
+
+(3) 10 次循环中, CPU 平均每次循环读取的时间是多少?
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}
+  某高级语言语句 “for(i=0; i<N; i++) sum=sum+a[i]," 其中 N=100, 假定数组 a 中每个元素都是 int 类型, 依次连续存放在首地址为 0x0000 0800 的内存区域中, sizeof(int)=4。运行上述代码的处理器带有一个数据库容量为 64KB 的 data Cache, 其主存块大小为 256B, 采用直接映射、随机替换和直写 (Write Through) 方式; 可寻址的最大主存地址空间为 4GB, 配置的主存容量为 2GB, 按字节编址。请回答下列问题:
+
+(1) 主存地址至少占几位?
+
+(2) data Cache 共有多少行? 主存地址如何划分?
+
+(3) 数组 a 占用几个主存块? 所存放的主存块号分别是什么?
+
+(4) 在访问数组 a 的过程中数据的缺失率为多少?
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+  以下是计算两个向量点积的程序段:
+\VerbatimInput[fontsize=\small]{codes/code3.6.31.txt}
+请回答下列问题:
+
+(1) 访问数组 x 和 y 的时间局部性和空间局部性如何?
+
+(2) 假定数据 Cache 采用直接映射方式, 数据区容量为 32 字节, 每个主存块大小为 16 字节; 编译器将变量 sum 和 i 分配在寄存器中, 数组 x 存放在 0000 0040H 开始的 32 字节的连续存储区中, 数组 y 则紧跟在 x 后进行存放。该程序数据访问的命中率是多少? 要求说明每次访问时 Cache 的命中情况。
+
+(3) 将上述 (2) 中的数据 Cache 改用 2-路组相联映射方式, Cache 采用 LRU 替换策略, 块大小改为 8 字节, 其他条件不变。则该程序数据访问的命中率是多少?
+
+(4) 在上述 (2) 中条件不变的情况下, 将数组 x 定义为 float[12], 则数据访问的命中率是多少?
+\end{question}
+\vfill
+\newpage
+
+% 32
+\begin{question}
+(2009)某计算机的Cache 共有 16 块，采用 2 路组相联映射方式(即每组 2 块)。每个主存块大小为 32B，按字节编址。主存 129 号单元所在主存块应装入到的 Cache 组号是\pp 
+
+\begin{choices}
+  \item  0
+  \item  1
+  \item  4
+  \item  6
+\end{choices}
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+(2009)假设某计算机的存储系统由Cache 和主存组成，某程序执行过程中访存 1000 次，其中 访问 Cache 缺失（未命中）50 次，则 Cache 的命中率是\pp 
+
+\begin{choices}
+  \item  5\%
+  \item  9.5\%
+  \item  50\%
+  \item  95\%
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+(2012)假设某计算机按字编址，Cache 有 4 个行， Cache 和主存之间交换的块大小为 1 个字。 若 Cache 的内容初始为空，采用 2 路组相联映射方式和 LRU 替换策略。访问的主存地址依次为 0, 4, 8, 2, 0, 6, 8, 6, 4, 8 时，命中 Cache 的次数是\pp 
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+(2014)采用指令 Cache 与数据 Cache 分离的主要目的是\pp 
+
+\begin{choices}
+  \item  降低 Cache 的缺失损失
+  \item  提高 Cache 的命中率
+  \item  降低 CPU 平均访存时间
+  \item  减少指令流水线资源冲突
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 36
+\begin{question}
+(2015)假定主存地址为32位，按字节编址，主存和Cache 之间采用直接映射方式，主存块大 小为4个字，每字32位，采用回写(Write Back)方式，则能存放4K字数据的Cache 的总容量 的位数至少是\pp 
+
+\begin{choices}
+  \item  146K
+  \item  147K
+  \item  148K
+  \item  158K
+\end{choices}
+\end{question}
+\vfill
+
+% 37
+\begin{question}
+(2016)有如下C语言程序段，若数组a及变量k均为int型，int型数据占4B，数据Cache采用直接映射方式、数据区大小为1KB、块大小为16B，该程序段执行前Cache为空，则该程序段执行过程中访问数组a的Cache缺失率约为\pp 
+\VerbatimInput[fontsize=\small]{codes/code3.6.37.txt}
+\begin{choices}
+  \item  1.25\%
+  \item  2.5\%
+  \item  12.5\%
+  \item  25\%
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+(2021)若计算机主存地址为32位，按字节编址，Cache 数据区大小为32KB，主存块大小为 32B，采用直接映射方式和回写(Write Back)策略，则Cache行的位数至少是\pp 
+
+\begin{choices}
+  \item  275
+  \item  274
+  \item  258
+  \item  257
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+  (2010)某计算机的主存地址空间大小为256MB，按字节编址。指令Cache 和数据 Cache 分离， 均有8 个Cache 行，每个Cache 行大小为64B，数据 Cache 采用直接映射方式。现有两个功能 相同的程序A 和B，其伪代码如下：
+\VerbatimInput[fontsize=\small]{codes/code3.6.39.txt}
+假定 int 类型数据用 32 位补码表示，程序编译时 i、j、sum 均分配在寄存器中，数组 a 按行优先方式存放，其首地址为 320(十进制数)。请回答下列问题，要求说明理由或给出计算过程。
+
+(1) 若不考虑用于 Cache 一致性维护和替换算法的控制位，则数据 Cache 的总容量为多少?
+
+(2) 数组元素 a[0][31] 和 a[1][1]各自所在的主存块对应的 Cache 行号分别是多少 (Cache 行号从 0 开始)?
+
+(3) 程序A 和B 的数据访问命中率各是多少？哪个程序的执行时间更短?
+\end{question}
+\vfill
+\newpage
+
+% 40
+\begin{question}
+  (2012)假定某计算机的CPU主频为80MHz，CPI为4，平均每条指令访存1.5次，主存与Cache 之间交换的块大小为16B，Cache的命中率为99\%，存储器总线宽带为32位。请回答下列问题：
+
+(1) 该计算机的MIPS数是多少？平均每秒Cache缺失的次数是多少？在不考虑DMA传送的 情况 下，主存带宽至少达到多少才能满足CPU的访存要求？ 
+
+(2) 假定在Cache缺失的情况下访问主存时，存在0.0005\%的缺页率，则CPU平均每秒产生多 少次缺页异常？若页面大小为4KB，每次缺页都需要访问磁盘，访问磁盘时DMA传送采用 周期挪用方式，磁盘I/O接口的数据缓冲寄存器为32位，则磁盘I/O接口平均每秒发出的 DMA请求次数至少是多少？ 
+
+(3) CPU和DMA控制器同时要求使用存储器总线时，哪个优先级更高？为什么？ 
+
+(4) 为了提高性能，主存采用4体低位交叉存储模式，工作时每1/4个存储周期启动一个体。若 每个体的存储周期为50ns，则该主存能提供的最大带宽是多少？
+\end{question}
+\vfill
+\newpage
+
+% 41
+\begin{question}
+  (2013)某32位计算机，CPU主频为800MHz，Cache命中时的CPI为4，Cache块大小为32字节；主存采用8体交叉存储方式，每个体的存储字长为32位、存储周期为40ns；存储器总线宽度为32位，总线时钟频率为200MHz，支持突发传送总线事务。每次读突发传送总线事务的过程包括：送首地址和命令、存储器准备数据、传送数据。每次突发传送32字节，传送地址或32位数据均需要一个总线时钟周期。请回答下列问题，要求给出理由或计算过程。
+
+(1) CPU 和总线的时钟周期各为多少？总线的带宽（即最大数据传输率）为多少？
+
+(2) Cache 缺失时，需要用几个读突发传送总线事务来完成一个主存块的读取？
+
+(3) 存储器总线完成一次读突发传送总线事务所需的时间是多少？
+
+(4) 若程序BP执行过程中，共执行了100条指令，平均每条指令需进行1.2次访存，Cache 缺失率为5\%，不考虑替换等开销，则BP的CPU执行时间是多少？
+\end{question}
+\vfill
+\newpage
+
+% 42
+\begin{question}
+  (2014)假设对于计算机M和程序P的机器代码，M采用页式虚拟存储管理；P开始执行时， (R1) = (R2) = 0，(R6) = 1000，其机器代码已调入主存但不在Cache中；数组A未调入主存，且所 有数组元素在同一页，并存储在磁盘同一个扇区。请回答下列问题并说明理由。
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+% colspec = {c c}
+}
+编号 & 地址 & 机器代码 & 汇编代码 & 注释 \\
+1 & 08048100H & 00022080H & loop:ssl R4,R2,2 & (R2) $<<$ 2 → R4 \\
+2 & 08048104H & 00083020H & add R4,R4,R3 & (R4)+(R3)→R4 \\
+3 & 08048108H & 83850000H & load R5,0(R4) & ((R4)+0)→R5 \\
+4 & 0804810CH & 00250820H & add R1,R1,R5 & (R1)+(R5)→R1 \\
+5 & 08048110H & 20420001H & add R2,R2,1 & (R2)+1→R2 \\
+6 & 08048114H & 1446FFFAH & bnc R2,R6,loop & if(R2)!=R6 goto loop
+\end{tblr}
+\end{center}
+
+(1) P执行结束时，R2的内容是多少?
+
+(2) M 的指令 Cache 和数据 Cache 分离。若指令 Cache 共有 16 行, Cache 和主存交换的块大小为 32 字节, 则其数据区的容量是多少? 若仅考虑程序段 P 的执行, 则指令 Cache 的命中率为多少?
+
+(3) P 在执行过程中, 哪条指令的执行可能发生溢出异常? 哪条指令的执行可能产生缺页异常? 对于数组 A 的访问, 需要读磁盘和 TLB 至少各多少次?
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+  (2020)假定主存地址为32位，按字节编址，指令Cache 和数据 Cache 与主存之间均采用8路 组相联映射方式，直写(Write Through)写策略和LRU替换算法，主存块大小为64B，数据区容 量各为32KB.开始时Cache 均为空。请回答下列问题：
+
+(1) Cache 每一行中标记(Tag)、LRU 位各占几位? 是否有修改位?
+
+(2) 有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code3.6.43.txt}
+若数组s 及其变量k 均为int 型，int 型数据占4B，变量k 分配在寄存器中，数组s 在主存 中的起始地址为0080 00C0H，则该程序段执行过程中，访问数组s 的数据Cache 缺失次数 为多少？
+
+(3)若CPU最先开始的访问操作是读取主存单元00010003H中的指令，简要说明从Cache中 访问该指令的过程，包括Cache缺失处理过程
+\end{question}
+\vfill
+\newpage
+

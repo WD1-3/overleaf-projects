@@ -1,0 +1,6 @@
+struct {
+    int a;
+    char b;
+    short c;
+} record;
+record.a = 273;

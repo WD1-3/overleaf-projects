@@ -1,0 +1,354 @@
+\section{主存储器}
+% 1
+\begin{question}[index=1]
+某计算机的主存容量大小为 128KB
+
+\begin{choices}[label = (\arabic*)]
+  \item 若按字节编址,则MAR和MDR的位数分别是\pp 。  
+  \item 若按字编址,1字=2字节,则MAR和MDR的位数分别是\pp
+\end{choices}
+\begin{choices}
+  \item  17, 8, 16, 16
+  \item  16, 16, 16, 16
+  \item  16, 8, 17, 8,
+  \item  17, 16, 16, 8
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+已知计算机主存由 RAM 和 ROM 共同构成，两者统一编址。某计算机的物理地址为 20 位，按字节编址，ROM 区的地址为 00000H$\sim*$0BFFFH，其余空间均使用 8K×8 位的 RAM 芯片填充，则需要\pp 个这样的 RAM 芯片
+
+\begin{choices}
+  \item  61
+  \item  62
+  \item  122
+  \item  123
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+假设某 CPU 上的地址引脚数为 24, 数据引脚数为 32。若用 256K×16 位的 RAM 芯片组成该机的主存储器, 则最多需要 \pp  片这样的存储芯片
+
+\begin{choices}
+  \item  64
+  \item  128
+  \item  256
+  \item  512
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+若内存地址A000H$\sim*$B7FFH的区间用6块RAM构成，已知存储字长为16位且按字编址，则可 以使用的RAM芯片规格为\pp 
+
+\begin{choices}
+  \item  512×32位
+  \item  2048×16位
+  \item  2048×8位
+  \item  512×16位
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+假设某 32K×32 位的存储器由若干 4K×8 位的芯片组成，以地址总线的高位作为片选，则加在各存储芯片上的片选线是\pp 
+
+\begin{choices}
+  \item  A14$\sim*$A0
+  \item  A11$\sim*$A0
+  \item  A14$\sim*$A12
+  \item  A14$\sim*$A11
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+假设一个64K×8位的存储器，由若干个8K×8位的存储芯片组成。若芯片内各单元连续编址，则地址BA3DH所在芯片的最小地址为\pp 
+
+\begin{choices}
+  \item  A000H
+  \item  B000H
+  \item  0000H
+  \item  000DH
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+当片选信号为110的时候，存储器内的一个8K×8位的存储芯片被选定，则该芯片在存储器中的首末地址为\pp 
+
+\begin{choices}
+  \item  D000H, DFFFH
+  \item  0000H, 1FFFH
+  \item  C000H, DFFFH
+  \item  0000H, DFFFH
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+某容量为 128KB 的存储器由若干 8K×8 位的芯片扩展而成，若其存储字长为 16 位且内存按字 编址，则地址BC2FH 所在芯片的首地址为\pp 
+
+\begin{choices}
+  \item  8000H
+  \item  B000H
+  \item  A000H
+  \item  F000H
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+一个容量为 128KB 的 SRAM 芯片按字长 32 位编址, 其地址范围可从 0000H 到 \pp 
+
+\begin{choices}
+  \item  3FFFH
+  \item  7FFFH
+  \item  7FFFFH
+  \item  3FFFFH
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+关于单体多字存储器，以下选项中不正确的是\pp 
+
+\begin{choices}
+  \item  单体多字存储器主要解决主存容量太小的问题
+  \item  单体多字存储器中，每个存储单元存储多个字
+  \item  指令与数据的连续存放有利于单体多字存储器提高主存的读写速度
+  \item  过多的跳转指令会严重影响单体多字存储器的工作效率
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+关于存储系统，以下选项中正确的是\pp 
+
+\begin{choices}
+  \item  信息按边界存储的含义是存储单元的地址必须是整数
+  \item  单体多字存储器是交叉编址的多模块存储器
+  \item  在交叉编址的多模块存储器中，当连续的 $n$ 次访存操作作用于不同的存储体时，该存储器的存取带宽是单体存储器的 $n$ 倍
+  \item  可以采用增加 Cache 容量的方法提高存储系统的存储容量
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+关于多模块存储器，以下选项中正确的是\pp 
+
+\begin{choices}
+  \item  高位交叉存储器有效的利用了程序的局部性原理
+  \item  多体并行存储器里拥有多个模块，每个模块都有自己的读写控制电路
+  \item  高位交叉存储器是连续编址的多模块存储器，无法提高存取效率
+  \item  低位n体交叉存储器的存取效率一定是单体存储器的n倍
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+某低位交叉存储器有4个模块，存储周期为200ns，存储字长为16位，按字编址，其每个体的 容量是64K×16位。若总线传输周期为50ns，该存储器读取的平均速度为\pp 
+
+\begin{choices}
+  \item  $2 \times 10^{8}$bit/s
+  \item  $3.2 \times 10^{8}$bit/s
+  \item  $2 \times 10^{7}$bit/s
+  \item  $3.2 \times 10^{7}$bit/s
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+一个八体低位交叉存储器，每个存储体的容量为256M×64位，若每个体的存储周期为80ns，那么该存储器能提供的最大带宽是\pp 
+
+\begin{choices}
+  \item  426.67MB/S
+  \item  800MB/S
+  \item  213.33MB/S
+  \item  400MB/S
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+采用四体并行低位交叉存储器，设每个体的存储容量为32K×16位，存取周期为400ns，在下述说法中\pp 是正确的
+
+\begin{choices}
+  \item  在0.1μs内，存储器可向CPU提供64位二进制信息
+  \item  在0.1μs内，每个体可向CPU提供16位二进制信息
+  \item  在0.4μs内，存储器可向CPU提供64位二进制信息
+  \item  在0.4μs内，每个体可向CPU提供32位二进制信息
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+下列有关存储器的描述中，正确答案是\pp 
+
+\begin{choices}
+  \item  Cache 的功能由硬件实现
+  \item  访问外存储器的请求是由 CPU 发出的
+  \item  Cache 与主存统一编址，即主存空间的某一部分属于 Cache
+  \item  多体交叉存储主要解决扩充容量的问题
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  设CPU共有12根地址线，8根数据线。可用存储芯片有：2K×8位的ROM，4K×4位的ROM， 512×8位的RAM。现将主存地址空间的000H$\sim*$7FFH划为系统程序区，800H$\sim*$FFFH划为用户 程序区。请回答以下问题：
+
+(1) 系统程序区需要选用什么芯片? 用户程序区需要选用什么芯片? 各需要多少个?
+
+(2) 写出每个芯片所能表示的主存地址范围
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  某32位计算机，CPU地址总线36位，数据总线32位，存储器按字编址。请回答下列问题：
+
+(1) 该机最大主存容量为多少字节?
+
+(2) CPU 中的 MAR 和 MDR 分别为多少位?
+
+(3) 现有若干个 1M×4 位的 DRAM 芯片, 用于形成该机 512 M×32 位的 RAM 存储区域, 共需要多少片 DRAM 芯片?
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  用若干 8K×8 位的 RAM 设计 8 位字长，容量 32K×8 位的 RAM，说明设计思路并画出电路图
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  在低位四体交叉存储器中, 某段时间内, CPU 访问地址序列依次为 (均为十进制): 14, 13, 27, 2, 16, 48, 15, 30, 22, 13, 12, 8, 3。请问在访问哪些地址时会发生体冲突?
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+  在32位计算机中有一个八模块存储器中，每个的模块按字编址，存取周期为200ns。数据总线 一次传输一个字，且传输周期为25ns。当存储器采用高位交叉方式和低位交叉方式时，读取前 八个字的带宽分别是多少？
+\end{question}
+\vfill\vfill
+
+% 22
+\begin{question}
+(2009)某计算机主存容量为64KB，其中ROM 区为4KB，其余为RAM 区，按字节编址。现 要用2K×8位的ROM 芯片和4K×4位的RAM 芯片来设计该存储器，则需要上述规格的ROM 芯片数和RAM 芯片数分别是\pp 
+
+\begin{choices}
+  \item  1, 15
+  \item  2, 15
+  \item  1, 30
+  \item  2, 30
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+(2010)假定用若干2K×4位的芯片组成一个8K×8位的存储器，则地址0B1FH所在芯片的最小地址是\pp 
+
+\begin{choices}
+  \item  0000H
+  \item  0600H
+  \item  0700H
+  \item  0800H
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+(2011)某计算机存储器按字节编址，主存地址空间大小为64MB，现用4M×8位的RAM芯片 组成32MB的主存储器，则存储器地址寄存器MAR的位数至少是\pp 
+
+\begin{choices}
+  \item  22 位
+  \item  23 位
+  \item  25 位
+  \item  26 位
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+(2015)某计算机使用4 体交叉编址存储器，假定存储器总线上出现的主存地址（十进制）序列 为\allowbreak 8005,\allowbreak 8006,\allowbreak 8007,\allowbreak 8008, \allowbreak 8001,\allowbreak 8002,\allowbreak 8003,\allowbreak 8004,\allowbreak 8000，可能发生访存冲突的地址对是
+
+\begin{choices}
+  \item  8004 和 8008
+  \item  8002 和 8007
+  \item  8001 和 8008
+  \item  8000 和 8004
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+(2016)某存储器容量为64KB，按字节编址，地址4000H～5FFFH为ROM区，其余为RAM区。若采用8K×4位的SRAM芯片进行设计，则需要该芯片的数量是\pp 
+
+\begin{choices}
+  \item  7
+  \item  8
+  \item  14
+  \item  16
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+(2017)某计算机主存按字节编址，由4 个64M×8 位的DRAM 芯片采用交叉编址方式构成， 并与宽度为32 位的存储器总线相连，主存每次最多读写32 位数据。若double 型变量x 的主存 地址为804 001AH，则读取x 需要的存储周期是\pp 
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+(2021)某计算机的存储器总线中有24位地址线和32位数据线，按字编址，字长为32位。如果00 0000H$\sim*$3F FFFFH为RAM区，那么需要512K×8位的RAM芯片数为\pp 
+
+\begin{choices}
+  \item  8
+  \item  16
+  \item  32
+  \item  64
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

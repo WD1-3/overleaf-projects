@@ -1,0 +1,876 @@
+\section{二次型}
+
+\subsection{自测题}
+
+\subsubsection{填空题}
+
+
+% 1
+\begin{question}[index=1]
+  矩阵 $A=\begin{pmatrix}1&-1&2\\-1&1&1\\2&1&2\end{pmatrix}$ 所对应的二次型为 \blankline
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  二次型 $f(x_{1}, x_{2}, x_{3}) = (x_{1}, x_{2}, x_{3}) \begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 1 & 0 & 3 \end{pmatrix}\begin{pmatrix}
+      x_1 \\ x_2\\x_3
+  \end{pmatrix}$ 对应的矩阵是\blankline
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  二次型 $f(x_{1}, x_{2}, x_{3}) = (a_{1}x_{1} + a_{2}x_{2} + a_{3}x_{3})^{2}$ 对应的矩阵是\blankline
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  二次型 $f(x_{1}, x_{2}, x_{3}) = (x_{1} + x_{2})^{2} + (x_{2} - x_{3})^{2} + (x_{3} + x_{1})^{2}$ 的秩为\blankline
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  二次型 $f(x_{1}, x_{2}, x_{3}) = x_{1}^{2} - 3x_{2}^{2} - 2x_{1}x_{2} + 2x_{1}x_{3} - 6x_{2}x_{3}$ 的秩为 \blankline , 正惯性指数是 \blankline
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  设二次型$f(x_{1},x_{2},x_{3},x_{4})$的秩为3，负惯性指数为1，则$f(x_{1},x_{2},x_{3},x_{4})$的规范形为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  已知二次型$f(x_1, x_2, x_3) = a(x_1^2 + x_2^2 + x_3^2) + 4x_1x_2 + 4x_1x_3 + 4x_2x_3$经正交变换$x = Qy$可化成标准形$f(x_1, x_2, x_3) = 6y_1^2$,则$a=$\blankline
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  若二次型 $f(x_{1},x_{2},x_{3})=2x_{1}^{2}+x_{2}^{2}+x_{3}^{2}+2x_{1}x_{2}+tx_{2}x_{3}$ 是正定的, 则 $t$ 的取值范围是\blankline
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  设二次型$f(x_{1},x_{2},x_{3})=x^{\mathrm{T}}Ax$的秩为1,其中$A$为实对称矩阵而且$A$的各行元素之和为3,则$f$在正交变换$x=Qy$下的标准形为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  设$A$是实对称矩阵, 且$A$与$-A$合同, 则$A$的符号差为 \blankline
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  $n$阶实对称矩阵全体按合同关系分类, 共有 \blankline 类; $n$ 阶可逆的实对称矩阵按合同关系分类, 共有 \blankline 类.
+\end{question}
+\vfill
+
+\subsubsection{选择题}
+
+% 1
+\begin{question}[index=1]
+二次型 $f(x_{1}, x_{2}, x_{3}) = (x_{1} + x_{2})^{2}$ 的矩阵为\pp
+
+\begin{choices}
+  \item  $\begin{pmatrix}1 & 2 \\0 & 1\end{pmatrix}$; 
+  \item  $\begin{pmatrix}1 & 2 & 0 \\0 & 1 & 0 \\ 0&0&0\end{pmatrix}$;
+  \item  $\begin{pmatrix}1 & 0 & 0 \\0 & 0 & 0\\ 0&0&0\end{pmatrix}$; 
+  \item  $\begin{pmatrix}1 & 1 & 0 \\1 & 1 & 0 \\0 & 0 & 0\end{pmatrix}$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 2
+\begin{question}
+与矩阵 $A = \begin{pmatrix} 1 & 2 & 0 \\ 2 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$ 合同的矩阵为\pp
+
+\begin{choices}
+  \item  $\begin{pmatrix}1 & 0 & 0 \\0 & 1 & 0 \\0 & 0 & 1\end{pmatrix}$; 
+  \item  $\begin{pmatrix}1 & 0 & 0 \\0 & 1 & 0 \\0 & 0 & -1\end{pmatrix}$; 
+  \item  $\begin{pmatrix}1 & 0 & 0 \\0 & -1 & 0 \\0 & 0 & -1\end{pmatrix}$; 
+  \item  $\begin{pmatrix} -1 & 0 & 0 \\0 & -1 & 0 \\0 & 0 & -1\end{pmatrix}$.
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+设$A=\begin{pmatrix}1&1&1&1\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{pmatrix}$, $B=\begin{pmatrix}4&0&0&0\\0&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix}$, 则$A$与$B$\pp
+
+\begin{choices}
+  \item  合同且相似;
+  \item  合同但不相似;
+  \item  不合同但相似;
+  \item  不合同且不相似.
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+设$A=\begin{pmatrix}1&2\\2&1\end{pmatrix}$, 则下列矩阵中与$A$合同的矩阵为\pp
+
+\begin{choices}
+  \item  $\begin{pmatrix} -2 & 1 \\ 1 & -2 \end{pmatrix}$; 
+  \item  $\begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix}$; 
+  \item  $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$; 
+  \item  $\begin{pmatrix} 1 & -2 \\ -2 & 1 \end{pmatrix}$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+设$A$是$n$阶矩阵,将$A$的第$i$行和第$j$行对换得到$B$,再将$B$的第$i$列和第$j$列对换得到$C$,则$A$与$C$\pp
+
+\begin{choices}
+  \item  等价但不相似;
+  \item  相似但不合同;
+  \item  合同但不相似;
+  \item  相似且合同.
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+设二次型 $f(x_{1}, x_{2}, x_{3})$ 在正交变换 $x = Py$ 下的标准形为 $2y_{1}^{2} + y_{2}^{2} - y_{3}^{2}$, 其中 $P = (p_{1}, p_{2}, p_{3})$, 若 $Q = (p_{1}, -p_{3}, p_{2})$, 则 $f(x_{1}, x_{2}, x_{3})$ 在正交变换 $x = Qy$ 下的标准形为 $\pp$
+
+\begin{choices}
+  \item  $2\,y_{1}^{2}-y_{2}^{2}+y_{3}^{2}$; 
+  \item  $2\,y_{1}^{2}+y_{2}^{2}-y_{3}^{2}$; 
+  \item  $2\,y_{1}^{2}-y_{2}^{2}-y_{3}^{2}$; 
+  \item  $2\,y_{1}^{2}+y_{2}^{2}+y_{3}^{2}$.
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+设二次型 $f(x_{1},x_{2},x_{3})=a(x_{1}^{2}+x_{2}^{2}+x_{3}^{2})+2x_{1}x_{2}+2x_{2}x_{3}+2x_{1}x_{3}$ 的正、负惯性指数分别为 1, 2, 则 \pp 
+
+\begin{choices}
+  \item  $a > 1$; 
+  \item  $a < -2$; 
+  \item  $-2 < a < 1$;
+  \item  $a = 1$ 或 $a = -2$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+二次型 $f(x_{1},x_{2},x_{3})=(x_{1}+x_{2})^{2}+(x_{2}+x_{3})^{2}-(x_{3}-x_{1})^{2}$ 的正惯性指数和负惯性指数依次为\pp
+
+\begin{choices}
+  \item  $2,0$; 
+  \item  $1,1$; 
+  \item  $2,1$; 
+  \item  $1,2$.
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+二次型 $f(x_{1},x_{2},x_{3})=(x_{1}+x_{2})^{2}+(x_{1}+x_{3})^{2}-4(x_{2}-x_{3})^{2}$ 的规范形为\pp
+
+\begin{choices}
+  \item  $y_{1}^{2}+y_{2}^{2}$;
+  \item  $y_{1}^{2}-y_{2}^{2}$;
+  \item  $y_{1}^{2}+y_{2}^{2}-4y_{3}^{2}$;
+  \item  $y_{1}^{2}+y_{2}^{2}-y_{3}^{2}$.
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+设$\boldsymbol{A}$是3阶实对称矩阵, 若$\boldsymbol{A}^{2}+\boldsymbol{A}=2\boldsymbol{E}$, 且$|\boldsymbol{A}|=4$, 则二次型$\boldsymbol{x}^{\mathrm{T}}\boldsymbol{A}\boldsymbol{x}$的规范形为 \pp
+
+\begin{choices}
+  \item  $y_{1}^{2}+y_{2}^{2}+y_{3}^{2}$; 
+  \item  $y_{1}^{2}+y_{2}^{2}-y_{3}^{2}$; 
+  \item  $y_{1}^{2}-y_{2}^{2}-y_{3}^{2}$; 
+  \item  $-y_{1}^{2}-y_{2}^{2}-y_{3}^{2}$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+设3阶实对称矩阵$\boldsymbol{A}$的特征值为2, $-1$, 1, 则二次型$f(x_{1}, x_{2}, x_{3})=x^{\mathrm{T}}\boldsymbol{A}\boldsymbol{x}$的规范形为\pp
+
+\begin{choices}
+  \item  $2\,y_{1}^{2}-y_{2}^{2}+y_{3}^{2}$; 
+  \item  $y_{1}^{2}-y_{2}^{2}+y_{3}^{2}$; 
+  \item  $y_{1}^{2}+y_{2}^{2}-y_{3}^{2}$; 
+  \item  $2\,y_{1}^{2}+y_{2}^{2}-y_{3}^{2}$.
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+二次型 $f(x_1, \cdots, x_n) = x^{\text{T}} A x$ 的矩阵 $A$ 的所有对角元为正是 $f(x_1, \cdots, x_n)$ 为正定的\pp
+
+\begin{choices}
+  \item  充分条件但非必要条件; 
+  \item  必要条件但非充分条件; 
+  \item  充分必要条件; 
+  \item  既不充分也不必要条件.
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+设$A$为$3 \times 2$实矩阵，$r(A)=2$，则以下矩阵中不是正定矩阵的为\pp
+
+\begin{choices}
+  \item  $A^{\mathrm{T}}A$;
+  \item  $AA^{\mathrm{T}}$; 
+  \item  $E+A^{\mathrm{T}}A$; 
+  \item  $E+A A^{\mathrm{T}}$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+二次曲面 $f(x_{1},x_{2},x_{3})=2x_{1}^{2}+2x_{2}^{2}+x_{3}^{2}+2x_{1}x_{2}+4x_{1}x_{3}+4x_{2}x_{3}=1$ 表示 \pp
+
+\begin{choices}
+  \item  椭球面; 
+  \item  单叶双曲面; 
+  \item  双叶双曲面; 
+  \item  柱面.
+\end{choices}
+\end{question}
+\vfill
+
+\subsection{练习题}
+
+% 1
+\begin{question}[index=1]
+  写出下列二次型对应的矩阵.
+
+(1)$f(x_{1},x_{2},x_{3})=x_{1}^{2}+4x_{1}x_{2}+4x_{2}^{2}+2x_{1}x_{3}+x_{3}^{2}+4x_{2}x_{3}$;
+
+(2)$f(x,y,z)=x^{2}+y^{2}-7z^{2}-2xy-4xz-4yz$;
+
+(3)$f(x_{1},x_{2},x_{3})=\boldsymbol{x}^{\mathrm{T}}\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{pmatrix}\boldsymbol{x}$, 其中 $\boldsymbol{x}=(x_{1},x_{2},x_{3})^{\mathrm{T}}$;
+
+(4) $f(x_{1},\cdots,x_{n})=\sum_{i=1}^{n-1}(x_{i}-x_{i+1})^{2}$.
+\end{question}
+\vfill
+\newpage
+
+% 2
+\begin{question}
+设矩阵 $A$ 与 $B$ 合同, 矩阵 $C$ 与 $D$ 合同, 证明 $\begin{pmatrix} A & O \\ O & C \end{pmatrix}$ 与 $\begin{pmatrix} B & O \\ O & D \end{pmatrix}$ 合同.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+设$A,B$均为$n$阶可逆矩阵, 如果$A$与$B$合同, 证明$A^{-1}$与$B^{-1}$也合同.  
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+设$A$为可逆的实对称矩阵, 证明 $A$ 与 $A^{-1}$ 合同.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+将$A$的第$j$行的$k$倍加到第$i$行得$B$, 再将$B$的第$j$列的$k$倍加到第$i$列得$C$, 证明$A$与$C$合同.
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+  用正交变换化下列二次型为标准形, 并写出所用的正交变换.
+
+(1) $f(x_{1},x_{2},x_{3})=2x_{1}^{2}+3x_{2}^{2}+x_{3}^{2}+4x_{1}x_{2}-4x_{1}x_{3}$;
+
+(2) $f(x_{1},x_{2},x_{3},x_{4})=2x_{1}x_{2}-2x_{3}x_{4}$;
+
+(3) $f(x_{1},x_{2},x_{3},x_{4})=2x_{1}x_{2}+2x_{1}x_{3}-2x_{1}x_{4}-2x_{2}x_{3}+2x_{2}x_{4}+2x_{3}x_{4}$.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  已知二次型$f ( \, x _ { 1 } , \, x _ { 2 } , \, x _ { 3 } \, ) = 2 \, x _ { 1 } ^{2} + 3 \, x _ { 2 } ^{2} + 3 \, x _ { 3 } ^{2} + 2 \, a x _ { 2 } x _ { 3 }  ( a > 0 )$通过正交变换化为标准形 $f(x_{1},x_{2},x_{3})=y_{1}^{2}+2y_{2}^{2}+5y_{3}^{2}$, 求参数 $a$ 以及所用的正交变换矩阵.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设二次型 $f(x_{1},x_{2},x_{3})=2x_{1}^{2}-x_{2}^{2}+ax_{3}^{2}+2x_{1}x_{2}-8x_{1}x_{3}+2x_{2}x_{3}$ 在正交变换 $x=Qy$ 下的标准形为 $\lambda_{1}y_{1}^{2}+\lambda_{2}y_{2}^{2}$. 求 $a$ 的值及一个正交矩阵 $Q$.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  设二次型 $f(x_{1},x_{2},x_{3})=\sum_{i=1}^{3}\sum_{j=1}^{3}ijx_{i}x_{j}.$
+
+(1) 求二次型的矩阵;
+
+(2) 求正交变换 $x=Qy$ 化二次型 $f$ 为标准形;
+
+(3) 求 $f(x_{1},x_{2},x_{3})=0$ 的解.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  已知二次型 $f(x_{1},x_{2},x_{3})=3x_{1}^{2}+4x_{2}^{2}+3x_{3}^{2}+2x_{1}x_{3}$.
+
+(1) 求正交变换 $x=Qy$ 化二次型 $f$ 为标准形;
+
+(2) 证明 $\min\limits_{x\neq0}\frac{f(x)}{x^{\mathrm{T}}x}=2$.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  已知二次型$f ( x , \, y , \, z ) = 3 \, x ^{2} + 2 \, y ^{2} + 2 \, z ^{2} + 2 \, x y + 2 \, x z ,$
+
+(1) 用正交变换把二次型 $f(x, y, z)$ 化成标准形, 并写出正交矩阵;
+
+(2) 求函数 $f(x, y, z)$ 在单位球面 $x^2 + y^2 + z^2 = 1$ 上的最大值与最小值.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  设二次型 $f(x_{1},x_{2})=x_{1}^{2}-4x_{1}x_{2}+4x_{2}^{2}$ 经正交变换 $\begin{pmatrix}x_{1} \\ x_{2}\end{pmatrix}=Q\begin{pmatrix}y_{1} \\ y_{2}\end{pmatrix}$ 化为二次型$g ( y _ { 1 } , y _ { 2 } ) = a y _ { 1 } ^{2} + 4 y _ { 1 } y _ { 2 } + b y _ { 2 } ^{2} , ~ ~ ~ \text{其中}~a \geqslant b .$
+
+(1) 求 $a, b$ 的值;
+
+(2) 求正交矩阵 $Q$.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  用配方法化下列二次型为标准形, 并写出所用的可逆线性变换.
+
+(1) $f(x_{1},x_{2},x_{3})=x_{1}^{2}-x_{3}^{2}+2x_{1}x_{2}+2x_{2}x_{3}$;
+
+(2) $f(x_{1},x_{2},x_{3})=x_{1}x_{2}+x_{1}x_{3}+x_{2}x_{3}$;
+
+(3) $f(x_{1},x_{2},x_{3})=2x_{1}^{2}+x_{2}^{2}+4x_{3}^{2}+2x_{1}x_{2}-2x_{2}x_{3}$.
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  设$\alpha=(a_{1},\cdots,a_{n})^{\mathrm{T}}\neq0$, $A=\alpha\alpha^{\mathrm{T}}$, 证明存在可逆线性变换$x=P y$使$f ( \, x _ { 1 } , \, \cdots \, , \, x _ { n } \, ) = x ^{\mathrm { T} } A x = y _ { 1 } ^{2} .$
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  设二次型 $f(x_{1},x_{2},x_{3})=x_{1}^{2}+x_{2}^{2}+x_{3}^{2}+2ax_{1}x_{2}+2ax_{1}x_{3}+2ax_{2}x_{3}$ 经可逆线性变换 $x=Py$ 化为二次型 $g(y_{1},y_{2},y_{3})=y_{1}^{2}+y_{2}^{2}+4y_{3}^{2}+2y_{1}y_{2}$.
+
+(1) 求 $a$ 的值;
+
+(2) 求可逆矩阵 $P$.
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  设实二次型 $f(x_1, x_2, x_3) = (x_1 - x_2 + x_3)^2 + (x_2 + x_3)^2 + (x_1 + ax_3)^2$, 其中 $a$ 是参数.
+
+(1) 求 $f(x_{1},x_{2},x_{3})=0$ 的解;
+
+(2) 求 $f(x_{1},x_{2},x_{3})$ 的规范形.
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  已知 $f(x_{1},x_{2},x_{3})=x_{1}^{2}+2x_{2}^{2}+2x_{3}^{2}+2x_{1}x_{2}-2x_{1}x_{3}$, $g(y_{1},y_{2},y_{3})=y_{1}^{2}+y_{2}^{2}+y_{3}^{2}+2y_{2}y_{3}$.
+
+(1) 求可逆线性变换 $x=P y$, 将 $f(x_{1},x_{2},x_{3})$ 化为 $g(y_{1},y_{2},y_{3})$;
+
+(2) 是否存在正交变换 $x=Qy$, 将 $f(x_1,x_2,x_3)$ 化为 $g(y_1,y_2,y_3)$.
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+  问下列哪些矩阵是等价的, 相似的, 合同的?
+
+(1) $\begin{pmatrix}1 & 1 \\ 1 & 1\end{pmatrix}$; (2) $\begin{pmatrix}1 & 0 \\ 0 & 1\end{pmatrix}$; (3) $\begin{pmatrix}1 & 0 \\ 0 & -1\end{pmatrix}$; (4) $\begin{pmatrix}1 & 0 \\ 0 & 0\end{pmatrix}$; (5) $\begin{pmatrix}0 & 0 \\ 0 & 2\end{pmatrix}$; (6) $\begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$.
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+  设 $A=\begin{pmatrix}2&2\\2&a\end{pmatrix}$, $B=\begin{pmatrix}4&b\\3&1\end{pmatrix}$. 证明 $A$ 合同于 $B$ 的充分必要条件是 $a<2$, $b=3$.
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+  设 $A$, $B$ 为正定矩阵, 证明 $\begin{pmatrix} A & O \\ O & B \end{pmatrix}$ 为正定矩阵.
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  设$A$为正定矩阵, 证明 $A^{*}$ 为正定矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+  设$A$为$m \times n$矩阵, 证明$A^{\mathrm{T}} A$为正定矩阵的充分必要条件为$r(A)=n$.
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  设实对称矩阵 $A$ 满足 $A^{3}-4A^{2}+5A-2E=O$, 证明 $A$ 为正定矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+  设$\boldsymbol{A}$为$m \times n$矩阵, 已知矩阵$\boldsymbol{B}=\lambda \boldsymbol{E}+\boldsymbol{A}^{\mathrm{T}} \boldsymbol{A}$, 证明当$\lambda>0$时, 矩阵$\boldsymbol{B}$为正定矩阵
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+  设二次型$f ( \, x _ { 1 } , \, x _ { 2 } , \, x _ { 3 } \, ) = x _ { 1 } ^{2} + 4 \, x _ { 2 } ^{2} + 4 \, x _ { 3 } ^{2} + 2 \, \lambda x _ { 1 } x _ { 2 } - 2 \, x _ { 1 } x _ { 3 } + 4 \, x _ { 2 } x _ { 3 } ,$问$\lambda$为何值时，$f(x_{1},x_{2},x_{3})$为正定二次型?
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+  判别下列二次型是否正定.
+
+(1) $f(x_{1},\ x_{2},\ x_{3})=5x_{1}^{2}+6x_{2}^{2}+4x_{3}^{2}-4x_{1}x_{2}-4x_{2}x_{3}$;
+
+(2) $f(x_{1},\ \cdots,\ x_{n})=x_{1}x_{2}+x_{2}x_{3}+\cdots+x_{n-1}x_{n}$;
+
+(3) $f(x_{1},\ x_{2},\ x_{3})=3x_{1}^{2}+4x_{2}^{2}+5x_{3}^{2}+4x_{1}x_{2}-4x_{2}x_{3}$.
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+  设$A=(a_{ij})_{n\times n}$为正定矩阵,$b_i$为非零常数,$i=1,2,\cdots,n$,证明$B=(a_{ij}b_ib_j)_{n\times n}$也是正定矩阵.
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+  设矩阵 $A=\begin{pmatrix}1&0&1\\0&2&0\\ 1&0&1\end{pmatrix}$, $B=(kE+A)^2$, 求对角阵 $\Lambda$, 使 $B$ 与 $\Lambda$ 相似, 并确定 $k$ 为何值时, $B$ 为正定矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+  设$A$是$n$阶实对称矩阵，$\Delta_{1}, \Delta_{2}, \cdots, \Delta_{n}$是$A$的$n$个顺序主子式. 证明$A$是负定的充要条件为$-\Delta_{1} > 0, \Delta_{2} > 0, \cdots, (-1)^{k} \Delta_{k} > 0, \cdots, (-1)^{n} \Delta_{n} > 0$.
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  设$A$是$n$阶实对称矩阵, 证明$A$是半正定的充要条件是对任意正实数$a$, $A+aE$是正定的.
+\end{question}
+\vfill
+
+\newpage
+
+\subsection{补充题}
+
+\subsubsection{正交变换化二次型为标准形}
+
+% 1
+\begin{question}[index=1]
+  证明二次型 $f(x_1, \cdots, x_n) = x^{\text{T}} A x$ 在 $\|x\| = 1$ 时的最大值, 最小值分别为 $A$ 的最大, 最小特征值.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设$A$为$n$阶实对称矩阵, $r(A)=r$, 且$A^{2}=A$. 求$|E+A+\cdots+A^{k}|$.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+  设二次型$f ( \, x _ { 1 } , \, x _ { 2 } , \, x _ { 3 } \, ) = a x _ { 1 } ^{2} + 2 \, x _ { 2 } ^{2} - 2 \, x _ { 3 } ^{2} + 2 \, b x _ { 1 } x _ { 3 }  ( b > 0 )$对应矩阵 $A$ 的特征值之和为 1, 特征值之积为 -12.
+
+(1) 求 $a, b$ 的值;
+
+(2) 利用正交变换将二次型 $f(x_1, x_2, x_3)$ 化成标准形, 并写出正交变换.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  已知二次型$f ( \, x _ { 1 } , \, x _ { 2 } , \, x _ { 3 } \, ) = 5 \, x _ { 1 } ^{2} + 5 \, x _ { 2 } ^{2} + a x _ { 3 } ^{2} - 2 \, x _ { 1 } x _ { 2 } + 6 \, x _ { 1 } x _ { 3 } - 6 \, x _ { 2 } x _ { 3 }$的秩为2,
+
+(1) 求参数 $a$ 以及此二次型对应矩阵的特征值;
+
+(2) 指出 $f(x_{1}, x_{2}, x_{3}) = 1$ 表示何种曲面.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  求$k$的值, 使$f ( \, x _ { 1 } , \, x _ { 2 } , \, x _ { 3 } \, ) = 2 \, x _ { 1 } ^{2} + x _ { 2 } ^{2} + x _ { 3 } ^{2} + 2 \, x _ { 1 } x _ { 2 } + k x _ { 2 } x _ { 3 } = 1$表示单叶双曲面.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  设二次型$f \big ( \, x _ { 1 } , \, x _ { 2 } , \, x _ { 3 } \, \big ) = 2 \, \big ( \, a _ { 1 } x _ { 1 } + a _ { 2 } x _ { 2 } + a _ { 3 } x _ { 3 } \, \big ) ^{2} + \big ( \, b _ { 1 } x _ { 1 } + b _ { 2 } x _ { 2 } + b _ { 3 } x _ { 3 } \, \big ) ^{2} ,$记$\alpha=\begin{pmatrix}a_{1}\\a_{2}\\a_{3}\end{pmatrix}$, $\beta=\begin{pmatrix}b_{1}\\b_{2}\\b_{3}\end{pmatrix}$.
+
+(1) 证明 $f$ 对应的矩阵为 $2\alpha\boldsymbol{\alpha}^{\mathrm{T}}+\beta\beta^{\mathrm{T}}$;
+
+(2) 若 $\boldsymbol{\alpha}, \beta$ 正交且均为单位向量, 证明 $f$ 在正交变换下的标准形为 $2y_{1}^{2}+y_{2}^{2}$.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  已知 $A=\begin{pmatrix}1&0&1\\0&1&1\\-1&0&a\\0&a&-1\end{pmatrix}$, 二次型 $f(x_{1},x_{2},x_{3})=x^{\mathrm{T}}(A^{\mathrm{T}}A)x$ 的秩为 2,
+
+(1) 求实数 $a$ 的值;
+
+(2) 求正交变换 $x=Qy$ 将 $f$ 化为标准形.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设 $A$ 为 $n$ 阶实对称矩阵, 证明存在 $n$ 阶实对称矩阵 $S$, 使得 $A=S^{3}$, $S$ 是唯一的吗?
+\end{question}
+\vfill
+\newpage
+
+\subsubsection{可逆变换化二次型为标准形}
+
+
+% 1
+\begin{question}[index=1]
+  设矩阵 $A=\begin{pmatrix}0&1&0&0\\1&0&0&0\\0&0&y&1\\0&0&1&2\end{pmatrix}$ 的一个特征值为 3.
+
+(1) 求 $y$;
+
+(2) 求可逆矩阵 $P$, 使 $(AP)^{\text{T}} AP$ 为对角矩阵.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+
+设二次型$f \big ( \, x _ { 1 } , \, x _ { 2 } , \, x _ { 3 } \, \big ) = a x _ { 1 } ^{2} + a x _ { 2 } ^{2} + ( a - 1 ) x _ { 3 } ^{2} + 2 \, x _ { 1 } x _ { 3 } - 2 \, x _ { 2 } x _ { 3 } ,$
+
+(1) 求 $f$ 的矩阵的所有特征值;
+
+(2) 若 $f$ 的规范形为 $y_{1}^{2} + y_{2}^{2}$, 求 $a$ 的值.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+  已知二次型 $f(x_1, x_2, \cdots, x_n) = \sum_{i=1}^{n} \left( x_i - \frac{x_1 + \cdots + x_n}{n} \right)^2$,
+
+(1) 求 $f$ 对应的对称矩阵;
+
+(2) 求 $f$ 的秩;
+
+(3) 求 $f$ 的规范形.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  证明实二次型可分解为两个实系数的一次齐次多项式之积的充要条件是二次型的秩等于1, 或者二次型的秩等于2且符号差为0.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  (华罗庚)设$A$和$A-\alpha\alpha^{\mathrm{T}}$都是$n$阶可逆的实对称矩阵,其中$\alpha$是$n$维列向量,试证符号差
+
+$$
+\delta ( A ) = \left\{ \begin{array}{ll} { \delta ( A - \alpha \alpha ^{\mathrm { T} } ) + 2 , } & { \text{当} \, \, \alpha ^{\mathrm { T} } A ^{- 1} \alpha > 1 \, \, \text{时} , } \\{ \delta ( A - \alpha \alpha ^{\mathrm { T} } ) , } & { \text{当} \, \, \alpha ^{\mathrm { T} } A ^{- 1} \alpha < 1 \, \, \text{时} . } \end{array} \right.
+$$
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  (维特 (Witt) 引理) 设分块对角矩阵 $\begin{pmatrix}A & O \\ O & A_{1}\end{pmatrix}$ 与 $\begin{pmatrix}A & O \\ O & A_{2}\end{pmatrix}$ 合同, 其中 $A$ 为可逆的 $n$ 阶实对称矩阵, $A_{1}$ 与 $A_{2}$ 为可逆的 $m$ 阶实对称矩阵, 证明 $A_{1}$ 与 $A_{2}$ 合同.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  (万哲先) 设分块对角矩阵 $\begin{pmatrix}A & O \\ O & A_{1}\end{pmatrix}$ 与 $\begin{pmatrix}A & O \\ O & A_{2}\end{pmatrix}$ 合同, 其中 $A$ 为 $n$ 阶实对称矩阵, $A_{1}$ 与 $A_{2}$ 为 $m$ 阶实对称矩阵, 证明 $A_{1}$ 与 $A_{2}$ 合同.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设 $A=(a_{ij})_{n\times n}$ 是可逆的对称矩阵, 证明二次型$f ( x _ { 1 } , x _ { 2 } , \cdots , x _ { n } ) = { \left| \begin{array}{lllll} { 0 } & { x _ { 1 } } & { x _ { 2 } } & { \cdots } & { x _ { n } } \\{ - x _ { 1 } } & { a _ { 11 } } & { a _ { 12 } } & { \cdots } & { a _ { 1 n } } \\{ - x _ { 2 } } & { a _ { 21 } } & { a _ { 22 } } & { \cdots } & { a _ { 2 n } } \\{ \vdots } & { \vdots } & { \vdots } & { \vdots } & { \vdots } \\{ - x _ { n } } & { a _ { n 1 } } & { a _ { n 2 } } & { \cdots } & { a _ { n n } } \end{array} \right| }$的矩阵为 $A^{*}$.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  证明实二次型 $f(x_1, x_2, \cdots, x_n) = \sum_{i=1}^{n} \sum_{j=1}^{n} (\lambda ij + i + j)x_i x_j$ 的秩和符号差与 $\lambda$ 无关.
+\end{question}
+\vfill
+
+\subsubsection{正定与半正定}
+
+% 1
+\begin{question}[index=1]
+  设$\alpha$为$n$维单位列向量,$k$为实数,$H=E-k\alpha\alpha^{\mathrm{T}}$,
+
+(1) 证明 $H$ 为实对称矩阵;
+
+(2) 证明 $\alpha$ 为 $H$ 的特征向量, 并求相应特征值;
+
+(3) $k$ 为何值时, $H$ 为正交矩阵;
+
+(4) $k$ 为何值时, $H$ 为可逆矩阵;
+
+(5) $k$ 为何值时, $H$ 为正定矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 2
+\begin{question}
+若 $A$ 为 $n$ 阶实对称矩阵, $B$ 为 $n$ 阶实矩阵, 且 $A$ 与 $A-B^{\mathrm{T}} A B$ 均为正定矩阵, $\lambda$ 是 $B$ 的一个实特征值, 证明 $|\lambda|<1$.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+设$A$为3阶实对称矩阵, $A$的秩$r(A)=2$, 且满足条件$A^{3}+2A^{2}=O$.
+
+(1) 求 $A$ 的全部特征值;
+
+(2) 当$k$为何值时,$A+kE$为正定矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+设$A$和$B$是两个$n$阶实对称矩阵, 且$A$为正定矩阵, 证明存在可逆矩阵$P$, 使$P^{\mathrm{T}}A P$与$P^{\mathrm{T}}B P$均为对角矩阵.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+设二次型
+
+$f(x_{1},\cdots,x_{n})=(x_{1}+a_{1}x_{2})^{2}+(x_{2}+a_{2}x_{3})^{2}+\cdots+\left(x_{n-1}+a_{n-1}x_{n}\right)^{2}+\left(x_{n}+a_{n}x_{1}\right)^{2},$其中$a_{i}$ ($i=1,\cdots,n$)为实数. 试问: 当$a_{1},\cdots,a_{n}$满足何种条件时, 二次型$f(x_{1},\cdots,x_{n})$为正定二次型?
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+  已知二次型 $f(x_1, x_2, x_3) = \boldsymbol{x}^\text{T} \boldsymbol{A} \boldsymbol{x}$ 在正交变换 $\boldsymbol{x} = \boldsymbol{Q} \boldsymbol{y}$ 下的标准形为 $y_1^2 + y_2^2$, 且 $\boldsymbol{Q}$ 的第3列为 $\left(\frac{\sqrt{2}}{2}, 0, \frac{\sqrt{2}}{2}\right)^\text{T}$.
+
+(1) 求矩阵 $A$;
+
+(2) 证明 $A + E$ 为正定矩阵.
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+  设$A=\begin{pmatrix}a&1&-1\\1&a&-1\\-1&-1&a\end{pmatrix}$.
+
+(1) 求正交矩阵 $Q$, 使 $Q^{\mathrm{T}}AQ$ 为对角矩阵;
+
+(2) 求正定矩阵 $C$, 使 $C^{2}=(a+3)E-A$.
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+  设$A$为正定矩阵, 证明存在唯一正定矩阵$B$, 使得$A=B^{2}$. 此时$B$也记作$A^{1/2}$.
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  设$A,B$均是$n$阶正定矩阵. 证明
+
+(1) $AB$ 的特征值大于零;
+
+(2) $AB$ 是正定矩阵的充分必要条件为 $AB = BA$.
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  如果二次型 $f(x_1, x_2, \cdots, x_n)$ 等于零的充分必要条件为 $\boldsymbol{x} = \mathbf{0}$, 证明 $f(x_1, x_2, \cdots, x_n)$ 是正定的或者负定的.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  (极分解) 设 $A$ 为可逆矩阵, 则存在正交矩阵 $Q$ 和正定矩阵 $S_1$ 和 $S_2$, 使得 $A = S_1Q = QS_2$ 且分解是唯一的.
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+  设$A$为$m \times n$阶实矩阵, 试找出$A^{\mathrm{T}}A$与$AA^{\mathrm{T}}$为正定矩阵的条件, 并给出证明.
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+  设 $A=(a_{ij})_{n\times n}$, 其中 $a_{ij}=\min\{i,j\}, 1\leqslant i,j\leqslant n$. 证明 $A$ 是正定矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  设$A$为$n$阶幂等矩阵.
+
+(1) 证明存在实对称矩阵 $B$ 和正定矩阵 $C$, 使得 $A=BC$;
+
+(2) 问 (1) 中 $B, C$ 是否唯一? 若唯一, 则证明之; 否则, 请举反例.
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  设$A=(a_{ij})_{n\times n}$为正定矩阵, 则$A$的元素的绝对值最大者必是主对角元, 且$a_{ii}>0$, $i=1,2,\cdots,n$, $a_{ij}^2<a_{ii}a_{jj}$, $(i\neq j)$.
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  设$A,B$均是$n$阶正定矩阵$(n\geq2)$. 证明$|A+B|>|A|+|B|$.
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  (华罗庚不等式)设$A,B$均是$n$阶实矩阵,$E-AA^{\mathrm{T}}$与$E-BB^{\mathrm{T}}$为正定矩阵. 证明$|E-AB^{\mathrm{T}}|^{2}\geqslant|E-AA^{\mathrm{T}}||E-BB^{\mathrm{T}}|$.
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+  (华罗庚不等式)设$A,B$均是$n$阶实矩阵,$E-AA^{\mathrm{T}}$与$E-BB^{\mathrm{T}}$为正定矩阵.证明$|E-AB^{\mathrm{T}}|^{2}\geqslant|E-AA^{\mathrm{T}}||E-BB^{\mathrm{T}}|+|B-A|^{2}$,且等式成立的充要条件为$A=B$或$n=1$.
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+  设$\boldsymbol{x}=(x_{1},x_{2},\cdots,x_{n})^{\mathrm{T}}\in\mathbf{R}^{n}$, 定义$H(x)=\sum_{i=1}^{n}x_{i}^{2}-\sum_{i=1}^{n-1}x_{i}x_{i+1},n\geqslant2$.
+
+(1) 证明 $H(x)$ 正定;
+
+(2) 求 $H(x)$ 满足条件 $x_{n}=1$ 的最小值.
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+  设$A$是$n$阶正定矩阵, 证明存在对角线元大于零的上三角矩阵$R$, 使得$A=RR^{\mathrm{T}}$.
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  设$A$为秩为1的$n$阶对称矩阵.证明$A$是半正定矩阵的充分必要条件是存在非零的$n$维列向量$\alpha$使得$A=\alpha\alpha^{\mathrm{T}}$.
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+  设$A$为半正定矩阵.
+
+(1) 证明存在唯一的半正定矩阵 $B$, 使得 $A = B^2$;
+
+(2) 若 $AC = CA$, 证明上述半正定矩阵 $B$ 满足 $BC = CB$.
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  设$A=(a_{ij})_{n\times n}$, $B=(b_{ij})_{n\times n}$均为(半)正定矩阵, 证明$C=(a_{ij}b_{ij})_{n\times n}$也是(半)正定矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+  设$\boldsymbol{A}$是$n$阶正定矩阵，$\boldsymbol{B}$为$n$阶半正定矩阵. 证明$|\boldsymbol{A}+\boldsymbol{B}|\geqslant|\boldsymbol{A}|+|\boldsymbol{B}|$, 且等式成立的充要条件是$\boldsymbol{B}=\boldsymbol{O}$或$n=1$.
+\end{question}
+\vfill
+\newpage

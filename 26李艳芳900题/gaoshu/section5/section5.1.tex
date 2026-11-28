@@ -1,0 +1,285 @@
+\section{多元函数微分学}
+
+\subsection{A类}
+
+% 1
+\begin{question}[index=1]
+  设二元函数$f(x,y)$在点$(x_0,y_0)$处有定义,则下列说法中,正确的是\pp
+
+  \begin{choices}
+    \item 若$\lim_{x\to x_0}f(x,y_0),\lim_{y\to y_0}f(x_0,y)$均存在,则$\lim_{(x,y)\to(x_0,y_0)}f(x,y)$存在.
+    \item 若$\lim_{x\to x_0}f(x,y_0),\lim_{y\to y_0}f(x_0,y)$均存在,则$f'_x(x_0,y_0),f'_y(x_0,y_0)$均存在.
+    \item 若$\lim_{(x,y)\to(x_0,y_0)}f(x,y)$存在,则$f'_x(x_0,y_0),f'_y(x_0,y_0)$均存在.
+    \item 若$f'_x(x_0,y_0),f'_y(x_0,y_0)$均存在,则$\lim_{x\to x_0}f(x,y_0),\lim_{y\to y_0}$均存在.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  已知函数$f(x,y)=e^{\left|\sin x\right|}-\cos y$,则\pp
+
+  \begin{choices}
+    \item  $\frac{\partial f}{\partial x}\bigg|_{(0,0)}$ 不存在, $\frac{\partial f}{\partial y}\bigg|_{(0,0)}$ 存在. 
+    \item  $\frac{\partial f}{\partial x}\bigg|_{(0,0)}$ 存在, $\frac{\partial f}{\partial y}\bigg|_{(0,0)}$ 不存在. 
+    \item  $\frac{\partial f}{\partial x}\bigg|_{(0,0)}$, $\frac{\partial f}{\partial y}\bigg|_{(0,0)}$ 均存在.  
+    \item  $\left.\frac{\partial f}{\partial x}\right|_{(0,0)},\frac{\partial f}{\partial y}\Bigg|_{(0,0)}$均不存在.
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设函数$f(x,y)$满足$\lim_{(x,y)\to(0,0)}\frac{f(x,y)}{\left[\sin(|x|+|y|)\right]^{\alpha}}=1,\alpha>0$且$f(0,0)=0$,则下列结论中,错误的是\pp
+
+  \begin{choices}
+    \item $f(x,y)$在点(0,0)处连续.
+    \item $f(x,y)$在点(0,0)处取得极小值.
+    \item 若$\alpha=1$,则$f_{x}^{\prime}(0,0)$和$f_{y}^{\prime}(0,0)$都不存在.
+    \item 若$\alpha>1$,则$f_{x}^{\prime}(0,0)$和$f_{y}^{\prime}(0,0)$都存在且均不为0.  
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  设函数$f(x,y)$在点$(x_0,y_0)$处连续,则下列命题中,正确的是\pp
+
+  \begin{choices}
+    \item  若$f(x,y)$在点$(x_0,y_0)$处沿(1,0)与沿(-1,0)的方向导数均存在,则偏导数$f_x'(x_0,y_0)$存在.
+    \item  若偏导数$f_x'(x_0,y_0)$存在,则$f(x,y)$在点$(x_0,y_0)$处沿(-1,0)的方向导数等于$-f_x'(x_0,y_0)$.
+    \item  若偏导数$f_x'(x_0,y_0)$, $f_y'(x_0,y_0)$均存在,则$f(x,y)$在点$(x_0,y_0)$处沿任意方向的方向导数均存在.
+    \item  若$f(x,y)$在点$(x_0,y_0)$处沿任意方向的方向导数均存在,则$f(x,y)$在点$(x_0,y_0)$处的偏导数均存在.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  已知二元函数 $f(x,y)$ 存在一阶偏导数. 对于任意 $y$, 若 $|x_1| > |x_2|$, 则 $f(x_1,y) >f(x_{2},y)$；对于任意$x$,若$|y_{1}|>|y_{2}|$，则$f(x,y_{1})<f(x,y_{2})$。下列结论中，正确的是\pp
+
+  \begin{choices}
+    \item  $\left.\frac{\partial f}{\partial x}\right|_{(-1,1)} \geqslant \left.\frac{\partial f}{\partial y}\right|_{(1,-1)}$.
+    \item  $\frac{\partial f}{\partial x}\bigg|_{(1,-1)} \geqslant \left.\frac{\partial f}{\partial y}\right|_{(-1,1)}$.
+    \item  $\frac{\partial f}{\partial x}\bigg|_{(1,1)} \geqslant \left.\frac{\partial f}{\partial y}\right|_{(-1,-1)}$.  
+    \item $\frac{\partial f}{\partial x}\bigg|_{(-1,-1)} \geqslant \left.\frac{\partial f}{\partial y}\right|_{(1,1)}$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  若由方程 $F(x,y,z)=0$ 可确定有连续偏导数的三个函数 $x=f(y,z)$, $y=g(z,x)$, $z=h(x,y)$, 则下列结论中, 正确的是\pp
+
+  \begin{choices}
+    \item  $\frac{\partial F}{\partial x} = \frac{\partial F}{\partial y} = \frac{\partial F}{\partial z}.$
+    \item  $\frac{\partial z}{\partial x} = \frac{\partial x}{\partial y} = \frac{\partial y}{\partial z}.$
+    \item  $\frac{\partial z}{\partial x} \cdot \frac{\partial x}{\partial y} \cdot \frac{\partial y}{\partial z} = 1.$
+    \item  $\frac{\partial z}{\partial x} \cdot \frac{\partial x}{\partial y} \cdot \frac{\partial y}{\partial z} = -1.$  
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 7
+\begin{question}
+  设有三元方程 $x\arctan x+\frac{\ln x}{\ln y}+ze^{\sin z}=\frac{\pi}{4}$, 根据隐函数存在定理, 存在点(1,e,0)的一个邻域, 在此邻域内该方程\pp
+
+  \begin{choices}
+    \item  只能确定一个具有连续偏导数的隐函数 $z = z(x, y)$.
+    \item  可确定两个具有连续偏导数的隐函数 $y = y(x, z)$ 和 $z = z(x, y)$.
+    \item  可确定两个具有连续偏导数的隐函数 $x = x(y, z)$ 和 $z = z(x, y)$.
+    \item  可确定两个具有连续偏导数的隐函数 $x = x(y, z)$ 和 $y = y(x, z)$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设函数$f(x)$具有二阶连续导数,且$f(x)>0$, $f'(0)=0$,则函数$z(x,y)=f(x)^{f(y)}$在点(0,0)处取得极小值的一个充分条件是\pp
+
+  \begin{choices}
+    \item $f(0) < 1$, $f''(0) < 0$.
+    \item $f(0) > 1$, $f''(0) < 0$.
+    \item $f(0) < 1$, $f''(0) > 0$.
+    \item $f(0) > 1$, $f''(0) > 0$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  设正值函数$f(x,y,z)$与$g(x,y,z)$在点(0,0,0)处的各个偏导数均存在且连续，$f(0,0,0)=g(0,0,0)=1$，$f(x,y,z)$在点(0,0,0)处沿方向$n$的方向导数$\frac{\partial f}{\partial n}\bigg|_{(0,0,0)}=1$，$g(x,y,z)$在点(0,0,0)处沿方向$n$的方向导数$\frac{\partial g}{\partial n}\bigg|_{(0,0,0)}=2$，则$\dfrac{\partial\left(\dfrac{1}{f}+\dfrac{1}{g}\right)}{\partial n}\bigg|_{(0,0,0)}=$\pp
+
+  \begin{choices}
+    \item 1. 
+    \item 3. 
+    \item  - 1. 
+    \item  - 3.  
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 10
+\begin{question}
+  设函数 $F(x,y)=\int_{0}^{x+y}\frac{\cos t}{1+t}\mathrm{d}t$，则$\left.\frac{\partial^{2}F}{\partial x^{2}}\right|_{x = -1,y=-1}=$\blankline.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  已知函数$f(u,v)$可微,且$f(0,1)=0$, $f_1'(0,1)=1$, $f_2'(0,1)=2$. 令$y(x)=f(f(x,e^x),e^x)$,则$\frac{\mathrm{d}y}{\mathrm{d}x}\bigg|_{x=0}=$\blankline.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  设函数 $z = z(x, y)$ 由方程 $\ln(z + 1) + e^{z} = ycos x + 2x$ 确定,则 $\left.\frac{\partial z}{\partial x}\right|_{(0,1)} = $ \blankline.
+\end{question}
+\vfill
+
+\newpage
+
+% 13
+\begin{question}
+  设函数$f(x,y,z)=\mathrm{e}^{z}yz^{2}$,若$z=z(x,y)$是由方程$x+y+z+xyz=0$所确定的隐函数,记$g(x,y)=f(x,y,z(x,y))$,则$g_{y}^{\prime}(0,1)=$\blankline.
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  设函数 $F(u,v)$ 具有一阶连续偏导数, 满足 $F_{1}^{\prime}+\frac{1}{\sqrt{3}} F_{2}^{\prime} \neq 0$, 已知 $z=z(x,y)$ 是由方程 $F\left(x y z, \sqrt{x^{2}+y^{2}+z^{2}}\right)=0$ 所确定的隐函数, 且 $z(1,1)=1$, 则 $\mathrm{d} z \mid_{(1,1)}=$\blankline
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  已知函数 $z = z(x, y)$ 由方程 $e^{x} + xz - y\ln x = 1$ 所确定，则 $\left.\frac{\partial^{2} z}{\partial x \partial y}\right|_{(1,1)} = -$
+\end{question}
+\vfill
+
+\newpage
+
+% 16
+\begin{question}
+  设曲面方程为$z=w(x)e^{\sin(x)}$,其中$w=w(x)(w>0)$由方程$x^{2}+w^{2}+e^{xw}=5$确定,则曲面在点$(0,1,z(0,1))$处的切平面方程为\blankline
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  设函数$f(x,y)$具有一阶连续偏导数,且$\mathrm{d}[f(x,y)]=[\cos(x-y)-\sin(x-y)]e^{y-x}(\mathrm{d}x-\mathrm{d}y)$,$f(0,0)=0$,则$f(x,y)=$\blankline
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  函数$f(x,y)=x^{4}+y^{4}-(x+y)^{2}$的极小值为\blankline
+\end{question}
+\vfill
+
+\newpage
+
+% 19
+\begin{question}
+  圆 $x^{2}+y^{2}=3$ 上到点 $(0,0)$, $(2,0)$, $(0,1)$ 的距离的平方和最小的点为\blankline
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  设函数$z=f(x\cos y,yg(x))$,其中函数$f$具有二阶连续偏导数,且$f''_{12}(1,0)=1$,函数$g(x)$可导,且在$x=1$处取得极值$g(1)=2$.求$\left.\frac{\partial^2 z}{\partial x \partial y}\right|_{x=1,y=0}$ .
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  设函数$f(u,v)$具有二阶连续偏导数,函数$g(x,y)=x^{2}+y^{2}-f(x+y,xy)$.求$\frac{\partial^{2}g}{\partial x^{2}}-2\frac{\partial^{2}g}{\partial x\partial y}+\frac{\partial^{2}g}{\partial y^{2}}$.
+\end{question}
+\vfill
+
+\newpage
+
+% 22
+\begin{question}
+  设函数$f(u,v)$具有二阶连续偏导数,$y=y(x)$由方程$\tan y-y=x\left(-\frac{\pi}{2}<y<\frac{\pi}{2}\right)$所确定,令$z(x)=f(x,x-y)$,计算$\frac{\mathrm{d}^{2}z}{\mathrm{d}x^{2}}\bigg|_{x=1-\frac{\pi}{4}}$.
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  设函数 $u(x,y)=f(x,y,z(x,y))$ 有连续偏导数, 且 $z=z(x,y)$ 由方程 $x\sin x-y\cos y=z\arctan z$ 所确定, 求 $\mathrm{d}u$.
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  已知函数 $u(x,y)$ 满足 $\frac{\partial^{2}u}{\partial x^{2}}-2 \frac{\partial^{2}u}{\partial y^{2}}+3 \frac{\partial u}{\partial x}-4 \frac{\partial u}{\partial y}=0$, 求 $a, b$ 的值, 使得在变换 $u(x,y)=v(x,y) \mathrm{e}^{ax+by}$ 下, 上述等式可化为不含 $v(x,y)$ 的一阶偏导数的等式.
+\end{question}
+\vfill
+
+\newpage
+
+% 25
+\begin{question}
+  设函数 $z=z(x,y)$ 有一阶连续偏导数, 考虑变换 $\left\{\begin{array}{l}\xi=x+y, \\ \eta=x-y,\end{array}\right.$ $\dfrac{\partial z}{\partial \xi}, \dfrac{\partial z}{\partial \eta}$满足方程组 \circlednumber{1} :
+
+$$\left\{\begin{array}{l}4\xi\frac{\partial z}{\partial\xi}-4\eta\frac{\partial z}{\partial\eta}=(\xi+\eta)(3\xi+\eta), \\ \frac{\partial z}{\partial\xi}+3\frac{\partial z}{\partial\eta}=(3\xi+\eta)\ln\xi.\end{array}\right.$$
+
+(I) 将方程组 \circlednumber{1} 化为变量 $x,y$ 与 $\frac{\partial z}{\partial x},\frac{\partial z}{\partial y}$ 的方程组;
+
+(II) 在第 (I) 问的基础上, 结合 $z(1,0)=0$, 求 $z(x,y)$ 的表达式.
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+  设函数$f(u)$具有二阶连续导数,$f(0)=0$,$f'(0)=1$,而$z=f(e^{-x}\sin y)$满足方程$\frac{\partial^2 z}{\partial x^2}+\frac{\partial^2 z}{\partial y^2}=\frac{e^{-2x}z}{4}$,求$f(u)$.
+\end{question}
+\vfill
+
+\newpage
+
+% 27
+\begin{question}
+  设函数$f(x,y)=2x+5y-ax^{2}-3ay^{2}-bxy$,问:当参数$a,b$满足什么条件时,$f(x,y)$有唯一极小值?
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+  求函数 $f(x,y,z)=x^{2}+2y^{2}+3z^{2}$ 在约束条件 $z=x^{2}+2y^{2}$ 和 $x+y-z=-3$ 下的最大值和最小值.
+\end{question}
+\vfill
+
+\newpage
+
+% 29
+\begin{question}
+  求函数$f(x,y)=xy(4-3x^{2}+y)$在闭区域$D$上的最大值和最小值,其中区域$D$是由曲线$y=3x^{2}(x\geqslant0)$,直线$y=3$及$y$轴所围成的闭区域.
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  设函数$z=z(x,y)$由方程$x^{2}+y^{2}+z^{2}-4z=0(z>2)$确定,求函数$z=z(x,y)$在条件$\frac{x^{2}}{2}+y^{2}=1$下的最大值和最小值.
+\end{question}
+\vfill
+
+\newpage
+
+% 31
+\begin{question}
+  设函数 $f(x,y)=\sqrt{|x^{2}-ay^{2}|}(a>0)$ 在点 $O(0,0)$ 处沿着从点 $O$ 到点 $P(1,-1)$ 的方向的方向导数为 $\sqrt{2}$.
+
+( I ) 求曲面 $z=f(x,y)$ 与平面 $y=1$ 的交线在 $zOx$ 面上的投影曲线绕 $z$ 轴旋转一周所得旋转曲面 $\Sigma$ 的方程;
+
+( II ) 求函数 $g(x,y,z)=x^{2}-ay^{2}-z^{2}$ 在曲面 $\Sigma$ 位于 $x^{2}+y^{2}\leqslant5$ 的部分上沿方向 $(1,-1,2)$ 的方向导数的最小值.  
+\end{question}
+\vfill
+

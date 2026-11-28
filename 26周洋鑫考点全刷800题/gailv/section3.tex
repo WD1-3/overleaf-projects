@@ -1,0 +1,415 @@
+\section{二维随机变量及其分布}
+
+% 867
+\begin{question}[index=867]
+  已知$(X,Y)$的联合分布列与边缘分布列
+\begin{center}
+\begin{tblr}{width=0.7\textwidth,colspec={|X|X|X|X|X|X|},hlines,vlines,
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r=1,c=4}{c},
+cell{1}{6} = {r=2,c=1}{c},
+}
+$X$ & $Y$ & & & & $P_{i\cdot}$ \\
+    & 1 & 2 & 3 & 4 & \\
+1&$\frac{1}{4}$&0&0&0&$\frac{1}{4}$\\
+2&$\frac{1}{8}$&$\frac{1}{8}$&0&0&$\frac{1}{4}$\\
+3&$\frac{1}{12}$&$\frac{1}{12}$&$\frac{1}{12}$&0&$\frac{1}{4}$\\
+4&$\frac{1}{16}$&$\frac{1}{16}$&$\frac{1}{16}$&$\frac{1}{16}$&$\frac{1}{4}$\\
+$P_{\cdot j}$&$\frac{25}{48}$&$\frac{13}{48}$&$\frac{7}{48}$&$\frac{1}{16}$ \\
+\end{tblr}
+\end{center}
+求$P\{X+Y>6\}$,$P\{X^{2}=Y\}$,$P\{X=2Y\}$,$P\{X-Y>2\}$.
+\end{question}
+\vfill
+
+% 868
+\begin{question}
+  设随机变量$X$与$Y$的概率分布分别为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|},hlines,vlines,}
+$X$ & 0 & 1 \\
+$P$ & $\frac{1}{3}$ & $\frac{2}{3}$
+\end{tblr}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines,}
+$Y$ & -1& 0 & 1 \\
+$P$ & $\frac{1}{3}$ & $\frac{1}{3}$ & $\frac{1}{3}$
+\end{tblr}
+\end{center}
+且 $P\{X^{2}=Y^{2}\}=1$.求二维随机变量 $(X,Y)$ 的概率分布.
+\end{question}
+\vfill
+\newpage
+
+% 869
+\begin{question}
+  设二位随机变量概率分布为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|},hlines,vlines,
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r=1,c=2}{c}
+}
+$X$ & $Y$ & \\
+ & 0& 1 \\
+0 & 0.4 & $a$ \\
+1 & $b$ & 0.1
+\end{tblr}
+\end{center}
+且随机事件$\{X=0\}$与$\{X+Y=1\}$相互独立，则$a=$\blankline，$b=$\blankline .
+\end{question}
+\vfill
+
+% 870
+\begin{question}
+设两个随机变量$X$和$Y$相互独立且同分布, 分布律为$P\{X=-1\}=P\{Y=-1\}=\frac{1}{2}$, $P\{X=1\}=P\{Y=1\}=\frac{1}{2}$, 则下列各式中成立的是\pp
+
+\begin{choices}
+  \item  $P\{X=Y\}=\frac{1}{2}$
+  \item  $P\{X=Y\}=1$
+  \item  $P\{X+Y=0\}=\frac{1}{4}$
+  \item  $P\{XY=1\}=\frac{1}{4}$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 871
+\begin{question}
+设随机变量$X$和$Y$相互独立,且$X$和$Y$的概率分布分别为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|X|},hlines,vlines,}
+$X$ & 0 & 1 &2&3\\
+$P$ & $\frac{1}{2}$ & $\frac{1}{4}$& $\frac{1}{8}$ & $\frac{1}{8}$
+\end{tblr}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines,}
+$Y$ & -1& 0 & 1 \\
+$P$ & $\frac{1}{3}$ & $\frac{1}{3}$ & $\frac{1}{3}$
+\end{tblr}
+\end{center}
+则$P\{X+Y=2\}=$\pp
+\begin{choices}
+  \item  $\frac{1}{12}$ 
+  \item  $\frac{1}{8}$ 
+  \item  $\frac{1}{6}$ 
+  \item  $\frac{1}{2}$
+\end{choices}
+\end{question}
+\vfill
+
+% 872
+\begin{question}
+  甲、乙两人独立地各进行两次射击,假设甲的命中率为0.2,乙的为0.5,以$X$和$Y$分别表示甲和乙的命中次数,试求$X$和$Y$的联合概率分布.
+\end{question}
+\vfill
+\newpage
+
+% 873
+\begin{question}
+设二维随机变量$(X,Y)$的概率分布为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|},hlines,vlines,
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r=1,c=3}{c}
+}
+$X$ & $Y$ &  & \\
+ & 0& 1 & 2 \\
+1 & $a$ & $\frac{1}{9}$ & $\frac{1}{18}$ \\
+2 & $\frac{1}{3}$ & $b$ & $\frac{1}{9}$
+\end{tblr}
+\end{center}
+且 $P\{Y=0 \mid X=1\}=\frac{1}{2}$,则\pp
+\begin{choices}
+  \item  $a=\frac{1}{3}$, $b=\frac{1}{18}$ 
+  \item  $a=\frac{1}{6}$, $b=\frac{2}{9}$ 
+  \item  $a=\frac{1}{18}$, $b=\frac{1}{3}$ 
+  \item  $a=\frac{2}{9}$, $b=\frac{1}{6}$
+\end{choices}
+\end{question}
+\vfill
+
+% 874
+\begin{question}
+  设二维离散型随机变量$(X,Y)$中$X$的取值为$-1,0,1,Y$的取值为$0,1$,且$P\{X=-1,Y=0\}=P\{X=0,Y=0\}=\frac{1}{8},P\{X=-1\}=\frac{1}{6},P\{X=-1\mid Y=0\}=\frac{1}{6},P\{X=0\mid Y=1\}=\frac{1}{6}$.
+
+(1) 求 $X$ 和 $Y$ 的联合概率分布;
+
+(2) 求 $P\{X<Y\}, P\{X^{2}=Y^{2}\}$.
+\end{question}
+\vfill
+\newpage
+
+% 875
+\begin{question}
+  假设随机变量$Y$服从参数为$\lambda=1$的指数分布,随机变量$X_k=\begin{cases}0,\text{若}Y\leq k,\\1,\text{若}Y>k\end{cases}$($k=1,2$),求:
+
+(1) $X_{1}$ 和 $X_{2}$ 的联合概率分布;
+
+(2) $E\left(X_{1}+X_{2}\right)$.
+\end{question}
+\vfill
+
+% 876
+\begin{question}
+  假设随机变量 $U$ 在区间 $[-2,2]$ 上服从均匀分布, 随机变量$X=\begin{cases}
+      -1, & \text{若} U \leq -1 \\
+      1, & \text{若} U > -1
+  \end{cases} \quad Y = \begin{cases}
+      -1, & \text{若} U \leq 1 \\
+      1, & \text{若} U > 1
+  \end{cases}$
+  
+(1) $X$ 和 $Y$ 的联合概率分布;
+
+(2) $D(X+Y)$.
+\end{question}
+\vfill
+\newpage
+
+% 877
+\begin{question}
+  已知随机变量$X$和$Y$的联合密度为$f(x,y)=\begin{cases}\eu^{-(x+y)}, & \text{若}0<x<+\infty, 0<y<+\infty,\\ 0, & \text{其他.}\end{cases}$则$P\{X<Y\}$\blankline
+\end{question}
+\vfill
+
+% 878
+\begin{question}
+  设二维连续型随机变量$(X,Y)$的联合概率密度为$f(x,y)=\begin{cases}2, & 0\leqslant x\leqslant y\leqslant1,\\0, & \text{其他.} \end{cases}$ 则$P\bigg\{Y\leqslant\frac{1}{2}\bigg|X\leqslant\frac{1}{2}\bigg\}=$\blankline
+\end{question}
+\vfill
+
+% 879
+\begin{question}
+  设随机变量$X$与$Y$相互独立,且分别服从参数为1与参数为4的指数分布,则$P\{X<Y\}=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 880
+\begin{question}
+  设二维随机变量$(X,Y)$的概率密度为$f(x,y)=\begin{cases}\eu^{-x}, & 0<y<x,\\0,& \text{其他.} \end{cases}$ 则条件概率$P\{X\leqslant1\mid Y\leqslant 1\}=$\blankline
+\end{question}
+\vfill
+
+% 881
+\begin{question}
+  设随机变量$X$与$Y$相互独立且都服从区间$(0,1)$上的均匀分布，则$P\{X^2+Y^2\leqslant1\}=$\blankline
+\end{question}
+\vfill
+
+% 882
+\begin{question}
+  设随机变量$X$与$Y$相互独立,且$X$服从区间$[0,3]$上的均匀分布,$Y$服从正态分布$N(1,4)$,则$P\{\max\{X,Y\}\leqslant1\}=$\blankline,$P\{\min\{X,Y\}\leqslant1\}=$\blankline.
+\end{question}
+\vfill
+\newpage
+
+% 883
+\begin{question}
+设$(X,Y)\sim* N(1,2;1,4;-\frac{1}{2})$，且$P\{aX+bY\leqslant1\}=\frac{1}{2}$，则$a,b$的取值应为\pp
+
+\begin{choices}
+  \item  $a=\frac{1}{2}$, $b=-\frac{1}{4}$ 
+  \item  $a=\frac{1}{4}$, $b=-\frac{1}{2}$ 
+  \item  $a=-\frac{1}{4}$, $b=\frac{1}{2}$ 
+  \item  $a=\frac{1}{2}$, $b=\frac{1}{4}$
+\end{choices}
+\end{question}
+\vfill
+
+% 884
+\begin{question}
+  设二维随机变量$(X,Y)$的概率密度为$f(x,y)=\begin{cases}\eu^{-y},&0<x<y,\\0,&\text{其他.}\end{cases}$求随机变量$X$的密度$f_X(x)$与$f_{Y|X}(y|x=1)$.
+\end{question}
+\vfill
+
+% 885
+\begin{question}
+  设二维连续型随机变量$(X,Y)$的联合概率密度为$f(x,y)=\begin{cases}\frac{3}{2}x, & |y|<x,0<x<1,\\0, & \text{其他}\end{cases}$ 求条件概率密度$f_{Y|X}(y|x)$.
+\end{question}
+\vfill
+\newpage
+
+% 886
+\begin{question}
+  设随机变量$X$在区间(0,1)上服从均匀分布,在$X=x(0<x<1)$的条件下,随机变量$Y$在区间$(0,x)$上服从均匀分布,求:
+
+(1) 随机变量 $X$ 和 $Y$ 的联合概率密度;
+
+(2) 概率 $P\{X+Y>1\}$.
+\end{question}
+\vfill
+
+% 887
+\begin{question}
+  设随机变量$X$与$Y$相互独立,且均服从区间$[0,3]$上的均匀分布,则$P\{\max\{X,Y\}\leqslant1\}=$\blankline
+\end{question}
+\vfill
+
+% 888
+\begin{question}
+设随机变量$X$与$Y$独立同服从正态分布$N(0,1)$,$\Phi(x)$是标准正态分布$N(0,1)$的分布函数,则$P\{\min\{X,Y\}>x\}=$\pp
+
+\begin{choices}
+  \item  $[\Phi(x)]^2$ 
+  \item  $1-[\Phi(x)]^2$ 
+  \item  $1-[1-\Phi(x)]^2$ 
+  \item  $[1-\Phi(x)]^2$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 889
+\begin{question}
+  设二维随机变量$(X,Y)$的联合概率密度为$f(x,y)=A\eu^{-\frac{1}{2}(x^2+y^2)}$，$-\infty<x<+\infty$，$-\infty<y<+\infty$，$A$是未知常数,求
+
+(1) 常数 $A$;
+
+(2) $(X,Y)$ 落在圆 $x^{2}+y^{2}=r^{2}$ 内的概率.
+\end{question}
+\vfill
+
+% 890
+\begin{question}
+  设二维随机变量$(X,Y)$在区域$D=\{0<x<1,|y|<x\}$内服从均匀分布,求关于$X$与关于$Y$的边缘概率密度函数.
+\end{question}
+\vfill
+
+% 891
+\begin{question}
+  设平面区域$D$由曲线$y=\frac{1}{x}$及直线$y=0$,$x=1$,$x=\eu^{2}$所围成, 二维随机变量$(X,Y)$在区域$D$上服从均匀分布, 则$(X,Y)$关于$X$的边缘概率密度在$x=2$处的值为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 892
+\begin{question}
+  设$X$在区间(2,3)服从均匀分布$U(2,3)$,当给定$X=x(2<x<3)$时,$Y$的条件概率密度$f_{Y|X}(y|x)=\begin{cases}\frac{1}{3-x},&x\leqslant y\leqslant3,\\0,&\text{其他.} \end{cases}$
+
+(1) 求 $(X,Y)$ 的联合概率密度;
+
+(2) 求 $Y$ 的边缘概率密度.
+\end{question}
+\vfill
+
+% 893
+\begin{question}
+  设二维连续型随机变量$(X,Y)$的联合概率密度为$f(x,y)=\begin{cases}3x, & 0\leqslant y\leqslant x\leqslant1,\\0,&\text{其他.}\end{cases}$ 
+
+(1) 已知 $Y=\frac{1}{2}$ 下, $X$ 的条件概率密度 $f_{X|Y}(x\left|\frac{1}{2}\right)$;
+
+(2) $P\left\{X\leqslant\frac{2}{3}\bigg|Y=\frac{1}{2}\right\}$.
+\end{question}
+\vfill
+\newpage
+
+% 894
+\begin{question}
+  设相互独立的两个随机变量$X,Y$服从同一分布律,且$X$的分布律为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|},hlines,vlines,
+}
+$X$ &0 &1 \\
+$P$& $\frac{1}{2}$& $\frac{1}{2}$  \\
+\end{tblr}
+\end{center}
+求随机变量$Z=\max\{X,Y\}$的分布律.
+\end{question}
+\vfill
+
+% 895
+\begin{question}
+  设二维随机变量$(X,Y)$的概率密度为$f(x,y)=\begin{cases}2\eu^{-(x+2y)}, & x>0, y>0, \\ 0, & \text{其他.} \end{cases}$,求随机变量$Z=X+2Y$的分布函数.
+\end{question}
+\vfill
+\newpage
+
+% 896
+\begin{question}
+  设二维连续型随机变量$(X,Y)$的联合概率密度为$f(x,y)=\begin{cases}x+y, & 0<x<1,0<y<1,\\0,&\text{其他.}\end{cases}$  求$Z=X+Y$的概率密度.
+\end{question}
+\vfill
+
+% 897
+\begin{question}
+  已知二维随机变量$(X,Y)$的联合密度函数为$f(x,y)=\begin{cases}\frac{2}{\pi}(x^2+y^2), & x^2+y^2\leq1,\\0,&\text{其他}\end{cases}$ 求$Z=X^2+Y^2$ 的概率密度函数.
+\end{question}
+\vfill
+
+% 898
+\begin{question}
+  假设随机变量$X_{1}, X_{2}, X_{3}, X_{4}$相互独立, 且同分布$P\left\{X_{i}=0\right\}=P\left\{X_{i}=1\right\}=\frac{1}{2}(i=1,2,3,4),$求行列式$X=\begin{vmatrix}
+      X_{1}& X_{2} \\X_{3} & X_{4}
+  \end{vmatrix}$的概率分布.
+\end{question}
+\vfill
+\newpage
+
+% 899
+\begin{question}
+  设$X,Y$是相互独立的随机变量,其概率密度分别为$f_{X}(x)=\begin{cases}1,0<x<1,\\0,\text{其他},\end{cases}$ $f_{Y}(y)=\begin{cases}\eu^{-y},&y>0,\\0,&\text{其他}\end{cases}$.求$Z=X+Y$的概率密度函数$f_{Z}(z)$.
+\end{question}
+\vfill
+
+% 900
+\begin{question}
+  设$X$和$Y$是两个相互独立同服从标准正态分布$N(0,1)$的随机变量,求$Z=X+Y$的概率密度.
+\end{question}
+\vfill
+\newpage
+
+% 901
+\begin{question}
+  两台同样自动记录仪,每台无故障工作的时间服从参数为5的指数分布.首先开动其中一台,当其发生故障时停用而另一台自行开动.试求两台记录仪无故障工作的总时间$T$的概率密度$f(t)$.
+\end{question}
+\vfill
+
+% 902
+\begin{question}
+  设随机变量 $X$ 和 $Y$ 的联合分布是正方形 $G=\{(x,y) \mid 1 \leqslant x \leqslant 3, 1 \leqslant y \leqslant 3\}$ 上的均匀分布, 试求随机变量 $U=|X-Y|$ 的概率密度 $f_{U}(u)$.
+\end{question}
+\vfill
+
+% 903
+\begin{question}
+  设随机变量$X$与$Y$相互独立,且都服从参数为1的指数分布,记$U=\max\{X,Y\}$.求$U$的概率密度$f_{U}(u)$.
+\end{question}
+\vfill
+\newpage
+
+% 904
+\begin{question}
+  设随机变量$X$与$Y$相互独立,且都服从参数为1的指数分布,记$U=\max\{X,Y\}$,$V=\min\{X,Y\}$
+
+(1) 求 $V$ 的概率密度 $f_{V}(v)$;
+
+(2) 求 $E(U+V)$.
+\end{question}
+\vfill
+
+% 905
+\begin{question}
+  设随机变量$X$与$Y$独立,其中$X$的概率分布为$X\sim*\begin{bmatrix}1&2\\0.3&0.7\end{bmatrix}$而$Y$的概率密度为$f(y)$,求随机变量$U=X+Y$的概率密度$g(u)$.
+\end{question}
+\vfill
+\newpage
+
+% 906
+\begin{question}
+  设随机变量$X$与$Y$相互独立, 且$X$的概率分布为$P\{X=0\}=P\{X=2\}=\frac{1}{2}$,$Y$的概率密度为$f(y)=\begin{cases}2y,0<y<1,\\0,\text{其他}.\end{cases}$求$Z=X+Y$的概率密度.
+\end{question}
+\vfill
+
+% 907
+\begin{question}
+  设随机变量$X,Y$相互独立且$X$的分布律为
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|},hlines,vlines}
+$X$ & 0 & 1 \\
+$P$ & 0.3 & 0.7
+\end{tblr}
+\end{center}
+$Y$服从标准正态分布$N(0,1)$, 其分布函数为$\Phi(x)$, 记$Z=XY$, 求$Z$的分布函数.
+\end{question}
+\vfill
+
+\newpage

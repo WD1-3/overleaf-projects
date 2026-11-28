@@ -1,0 +1,4 @@
+//减1操作
+load R2, x
+dec R2
+store x, R2

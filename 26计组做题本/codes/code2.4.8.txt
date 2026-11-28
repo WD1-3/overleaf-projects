@@ -1,0 +1,2 @@
+unsigned short x = 0xFFFF8001;
+unsigned int usi = x;

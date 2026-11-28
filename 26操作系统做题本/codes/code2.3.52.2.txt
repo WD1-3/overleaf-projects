@@ -1,0 +1,13 @@
+thread1
+{
+cnum w;
+w = add(x,y);
+...
+}
+
+thread2
+{
+cnum w;
+w = add(y,z);
+...
+}

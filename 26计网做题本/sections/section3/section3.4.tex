@@ -1,0 +1,301 @@
+\section{流量控制与可靠传输机制}
+% 1
+\begin{question}[index=1]
+在滑动窗口中，发送窗口的位置由窗口前沿和后沿的位置共同确定，规定新数据在窗口前方， 经过一段时间后，发送窗口后沿的变化情况可能为\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  原地不动 
+  \item  向前移动 
+  \item  向后移动 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、II
+  \item  II、III
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+从滑动窗口的观点看，当发送窗口为1、接收窗口也为1时，相当于ARQ的\pp 方式
+
+\begin{choices}
+  \item  回退 N 帧 ARQ
+  \item  选择重传 ARQ
+  \item  停止 - 等待协议
+  \item  连续 ARQ
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+流量控制是计算机网络中实现发送方和接收方速度一致性的一项基本机制，在数据链路层中实 现这种机制所采取的措施是\pp 
+
+\begin{choices}
+  \item  增大接收方接收速度
+  \item  减小发送方发送速度
+  \item  接收方向发送方反馈信息
+  \item  增加双方的缓冲区
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+对无序接收的滑动窗口协议，若序号位数为 $n$，则发送窗口最大尺寸为\pp 
+
+\begin{choices}
+  \item  $2^{n}-1$
+  \item  $2n$
+  \item  $2n-1$
+  \item  $2^{n-1}$
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+数据链路层采用 GBN 协议实现可靠传输，若帧首部中序号字段占 3 比特，则发送窗口的最大值为\pp 
+
+\begin{choices}
+  \item  1
+  \item  3
+  \item  7
+  \item  8
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+数据链路层采用SR 协议实现可靠传输，若帧首部中序号字段占4 比特，则发送窗口的最大值 为\pp 
+
+\begin{choices}
+  \item  7
+  \item  8
+  \item  15
+  \item  16
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+用户A与用户B通过卫星链路通信时，单向传播延迟为200 ms，假设数据速率是60 kb/s，若 采用停止－等待协议协议通信，不考虑确认帧的传输时延，为了使链路利用率达到0.2，数据 帧长至少为\pp bit
+
+\begin{choices}
+  \item  3000
+  \item  6000
+  \item  1500
+  \item  2000
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+数据链路层采用后退N帧（GBN）协议，发送方已经发送了0$\sim*$4号帧。计时器超时的时候只收到了对1号帧和4号帧的确认，则发送方需要重传的帧的数目是\pp 
+
+\begin{choices}
+  \item  0
+  \item  2
+  \item  3
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+两主机通过卫星链路通信，假设单向传播时延为 250 ms，数据速率是 64 kb/s，帧长 8000 bit，若采用停止-等待协议协议通信，不考虑确认帧的传输时延，则最大链路利用率为\pp 
+
+\begin{choices}
+  \item  0.125
+  \item  0.2
+  \item  0.333
+  \item  0.375
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  某光纤链路距离 100km，带宽为 1Mbps。现有 5000bit 数据从一端发送到另一端。设信号传播 的速率为 $2 \times 10^{8} \mathrm{m} / \mathrm{s}$ 。请回答如下问题：
+
+(1) 如果一次性传输数据, 那么从这组数据第 1 位开始发送到最后 1 位被接收方接收需要经历多少毫秒?
+
+(2) 如果将数据平均分为 2 帧, 采用简单停止 - 等待协议, 且忽略帧首尾信息和 ACK 长度, 那么从这组数据第 1 位开始发送到最后 1 位被接收方接收需要经历多少毫秒?
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  一个卫星信道数据传输速率为50kbit/s。往返时延为460ms，帧的长度为2000bit，不考虑确认 帧的传输时延。请回答如下问题：
+
+(1)若采用停等协议，用$t$表示从发送一帧数据到发送下帧数据的时间间隔，$t$的值是多少？线路利用率是多少？
+
+(2)若采用连续ARQ协议，则发送方在收到一个帧的应答之前，最多能发送多少帧？
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+  卫星信道的数据传输率为 1Mbit/s，卫星信道的单程传播时延为 0.25s。每个数据帧长为 2000bit。 忽略误码率、确认帧长和处理时间，忽略帧首部部长对信道利用率的影响。试分别计算下列情 况的信道利用率。
+
+(1) 停止－等待协议协议。
+
+(2) 连续 ARQ 协议， $W_{\mathrm{T}}=7$ 。
+
+(3) 连续 ARQ 协议， $W_{\mathrm{T}}=127$ 。
+
+(4) 连续 ARQ 协议， $W_{\mathrm{T}}=255$ 
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+  两台计算机的数据链路层采用滑动窗口机制，用64kb/s的卫星信道传输长度为1024比特的数据帧，信道的单向传播延迟为256ms。应帧和数据帧帧头的开销忽略不计。试回答下列问题：
+
+(1) 计算使用停等协议时信道利用率。
+
+(2) 计算使用发送窗口为7 时Go-Back-N 协议的信道利用率。 
+
+(3) 为使信道利用率率达最大，使用Go-Back-N 协议时帧头中序号字段至少为多少比特？ 
+
+(4) 为避免无谓的重传，滑动窗口协议的超时重发计时器至少为多少？
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+(2009)数据链路层采用后退N 帧（GBN）协议，发送方已经发送了编号为0$\sim*$7的帧。当计 时器超时，若发送方只收到0、2、3号帧的确认，则发送方需要重发的帧数是\pp 
+
+\begin{choices}
+  \item  2
+  \item  3
+  \item  4
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+(2011)数据链路层采用选择重传协议（SR）传输数据，发送方已发送了0$\sim*$3号数据帧，现 已收到1号帧的确认，而0、2号帧依次超时，则此时需要重传的帧数是\pp 
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+(2012)两台主机之间的数据链路层采用后退N帧协议（GBN）传输数据，数据传输速率为16 kbps，单向传播时延为270ms，数据帧长度范围是128$\sim*$512字节，接收方总是以与数据帧等长的帧进行确认。为使信道利用率达到最高，帧序号的比特数至少为\pp 
+
+\begin{choices}
+  \item  $5$
+  \item  4
+  \item  3
+  \item  2
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2014)主机甲与主机乙之间使用后退N帧协议（GBN）传输数据，甲的发送窗口尺寸为1000， 数据帧长为1000字节，信道带宽为100Mbps，乙每收到一个数据帧立即利用一个短帧（忽略 其传输延迟）进行确认，若甲乙之间的单向传播延迟是50ms，则甲可以达到的最大平均数据 传输速率约为\pp 
+
+\begin{choices}
+  \item  10Mbps
+  \item  20Mbps
+  \item  80Mbps
+  \item  100Mbps
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+(2015)主机甲通过128kbps卫星链路，采用滑动窗口协议向主机乙发送数据，链路单向传播 延迟为250ms，帧长为1000字节。不考虑确认帧的开销，为使链路利用率不小于80\%，帧序 号的比特数至少是\pp 
+
+\begin{choices}
+  \item 3
+  \item 4
+  \item 7
+  \item 8
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+ (2018) 主机甲采用停-等协议向主机乙发送数据，数据传输速率是3 kbps，单向传播延时是200 ms，忽略确认帧的传输延时。当信道利用率等于$40\%$时，数据帧的长度为\pp
+
+\begin{choices}
+  \item  $240$比特
+  \item  $400$比特
+  \item  $480$比特
+  \item  $800$比特
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+ (2019) (对于滑动窗口协议，如果分组序号采用$3$比特编号，发送窗口大小为$5$，则接收窗口最大是\pp
+
+\begin{choices}
+  \item  $2$
+  \item  $3$
+  \item  $4$
+  \item  $5$
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+ (2020) (假设主机甲采用停-等协议向主机乙发送数据帧，数据帧长与确认帧长均为1000 B，数据传输速率是10 kbps，单向传播延时是200 ms。则甲的最大信道利用率为\pp
+
+\begin{choices}
+  \item  $80\%$
+  \item  $66.7\%$
+  \item  $44.4\%$
+  \item  $40\%$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+  (2017)甲乙双方均采用后退 N 帧协议（GBN）进行持续的双向数据传输，且双方始终采用捎带确认，帧长均为 1000 B 。 $S_{x, y}$ 和 $R_{x, y}$ 分别表示甲方和乙方发送的数据帧，其中：$x$ 是发送序号；$y$ 是确认序号（表示希望接收对方的下一帧序号）；数据帧的发送序号和确认序号字段均为 3 比特。信道传输速率为 100 Mbps ，RTT $=0.96 \mathrm{~ms}$ 。下图给出了甲方发送数据帧和接收数据帧的两种场景，其中 $t_0$ 为初始时刻，此时甲方的发送和确认序号均为 0 ，$t_1$ 时刻甲方有足够多的数据待发送。请回答下列问题。
+
+\begin{center}
+\includegraphics[width=0.4\textwidth]{pics/p3.4.22.png}
+\end{center}
+
+(1) 对于图(a)，$t_{0}$时刻到$t_{1}$时刻期间，甲方可以断定乙方已正确接收的数据帧数是多少？正确接收的是哪几个帧（请用$S_{x,y}$形式给出）？
+
+(2) 对于图(a)，从$t_{1}$时刻起，甲方在不出现超时且未收到乙方新的数据帧之前，最多还可以发送多少个数据帧？其中第一个帧和最后一个帧分别是哪个（请用$S_{x,y}$形式给出）？
+
+(3) 对于图(b)，从$t_{1}$时刻起，甲方在不出现新的超时且未收到乙方新的数据帧之前，需要重发多少个数据帧？重发的第一个帧是哪个（请用$S_{x,y}$形式给出）？
+
+(4) 甲方可以达到的最大信道利用率是多少？
+\end{question}
+\vfill
+
+\newpage

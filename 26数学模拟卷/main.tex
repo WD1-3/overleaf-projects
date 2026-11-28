@@ -1,0 +1,24 @@
+\documentclass[oneside]{book}
+
+\usepackage[debug]{mbook}
+
+
+\title{26数学模拟卷}
+\author{xiaochuan}
+\date{\today}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+\begin{multicols*}{2}
+    \setlength{\columnsep}{0pt} % 设置列间距
+    \renewcommand{\cftbeforetoctitleskip}{0pt} % 调整目录标题前的间距
+    \renewcommand{\cftaftertoctitleskip}{0pt} % 调整目录标题后的间距
+    \tableofcontents
+\end{multicols*}
+
+\mainmatter
+\input{contents/main}
+
+\end{document}

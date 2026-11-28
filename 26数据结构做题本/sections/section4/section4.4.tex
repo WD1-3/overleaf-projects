@@ -1,0 +1,197 @@
+\section{线索二叉树}
+
+% 1
+\begin{question}[index=1]
+   (多选)下列关于先序线索树中查找结点的先序后继的说法中，错误的是\pp
+
+  \begin{choices}
+    \item  当指定结点不是叶结点时，若指定结点有左孩子，则左孩子就是它的先序后继，若指定结点没有左孩子，则右孩子是它的先序后继
+    \item  当指定结点是叶结点时，若指定结点是某结点$X$的左子树中先序遍历序列的最后一个结点，且结点$X$有右孩子，则该指定结点的先序后继就是结点$X$的右孩子
+    \item  当指定结点是叶结点时，若指定结点虽然是某结点$X$的左子树中先序遍历序列的最后一个结点，但是该结点$X$没有右孩子，则指定结点没有先序后继
+    \item  当指定结点是叶结点时，若指定结点不是任何结点的左子树中先序遍历序列的最后一个结点，则指定结点先序后继是根结点
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   $n$个结点的线索二叉树上含有的线索数为\pp
+
+  \begin{choices}
+    \item  $2n$
+    \item  $n-1$
+    \item  $n+1$
+    \item  $n$
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   左子树为空的二叉树在先序线索化后，其空的链域的个数是\pp
+
+  \begin{choices}
+    \item  不确定
+    \item  0个
+    \item  1个
+    \item  2个
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   在线索二叉树中，下列说法不正确的是\pp
+
+  \begin{choices}
+    \item  在中序线索树中，若某结点有右孩子，则其后继结点是它的右子树的最左下结点
+    \item  在中序线索树中，若某结点有左孩子，则其前驱结点是它的左子树的最右下结点
+    \item  线索二叉树是利用二叉树的 $n+1$ 个空指针来存放结点的前驱和后继信息的
+    \item  每个结点通过线索都可以直接找到它的前驱和后继
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   二叉树在线索化后，仍不能有效求解的问题是\pp
+
+  \begin{choices}
+    \item  先序线索二叉树中求先序后继
+    \item  中序线索二叉树中求中序后继
+    \item  中序线索二叉树中求中序前驱
+    \item  后序线索二叉树中求后序后继
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   若 $X$ 是二叉中序线索树中一个有左孩子的结点，且 $X$ 不为根，则 $X$ 的前驱为\pp
+
+  \begin{choices}
+    \item  $X$ 的双亲
+    \item  $X$ 的右子树中最左的结点
+    \item  $X$ 的左子树中最右的结点
+    \item  $X$ 的左子树中最右的叶结点
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   下列遍历方式中，仍需要栈的支持的是\pp
+
+  \begin{choices}
+    \item  先序线索树
+    \item  中序线索树
+    \item  后序线索树
+    \item  所有线索树
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   二叉树的先序序列和后序序列正好相反，则该二叉树一定是\pp
+
+  \begin{choices}
+    \item  空或只有一个结点
+    \item  高度等于其结点数
+    \item  任一结点无左孩子
+    \item  任一结点无右孩子
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+
+% 9
+\begin{question}
+   设一个二叉树的先序和中序遍历结果分别是 $ABCDFE$ 和 $CBAFDE$, 那么在该树对应的二叉中序线索树中, 下列哪些结点的右链都是线索\pp
+
+  \begin{choices}
+    \item  $C$ 和 $B$
+    \item  $B$ 和 $A$
+    \item  $C$ 和 $D$
+    \item  $D$ 和 $F$
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   高度为 $H$ 的后序线索二叉树中, $p$ 是其中的一个结点, $q$ 是 $p$ 的左孩子, $p$ 的右子树高度为 $H_1$, 请问 $q$ 到 $q$ 的后继结点的连路径上最多经过 \blankline 个结点（不含路径的两端点）
+
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   对于一个线索化的二叉树, 其中 $p$ 所指结点无左子树的充要条件为\pp
+
+  \begin{choices}
+    \item  p->lChild==NULL 
+    \item  p->ltag==1 
+    \item  p->ltag==1 且 p->lChild==NULL 
+    \item  以上皆错
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   一棵具有 $n$ 个非叶子结点完全二叉树的线索树, 含有条线索\pp
+
+  \begin{choices}
+    \item  $2n+1$ 或 $2n$
+    \item  $2n+2$ 或 $2n+1$
+    \item  $2n+1$ 或 $2n-1$
+    \item  $2n+2$ 或 $2n-2$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  (2010)下列线索二叉树中（虚线表示线索），符合后序线索树定义的是\pp
+
+    \begin{center}
+
+        \includegraphics[width=0.7\textwidth]{sections/pics/pic10.png}
+    \end{center}
+
+\end{question}
+\vfill
+% 14
+\begin{question}
+  (2013) $X$是后序线索二叉树的叶结点，且$X$ 存在左兄弟结点$Y$,则 $X$ 右线索指向\pp
+
+  \begin{choices}
+  \item  $X$的父结点
+    \item  $Y$为根的子树的最左下结点
+    \item  $X$ 的左兄弟结点$Y$
+    \item  $Y$为根的子树的最右下结点
+  \end{choices}
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+    \textfigure[text-width=0.78\textwidth ,fig-pos=right-top]{
+   若对如右图的二叉树进行中序线索化，则结点$x$的左、右线索指向的结点分别是 \pp
+    }{
+    \includegraphics[width=0.2\textwidth]{sections/pics/pic9.png}
+    }
+
+  \begin{choices}
+    \item  $e$、$c$
+    \item  $e$、$a$
+    \item  $d$、$c$
+    \item $b$、$a$
+  \end{choices}
+\end{question}
+\vfill
+\newpage

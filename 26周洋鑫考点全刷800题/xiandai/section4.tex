@@ -1,0 +1,368 @@
+\section{特征值}
+% 725
+\begin{question}[index=725]
+  求下列矩阵的特征值与特征向量:
+
+\begin{mcol}
+(1)$A=\begin{bmatrix}-1 & 1 & 0\\-4 & 3 & 0\\1 & 0 & 2\end{bmatrix}$;    
+\end{mcol}
+\hfill
+\begin{mcol}
+(2)$A=\begin{bmatrix}2 & 0 & 0\\0 & 2 & 1\\0 & 0 & 1\end{bmatrix}$.
+\end{mcol}
+\end{question}
+\vfill
+
+% 726
+\begin{question}
+  设$A$是$n$阶矩阵,$|A|=6$, $A^*$为$A$的伴随矩阵,$E$为$n$阶单位矩阵.若$A$有特征值3,则$(A^*)^2+E$必有特征值\blankline
+\end{question}
+\vfill
+
+% 727
+\begin{question}
+  设$A$是3阶矩阵, 已知$|A+E|=0$, $|A+2E|=0$, $|A+3E|=0$, 则$|A+4E|=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 728
+\begin{question}
+  设$A$是3阶可逆矩阵, 已知$A^{-1}$有特征值1,2,3,$A_{ij}$是$|A|$中元素$a_{ij}$的代数余子式, 则$A_{11}+A_{22}+A_{33}=$\blankline
+\end{question}
+\vfill
+
+% 729
+\begin{question}
+  若4阶矩阵$A$与$B$相似,矩阵$A$的特征值为$\frac{1}{2}$,$\frac{1}{3}$,$\frac{1}{4}$,$\frac{1}{5}$,则$|B^{-1}-E|=$\blankline
+\end{question}
+\vfill
+
+% 730
+\begin{question}
+设$A$是$n$阶实对称矩阵,$P$是$n$阶可逆矩阵,已知$n$维列向量$\alpha$是$A$的属于特征值$\lambda$的特征向量,则矩阵$(P^{-1}AP)^{\mathrm{T}}$属于特征值$\lambda$的特征向量是\pp
+
+\begin{choices}
+  \item  $P^{-1}\alpha$ 
+  \item  $P^{\mathrm{T}}\alpha$ 
+  \item  $P\alpha$ 
+  \item  $(P^{-1})^{\mathrm{T}}\alpha$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 731
+\begin{question}
+  设向量 $\alpha=[1,k,1]^{\mathrm{T}}$ 是矩阵 $A=\begin{bmatrix}2&1&1\\1&2&1\\1&1&2\end{bmatrix}$ 的逆矩阵的特征向量, 求常数 $k$ 的值.
+\end{question}
+\vfill
+
+% 732
+\begin{question}
+  设$A=\begin{bmatrix}-1&2&2\\2&-1&-2\\2&-2&-1\end{bmatrix}$.
+
+(1) 试求矩阵 $A$ 的特征值与特征向量;
+
+(2) 求矩阵 $E+A^{-1}$ 的特征值与特征向量,其中 $E$ 是3阶单位矩阵.
+\end{question}
+\vfill
+
+% 733
+\begin{question}
+  证明:$\alpha_{1}$是属于特征值$\lambda_{1}$的特征向量,$\alpha_{2}$是属于特征值$\lambda_{2}$的特征向量,$\lambda_{1}\neq\lambda_{2}$,则$k_{1}\alpha_{1}+k_{2}\alpha_{2}(k_{1},k_{2}$均不为零)不再是特征向量.
+\end{question}
+\vfill
+\newpage
+
+% 734
+\begin{question}
+  设矩阵$A=\begin{bmatrix}a&-1&c\\5&b&3\\1-c&0&-a\end{bmatrix}$,其行列式$|A|=-1$,又$A$的伴随矩阵$A^*$有一个特征值$\lambda_0$,属于$\lambda_0$的一个特征向量为$\alpha=[-1,-1,1]^{\mathrm{T}}$,求$a,b,c$和$\lambda_0$的值.
+\end{question}
+\vfill
+
+% 735
+\begin{question}
+  设矩阵$A=\begin{bmatrix}3&2&2\\2&3&2\\2&2&3\end{bmatrix}$,$P=\begin{bmatrix}0&1&0\\1&0&1\\0&0&1\end{bmatrix}$,$B=P^{-1}A^{*}P$,求$B+2E$的特征值与特征向量,其中$A^{*}$为$A$的伴随矩阵,$E$为3阶单位矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 736
+\begin{question}
+  设$n$阶矩阵$A$满足条件$A^{\mathrm{T}}A=E$,其中$A^{\mathrm{T}}$是$A$的转置矩阵,$E$为$n$阶单位矩阵.试证明$A$所对应的特征值的绝对值等于1.
+\end{question}
+\vfill
+
+% 737
+\begin{question}
+  设3阶矩阵$A$的特征值为$\lambda_{1}=1, \lambda_{2}=2, \lambda_{3}=3$, 对应的特征向量依次为$\xi_{1}=\begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix}$,$\xi_{2}=$$\begin{bmatrix} 1 \\ 2 \\ 4 \end{bmatrix}$,$\xi_{3}=$ $\begin{bmatrix} 1 \\ 3 \\ 9 \end{bmatrix}$, 向量$\beta=\begin{bmatrix} 1 \\ 1 \\ 3 \end{bmatrix}$.
+
+(1) 将$\beta$用 $\xi_{1}, \xi_{2}, \xi_{3}$ 线性表出;
+
+(2) 求 $A^{n} \beta(n$ 为自然数).
+\end{question}
+\vfill
+\newpage
+
+% 738
+\begin{question}
+  求可逆矩阵,将下列矩阵对角化:
+
+\begin{mcol}
+(1)$A=\begin{bmatrix}2&0&0\\0&2&1\\0&0&1\end{bmatrix};$    
+\end{mcol}
+\hfill
+\begin{mcol}
+(2)$A=\begin{bmatrix}1&1&0\\1&1&0\\0&0&0\end{bmatrix}$.
+\end{mcol}
+\end{question}
+\vfill
+
+% 739
+\begin{question}
+$n$阶矩阵$A$具有$n$个不同的特征值是$A$与对角矩阵相似的\pp
+
+\begin{choices}
+  \item  充分必要条件
+  \item  充分而非必要条件
+  \item  必要而非充分条件
+  \item  既非充分也非必要条件
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 740
+\begin{question}
+  设$\xi=[1,1,-1]^{\mathrm{T}}$是矩阵$A=\begin{bmatrix}2&-1&2\\5&a&3\\-1&b&-2\end{bmatrix}$的一个特征向量.
+
+(1) 确定参数 $a, b$ 及 $\xi$ 对应的特征值 $\lambda$.
+
+(2) $A$ 是否相似于对角矩阵, 说明理由.
+\end{question}
+\vfill
+
+% 741
+\begin{question}
+  设矩阵$A=\begin{bmatrix}3&2&-2\\-k&-1&k\\4&2&-3\end{bmatrix}$,则当$k$为何值时,存在可逆矩阵$P$,使得$P^{-1}AP$为对角矩阵,并求出$P$和相应的对角矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 742
+\begin{question}
+  设矩阵$A=\begin{bmatrix}1&-1&1\\x&4&y\\-3&-3&5\end{bmatrix}$,已知$A$有3个线性无关的特征向量,$\lambda=2$是$A$的二重特征值,试求可逆矩阵$P$,使得$P^{-1}AP$为对角矩阵.
+\end{question}
+\vfill
+
+% 743
+\begin{question}
+  若矩阵$A=\begin{bmatrix}2&2&0\\8&2&a\\0&0&6\end{bmatrix}$相似于对角矩阵$\Lambda$,试确定常数$a$的值;并求可逆矩阵$P$使$P^{-1}AP=\Lambda$.
+\end{question}
+\vfill
+\newpage
+
+% 744
+\begin{question}
+  矩阵$A$满足:对任意$x_{1},x_{2},x_{3}$均有$A\begin{bmatrix}x_{1}\\x_{2}\\x_3\end{bmatrix}=\begin{bmatrix}x_{1}+x_{2}+x_{3}\\2x_{1}-x_{2}+x_{3}\\x_2-x_3\end{bmatrix}$,故
+
+(1)求$A$:
+
+(2)求可逆矩阵$P$与对角矩阵$\Lambda$, 使得$P^{-1}AP=\Lambda$.
+\end{question}
+\vfill
+
+% 745
+\begin{question}
+  求一个正交矩阵,将下列对称矩阵对角化:
+
+\begin{mcol}
+(1)$A=\begin{bmatrix}2&0&0\\0&2&2\\0&2&-1\end{bmatrix};$     
+\end{mcol}
+\hfill
+\begin{mcol}
+(2)$A=\begin{bmatrix}1&1&0\\1&1&0\\0&0&0\end{bmatrix}$.
+\end{mcol}
+\end{question}
+\vfill
+\newpage
+
+% 746
+\begin{question}
+  设矩阵 $A=\begin{bmatrix}1&1&a\\1&a&1\\a&1&1\end{bmatrix}$, $\beta=\begin{bmatrix}1\\1\\-2\end{bmatrix}$, 且线性方程组 $Ax=\beta$ 有解 但不唯一, 试求:
+
+(1) $a$ 的值:
+
+(2) 正交矩阵 $Q$, 使 $Q^{\mathrm{T}}AQ$ 为对角矩阵.
+\end{question}
+\vfill
+
+% 747
+\begin{question}
+  设实对称矩阵 $A=\begin{bmatrix}1&1&1\\1&3&1\\1&1&1\end{bmatrix}$, 求正交矩阵 $P$, 使得 $P^{\mathrm{T}}(A+A^{*})P$ 为对角矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 748
+\begin{question}
+设$A,B$为$n$阶矩阵, 且$A$与$B$相似,$E$为$n$阶单位矩阵, 则\pp
+
+\begin{choices}
+  \item  $\lambda E-A=\lambda E-B$
+  \item  $A$ 与 $B$ 有相同的特征值和特征向量
+  \item  $A$ 与 $B$ 都相似于一个对角矩阵
+  \item  对任意常数 $t, tE-A$ 与 $tE-B$ 相似
+\end{choices}
+\end{question}
+\vfill
+
+% 749
+\begin{question}
+  设$A$为3阶矩阵,$\alpha_{1},\alpha_{2},\alpha_{3}$为线性无关的向量组,若$A\alpha_{1}=2\alpha_{1}+\alpha_{2}+\alpha_{3},A\alpha_{2}=\alpha_{2}+2\alpha_{3},A\alpha_{3}=-\alpha_{2}+\alpha_{3}$,则$A$的实特征值为\blankline
+\end{question}
+\vfill
+
+% 750
+\begin{question}
+  设矩阵$A$和$B$相似,且$A=\begin{bmatrix}1&-1&1\\2&4&-2\\-3&-3&a\end{bmatrix}$,$B=\begin{bmatrix}2&0&0\\0&2&0\\0&0&b\end{bmatrix}$.
+
+(1)求$a,b$的值;
+
+(2)求可逆矩阵$P$, 使得$P^{-1}AP=B$.
+\end{question}
+\vfill
+\newpage
+
+% 751
+\begin{question}
+  设$n$阶矩阵$A=\begin{bmatrix}1&b&\cdots&b\\b&1&\cdots&b\\\vdots&\vdots&&\vdots\\b&b&\cdots&1\end{bmatrix}(b\neq0).$
+
+(1)求$A$的特征值和特征向量;
+
+(2)求可逆矩阵$P$,使得$P^{-1}AP$为对角矩阵.
+\end{question}
+\vfill
+
+% 752
+\begin{question}
+  矩阵$A$满足:对任意$x_{1},x_{2},x_{3}$均有$A\begin{bmatrix}x_{1}\\x_{2}\\x_3\end{bmatrix}=\begin{bmatrix}x_{1}+x_{2}+x_{3}\\2x_{1}-x_{2}+x_{3}\\x_2-x_3\end{bmatrix}$
+
+(1)求$A$:
+
+(2)求可逆矩阵$P$与对角矩阵$\Lambda$, 使得$P^{-1}AP=\Lambda$.
+\end{question}
+\vfill
+\newpage
+
+% 753
+\begin{question}
+  设3阶实对称矩阵$A$的各行元素之和均为3, 向量$\alpha_{1}=[-1,2,-1]^{\mathrm{T}}, \alpha_{2}=[0,-1,1]^{\mathrm{T}}$是线性方程组$Ax=0$的两个解
+
+(1)求$A$的特征值与特征向量;
+
+(2)求正交矩阵$Q$和对角矩阵$\Lambda$, 使得$Q^{\mathrm{T}}AQ=\Lambda$.
+\end{question}
+\vfill
+
+% 754
+\begin{question}
+  设3阶实对称矩阵$A$的特征值为1,2,3;矩阵$A$的属于特征值1,2的特征向量分别是$\alpha_{1}=[-1,-1,1]^{\mathrm{T}},\alpha_{2}=[1,-2,-1]^{\mathrm{T}}$.
+
+(1)求$A$的属于特征值3的特征向量;
+
+(2)求矩阵$A$.
+\end{question}
+\vfill
+\newpage
+
+% 755
+\begin{question}
+  某试验性生产线每年一月份进行熟练工与非熟练工的人数统计,然后将$\frac{1}{6}$熟练工支援其他生产部门,其缺额由招收新的非熟练工补齐,新、老非熟练工经过培训及实践至年终考核有$\frac{2}{5}$成为熟练工.设第$n$年1月份统计的熟练工和非熟练工所占总人数的比值分别为$x_{n}$和$y_{n}$,记成向量$\begin{bmatrix}
+      x_n \\ y_n
+  \end{bmatrix}$.
+
+(1) 求$\begin{bmatrix}x_{n+1} \\ y_{n+1}\end{bmatrix}$与$\begin{bmatrix}x_{n} \\ y_{n}\end{bmatrix}$的关系式并写成矩阵形式:$\begin{bmatrix}x_{n+1} \\ y_{n+1}\end{bmatrix}=A\left[\begin{array}{l}x_{n} \\ y_{n}\end{array}\right]$;
+
+(2) 验证 $\eta_{1}=\begin{bmatrix}4 \\ 1\end{bmatrix}, \eta_{2}=\begin{bmatrix} -1 \\ 1\end{bmatrix}$ 是 $A$ 的两个线性无关的特征向量, 并求出相应的特征值;
+
+(3)当$\begin{bmatrix}x_{1} \\ y_{1}\end{bmatrix}=\renewcommand{\arraystretch}{1}\begin{bmatrix} \frac{1}{2} \\\frac{1}{2} \end{bmatrix}$时,求$\begin{bmatrix}x_{n+1} \\ y_{n+1}\end{bmatrix}$.
+\end{question}
+\vfill
+\newpage
+
+% 756
+\begin{question}
+  已知矩阵$A=\begin{bmatrix}2&0&0\\0&0&1\\0&1&x\end{bmatrix}$与$B=\begin{bmatrix}2&0&0\\0&y&0\\0&0&-1\end{bmatrix}$相似.
+
+(1) 求$x$与$y$;
+
+(2) 求一个满足$P^{-1}AP=B$的可逆矩阵$P$.
+\end{question}
+\vfill
+
+% 757
+\begin{question}
+  已知矩阵$A=\begin{bmatrix}-2&-2&1\\2&x&-2\\0&0&-2\end{bmatrix}$与$B=\begin{bmatrix}2&1&0\\0&-1&0\\0&0&y\end{bmatrix}$相似,
+
+(1) 求$x,y$;
+
+(2) 求可逆矩阵$P$使得$P^{-1}AP=B$.
+\end{question}
+\vfill
+\newpage
+
+% 758
+\begin{question}
+  设$A$为3阶矩阵,$\alpha_{1}$,$\alpha_{2}$为$A$的分别属于特征值$-1,1$的特征向量,向量$\alpha_{3}$满足$A\alpha_{3}=\alpha_{2}+\alpha_{3}$.
+
+(1) 证明 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 线性无关;
+
+(2) 令 $P=[\alpha_{1}, \alpha_{2}, \alpha_{3}]$, 求 $P^{-1}AP$.
+\end{question}
+\vfill
+
+% 759
+\begin{question}
+  已知3阶矩阵$A$与3维向量$x$,使得向量组$x,Ax,A^{2}x$线性无关,且满足$A^{3}x=3Ax-2A^{2}x$.
+
+(1) 记 $P=[x, Ax, A^{2} x]$, 求 3 阶矩阵 $B$, 使 $A=PBP^{-1}$;
+
+(2) 计算行列式 $|A+E|$.
+\end{question}
+\vfill
+\newpage
+
+% 760
+\begin{question}
+  若3维列向量$\alpha,\beta$满足$\alpha^{\mathrm{T}}\beta=2$,其中$\alpha^{\mathrm{T}}$为$\alpha$的转置,则矩阵$\beta\alpha^{\mathrm{T}}$的非零特征值为\blankline
+\end{question}
+\vfill
+
+% 761
+\begin{question}
+  矩阵$A=\begin{bmatrix}1&1&1&1\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{bmatrix}$的非零特征值是\blankline
+\end{question}
+\vfill
+
+% 762
+\begin{question}
+  设$\alpha=[1,1,1]^{\mathrm{T}},\beta=[1,0,k]^{\mathrm{T}}$,若矩阵$\alpha\beta^{\mathrm{T}}$相似于$\begin{bmatrix}3&0&0\\0&0&0\\0&0&0\end{bmatrix}$,则$k=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 763
+\begin{question}
+  设$\alpha,\beta$为3维列向量,$\beta^{\mathrm{T}}$是$\beta$的转置向量.若$\alpha\beta^{\mathrm{T}}=\begin{bmatrix}1&-1&1\\-1&a&b\\1&-1&c\end{bmatrix}$,则$a=\blankline,b=\blankline,c=\blankline,\beta^{\mathrm{T}}\alpha=\blankline,\alpha^{\mathrm{T}}\beta=\blankline$
+\end{question}
+\vfill
+
+% 764
+\begin{question}
+  设$\alpha$为3维单位列向量,$E$为3阶单位矩阵,则矩阵$E-\alpha\alpha^{\mathrm{T}}$的秩为\blankline
+\end{question}
+\vfill
+\newpage
+

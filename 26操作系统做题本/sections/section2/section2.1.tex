@@ -1,0 +1,733 @@
+\chapter{进程管理}
+
+\section{进程与线程}
+
+
+% 1
+\begin{question}[index=1]
+   下列关于进程叙述，错误的说法是\pp
+
+  \begin{choices}
+    \item  进程是动态的，而程序是静态的
+    \item  在内存中的程序段就是进程
+    \item  在进程的生命周期中，存在多种状态
+    \item  进程可以占有处理机运行，而程序不行
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   进程在处理器上执行时，错误的说法是\pp
+
+  \begin{choices}
+    \item  进程是一个动态的过程，终有结束的时刻
+    \item  多个进程可以并发地在处理机上执行
+    \item  并行的进程之间都存在着相互依赖和制约的关系
+    \item  进程的并发执行可能导致程序的结果与进程执行速度有关
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   下列关于并发进程特性的陈述，正确的是\pp
+
+  \begin{choices}
+    \item  进程是一个动态过程，其生命周期是连续的
+    \item  并发进程执行完毕后，一定能够得到相同的结果
+    \item  并发进程对共享变量的操作结果与执行速度无关
+    \item  并发进程的结果具有不可再现性
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   进程的基本特征不包括\pp
+
+  \begin{choices}
+    \item  动态性
+    \item  并发性
+    \item  共享性
+    \item  异步性
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   有若干并发进程均将一个共享变量 $count$ 中的值减 1 一次，那么有关 $count$ 中的值说法正确的是\pp
+\begin{choices}[label = \Roman*]
+  \item 肯定有不正确的结果
+  \item 肯定有正确的结果
+  \item 若控制这些并发进程互斥执行 $count$ 减 1 的操作，$count$ 中的值正确
+\end{choices}
+  \begin{choices}
+    \item  I、III
+    \item  II、III
+    \item  III
+    \item  上述说法都不正确
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   关于子进程和父进程的说法，下面正确的是\pp
+
+  \begin{choices}
+    \item  一个父进程可以创建若干个子进程，一个子进程可以从属于若干个父进程
+    \item  父进程被撤销时，其所有的子进程也应该被相应撤销
+    \item  子进程被撤销时，其所属的父进程也被撤销
+    \item  一个进程必定有父进程或子进程
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+  并发进程失去了封闭性是指\pp
+
+  \begin{choices}
+    \item  多个相对独立的进程以各自的速度推进
+    \item  并发进程的执行结果与速度无关
+    \item  并发进程执行时，在同时刻发生的错误
+    \item  并发进程共享变量，其执行结果与速度有关
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  下面的叙述中，错误的是\pp
+
+  \begin{choices}
+    \item  就绪态、执行态和阻塞态，是进程的三个基本状态
+    \item  因为并发进程的间断性，进程在其生命周期中，呈现出多种状态
+    \item  每个进程的创建态、终止态只能有一次
+    \item  进程申请处理器却未得到满足时，其状态应该是阻塞态
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  进程的哪一种状态，是进程的基本状态且可以从另外两个基本状态转换而来\pp
+
+  \begin{choices}
+    \item  执行态
+    \item  就绪态
+    \item  阻塞态
+    \item  终止态
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  在支持多道程序设计的操作系统中，调度程序会调度各个进程并发使用处理器，下列事件中，不一定能引起进程调度的是\pp
+
+  \begin{choices}
+    \item  处于执行态的进程进行I/O操作并等待结果返回
+    \item  一个新进程被创建并转换为就绪态
+    \item  处于执行态的进程发生错误
+    \item  处于执行态的进程时间片耗尽
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   下列事件中，会引起进程由执行态转换为就绪态的是\pp
+
+  \begin{choices}
+    \item  时间片耗尽
+    \item  进程等待某一事件的完成
+    \item  进程进行I/O请求并等待结果
+    \item  进程运行结束
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   下列事件中，会引起进程由执行态转换为就绪态的是\pp
+
+  \begin{choices}
+    \item  一个新进程被创建并进入就绪队列
+    \item  进程发生错误
+    \item  被高优先级进程抢占处理器
+    \item  进程等待的事件发生
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   下列事件中，不会引起进程转换为阻塞态的是\pp
+
+  \begin{choices}
+    \item  进程等待某个事件的发生
+    \item  进程等待I/O请求的数据
+    \item  进程等待处理器使用权
+    \item  拥有前后驱关系的两个进程，后继进程等待前驱进程的信号
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   关于进程的状态和状态转换，以下哪一种说法是正确的\pp
+
+  \begin{choices}
+    \item  进程由创建而产生，由调度而执行，因得不到资源而挂起，以及由撤销而消亡
+    \item  在具有挂起状态的进程管理中，处于挂起就绪状态的进程会因为申请资源失败而进入挂起阻塞状态
+    \item  进程在运行期间，不断地从一个状态转换到另一个状态，它可以多次处于就绪状态和执行状态，也可多次处于阻塞状态，但可能排在不同的阻塞队列
+    \item  正在执行的进程，若时间片用完，会进入阻塞状态
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   在进程状态切换时，引起内存与辅存之间交换数据的是\pp
+
+  \begin{choices}
+    \item  运行到就绪
+    \item  运行到等待
+    \item  运行到挂起
+    \item  就绪到运行
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   进程控制块是进程的重要组成部分，下列内容中，PCB中不应该包括\pp
+
+  \begin{choices}
+    \item  进程标识符（PID）
+    \item  处理器状态信息
+    \item  进程状态
+    \item  互斥信号量
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   进程控制块 PCB 中不可能包含的信息是\pp
+
+  \begin{choices}
+    \item  进程优先级
+    \item  进程状态
+    \item  进程执行的代码
+    \item  进程名
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   进程创建原语中，不需要包含的步骤是\pp
+
+  \begin{choices}
+    \item  分配空白 PCB
+    \item  分配处理器资源
+    \item  初始化 PCB 上内容
+    \item  分配内存资源
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   下列选项中，导致创建新进程的操作是\pp
+\begin{choices}[label = \Roman*]
+  \item 用户登陆
+  \item 高级调度发生时
+  \item 操作系统响应用户提出的请求
+  \item 用户打开了一个浏览器程序
+\end{choices}
+
+  \begin{choices}
+    \item  仅 I、IV
+    \item  仅 II 和 IV
+    \item  仅 I、II 和 IV
+    \item  全部
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   进程创建过程必需的内容是\pp
+
+\begin{choices}[label = \Roman*]
+  \item 建立进程控制块
+  \item 为进程分配CPU
+  \item 为进程分配内存
+  \item 将进程链入就绪队列
+\end{choices}
+
+  \begin{choices}
+    \item  仅 I、III
+    \item  仅 I
+    \item  I、II、III
+    \item  I、III、IV
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+   下列关于用户进程被创建后的陈述，错误的是\pp
+
+  \begin{choices}
+    \item  一定会先进入就绪队列
+    \item  进程在其生命周期中，可能不会经历阻塞态
+    \item  当时间片耗尽后，进程转换为终止态
+    \item  操作系统会回收处于终止态进程的资源
+  \end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+   一个进程在运行中，释放了一台磁带机资源和一台打印机资源，这个行为可能会导致\pp
+
+  \begin{choices}
+    \item  某进程由就绪态转换为执行态
+    \item  自身状态由执行态转换为就绪态
+    \item  某进程由阻塞态转换为就绪态
+    \item  系统中所有等待打印机资源的进程被唤醒
+  \end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   进程被唤醒时一定会发生\pp
+
+  \begin{choices}
+    \item  该进程立即占用处理器运行
+    \item  进程的PCB移动到就绪队列之首
+    \item  优先级改变
+    \item  进程变为就绪态
+  \end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+   下列关于线程的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  一个进程只有一个线程
+    \item  线程之间的通信需要依靠操作系统内核实现
+    \item  线程只拥有少量私有资源，所以不能独立被调度
+    \item  属于不同进程的线程，它们的地址空间相互独立
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+   下面的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  线程的切换，一定会引起进程的切换
+    \item  线程的切换，不会引起进程的切换
+    \item  用户级线程的切换，需要操作系统内核支持
+    \item  内核级线程的切换，需要操作系统内核支持
+  \end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+   下面的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  一个进程一定包含多个线程
+    \item  线程是将进程进一步细分的单位，可以脱离进程独立运行
+    \item  引入线程可以进一步提升进程的并行性
+    \item  线程间相互“隔离”，无法直接共享数据
+  \end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+   下面的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  同一进程的多个线程可以并发执行，不同进程的多个线程只能串行执行
+    \item  同一进程的多个线程只能串行执行，不同进程的多个线程可以并发执行
+    \item  多线程程序设计上，可以将程序的I/O部分和计算部分分成两个线程，以发挥线程优势
+    \item  同一进程的线程间通信代价很低，但线程创建操作的代价和进程创建相似
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+  同一进程的不同线程之间，不能共享的是\pp
+
+  \begin{choices}
+    \item  进程的代码段
+    \item  进程的全局变量
+    \item  进程的用户地址空间
+    \item  进程中各个线程的栈指针
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+  下列关于多对一线程模型的论述中，正确的叙述是\pp
+
+  \begin{choices}
+    \item  指将多个内核级线程映射到一个用户级线程
+    \item  当一个线程被阻塞时，同一进程内的多个线程均会被阻塞
+    \item  多处理器操作系统中，同一进程的多个线程可以并行执行
+    \item  操作系统内核可以感知用户级线程的存在
+  \end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  针对用户级线程和内核级线程的特点，错误的是\pp
+
+  \begin{choices}
+    \item  用户级线程实现简单，可以在所有操作系统上实现
+    \item  用户级线程的调度由进程管理和控制
+    \item  即使实现了用户级线程，内核调度的对象依然是进程
+    \item  内核级线程的切换由操作系统内核负责，较用户级线程切换开销更低
+  \end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+  关于内核级线程优缺点的描述中，错误的是\pp
+
+  \begin{choices}
+    \item  相较于进程，线程切换的系统开销更小
+    \item  需要操作系统内核支持
+    \item  线程阻塞会导致该进程的其他线程一同阻塞
+    \item  在多处理器系统上，同一进程的多个线程可以并行执行
+  \end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+   关于用户级线程优缺点的描述中，错误的是\pp
+
+  \begin{choices}
+    \item  操作系统的调度单位依旧是进程
+    \item  线程间切换代价小
+    \item  不需要操作系统内核支持
+    \item  在多处理器系统上，同一进程的多个线程可以实现并行执行
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+   以下描述中，哪个不是多线程系统的特长\pp
+
+  \begin{choices}
+    \item  利用线程并行地执行矩阵乘法运算
+    \item  Web服务器利用线程请求HTTP服务
+    \item  键盘驱动程序为每一个正在运行的应用配备一个线程，用来响应相应的键盘输入
+    \item  基于GUI的debugger用不同线程处理用户的输入、计算、跟踪等操作
+  \end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+   用户级线程的优点不包括\pp
+
+  \begin{choices}
+    \item  线程切换不需要内核态（或系统态）特权
+    \item  支持不同的应用程序采用不同的调度算法
+    \item  在不同操作系统上不经修改就可直接运行
+    \item  同一个进程内的多个线程可以同时调度至多个处理器执行
+  \end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+   下面的说法中，正确的是\pp
+
+  \begin{choices}
+    \item  内核级线程和用户级线程的切换需要内核介入
+    \item  进程是调度的单位，线程是资源分配的单位
+    \item  进程总是资源分配的基本单位，线程只拥有少量资源
+    \item  进程总是调度和资源分配的最小单位，线程无法脱离进程运行
+  \end{choices}
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+  下列关于进程和线程的叙述，正确的是\pp
+
+  \begin{choices}
+    \item  线程间的地址空间互相隔离
+    \item  线程间可以共享用户地址空间
+    \item  线程是一部分程序段，多个线程构成一个进程
+    \item  线程间通信主要利用管道、共享存储、消息传递等机制
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+  进程之间通信的机制不包括\pp
+
+  \begin{choices}
+    \item  共享存储区
+    \item  管道
+    \item  消息传递
+    \item  访问对方进程地址空间
+  \end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+  两个进程协作完成一个任务，不能实现数据传递的手段是\pp
+
+  \begin{choices}
+    \item  程序段的全局变量
+    \item  共享数据结构
+    \item  共享存储区
+    \item  管道机制
+  \end{choices}
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+  管道通信是以进行写入和读出的\pp
+
+  \begin{choices}
+    \item  消息为单位
+    \item  自然字符流
+    \item  文件
+    \item  报文
+  \end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+  下列关于管道（Pipe）通信的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  一个管道可实现双向数据传输
+    \item  管道的容量仅受磁盘容量大小限制
+    \item  进程对管道进行读操作和写操作都可以被阻塞
+    \item  一个管道只能有一个读进程或一个写进程对其操作
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 41
+\begin{question}
+  下面关于进程互斥的论述中不正确的是\pp
+
+  \begin{choices}
+    \item  信号量是一种进程互斥技术
+    \item  管程是一种进程互斥技术
+    \item  消息机制可用于实现进程互斥
+    \item  消息机制不能支持进程间的互斥
+  \end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+  (2010)下列选项中，导致创建新进程的操作是\pp
+\begin{choices}[label = \Roman*]
+  \item 用户登录成功
+  \item 设备分配
+  \item 启动程序执行
+\end{choices}
+
+  \begin{choices}
+    \item  仅I和II
+    \item  仅II和III
+    \item  仅I和III
+    \item  I、II和III
+  \end{choices}
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+  (2011)在支持多线程的系统中，进程P创建的若干个线程不能共享的是\pp
+
+  \begin{choices}
+    \item  进程P的代码段
+    \item  进程P中打开的文件
+    \item  进程P的全局变量
+    \item  进程中某线程的栈指针
+  \end{choices}
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+  (2012)下列关于进程和线程的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  不管系统是否支持线程，进程都是资源分配的基本单位
+    \item  线程是资源分配的基本单位，进程是调度的基本单位
+    \item  系统级线程和用户级线程的切换都需要内核的支持
+    \item  同一进程中的各个线程拥有各自不同的地址空间
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 45
+\begin{question}
+  (2014)一个进程的读磁盘操作完成后，操作系统针对该进程必做的是\pp
+
+  \begin{choices}
+    \item  修改进程状态为就绪态
+    \item  降低进程优先级
+    \item  给进程分配用户内存空间
+    \item  增加进程时间片大小
+  \end{choices}
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+  (2014)下列关于管道（Pipe）通信的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  一个管道可实现双向数据传输
+    \item  管道的容量仅受磁盘容量大小限制
+    \item  进程对管道进行读操作和写操作都可能被阻塞
+    \item  一个管道只能有一个读进程或一个写进程对其操作
+  \end{choices}
+\end{question}
+\vfill
+
+% 47
+\begin{question}
+  (2015)下列选项中，会导致进程从执行态变为就绪态的事件是\pp
+
+  \begin{choices}
+    \item  执行P（wait）操作
+    \item  申请内存失败
+    \item  启动I/O设备
+    \item  被高优先级进程抢占
+  \end{choices}
+\end{question}
+\vfill
+
+% 48
+\begin{question}
+  (2018)下列选项中，可能导致当前进程P阻塞的事件是\pp
+\begin{choices}[label = \Roman*]
+  \item 进程P申请临界资源
+  \item 进程P从磁盘读数据
+  \item 系统将CPU分配给高优先权的进程
+\end{choices}
+
+  \begin{choices}
+    \item  仅I
+    \item  仅II
+    \item  仅I、II
+    \item  I、II、III
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 49
+\begin{question}
+  (2019)下列关于线程的描述中，错误的是\pp
+
+  \begin{choices}
+    \item  内核级线程的调度由操作系统完成
+    \item  操作系统为每个用户级线程建立一个线程控制块
+    \item  用户级线程间的切换比内核级线程间的切换效率高
+    \item  用户级线程可以在不支持内核级线程的操作系统上实现
+  \end{choices}
+\end{question}
+\vfill
+
+% 50
+\begin{question}
+  (2019)下列选项中，可能将进程唤醒的事件是\pp
+\begin{choices}[label = \Roman*]
+  \item I/O结束
+  \item 某进程退出临界区
+  \item 当前进程的时间片用完
+\end{choices}
+
+  \begin{choices}
+    \item  仅I
+    \item  仅III
+    \item  仅I、II
+    \item  I、II、III
+  \end{choices}
+\end{question}
+\vfill
+
+% 51
+\begin{question}
+  (2020)下列关于父进程与子进程的叙述中，错误的是\pp
+
+  \begin{choices}
+    \item  父进程与子进程可以并发执行
+    \item  父进程与子进程共享虚拟地址空间
+    \item  父进程与子进程有不同的进程控制块
+    \item  父进程与子进程不能同时使用同一临界资源
+  \end{choices}
+\end{question}
+\vfill
+
+% 52
+\begin{question}
+(2021)下列操作中，操作系统在创建新进程时，必须完成的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  申请空白的进程控制块 
+  \item  初始化进程控制块 
+  \item  设置进程状态为执行态 
+\end{choices}
+\begin{choices}
+  \item  仅I
+  \item  仅I、II
+  \item  仅I、III
+  \item  仅II、III
+\end{choices}
+\end{question}
+\vfill
+
+
+\newpage

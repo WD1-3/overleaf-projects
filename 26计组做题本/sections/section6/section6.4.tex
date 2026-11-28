@@ -1,0 +1,1009 @@
+\section{I/O方式}
+
+
+% 1
+\begin{question}[index=1]
+下列关于程序查询方式的叙述，正确的是\pp 
+
+\begin{choices}
+  \item  CPU 在与硬盘交换信息时，一般采用程序查询方式
+  \item  按启动查询方式的不同，可分为软件查询方式和硬件查询方式
+  \item  适用于鼠标、针式打印机等字符类设备
+  \item  CPU 需要一直查询外设的状态，直到设备准备就绪时才可以去执行其他程序
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列关于程序查询方式工作过程的叙述，正确的是\pp 
+
+\begin{choices}
+  \item  当CPU查询到外设状态没有准备就绪时，会重启外设
+  \item  CPU主要负责启动外设和查询其状态，不参与数据传送
+  \item  当数据没有传送完时，CPU必须重启外设，继续进行下一轮传送
+  \item  每完成一次数据传送后，会修改主存地址和计数值
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+在某台计算机中，处理器的主频为 100MHz，处理器与硬盘之间通过程序中断的方式传输数据， 每次最多传送4字节数据，传输速率为100KB/s，每次传输需要100个CPU时钟周期。那么 CPU 处理硬盘I/O 的时间占整个CPU时钟的百分比是\pp 
+
+\begin{choices}
+  \item  0.5\%
+  \item  2.5\%
+  \item  4\%
+  \item  5\%
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+假设某文本打印页面有60行，每行有40个字符，一台打印机每3秒打印一页，忽略将一个字 符写入打印机的输出寄存器中的时间。假设打印一个字符需要10μs 的中断时间开销，使用程序 中断方式运行这台打印机，并使其持续工作，那么CPU 用于处理I/O 的时间占CPU 的百分比 为\pp 
+
+\begin{choices}
+  \item  0.8\%
+  \item  $1.25\%$
+  \item  8\%
+  \item  $12.5\%$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+某计算机系统中的CPU 主频为100MHz，软盘驱动器使用程序中断方式与主机进行数据I/O， 每次传送2字节数据，传输率为25KB/s，每次传输的所有开销是100个CPU时钟周期，忽略 数据处理时间，则CPU 用于处理I/O的时间占用CPU 时间的百分比为\pp 
+
+\begin{choices}
+  \item  0.625\%
+  \item  1.25\%
+  \item  2.5\%
+  \item  5\%
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列选项中，发生中断请求的条件有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  一条指令执行结束 
+  \item  机器内部发生故障 
+  \item  一次 I/O 操作结束 
+  \item  一次 DMA 操作结束 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  II、III、IV
+  \item  I、II、III
+  \item  仅IV、V
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+在I/O接口中设置中断触发器保存外设提交的中断请求，是因为\pp 
+
+\begin{choices}
+  \item  中断不需要立即处理
+  \item  中断设备的处理速度比CPU快
+  \item  CPU无法对发生的中断请求立即进行处理
+  \item  可能有多个中断同时发生
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ CPU检查中断请求的时刻为\pp 结束时
+
+\begin{choices}
+  \item  时钟周期
+  \item  节拍周期
+  \item  CPU 周期
+  \item  执行周期
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+单级中断系统中，CPU 一旦响应中断，应立即执行下面的动作，以避免在中断响应的过程中响应 其他中断源造成的干扰\pp 
+
+\begin{choices}
+  \item  关中断
+  \item  清除中断请求标志
+  \item  禁止 DMA
+  \item  清除该中断源的中断屏蔽位
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+下列关于中断响应的说法中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  中断响应发生在一条指令执行的任何时刻 
+  \item  中断响应发生在一条指令结束时 
+  \item  中断响应周期内CPU需：关中断、保存断点、发送中断响应信号并形成中断向量地址 
+  \item  中断响应周期内CPU需：关中断、执行中断服务程序 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、IV
+  \item  II、III
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+关于程序中断和 DMA 方式的响应时机，下列说法中正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  CPU 在中断源提出请求时响应中断 
+  \item  CPU 在指令的执行周期结束时响应中断 
+  \item  CPU 在当前指令周期结束时响应 DMA 请求 
+  \item  CPU 在当前机器周期结束时响应 DMA 请求 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、IV
+  \item  II、III
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+如果同时发生了多个中断，系统会先响应优先级最高的中断请求，但可以使用\pp 调整中断 事件的处理优先级
+
+\begin{choices}
+  \item  多级中断技术
+  \item  中断向量表
+  \item  中断屏蔽码
+  \item  中断处理程序
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+某设备中断请求的响应和处理时间为 100ns，每 400ns 发出一次中断请求，中断响应所容许的 最长延迟时间为 50ns，则在该设备持续工作过程中CPU 用于该设备的I/O时间占整个CPU时 间百分比至少是\pp 
+
+\begin{choices}
+  \item  12.5\%
+  \item  25\%
+  \item  37.5\%
+  \item  50\%
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+在具有中断向量表的计算机中，中断向量是指\pp 
+
+\begin{choices}
+  \item  子程序的入口地址
+  \item  中断向量表的首地址
+  \item  中断服务程序的入口地址
+  \item  中断服务程序入口地址的地址
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+假定 CPU 与外部设备以中断方式进行 I/O 操作。在 CPU 响应中断时，该设备发送给 CPU 的中断向量表指针是 0400H，0400H 单元中存放的值为 2000H，2000H 单元中存放的值为 3000H，那么该设备的中断服务程序在主存中的入口地址为\pp 
+
+\begin{choices}
+  \item  0400H
+  \item  2000H
+  \item  2400H
+  \item  3000H
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+下列关于中断向量和中断服务程序的说法中，错误的是\pp 
+
+\begin{choices}
+  \item 中断服务程序可以是操作系统的一个模块
+  \item 中断向量法的好处是可以加快识别中断源的速度
+  \item 中断向量实际上是中断服务程序的入口地址的地址
+  \item 在硬件向量法中，向量内存单元存放中断服务程序的入口地址
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+为了方便实现多级中断，保护现场最好采用\pp 
+
+\begin{choices}
+  \item  堆栈，因为多级中断的进入和返回过程符合栈的特性
+  \item  通用寄存器，因为将断点和现场保存至通用寄存器最快
+  \item  主存，因为主存空间一般够用，且速度较快
+  \item  外存，因为外存空间充足
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+下列陈述中正确的是\pp 
+
+\begin{choices}
+  \item 中断服务程序的最后一条指令是无条件转移指令
+  \item 中断响应过程是仅由硬件完成的
+  \item 每条指令的执行过程中，每个总线周期要检查一次有无中断请求
+  \item 检测有无DMA 请求，一般安排在一条指令执行过程的末尾
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+在不允许中断嵌套的系统中，中断服务程序依次完成的工作是\pp 
+
+\begin{choices}
+  \item  关中断、保存断点、保存现场、处理中断事件、恢复现场、开中断、中断返回
+  \item  保存现场、开中断、处理中断事件、关中断、恢复现场、开中断、中断返回
+  \item  保存现场、处理中断事件、恢复现场、开中断、中断返回
+  \item  保存断点、保存现场、处理中断事件、恢复现场、中断返回
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+下列关于中断和DMA 的说法中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  中断服务程序的最后一条指令是中断返回指令 
+  \item  在中断响应周期，由关中断指令将中断屏蔽触发器置“0” 
+  \item  中断发生时，程序计数器内容的保护和更新由硬件自动完成 
+  \item  程序中断和DMA 方式都是由软件和硬件相结合的 I/O 方式 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、IV
+  \item  II、III
+  \item  II、III、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+某计算机有4级中断，其响应优先级从高到低分别为A＞B＞C＞D。若要将中断处理优先级的顺序修改为C＞A＞D＞B，则A、B、C、D级的中断屏蔽字分别为\pp 
+
+\begin{choices}
+  \item  1111、1011、0011、0001
+  \item  1101、0100、1111、0101
+  \item  1101、1111、0001、1001
+  \item  1001、0001、1111、1101
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+某计算机有5级中断A、B、C、D、E，优先级从高到低分别为A＞B＞C＞D＞E。现使用中断屏蔽字修改优先级顺序，A中断的屏蔽字为11111，B中断的屏蔽字为01001，C中断的屏蔽字为01111，D中断的屏蔽字为01011，E中断的屏蔽字为00001，那么现在的优先顺序从高到低为\pp 
+
+\begin{choices}
+  \item  A>B>C>D>E
+  \item  A>C>D>B>E
+  \item  B>C>E>A>D
+  \item  E>B>D>C>A
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+下列关于外中断(除故障外)和DMA 的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  外中断可分为可屏蔽中断和不可屏蔽中断，且可屏蔽中断优先级比不可屏蔽中断优先级高
+  \item  中断请求优先级比DMA 请求优先级高
+  \item  不可屏蔽中断、可屏蔽中断和DMA 请求都要在当前指令执行周期结束后才能被响应
+  \item  即使没有打开中断，处理器也能响应不可屏蔽中断请求
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+下列关于DMA 方式特点的叙述，错误的是\pp 
+
+\begin{choices}
+  \item  DMA 方式中，主机和外设可以并行工作
+  \item  DMA 方式中，CPU 只参与预处理和后处理过程
+  \item  DMA 方式只适用于高速设备
+  \item  DMA 方式一定要用到中断处理
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+下列关于 DMA 的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item 一种主要由硬件实现I/O交换的工作方式
+  \item CPU 只在指令周期结束时才能响应来自DMA 的请求
+  \item DMA 传送过程中不需要处理器参与操作
+  \item 每次DMA 传送必须申请占用总线
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+某 DMA 通道有一个32bit 的地址寄存器和一个16bit 的计数寄存器，则单一的 DMA 处理中能传输的数据为\pp 
+
+\begin{choices}
+  \item  $2^{12}$B
+  \item  $2^{16}$B
+  \item  $2^{32}$B
+  \item  $2^{48}$B
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+下列关于DMA 控制器的叙述，错误的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  主存地址寄存器主要用来存放需要交换数据的主存地址 
+  \item  字计数器主要用来存放已传送数据的字数 
+  \item  DMA接口与主存、外设之间均以字节为单位进行传送 
+  \item  设备地址寄存器用来存放I/O设备的设备码 
+\end{choices}
+\begin{choices}
+  \item  仅 I
+  \item  II、III
+  \item  II、IV
+  \item  I、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+下列关于DMA 传送数据前的叙述，正确的是\pp 
+
+\begin{choices}
+  \item  外部设备向DMA 控制器发送总线请求信号
+  \item  DMA 控制器向 CPU 发送 DMA 请求信号
+  \item  CPU 发出 DMA 响应信号，并获得总线控制权
+  \item  CPU 发出总线响应信号，DMA 控制器获得总线控制权
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+DMA 访问主存时，让CPU 处于等待状态，等DMA 将数据传送结束后，CPU 恢复工作，这种 方式属于\pp 
+
+\begin{choices}
+  \item  停止 CPU 访存
+  \item  交替分时访存
+  \item  周期挪用
+  \item  中断
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+若DMA 采用周期窃取方式传送数据,则每传送一个字需占用一个\pp 的时间
+
+\begin{choices}
+  \item  指令周期
+  \item  机器周期
+  \item  总线周期
+  \item  存储周期
+\end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+目前计算机系统中普遍采用的DMA 控制器与 CPU 交换总线控制权的方式是\pp 
+
+\begin{choices}
+  \item  周期挪用
+  \item  交替访存
+  \item  停止 CPU
+  \item  扩展时钟周期
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+假设主存速度不高于CPU的访存速度，当DMA控制器欲与CPU进行总线控制权交换时，采 用\pp 方式对CPU工作效率影响较小
+
+\begin{choices}
+  \item  周期挪用
+  \item  交替访存
+  \item  停止 CPU
+  \item  扩展时钟周期
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+在 DMA 方式中，实现 CPU 和 DMA 接口分时使用主存，下面说法中正确的是\pp 
+
+\begin{choices}
+  \item  在停止CPU 访问主存的方法中，DMA 在传送数据时独占主存，CPU 放弃总线的控制权
+  \item  在周期挪用方法中，I/O 设备一旦有 DMA 请求，就挪用一个存取周期，此时CPU 处于不工作状态或保持原状态
+  \item  DMA 与 CPU 交替访存方式，将主存的存取周期分成两个时间片，一片分给 CPU，一片分 给 DMA
+  \item  以上说法都正确
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+下列关于DMA 的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  若DMA 请求和中断请求同时发生，通常情况下，DMA 请求会先得到响应
+  \item  通过 DMA 方式将数据从内存传送到外设读数据时，数据经过的路径是内存 $\rightarrow$ CPU$\rightarrow$ 数据总线 $\rightarrow$ 外设
+  \item  DMA 方式下的数据传送由硬件和软件共同完成
+  \item  DMA 的周期窃取需要等当前总线周期结束后才能启动
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+在 DMA 的接口电路中，程序中断部件的作用是\pp 
+
+\begin{choices}
+  \item  实现数据传送
+  \item  向 CPU 请求总线使用权
+  \item  报告 CPU 传输结束
+  \item  启动数据传输
+\end{choices}
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+下面关于中断和DMA 的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  DMA 中没有中断机制
+  \item  CPU 和 DMA 可以同时使用总线
+  \item  DMA 的数据传送需要由 CPU 控制
+  \item  一个高优先级的中断请求不一定能中断一个低优先级的中断处理程序的执行
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+下列关于 DMA 方式的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  DMA 方式在 I/O 设备和 I/O 设备之间建立了一条直接的数据通路
+  \item  在 DMA 方式下，数据的传送不需要经过 CPU
+  \item  在 DMA 方式中，由 DMA 控制器发出 DMA 请求
+  \item  以上说法都正确
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+假设磁盘采用DMA 方式与主机交换信息，其传输速率为 4MBps，而且 DMA 的预处理需 1000 个时钟周期，DMA 完成传送后处理中断需 500 个时钟周期。如果平均传输的数据长度为 6KB，试问在硬盘工作时，50MHz 的处理器进行 DMA 辅助操作（预处理和后处理）需用的时间比率为\pp 
+
+\begin{choices}
+  \item  1.5\%
+  \item  2\%
+  \item  3.5\%
+  \item  4\%
+\end{choices}
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+下列关于程序中断方式和DMA 方式的表述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  程序中断的优先级比DMA 的优先级要高 
+  \item  程序中断方式需要保护现场，而 DMA 方式不需要保护现场 
+  \item  程序中断方式需要用到中断，而 DMA 方式不需要用到中断 
+  \item  两种方式都需要用到中断，但目的不同。 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  II、III
+  \item  I、IV
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+在中断 I/O 方式中，处理器与外设\pp 工作；在 DMA 方式中，数据传送与主程序\pp 工作
+
+\begin{choices}
+  \item  串行；串行
+  \item  串行；并行
+  \item  并行；串行
+  \item  并行；并行
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 41
+\begin{question}
+下列关于程序查询方式、程序中断方式和DMA 方式的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  程序查询方式中有中断请求，而 DMA 方式不需要中断请求
+  \item  程序查询方式和 DMA 方式中都需要中断请求，且二者目的相同
+  \item  程序中断方式和 DMA 方式中都需要中断请求，但二者目的不同
+  \item  DMA 方式要在指令周期结束时才能进行周期窃取
+\end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+下列关于中断和DMA 的说法中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  执行指令时，每个机器周期结束都要检查一次有无中断请求 
+  \item  由硬件和中断服务程序共同完成程序中断 
+  \item  中断服务程序的最后一条指令是跳转指令 
+  \item  一般在一条指令执行结束时检测有无DMA 请求 
+\end{choices}
+\begin{choices}
+  \item  仅II
+  \item  I、II
+  \item  I、III
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+以下有关 I/O 方式的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  程序查询方式和中断方式下，数据传送都通过执行指令来完成
+  \item  DMA 方式下，外设接口中的数据和主存单元中的内容直接交换
+  \item  中断 I/O 方式下，外设接口中的数据和通用寄存器的内容直接交换
+  \item  中断方式下的额外开销（额外指令执行时间）比程序查询方式下的更小
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 44
+\begin{question}
+  某计算机的处理器主频为500MHz，有鼠标、软盘和硬盘三种外设，现采用程序查询方式进行 I/O操作，假设一次查询操作（包括转移到查询例行程序、访问设备、返回用户程序）共需400 个时钟周期，为了计算方便，进一步假设查询次数足够多，不会有数据丢失，且设备一直处于 繁忙状态。请回答下列问题，要求给出计算过程。
+
+(1) 如果每秒钟鼠标必须查询50次才能保证捕捉到用户所做的移动，问查询鼠标输入的开销 （即处理器用于鼠标输入的时间占整个处理器时间的百分比）是多少？ 
+
+(2) 如果软盘的数据传输速率是0.1MB/秒，并且查询一次软盘可传输2个字节，要求传输过程 中没有数据丢失，问查询软盘的开销是多少？ 
+
+(3) 如果硬盘的数据传输速率是8MB/秒，并且查询一次硬盘可传输16个字节，要求传输过程 中没有数据丢失，问查询硬盘的开销是多少？ 
+
+(4) 从上述计算结果可以看出，外设的传输速率越高，处理器用于输入输出的开销就越大。针对 上述三种情况有什么改进措施？
+\end{question}
+\vfill
+\newpage
+
+% 45
+\begin{question}
+  在某台计算机中，CPU 的时钟频率为 100MHz，使用程序查询方式进行 I/O 操作，平均每次查询操作需要 50 个时钟周期，对数据的处理时间可忽略不计。主机连接了鼠标和硬盘，CPU 每秒对鼠标做 45 次查询；硬盘每次传输 16 位数据，传输速率为 1MB/s。请计算：
+
+(1) CPU 在这两个设备上花费的时间之比。
+
+(2) 若其他条件不变，CPU 时间全部用于读取硬盘数据，则硬盘的传输速率最大可提升至多少？
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+  某处理器的主频为 200MHz，执行一次查询需要花费 100 个时钟周期。如果设备持续工作，I/O 方式为程序查询。对于如下三种情况，分别计算处理器用于 I/O 的时间占整个处理器时间的百 分比是多少？
+
+(1)鼠标每秒钟至少被查询1800次，这样做是为了保证不错过用户的任何一次操作。
+
+(2)软盘以每次传送16位数据，数据传输率为20KB/s，其间没有丢失任何数据。
+
+(3)硬盘以每次传输16字节数据，数据传输率为4MB/s，要求没有任何数据丢失
+\end{question}
+\vfill
+\newpage
+
+% 47
+\begin{question}
+  某计算机的CPU 时钟周期为10ns，现有一个外部设备连接与此计算机相连接，该外设接口中 有一个32位的数据缓存器。如果使用中断方式进行I/O操作，响应中断请求耗时200ns，执行 相应的中断服务程序的需要100个时钟周期。请根据这些信息，回答下列问题：
+
+(1) 此计算机的CPU时钟频率是多少? 响应中断请求需要多少个时钟周期?
+
+(2) 假设该设备持续工作, 最大数据传输速率为 50KB/s, 请计算CPU同该设备进行 I/O 的时间占整个 CPU 时间的比率。
+
+(3) 设该设备持续工作, 最大数据传输速率为 8MB/s, 可否用中断方式进行输入/输出? 若可, 请计算CPU同该设备进行 I/O 的时间占整个 CPU 时间的比率; 否则请说明理由
+\end{question}
+\vfill
+
+% 48
+\begin{question}
+  某32位的CPU的主频为1GHz，硬盘使用中断方式与主机进行数据传输，每次中断可以传输32字节的数据，数据传输速率为32Mb/s，期间不会错过任何数据。每次中断的时间开销为400个CPU时钟周期。如果硬盘仅有10\%的时间在进行I/O操作，请计算CPU处理硬盘I/O的时间占整个CPU时间的百分比为多少？硬盘能否100\%的时间都在进行I/O操作？
+\end{question}
+\vfill
+\newpage
+
+% 49
+\begin{question}
+  某计算机系统中，CPU 频率为100MHz。设备A 以1KB/s 的速率接收数据，设备A 每收到1 宇 节数据，就向CPU 提出中断请求，CPU 从响应中断到中断处理程序执行完毕需要1000 个时间 周期。设备B 配置了4 字节的数据缓冲区，以4KB/s 的速率接收数据，当缓冲区满时才向CPU 发送中断请求，CPU 从响应中断到中断处理程序执行完毕需要3000 个时钟周期。请计算CPU 用于设备A 和设备B 的时间占CPU 总时间的百分比分别是多少？
+\end{question}
+\vfill
+
+% 50
+\begin{question}
+  某计算机有5级中断，中断响应优先级从高到低依次为A、B、C、D、E，而中断处理优先级从 高到低依次为A、C、E、B、D。据此，请回答以下问题：
+
+(1) 请给出各级中断处理程序的中断屏蔽字。
+
+(2) 在运行某程序时, 同时出现了中断源 C、D 的中断请求, 而在处理中断源 C 的中断请求的过程中, 又同时出现了中断源 A、B、E 的中断请求, 请画出此程序运行过程示意图
+\end{question}
+\vfill
+\newpage
+
+% 51
+\begin{question}[index=51]
+  假定有5个中断源A、B、C、D、E，这些中断源的硬件排队优先级依次降低。初始情况下和改变后的中断屏蔽字如下表所示。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+中断源 & 初始中断屏蔽字 & 改变后的中断屏蔽字 \\
+A & 11111 & 11010 \\
+B & 01111 & 01000 \\
+C & 00111 & 11110 \\
+D & 00011 & 01010 \\
+E & 00001 & 11111 \\
+\end{tblr}
+\end{center}
+(1) 对于两种屏蔽字，分别写出对应的响应顺序，两种情况下的响应顺序相同吗?
+
+(2) 对于两种屏蔽字，分别写出实际的中断处理顺序，两种情况下的处理顺序相同吗?
+
+(3) 若使用改变后的中断屏蔽字，当5个中断源同时发出中断请求时，请画出处理器响应这些中断请求和实际运行中断服务程序过程的示意图。
+
+(4) 假设处理器完成“从响应中断请求到中断服务程序第一次开中断之间的全部操作”所用时间为$t$，完成中断服务程序的剩余部分所用时间为$3t$。在处理器运行某程序时，中断源A、B同时发出中断请求，经过$2t$后，中断源C和D同时发出中断请求。若使用改变后的中断屏蔽字，画出处理器响应各中断服务请求和实际运行中断服务程序过程的示意图
+\end{question}
+\vfill
+\newpage
+
+% 52
+\begin{question}
+  已知一个软件为流媒体广播软件，该软件利用硬件上的 DMA 系统，把内存的流媒体数据送到 网卡向外发送。设流媒体的数据量为256MB。DMA 通过中断与CPU 通讯。DMA 内含32 位的 地址寄存器，16 位的传输数据大小寄存器以及其他控制器，初始化一次需要1 个时钟。内存一 次可以读取128 位，读取一次花费20 个时钟，分4 次发送到总线上。总线位宽为32 位。问：
+
+(1) CPU 初始化一次 DMA，DMA 最大可以完成多少数据传输?
+
+(2) 传输该流媒体文件需要多少次 DMA 传输?
+
+(3) DMA 一次最大传输需要读取内存次数是多少次，共需要多少时间?
+
+(4) DMA 一次最大传输需要进行多少次总线传输?
+\end{question}
+\vfill
+
+% 53
+\begin{question}
+  某 DMA 接口使用周期窃取方式把字符传输到存储器，它每次最多传送200字节数据。假设计算 机的存储周期为50ns，每次响应并处理中断需要4μs。现有某字符设备的传输速率为4800bit/s， 假设传输的字符之间是没有空隙的，每次预处理需要10μs。使用DMA 方式传输数据时，请计 算每秒因数据传输需占用处理器的时间？如果完全采用中断方式，又需要占用处理器多少时间？
+\end{question}
+\vfill
+\newpage
+
+% 54
+\begin{question}
+  在某台计算机中，CPU的时钟频率为200MHz。现在要从磁盘读取数据，数据传送速率为2MB/s， 数据传送单位是32位。请根据这些信息，回答以下问题：
+
+(1) 如果使用程序查询方式来传输数据, 传输过程中数据不丢失, 每次查询操作需要耗费 200 个时钟周期, 请计算 CPU 为传输数据所耗费的时间占整个 CPU 时间的百分比。
+
+(2) 如果使用程序中断方式来传输数据, 每次中断响应需要 20 个时钟周期, 执行中断处理程序并返回总共需要 100 个时钟周期, 请计算 CPU 为传输数据所耗费的时间占整个 CPU 时间的百分比。
+
+(3) 如果使用 DMA 方式来传输数据, 忽略 DMA 申请总线的时间消耗, DMA 的启动需要 1000 个时钟周期, DMA 完成后处理需要 600 个时钟周期。假设每次传输的平均数据长度为 4000 字节, 请计算 CPU 为传输数据所耗费的时间占整个 CPU 时间的百分比?
+\end{question}
+\vfill
+\newpage
+
+% 55
+\begin{question}
+  某计算机要从外设中读取400B数据到内存缓冲区中，该外设的数据传输速率为40KB/s。设处理 器的主频为500MHz，平均每个字节的读取、处理并存入内存缓冲区需20个时钟周期。
+
+(1) 请计算在以下4种方式中, 处理器需要花费多少时间在该设备的 I/O 操作上? 这段时间占整个CPU 时间的百分比是多少?
+
+\circlednumber{1}使用定时查询方式，每次读取4 字节，每次状态查询平均需要30 个时钟周期。 
+
+\circlednumber{2}使用独占查询方式，每次读取4 字节，每次状态查询平均需要30 个时钟周期。 
+
+\circlednumber{3}使用程序中断方式，外设每准备好4 字节就发送一次中断请求。每次中断响应需要花费 10 个时钟周期，每次执行中断服务程序需要花费200 个时钟周期。 
+
+\circlednumber{4}使用周期挪用DMA 方式，每挪用一次主存周期就处理4 字节，每次DMA 传送完成400 字节数据传送。DMA 初始化和后处理的总共花费500 个时钟周期。假设CPU 和DMA 没有 访存冲突。
+
+(2) 如果外部设备是字符型设备, 而不是块传送设备。CPU 每处理完一个字节后都要重启外设,外设在启动后 5μs 准备好一个字节。每个字节的读取、处理 (包括启动下次操作) 并存入主存缓冲区要花费 500 个时钟周期, 假定 CPU 在完成一个字节的读取后立即启动外设 (中断方式中, 会在中断服务程序执行 100 个时钟周期后启动外设)。请计算在第 (1) 小问中 \circlednumber{1}$\sim*$\circlednumber{3} 三种方式下 (此时在定时查询、独占查询方式中每次读取 1 字节, 在程序中断方式中外设每准备好 1 字节就发送一次中断请求), CPU 花费在 I/O 操作上的时间占整个 CPU 时间的百分比是多少?
+\end{question}
+\vfill
+\newpage
+
+% 57
+\begin{question}[index=57]
+(2010)单级中断系统中，中断服务程序内的执行顺序是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  保护现场 
+  \item  开中断 
+  \item  关中断 
+  \item  保存断点 
+  \item  中断事件处理 
+  \item  恢复现场 
+  \item  中断返回 
+\end{choices}
+\begin{choices}
+  \item  I→V→VI→II→VII
+  \item  III→I→V→VII
+  \item  III→IV→V→VI→VII
+  \item  IV→I→V→VI→VII
+\end{choices}
+\end{question}
+\vfill
+
+% 58
+\begin{question}
+(2011)某计算机有五级中断$L_{4}\sim* L_{0}$，中断屏蔽字为$M_{4}M_{3}M_{2}M_{1}M_{0}$，$M_{1}=1(0\leq i\leq 4)$表示对$L_{1}$级中断进行屏蔽。若中断响应优先级从高到低的顺序是$L_{0}→L_{1}→L_{2}→L_{3}→L_{4}$，且要求中断处理优先级从高到低的顺序为$L_{4}→L_{0}→L_{2}→L_{1}→L_{3}$，则$L_{1}$的中断处理程序中设置的中断屏蔽字是\pp 
+
+\begin{choices}
+  \item  11110
+  \item  01101
+  \item  00011
+  \item  01010
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+(2013)下列关于中断 I/O 方式和 DMA 方式比较的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  中断 I/O 方式请求的是CPU 处理时间，DMA 方式请求的是总线使用权
+  \item  中断响应发生在一条指令执行结束后，DMA 响应发生在一个总线事务完成后
+  \item  中断 I/O 方式下数据传送通过软件完成，DMA 方式下数据传送由硬件完成
+  \item  中断 I/O 方式适用于所有外部设备，DMA 方式仅适用于快速外部设备
+\end{choices}
+\end{question}
+\vfill
+
+% 60
+\begin{question}
+(2014)若某设备中断请求的响应和处理时间为100ns，每400ns发出一次中断请求，中断响应 所允许的最长延迟时间为50ns，则在该设备持续工作过程中，CPU用于该设备的I/O时间占整 个CPU时间的百分比至少是\pp 
+
+\begin{choices}
+  \item  12.5\%
+  \item  25\%
+  \item  37.5\%
+  \item  50\%
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 61
+\begin{question}
+(2015)在采用中断I/O方式控制打印输出的情况下，CPU和打印控制接口中的I/O端口之间交换的信息不可能是\pp 
+
+\begin{choices}
+  \item  打印字符
+  \item  主存地址
+  \item  设备状态
+  \item  控制命令
+\end{choices}
+\end{question}
+\vfill
+
+% 62
+\begin{question}
+(2016)异常是指令执行过程中在处理器内部发生的特殊事件，中断是来自处理器外部的请求 事件。下列关于中断或异常情况的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  “访存时缺页”属于中断
+  \item  “整数除以0”属于异常
+  \item  “DMA 传送结束”属于中断
+  \item  “存储保护错”属于异常
+\end{choices}
+\end{question}
+\vfill
+
+% 63
+\begin{question}
+(2017)下列关于多重中断系统的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  在一条指令执行结束时响应中断
+  \item  中断处理期间CPU 处于关中断状态
+  \item  中断请求的产生与当前指令的执行无关
+  \item  CPU 通过采样中断请求信号检测中断请求
+\end{choices}
+\end{question}
+\vfill
+
+% 64
+\begin{question}
+(2018)下列关于外部I/O中断的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  中断控制器按所接收中断请求的先后次序进行中断优先级排队
+  \item  CPU 响应中断时，通过执行中断隐指令完成通用寄存器的保护
+  \item  CPU 只有在处于中断允许状态时，才能响应外部设备的中断请求
+  \item  有中断请求时，CPU 立即暂停当前指令执行，转去执行中断服务程序
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 65
+\begin{question}
+(2019)某设备以中断方式与CPU进行数据交换，CPU主频为1GHz，设备接口的数据缓冲寄存 器为32位，设备的数据传输率为50KB/s。若每次中断开销（包括中断响应和中断处理）为1000 个时钟周期，则CPU用于该设备输入/输出的时间占整个CPU时间的百分比最多是\pp 
+
+\begin{choices}
+  \item  1.25\%
+  \item  2.5\%
+  \item  5\%
+  \item  12.5\%
+\end{choices}
+\end{question}
+\vfill
+
+% 66
+\begin{question}
+(2019)下列关于DMA方式的叙述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  DMA 传送前由设备驱动程序设置传送参数 
+  \item  数据传送前由 DMA 控制器请求总线使用权 
+  \item  数据传送由 DMA 控制器直接控制总线完成 
+  \item  DMA 传送结束后的处理由中断服务程序完成 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅I、III、IV
+  \item  仅II、III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 67
+\begin{question}
+(2020)外部中断包括不可屏蔽中断（NMI）和可屏蔽中断，下列关于外部中断的叙述中错误的是\pp 
+
+\begin{choices}
+  \item  CPU 处于关中断状态时也能响应 NMI 请求
+  \item  一旦可屏蔽中断请求信号有效，CPU 将立即响应
+  \item  不可屏蔽中断的优先级比可屏蔽中断的优先级高
+  \item  可通过中断屏蔽字改变可屏蔽中断的处理优先级
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 68
+\begin{question}
+(2020)若设备采用周期挪用DMA 方式进行输入输出，每次 DMA 传送的数据块大小为512 字节，相应的I/O接口中有一个32位数据缓冲寄存器，对于数据输入过程，下列叙述中错误的是\pp 
+
+\begin{choices}
+  \item  每准备好 32 位数据，DMA 控制器就发出一次总线请求
+  \item  相对于CPU，DMA控制器的总线使用权的优先级更高
+  \item  在整个数据块的传送过程中，CPU不可以访问主存储器
+  \item  数据块传送结束时，会产生“DMA 传送结束”的中断请求
+\end{choices}
+\end{question}
+\vfill
+
+% 69
+\begin{question}
+(2021)异常事件在当前指令执行过程中进行检测，中断请求则在当前指令执行后进行检测。下列事件中，相应处理程序执行后，必须回到当前指令重新执行的是\pp 
+
+\begin{choices}
+  \item  系统调用
+  \item  页缺失
+  \item  DMA 传送结束
+  \item  打印机缺纸
+\end{choices}
+\end{question}
+\vfill
+
+% 70
+\begin{question}
+(2021)下列是关于多重中断系统中CPU响应中断的叙述，其中错误的是\pp 
+
+\begin{choices}
+  \item  仅在用户态（执行用户程序）下，CPU 才能检测和响应中断
+  \item  CPU 只有在检测到中断请求信号后，才会进入中断响应周期
+  \item  进入中断响应周期时，CPU 一定处于中断允许（开中断）状态
+  \item  若 CPU 检测到中断请求信号，则一定存在未被屏蔽的中断源请求信号
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 71
+\begin{question}
+  (2009)某计算机的CPU主频为500MHz，CPI为5（即执行每条指令平均需5个时钟周期）。假 定某外设的数据传输率为0.5MB/s，采用中断方式与主机进行数据传送，以32位为传输单位， 对应的中断服务程序包含18条指令，中断服务的其他开销相当于2条指令的执行时间。请回 答下列问题，要求给出计算过程。
+
+(1) 在中断方式下，CPU 用于该外设 I/O 的时间占整个 CPU 时间的百分比是多少?
+
+(2) 当该外设的数据传输率达到 5MB/s 时，改用 DMA 方式传送数据。假定每次 DMA 传送块大小为 5000B，且 DMA 预处理和后处理的总开销为 500 个时钟周期，则 CPU 用于该外设 I/O 的时间占整个 CPU 时间的百分比是多少? (假设 DMA 与 CPU 之间没有访存冲突)
+\end{question}
+\vfill
+\newpage
+
+% 72
+\begin{question}
+  (2016)假定CPU 主频为50MHz、CPI 为4。设备D 采用异步串行通信方式向主机传送7 位 ASCII字符，通信规程中有1 位奇校验位和1 位停止位，从D接收启动命令到字符送入I/O 端 口需要0.5ms。请回答下列问题，要求说明理由。
+
+(1) 每传送一个字符，在异步串行通信线上共需传输多少位？在设备D 持续工作过程中，每秒 钟最多可向I/O 端口送入多少个字符？
+
+(2) 设备 D 采用中断方式进行输入/输出, 示意图如下:
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p6.4.72.png}
+\end{center}
+I/O 端口每收到一个字符申请一次中断，中断响应需10 个时钟周期，中断服务程序共有20 条指令，其中第15 条指令启动D 工作。若CPU 需从D 读取1000 个字符，则完成这一任 务所需时间大约是多少个时钟周期？CPU 用于完成这一任务的时间大约是多少个时钟周期？ 在中断响应阶段CPU 进行了哪些操作？
+\end{question}
+\vfill
+\newpage
+
+% 73
+\begin{question}
+  (2018)假定计算机的主频为500MHz，CPI为4。现有设备A和B，其数据传输率分别为2MB/s 和40MB/s，对应I/O接口中各有一个32位数据缓冲寄存器。请回答下列问题，要求给出计算 过程。
+
+(1)若设备A采用定时查询I/O方式，每次输入/输出都至少执行10条指令。设备A最多间隔 多长时间查询一次才能不丢失数据？CPU用于设备A输入/输出的时间占CPU总时间的百 分比至少是多少？
+
+(2) 在中断 I/O 方式下, 若每次中断响应和中断处理的总时钟周期数至少为 400, 则设备 B 能否采用中断 I/O 方式? 为什么?
+
+(3) 若设备 B 采用 DMA 方式, 每次 DMA 传送的数据块大小 1000B, CPU 用于 DMA 预处理和后处理的总时钟周期数为 500, 则 CPU 用于设备 B 输入/输出的时间占 CPU 总时间的百分比最多是多少?
+\end{question}
+\vfill
+\newpage

@@ -1,0 +1,4 @@
+I1: add $s2, $s1, $s0
+I2: sub $t0, $s0, $s2
+I3: lw  $t1, 4($t0)
+I4: add $t1, $t1, $t0

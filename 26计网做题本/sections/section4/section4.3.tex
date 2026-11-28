@@ -1,0 +1,1085 @@
+\section{IPv4}
+% 1
+\begin{question}[index=1]
+ Internet 的网络层含有4 个重要的协议，分别为\pp 
+
+\begin{choices}
+  \item  IP, ICMP, ARP, UDP
+  \item  TCP, ICMP, UDP, ARP
+  \item  IP, ICMP, ARP, RARP
+  \item  UDP, IP, ICMP, RARP
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列关于 IP 地址的说法中错误的是\pp 
+
+\begin{choices}
+  \item 一个IP地址只能标识网络中的唯一一台计算机
+  \item IP地址一般用点分十进制表示
+  \item 地址205.106.286.36是一个合法的IP地址
+  \item 同一个网络中不能有两台计算机的IP地址相同
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ IP地址中的主机号的作用是\pp 
+
+\begin{choices}
+  \item  它指定了网络上主机的标识
+  \item  它指定了设备能够进行通信的网络
+  \item  它指定了主机所属的网络
+  \item  它指定了被寻址的子网中的某个结点
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+以下关于 IP 分组首部结构的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  版本字段表示IP的版本，字段为6 表示版本为IPv6
+  \item  协议字段表示数据部分使用的协议，字段为6 表示UDP
+  \item  片偏移字段以8B为单位，首部长度字段以4B为单位
+  \item  生存时间字段表示在网络中数据报最多可经过的跳数
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ IPv4 分组首部中有三个有关长度的字段: 首部长度字段, 片偏移字段和总长度字段, 计数单位分别为 \pp 
+
+\begin{choices}
+  \item  4B、1B、8B
+  \item  1B、8B、4B
+  \item  4B、8B、1B
+  \item  8B、4B、1B
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ IP数据报经过每个路由器时内容必然发生变化的部分是\pp 
+
+\begin{choices}
+  \item  TTL
+  \item  源地址
+  \item  目的地址
+  \item  片偏移
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+关于IP 头部的校验和，下列说法正确的是\pp 
+
+\begin{choices}
+  \item  IP数据报检验和的计算范围是整个IP数据报
+  \item  计算一份数据报的检验和，首先把检验和置为0，然后对首部中每个16比特进行反码求和存入检验和字段
+  \item  如果网络层发现检验和错误，那么就丢弃收到的数据报并发送差错报文
+  \item  IP数据报检验和的计算需要加入一个伪首部
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+在IP首部的字段中，与分片和重组无关的是\pp 
+
+\begin{choices}
+  \item  生存时间
+  \item  标识
+  \item  标志
+  \item  片偏移
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 9
+\begin{question}
+局域网A和局域网B正通过路由器进行连接。局域网A中某主机有一个400字节长的TCP报 文传到IP层，加上20字节的首部后成为IP数据报，要发向局域网B。局域网B所能传送的最 长数据帧中的数据部分只有150字节。因此数据报在路由器处必须分片，那么局域网B要向其 上层传送\pp 字节数据
+
+\begin{choices}
+  \item  400
+  \item  460
+  \item  480
+  \item  以上都不对
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+下图中主机1发送一个IP数据包给主机2,通信过程中以太网1上出现的以太网帧中承载一个IP数据包。该以太网帧中的目的地址和IP包头中的目的地址分别是\pp 
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.3.10.png}
+\end{center}
+\begin{choices}
+  \item  主机2的MAC地址，主机2的IP地址
+  \item  主机2的MAC地址，R1的IP地址
+  \item  R1的MAC地址，主机2的IP地址
+  \item  R1的MAC地址，R1的IP地址
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+以下关于分组分片的相关描述中，正确的是\pp 
+
+\begin{choices}
+  \item  分片的MF=1，则此分片为IP分组的最后一个分片
+  \item  属于同一IP分组的分片具有相同的标识
+  \item  IP分组的DF=1，且长度超过MTU，将该分组进行分片
+  \item  对于长度超过MTU 但不允许分片的IP分组，主机会将其丢弃，且无需向源主机报告
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 12
+\begin{question}
+一个路由器的路由表如下表所示, 当该路由器接收到的 IP 数据报的目的地址为 196.109.49.46 时, 它将该数据报投递到 \pp 
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]},
+}
+网络/掩码长度 & 下一跳 \\
+196.80.0.0/12 & A \\
+196.96.0.0/12 & B \\
+196.104.0.0/14 & C \\
+0.0.0.0/2 & D \\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  A
+  \item  B
+  \item  C
+  \item  D
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+下列 IP 地址中, 属于私有地址 (private adress, 又称为专用地址) 的是\pp 
+
+\begin{choices}
+  \item  20.1.32.7
+  \item  192.160.33.60
+  \item  172.27.38.10
+  \item  127.0.0.1
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+下列地址中, 属于子网 86.32.0.0/12 的地址是\pp 
+
+\begin{choices}
+  \item  86.33.224.123
+  \item  86.79.65.126
+  \item  86.68.206.154
+  \item  86.79.65.216
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+下列选项中的IP地址，属于单播地址的是\pp 
+
+\begin{choices}
+  \item  172.31.128.255/20
+  \item  140.10.255.255
+  \item  230.10.50.211
+  \item  192.168.40.63/26
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 16
+\begin{question}
+以下合法的 C 类 IP 地址是\pp 
+
+\begin{choices}
+  \item  102.106.1.1
+  \item  190.220.1.15
+  \item  202.205.18.11
+  \item  254.206.2.2
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+下列 IP 地址中可以分配给主机的 IP 地址是\pp  (采用默认子网掩码)
+
+\begin{choices}
+  \item  211.10.1.255
+  \item  111.64.1.0
+  \item  10.1.211.256
+  \item  127.1.1.1
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+某企业的网络管理员给财务部门分配的IP地址块是210.42.123.0/28, 请问财务部门有效的IP地址数共有\pp 个
+
+\begin{choices}
+  \item  32
+  \item  30
+  \item  16
+  \item  14
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+某部门申请到一个C类IP地址, 采用定长子网划分成8个子网, 其掩码应为\pp 
+
+\begin{choices}
+  \item  255.255.255.255
+  \item  255.255.255.0
+  \item  255.255.255.224
+  \item  255.255.255.192
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 20
+\begin{question}
+关于主机地址 192.168.19.125/29,以下说法正确的是\pp 
+
+\begin{choices}
+  \item  子网地址:192.168.19.120 广播地址:192.168.19.127
+  \item  子网地址:192.168.19.121 广播地址:192.168.19.128
+  \item  子网地址:192.168.19.122 广播地址:192.168.19.129
+  \item  子网地址:192.168.19.123 广播地址:192.168.19.130
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+某主机的地址为 157.109.123.215, 子网掩码为 255.255.240.0, 向这台主机所在子网发送广播数据包时, 数据包中的目的地址为\pp 
+
+\begin{choices}
+  \item  157.109.127.255
+  \item  157.109.255.255
+  \item  157.109.102.0
+  \item  157.109.0.0
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+ IP地址134.120.101.200，子网掩码255.255.255.240，该子网对应的广播地址是\pp 
+
+\begin{choices}
+  \item  134.120.101.207
+  \item  134.120.101.255
+  \item  134.120.101.193
+  \item  134.120.101.223
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+ IP地址 202.117.17.254/22 是\pp 地址
+
+\begin{choices}
+  \item  物理地址
+  \item  主机地址
+  \item  组播地址
+  \item  广播地址
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 24
+\begin{question}
+下列选项中，可作为数据报头中源地址的是\pp 
+
+\begin{choices}
+  \item  246.0.0.1
+  \item  264.0.0.1
+  \item  255.255.255.255
+  \item  0.0.0.0
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+ 在一条点对点的链路上，为了减少地址的浪费，子网掩码应该指定为\pp 
+
+\begin{choices}
+  \item  255.255.255.252
+  \item  255.255.255.248
+  \item  255.255.255.240
+  \item  255.255.255.196
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+不考虑 NAT，在Internet中，IP数据报从源结点到目的结点可能需要经过多个网络和路由器。在整个传输过程中，IP数据报头部中的\pp 
+
+\begin{choices}
+  \item  源地址和目的地址都不会发生变化
+  \item  源地址有可能发生变化而目的地址不会发生变化
+  \item  源地址和目的地址都有可能发生变化
+  \item  源地址不会发生变化而目的地址有可能发生变化
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+一个网段的网络号为 198.211.10.128, 子网掩码为 255.255.255.240, 最多可以分成\pp 个子网，每个子网最多具有\pp 个有效的地址
+
+\begin{choices}
+  \item  8, 6
+  \item  4, 14
+  \item  16, 14
+  \item  16, 6
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 28
+\begin{question}
+ CIDR技术的主要作用是\pp 
+
+\begin{choices}
+  \item  把网络划分为若干子网
+  \item  划分虚拟局域网
+  \item  扩充IP地址空间
+  \item  将若干网络合并为一个更大规模的网络
+\end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+下列 IP 地址中与 192.20.1.17/28 属于同一个子网的主机地址是\pp 
+
+\begin{choices}
+  \item  192.20.0.19
+  \item  192.20.1.15
+  \item  192.20.1.31
+  \item  192.20.1.19
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+如果IPv4的分组太大,则会在传输中被分片.那么在\pp 地方将对分片后的数据报重组
+
+\begin{choices}
+  \item  中间路由器
+  \item  下一跳路由器
+  \item  核心路由器
+  \item  目的主机
+\end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+ IP分组经过路由转发时,如果不被分片,则\pp 
+
+\begin{choices}
+  \item  TTL 字段和校验和字段都会改变
+  \item  TTL 字段和 IP 地址字段会改变
+  \item  IP 地址字段和校验和字段都会改变
+  \item  DF 和 MF 字段都会改变
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 32
+\begin{question}
+子网掩码为 255.255.255.192 的局域网中有 4 台主机，其有一台主机 IP 地址设置错误，无法与另外 3 台主机正常通信，这台主机的 IP 地址是\pp 
+
+\begin{choices}
+  \item  202.118.1.33
+  \item  202.118.1.47
+  \item  202.118.1.61
+  \item  202.118.1.65
+\end{choices}
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+主机A 与主机B 的IP 地址分别为211.128.31.20 和211.200.30.20，若两主机的子网掩码相同， 下列子网掩码中，能使得两主机包含在同一子网的是\pp 
+
+\begin{choices}
+  \item  255.224.0.0
+  \item  255.255.0.0
+  \item  255.255.255.0
+  \item  255.128.0.0
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+设有4条路由172.18.129.0/24、172.18.130.0/24、172.18.132.0/24 和172.18.133.0/24, 如果进行路由聚合, 那么能覆盖这4条路由的地址是\pp 
+
+\begin{choices}
+  \item  172.18.128.0/21
+  \item  172.18.128.0/22
+  \item  172.18.130.0/22
+  \item  172.18.132.0/23
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+位于不同子网中的主机之间相互通信时，下列说法中正确的是\pp 
+
+\begin{choices}
+  \item  路由器在转发IP数据报时, 重新封装源硬件地址和目的硬件地址
+  \item  路由器在转发IP数据报时, 重新封装源IP地址和目的IP地址
+  \item  路由器在转发IP数据报时, 重新封装目的硬件地址和目的IP地址
+  \item  源站点可以直接进行ARP广播得到目的站点的硬件地址
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+
+% 36
+\begin{question}
+一个具有 NAT 功能的路由器的在因特网的公网地址为 211.56.80.64, 它的 NAT 表项如下, 它收到一个源地址为 192.168.56.56、源端口为 69 的分组, 其动作是 \pp 
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+转换端口 & 源IP地址 & 源端口 \\
+1024 & 192.168.32.56 & 20 \\
+2048 & 192.168.32.56 & 21 \\
+4096 & 192.168.48.26 & 53 \\
+8192 & 192.168.56.56 & 69 \\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  转换地址，将源IP变为211.56.80.64，端口变为8192，然后发送到公网
+  \item  NAT表中新加入一个表项，转换IP地址和端口然后发送到公网
+  \item  直接丢弃该分组
+  \item  不进行地址转换，直接发送至公网
+\end{choices}
+\end{question}
+\vfill
+
+% 37
+\begin{question}
+ ARP解决的是\pp 局域网上的主机或路由器的()的映射问题
+
+\begin{choices}
+  \item  同一个，IP地址和MAC地址
+  \item  相邻，主机号和IP地址
+  \item  同一个，主机号和IP地址
+  \item  相邻，IP地址和MAC地址
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+ ARP协议的作用是由IP地址求MAC地址，ARP请求分组是通过\pp 发送，ARP响应分组是 通过\pp 发送
+
+\begin{choices}
+  \item  单播
+  \item  组播
+  \item  广播
+  \item  点播
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 39
+\begin{question}
+主机A 在将IP分组发送给主机B时，所有设备的ARP 表为空，经过了4 个路由器，过程中使 用ARP 的次数为\pp 
+
+\begin{choices}
+  \item  5
+  \item  6
+  \item  10
+  \item  11
+\end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+以太网内某主机甲的IP地址为211.71.136.23，子网掩码为255.255.240.0，且已知网关地址为 211.71.136.1。若主机甲向主机乙(IP地址：211.71.130.25)发送一个IP分组，则\pp 
+
+\begin{choices}
+  \item  该分组封装成帧后直接发送给主机乙，帧中目的 MAC 地址为网关的 MAC 地址
+  \item  该分组封装成帧后直接发送给主机乙，帧中目的 MAC 地址为主机乙的 MAC 地址
+  \item  该分组封装成帧后交由网关转发，帧中目的 MAC 地址为网关的 MAC 地址
+  \item  该分组封装成帧后交由网关转发，帧中目的 MAC 地址为主机乙的 MAC 地址
+\end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+用于为主机动态配置 IP 地址的协议是\pp 
+
+\begin{choices}
+  \item  ARP
+  \item  DHCP
+  \item  ICMP
+  \item  RARP
+\end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+下面关于 IP 地址与硬件地址的叙述，错误的是\pp 
+
+\begin{choices}
+  \item  在局域网中硬件地址又称为物理地址或 MAC 地址
+  \item  硬件地址是数据链路层使用的地址，IP 地址是网络层和以上各层使用的地址
+  \item  IP 地址不能直接用来进行通信，在实际网络链路上传送数据帧必须使用硬件地址
+  \item  RARP 解决同一个局域网上的主机或路由器的 IP 地址和硬件地址映射问题
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 43
+\begin{question}
+关于ICMP协议,下面的描述正确的是\pp 
+
+\begin{choices}
+  \item  通过ICMP 可以找到与 MAC 地址对应的IP 地址
+  \item  通过ICMP 可以把全局地址转换为本地地址
+  \item  ICMP 是用于动态分配IP 地址
+  \item  ICMP 可传送IP 通信过程中出现的错误信息
+\end{choices}
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+应用程序ping发出的是\pp 报文
+
+\begin{choices}
+  \item  ICMP 回送请求与回答报文
+  \item  ICMP 差错报告报文
+  \item  TCP 请求
+  \item  TCP 应答
+\end{choices}
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+当主机无法交付IP数据报时，会向发出该IP分组源站点发送的ICMP报文为\pp 
+
+\begin{choices}
+  \item  源点抑制
+  \item  终点不可达
+  \item  路由重定向
+  \item  时间超过报5
+\end{choices}
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+在 IP 分组转发过程中, 当生存时间 (TTL) 字段值减至 0 时, 路由器将 \pp 
+
+\begin{choices}
+  \item  丢弃该分组，并向源主机发送ICMP 源抑制报文
+  \item  丢弃该分组，并向源主机发送ICMP 超时报文
+  \item  转发该分组，并向源主机发送ICMP 源抑制报文
+  \item  转发该分组，并向源主机发送ICMP 超时报文
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 47
+\begin{question}
+  使用抓包软件 WireShark 抓取了一个IP分组，在IP分组的头部中，首部长度字段为0101，总 长度字段为10101010，分组的所携带的数据大小为多少？
+\end{question}
+\vfill
+
+% 48
+\begin{question}
+  一个IP数据报长度为5000字节（固定首部长度20B）。现在经过一个网络传送，但此网络能够 传送的最大数据长度是1500字节。试问应当划分为几个短的IP数据报？各数据报的数据字段 长度，片偏移字段，DF标志和MF标志应为何值
+\end{question}
+\vfill
+
+% 49
+\begin{question}
+  考虑向一条具有1500字节的MTU的链路发送一个8000字节的数据报（首部长度固定为20B），假定初始数据报具有序列号321，这将会生成多少个报文段？它们的特征是什么？
+\end{question}
+\vfill
+
+\newpage
+
+% 50
+\begin{question}
+  假设在以太网上运行 IP 协议，源主机 A 和在同一局域网的 IP 地址为 192.168.1.250 的主机 B 通信，请问主机 A 如何得到主机 B 的 MAC 地址？（说明使用的协议以及查找过程）
+\end{question}
+\vfill
+
+% 51
+\begin{question}
+  某单位分配到一个起始地址为 206.0.68.0/22 的地址块。
+
+(1) 求这个地址块的地址数、首地址以及末地址。
+
+(2) 该单位需要用到四个子网, 四个子地址块的具体要求是: 子网 N1 需要 100 个地址块, 子网 N2 需要 100 个地址块, 子网 N3 需要 200 个地址块, 子网 N4 需要 500 个地址块。请给出地址块的分配方案
+\end{question}
+\vfill
+
+\newpage
+
+% 52
+\begin{question}
+  某单位下属四个部门分别建立局域网。并依次连接到该单位路由器R1的接口D1$\sim*$D4上，R1. 通过接口L1与路由器2的接口连接并接入Internet。网络拓扑结构、各部门局域网分配的IP地址块及路由器接口地址如下图。
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.3.52.png}
+\end{center}
+(1) 路由器 R1 的路由表结构如下所示, 请给出其路由表内容, 确保各部门网络及 Internet 访问的畅通。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]},
+}
+目的网络 & 子网掩码 & 下一跳IP地址 & 接口  \\
+\end{tblr}
+\end{center}
+(2) 为减少路由器 R2 中的路由表项, 需对该单位网络地址进行聚合, 试最大可能聚合四个部门局域网的地址块, 并用 CIDR 记法表示
+\end{question}
+\vfill
+
+\newpage
+
+% 53
+\begin{question}
+  连接在以太网中的主机甲发出一个帧，其前80字节的内容（十六进制表示）如下图所示。以太网帧结构和分组首部结构请分别查阅本书第119、159页。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[l]},
+  row{1-6} = {font=\ttfamily},
+}
+位置偏移 & 帧内容 \\
+0000 & 00 23 89 52 \quad 3D D1 3C 97 \quad 0E 43 E9 C2 \quad 08 00 45 00 \\
+0010 & 02 94 67 4D \quad 40 00 80 06 \quad C7 OD 0A 08 \quad 01 0B DB EF \\
+0020 & E3 06 08 58 \quad 00 50 A4 82 \quad CC 04 87 78 \quad E4 D9 50 18 \\
+0030 & FF FF CC 8F \quad 00 00 47 45 \quad 54 20 2F 20 \quad 48 54 54 50 \\
+0040 & 2F 31 2E 31 \quad 0D 0A 41 63 \quad 63 65 70 74 \quad 3A 20 69 6D \\
+\end{tblr}
+\end{center}
+(1) 帧中的目的 MAC 地址是什么? 主机甲在生成该帧时, 如何得知该地址?
+
+(2) 帧中所含 IP 分组的目的 IP 地址是什么 (点分十进制表示)? 从 IP 分组内容可以看出主机甲所在子网的网关同时进行地址翻译 (NAT), 为什么?
+\end{question}
+\vfill
+
+\newpage
+
+% 54
+\begin{question}
+  某地区有四个单位各自组建局域网并接入 Internet, 网络拓扑及各单位 IP 地址分配情况如题 54 图所示。每个单位有一台路由器, 分别用 R1-R4 表示, 除单位一通过路由器 R6 接入 Internet 外, 其它单位均通过路由器 R5 连接到 R6 并接入 Internet。R6 通过接口 D11 与对端路由器接口 D12 相连。
+
+(1) 假设单位二局域网中某计算机A 分配到的IP 地址为100.10.10.5，其子网掩码设置为 255.255.248.0，请问该设置将导致该机与哪些单位的网络无法正常通信？正确的设置应当 是什么？ 
+
+(2) 请给出R6 的路由表中对应各单位网络和Internet 访问的表项，要求尽可能地进行路由聚合 以减少表项数量，路由表格式如题54 表所示。 
+
+(3) 假设局域网的最大传输单元MTU（即每帧搭载的最大数据长度）为1500 字节，路由器R5 与 R6 间链路的MTU 为620 字节，其他链路的MTU 均为820 字节。如果单位四网络中某主 机向Internet 发出一个IP 分组，分组长度（含头部）为1500 字节，请问该分组经由路由器 R4、R5 和R6 转发并从路由器R6 的接口D11 发出时，被分成了几个IP 分组？每个分组中 的数据长度分别是多少？假设所有IP 分组均为20 字节的固定头部
+\begin{center}
+\includegraphics[width=0.65\textwidth]{pics/p4.3.54.png}
+\end{center}
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]},
+}
+目的网络 & 子网掩码 (点分十进制表示) & 下一跳 路由器或接口 & 接口 \\
+... & ... & ... & ... \\
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+
+\newpage
+
+% 55
+\begin{question}[index=55]
+(2010)某网络的IP地址空间为192.168.5.0/24, 采用定长子网划分, 子网掩码 255.255.255.248, 则该网络中的最大子网个数、每个子网内的最大可分配地址个数分别是\pp 
+
+\begin{choices}
+  \item  32, 8
+  \item  32, 6
+  \item  8, 32
+  \item  8, 30
+\end{choices}
+\end{question}
+\vfill
+
+% 56
+\begin{question}
+(2010)路由器R 因为拥塞丢弃IP 分组，则此时R 可向发出该IP 分组的源主机发送的ICMP 报文类型是\pp 
+
+\begin{choices}
+  \item  路由重定向
+  \item  目的不可达
+  \item  源点抑制
+  \item  超时
+\end{choices}
+\end{question}
+\vfill
+
+% 57
+\begin{question}
+(2011)在子网192.168.4.0/30中，能接收到目的地址为192.168.4.3的IP分组的最大主机数量是\pp 
+
+\begin{choices}
+  \item  0
+  \item  1
+  \item  2
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 58
+\begin{question}
+(2012)某主机的IP地址为180.80.77.55，子网掩码为255.255.252.0。若该主机向其所在子网发 送广播分组，则目的地址可以是\pp 
+
+\begin{choices}
+  \item  180.80.76.0
+  \item  180.80.76.255
+  \item  180.80.77.255
+  \item  180.80.79.255
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 59
+\begin{question}
+(2012)ARP 协议的功能是\pp 
+
+\begin{choices}
+  \item  根据IP地址查询MAC地址
+  \item  根据MAC地址查询IP地址
+  \item  根据域名查询IP地址
+  \item  根据IP地址查询域名
+\end{choices}
+\end{question}
+\vfill
+
+% 60
+\begin{question}
+(2012)在 TCP/IP 体系结构中，直接为 ICMP 提供服务的协议是\pp 
+
+\begin{choices}
+  \item  PPP
+  \item  IP
+  \item  UDP
+  \item  TCP
+\end{choices}
+\end{question}
+\vfill
+
+% 61
+\begin{question}
+(2015)某路由器的路由表如下表所示。若路由器收到一个目的地址为 169.96.40.5 的 IP 分组，则转发该IP分组的接口是\pp 
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+目的网络 & 下一跳 & 接口 \\
+169.96.40.0/23 & 176.1.1.1 & S1 \\
+169.96.40.0/25 & 176.2.2.2 & S2 \\
+169.96.40.0/27 & 176.3.3.3 & S3 \\
+0.0.0.0/0 & 176.4.4.4 & S4 \\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  S1
+  \item  S2
+  \item  S3
+  \item  S4
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 62
+\begin{question}
+(2016)如题62-63图所示，假设H1与H2的默认网关和子网掩码均分别配置为192.168.3.1和255.255.255.128，H3与H4的默认网关和子网掩码均分别配置为192.168.3.254和255.255.255.128，则下列现象中可能发生的是\pp 
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p1.2.36.png}
+\end{center}
+\begin{choices}
+  \item  H1 不能与 H2 进行正常 IP 通信
+  \item  H2 与 H4 均不能访问 Internet
+  \item  H1 不能与 H3 进行正常 IP 通信
+  \item  H3 不能与 H4 进行正常 IP 通信
+\end{choices}
+\end{question}
+\vfill
+
+% 63
+\begin{question}
+(2016)如上题图所示，假设连接R1、R2 和R3 之间的点对点链路使用201.1.3.x/30 地址， 当H3 访问Web 服务器S 时，R2 转发出去的封装HTTP 请求报文的IP 分组的源IP 地址和目的 IP 地址分别是\pp 
+
+\begin{choices}
+  \item  192.168.3.251, 130.18.10.1
+  \item  192.168.3.251, 201.1.3.9
+  \item  201.1.3.8, 130.18.10.1
+  \item  201.1.3.10, 130.18.10.1
+\end{choices}
+\end{question}
+\vfill
+
+% 64
+\begin{question}
+(2017)下列IP地址中，只能作为IP分组的源IP地址但不能作为目的IP地址的是\pp 
+
+\begin{choices}
+  \item  0.0.0.0
+  \item  127.0.0.1
+  \item  200.10.10.3
+  \item  255.255.255.255
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 65
+\begin{question}
+(2017)若将网络21.3.0.0/16划分为128个规模相同的子网，则每个子网可分配的最大IP地址个数是\pp 
+
+\begin{choices}
+  \item  254
+  \item  256
+  \item  510
+  \item  512
+\end{choices}
+\end{question}
+\vfill
+
+% 66
+\begin{question}
+(2018)某路由表中有转发接口相同的4条路由表项，其目的网络地址分别为$35.230.32.0/21$ 、\allowbreak $35.230.40.0/21$ 、\allowbreak$35.230.48.0/21$ 以及 $35.230.56.0/21$\allowbreak ，将该4条路由聚合后得到的目的网络地址 为\pp 
+
+\begin{choices}
+  \item  35.230.0.0/19
+  \item  35.230.0.0/20
+  \item  35.230.32.0/19
+  \item  35.230.32.0/20
+\end{choices}
+\end{question}
+\vfill
+
+% 67
+\begin{question}
+(2018)如图，路由器R通过以太网交换机S1和S2连接两个网络，R的接口、主机H1和H2 的IP地址与MAC地址如下图所示。若H1向H2发送1个IP分组P，则H1发出的封装P的 以太网帧的目的MAC地址、H2收到的封装P的以太网帧的源MAC地址分别是\pp 
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p4.3.67.png}
+\end{center}
+\begin{choices}
+  \item  00-a1-b2-c3-d4-62、00-1a-2b-3c-4d-52
+  \item  00-a1-b2-c3-d4-62、00-a1-b2-c3-d4-61
+  \item  00-1a-2b-3c-4d-51、00-1a-2b-3c-4d-52
+  \item  00-1a-2b-3c-4d-51、00-a1-b2-c3-d4-61
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 68
+\begin{question}
+(2019)将101.200.16.0/20划分为5个子网，则可能的最小子网的可分配IP地址数是\pp 
+
+\begin{choices}
+  \item  126
+  \item  254
+  \item  510
+  \item  1022
+\end{choices}
+\end{question}
+\vfill
+
+% 69
+\begin{question}
+(2021)现将一个IP网络划分为3个子网，若其中一个子网是192.168.9.128/26，则下列网络中 不可能是另外两个子网之一的是\pp 
+
+\begin{choices}
+  \item  192.168.9.0/25
+  \item  192.168.9.0/26
+  \item  192.168.9.192/26
+  \item  192.168.9.192/27
+\end{choices}
+\end{question}
+\vfill
+
+% 70
+\begin{question}
+(2021)若路由器向MTU=800B的链路转发一个总长度为1580B的IP数据报（首部长度为 20B）时，进行了分片，且每个分片尽可能大，则第2个分片的总长度字段和MF标志位的值 分别是\pp 
+
+\begin{choices}
+  \item  796, 0
+  \item  796, 1
+  \item  800, 0
+  \item  800, 1
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 71
+\begin{question}
+  (2009)某网络拓扑如下图所示，路由器R1通过接口E1、E2分别连接局域网1、局域网2，通过接口L0连接路由器R2，并通过路由器R2连接域名服务器与互联网。R1的L0接口的IP地址是202.118.2.1；R2的L0接口的IP地址是202.118.2.2，L1接口的IP地址是130.11.120.1，E0接口的IP地址是202.118.3.1；域名服务器的IP地址是202.118.3.2。R1、R2的路由表结构为：
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]},
+}
+目的网络IP地址 & 子网掩码 & 下一跳 IP 地址 & 接口 \\
+\end{tblr}
+\end{center}
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p4.3.71.png}
+\end{center}
+(1) 将IP地址空间202.118.1.0/24划分为2个子网，分别分配给局域网1、局域网2，每个局域网需分配的IP地址数不少于120个。请给出子网划分结果，并说明理由或给出必要的计算过程。
+
+(2) 请给出R1的路由表, 使其明确包括到局域网1的路由、局域网2的路由、域名服务器的主机路由和互联网的路由。
+
+(3) 请采用路由聚合技术, 给出R2到局域网1和局域网2的路由
+\end{question}
+\vfill
+
+\newpage
+
+% 72
+\begin{question}
+  (2015)某网络拓扑如下图所示，其中路由器内网接口、DHCP服务器、WWW服务器与主机1 均采用静态IP地址配置，相关地址信息如图中标注；主机2～主机N通过DHCP服务器动态 获取IP地址等配置信息。
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p4.3.72.png}
+\end{center}
+请回答下列问题。
+
+(1) DHCP 服务器可为主机2～主机N动态分配IP地址的最大范围是什么？主机2使用DHCP 协议获取IP地址的过程中，发送的封装DHCP Discover报文的IP分组的源IP地址和目的 IP地址分别是什么？ 
+
+(2)若主机2的ARP表为空，则该主机访问Internet时，发出的第一个以太网帧的目的MAC地 地址是什么？封装主机2发往Internet的IP分组的以太网帧的目的MAC地址是什么？ 
+
+(3)若主机1的子网掩码和默认网关分别配置为255.255.255.0和111.123.15.2，则该主机是否 能访问WWW服务器？是否能访问Internet？请说明理由
+\end{question}
+\vfill
+
+\newpage
+
+% 73
+\begin{question}
+  (2018)某公司的网络如下图所示。IP地址空间192.168.1.0/24被均分给销售部和技术部两个子网，并已分别为部分主机和路由器接口分配了IP地址，销售部子网的MTU=1500B，技术部子网的MTU=800B。
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.3.73.png}
+\end{center}
+请回答下列问题。
+
+(1) 销售部子网的广播地址是什么？技术部子网的子网地址是什么？若每个主机仅分配一个IP 地址，则技术部子网还可连接多少台主机？ 
+
+(2) 假设主机192.168.1.1 向主机192.168.1.208发送一个总长度为1500B 的IP分组，IP分组的 头部部长为20B，路由器在通过接口F1 转发该IP 分组时进行了分片。若分片时尽可能分 为最大片，则一个最大IP 分片封装数据的字节数是多少？至少需要分为几个分片？每个分 片的片偏移量是多少？
+\end{question}
+\vfill
+
+\newpage
+
+% 74
+\begin{question}
+  (2020)某校园网有两个局域网，通过路由器R1、R2和R3互联后接入Internet，S1和S2为以 太网交换机。局域网采用静态IP地址配置，路由器部分接口以及各主机的IP地址如下图所示。
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.3.74.png}
+\end{center}
+假设NAT转换表结构为：
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c},
+cell{1}{1} = {r = 1, c = 2}{c},
+cell{1}{3} = {r = 1, c = 2}{c},
+}
+外网 & & 内网 & \\
+IP地址 & 端口号 & IP地址 & 端口号 \\
+ & & & \
+\end{tblr}
+\end{center}
+请回答下列问题:
+
+(1) 为使 H2 和 H3 能够访问 Web 服务器（使用默认端口号），需要进行什么配置?
+
+(2) 若 H2 主动访问 Web 服务器时，将 HTTP 请求报文封装到 IP 数据报 P 中发送，则 H2 发送的 P 的源 IP 地址和目的 IP 地址分别是什么？经过 R3 转发后，P 的源 IP 地址和目的 IP 地址分别是什么？经过 R2 转发后，P 的源 IP 地址和目的 IP 地址分别是什么？
+\end{question}
+\vfill
+
+\newpage
+

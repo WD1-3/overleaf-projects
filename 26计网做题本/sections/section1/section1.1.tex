@@ -1,0 +1,215 @@
+\chapter{计算机网络概述}
+
+\section{计算机网络基本概念}
+
+
+% 1
+\begin{question}[index=1]
+下列关于计算机网络的描述正确的是\pp 
+
+\begin{choices}
+  \item  计算机网络中的共享资源是指CPU、内存和操作系统
+  \item  计算机网络可以看作一个用于共同完成一项任务的分布式系统
+  \item  计算机网络最基本的功能是分布式处理
+  \item  计算机网络在逻辑组成上可以分为通信子网和资源子网
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+计算机网络可分为通信子网和资源子网，通信子网不包括\pp 
+
+\begin{choices}
+  \item  物理层
+  \item  数据链路层
+  \item  网络层
+  \item  传输层
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列关于网络边缘部分和核心部分的描述错误的是\pp 
+
+\begin{choices}
+  \item  计算机网络从工作方式上可以划分为边缘部分和核心部分
+  \item  核心部分由大量网络和连接这些网络的路由器组成
+  \item  边缘部分为应用程序进程通信提供服务
+  \item  网络应用程序运行在边缘部分
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+下列关于拓扑结构的正确描述是\pp 
+
+\begin{choices}
+  \item 星形拓扑各节点分布处理能力较强
+  \item 总线拓扑不能保证信息的及时传送且不具有实时功能
+  \item 树形拓扑不能扩展
+  \item 网状拓扑结构复杂成本较低
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+目前的 $100\mathrm{M}/1000\mathrm{M}$ 以太网是最常见的网络，它和广域网分别采用了\pp 的拓扑结构
+
+\begin{choices}
+  \item  总线形，星形
+  \item  总线形，网状
+  \item  星形，网状
+  \item  星形，总线形
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+与总线形网络相比，星形网络的最大优点是\pp 
+
+\begin{choices}
+  \item 易于管理
+  \item 可靠性高
+  \item 信道利用率高
+  \item 总体传输性能高
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下列关于局域网和广域网的描述正确的是\pp 
+
+\begin{choices}
+  \item  局域网和广域网的划分依据主要是所提供的服务不同
+  \item  局域网与广域网的互联是通过桥接器实现的
+  \item  局域网是基于广播技术发展起来的网络，广域网是基于交换技术发展起来的网络
+  \item  局域网通常采用网状拓扑结构，广域网通常采用星形拓扑结构
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+$n$ 个节点构成的网状拓扑网络完全互连至少需要\pp 条双工通信的链路
+
+\begin{choices}
+  \item  $n$
+  \item  $n-1$
+  \item  $n(n-1)$
+  \item  $n(n-1)/2$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+下列关于网络中交换技术的描述错误的是\pp 
+
+\begin{choices}
+  \item  电路交换必然是面向连接的，连接会占用双方的通信资源
+  \item  由于附加信息的开销，分组交换信道利用率会降低
+  \item  报文交换的通信双方不会全程占用整条链路，所以有较高的线路利用率
+  \item  分组交换既可以面向连接也可以面向无连接
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+为了使数据在网络中的传输延迟最小，首选的交换方式是\pp 
+
+\begin{choices}
+  \item  电路交换
+  \item  报文交换
+  \item  分组交换
+  \item  信元交换
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+设某段电路的传播时延是20ms，带宽为20Mbit/s，则该段电路的时延带宽积为\pp 
+
+\begin{choices}
+  \item  $2 \times 10^{5}$bit
+  \item  $4 \times 10^{5}$bit
+  \item  $1 \times 10^{5}$bit
+  \item  $8 \times 10^{5}$bit
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+下列关于时延的描述错误的是\pp 
+
+\begin{choices}
+  \item  排队时延的大小取决于等待队列中分组的数量与端口的发送速率
+  \item  处理时延的大小取决于路由器对分组的处理能力及通信协议的复杂程度
+  \item  传播时延的大小取决于传输媒介的特性
+  \item  发送时延的大小取决于分组的大小及端口的发送速率
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  假设在中国航天局和火星探测车“祝融号”之间架设了一条 $128 \times 10^{3} \mathrm{bps}$ 的点到点链路。火星与地球的距离最近时约为 $55 \mathrm{Gm}$ ($1 \mathrm{Gm}=10^{9} \mathrm{m}$), 数据在链路上以光速传播, 即 $3 \times 10^{8} \mathrm{m} / \mathrm{s}$ 。
+
+(1) 计算链路的最小 RTT。
+
+(2) 计算链路的延迟带宽积。
+
+(3) “祝融号”上的一部照相机拍摄周围的照片，并发送回地球。计算从拍完一幅图像到这幅图像到达地球上的任务控制中心所用的时间。假设每幅图像的大小为 5MB
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  假设发送节点与接收节点之间传输介质的长度 $D=10\mathrm{km}$，电磁波的传播速率 $V=200\mathrm{km}/\mathrm{ms}$ 分组长度 $L=1\mathrm{KB}$，且数据的发送时延与往返时延相等。请计算数据发送速率为多少？
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  试在下列条件下比较电路交换和分组交换。要传递的报文共$x$ (bit)。从源点到终点共经过$k$ 段 链路，每段链路的传播时延为$d$(s)，数据传输速率为$b$(b/s)。在电路交换时电路的建立时间为 $s$(s)。在分组交换时分组长度为$p$ (bit)，且各节点的排队等待时间可忽略不计。问在怎样的条 件下，分组交换的时延比电路交换的时延要小？（提示：画出草图，观察$k$ 段链路共有几个结点）
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  在上题的分组交换网中，设报文长度和分组长度分别为 $x$ 和 $(p+h)$(bit)，其中 $p$ 为分组的数据部分的长度，而 $h$ 为每个分组所带携带控制信息固定长度，与 $p$ 的大小无关。通信的两端共经过 $k$ 段链路。链路的数据传输速率为 $b$(b/s)，传播时延、结点的排队时延和处理时延均可忽略不计。若欲使总的时延为最小，问分组的数据部分长度 $p$ 应取多大？
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  试计算一个包括5段链路的传输连接的单程端到端时延。5段路中有2段是卫星链路，有三段是广域网链路。每条卫星链路又由上行链路和下行链路两部分组成。可以取这两部分的传播时延之和为250ms。每一个广域网的范围为1500km，其传播时延可按150000km/s来计算。各数据链路速率为48kb/s，帧长为960bit
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  已知大小为2KB的分组在某链路上传输时的RTT=500ms，带宽为4Mbps。现在需要传送一个 大小为 $10^{4} \mathrm{KB}$ 的文件，传送前的连接建立过程耗费3 个RTT 的时间（假设第3 次握手不附加 数据）。试计算下列条件下，传送文件耗费的总时间：
+
+(1) 分组可以连续发送，无须等待接收方确认。
+
+(2) 每发送一个分组后都需要耗费1 个RTT 的时间用于等待接收方确认。
+
+(3) 在（2）的条件下，每次收到确认后可以连续发送50 个分组
+\end{question}
+\vfill
+\newpage
+

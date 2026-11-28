@@ -1,0 +1,348 @@
+\section{介质访问控制}
+% 1
+\begin{question}[index=1]
+既共享时间，又共享信道的频率，采用不同编码区分信道的信道复用技术是\pp 
+
+\begin{choices}
+  \item  码分复用
+  \item  频分复用
+  \item  时分复用
+  \item  波分复用
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列介质访问控制方法，不可能发生冲突的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  CDMA 
+  \item  CSMA 
+  \item  TDMA 
+  \item  FDMA 
+  \item  CSMA/CD 
+\end{choices}
+\begin{choices}
+  \item  I、III、IV
+  \item  I、II、V
+  \item  II、III、V
+  \item  III、IV、V
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+统计时分复用相对于普通时分复用的优势有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  实现更容易 
+  \item  信道利用率更高 
+  \item  根据信道情况动态分配时隙 
+  \item  每个站点被分配到的时隙数量是固定的 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  II、III
+  \item  I、II、III
+  \item  I、II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+一条广播信道上接有4个站点a、b、c、d，信道采用码分复用技术，当a、b、c要向d发送数据，设a的码片序列为$(1,-1,1,-1)$，则b和c的码片序列可以为\pp 
+
+\begin{choices}
+  \item  $(-1,1,1,1)$ 和 $(-1,-1,-1,1)$
+  \item  $(-1,-1,1,1)$ 和 $(-1,1,-1,1)$
+  \item  $(-1,1,1,-1)$ 和 $(1,1,-1,-1)$
+  \item  $(-1,-1,-1,-1)$ 和 $(1,1,1,1)$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+在某协议中, 一个站点有数据要发送时, 首先侦听信道: 若信道为空, 则按一定概率发送数据; 若信道为忙, 则一直监听至空闲, 然后以一定概率发送数据。这个协议是 \pp 
+
+\begin{choices}
+  \item  1-坚持 CSMA
+  \item  非坚持 CSMA
+  \item  p-坚持 CSMA
+  \item  传递轮询
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+在 CSMA 的非坚持协议中, 当媒体忙时, 则 \pp 直到媒体空闲
+
+\begin{choices}
+  \item  延迟一个固定的时间单位再侦听
+  \item  继续侦听
+  \item  延迟一个随机的时间单位再侦听
+  \item  放弃侦听
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+以下关于CSMA/CD的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  接收站点在收到帧后，需向发送方返回确认帧
+  \item  站点在发送帧之前需进行载波监听，确认当前没有站点发送信息时才启动发送，所以不会 出现冲突（碰撞）
+  \item  若传输速率提高10倍，则冲突域最大距离（跨距）应相应地增加10倍
+  \item  站点发送一个帧需要花费的时间长短不确定
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+以下关于CSMA/CD的表述，正确的是\pp 
+
+\begin{choices}
+  \item  站点在发送完帧之后再对冲突进行检测
+  \item  站点在发送期间，同时对冲突进行检测
+  \item  发送帧和检测冲突并不是在同一个站点上进行
+  \item  同一个站点上发送的帧，只有当另一个站点没有收到时，才进行冲突检测
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+ CSMA/CD 采用截断二进制指数退避算法，假设在使用 CSMA/CD 的 10Mb/s 以太网中有一台 主机发送数据时，检测到第 12 次冲突，那么将在 [0,\pp ] 选择一个随机数来推迟发送
+
+\begin{choices}
+  \item  1024
+  \item  1023
+  \item  4096
+  \item  4095
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+根据CSMA/CD 协议的工作原理，需要提高最短帧长度的是\pp 
+
+\begin{choices}
+  \item  网络传输速率不变，冲突域的最大距离变短
+  \item  冲突域的最大距离不变，网络传输速率提高
+  \item  上层协议使用 TCP 的概率增加
+  \item  在冲突域不变的情况下减少线路中的中继器数量
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+某局域网采用 CSMA/CD 介质访问控制 (MAC) 协议, 信号在介质上的传播速度为 200000km/s。 若该网络使用一个集线器（HUB）连接所有站点，且限定站点到集线器之间的最长距离为 100m，则站点在发送过程中的冲突（碰撞）检测时间是\pp 
+
+\begin{choices}
+  \item  $2\mu$s
+  \item  $2\mathrm{ms}$
+  \item  $1\mu$s
+  \item  $1\mathrm{ms}$
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+以下关于CSMA/CA的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  接收站点在收到数据帧后，需要向发送方返回确认帧
+  \item  “CA”表示Collision Avoidance，即冲突（碰撞）避免，所以此类网络中不会出现冲突
+  \item  按照载波监听的工作原理，发送站点在检测到信道空闲后立即启动发送
+  \item  CSMA/CA 和 CSMA/CD 的区别之一就是 CSMA/CA 不需要使用退避算法
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+下列关于令牌传递协议的说法中，错误的是\pp 
+
+\begin{choices}
+  \item  令牌传递协议适用于高负载的网络
+  \item  每个站点都可以持有令牌一段固定的时间，对于没有数据要发的站点也是如此
+  \item  FDDI 协议和令牌环协议都属于令牌传递协议
+  \item  令牌总是按固定的次序在主机之间传递
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  长度为 10km、数据传输速率为 10Mb/s 的 CSMA/CD 以太网，信号传播速率为 $200\mathrm{m}/\mu\mathrm{s}$，试求该网络的最小帧长
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  某网络采用 CSMA/CD 协议，电缆中信号的传播速率为 $2 \times 10^{8} \mathrm{m} / \mathrm{s}$，站点的数据传输速率为 2 Gb/s。假设网络中站点的地理位置发生改变，最远的两个站点之间的距离增大了 100m，则网络中最小数据帧应如何变化才能保证网络正常工作？
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  有两台主机 A 和 B 连接在 800m 长的电缆线的两端，并在 $t=0$ 时各自向对方发送一个帧，长度为 1500bit (包括首部和前同步码)。假定在 A 和 B 之间有 4 个转发器，在转发帧时会产生 20bit 的时延。设传输速率为 100Mbit/s，而 CSMA/CD 的退避时间是随机数 $r$ 倍的争用期，争用期为512bit，在发生第一次碰撞后，在退避时A选择$r=0$而B选择$r=1$。忽略发生碰撞后的人为干扰信号和帧间最小间隔。
+
+(1)设信号的传播速率是$2\times10^{8}\mathrm{m/s}$。试计算从A到B（包括4个转发器）的传播时延。
+
+(2) 在什么时间（以秒为单位）B 完全收到了A 发送的帧？
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+(2009)在一个采用CSMA/CD协议的网络中，传输介质是一根完整的电缆，传输速率为1 Gbit/s， 电缆中的信号传播速度为200000 km/s。若最小数据帧长度减少800 bit，则最远的两个站点之 间的距离至少需要\pp 
+
+\begin{choices}
+  \item  增加 160m
+  \item  增加 80m
+  \item  减少 160m
+  \item  减少 80m
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2011)下列选项中，对正确接收到的数据帧进行确认的MAC协议是\pp 
+
+\begin{choices}
+  \item  CSMA
+  \item  CDMA
+  \item  CSMA/CD
+  \item  CSMA/CA
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+(2013)下列介质访问控制方法中，可能发生冲突的是\pp 
+
+\begin{choices}
+  \item  CDMA
+  \item  CSMA
+  \item  TDMA
+  \item  FDMA
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+(2014)站点A、B、C通过CDMA共享链路，A、B、C的码片序列(chipping sequence)分别是$(1,1,1,1)$,$(1,-1,1,-1)$和$(1,1,-1,-1)$。若C从链路上收到的序列是$(2,0,2,0,0,-2,0,-2,0,2,0,2)$,则C收到A发送的数据是\pp 
+
+\begin{choices}
+  \item  000
+  \item  101
+  \item  110
+  \item  111
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+(2015)下列关于CSMA/CD协议的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item 边发送数据帧，边检测是否发生冲突
+  \item 适用于无线网络，以实现无线链路共享
+  \item 需要根据网络跨距和数据传输速率限定最小帧长
+  \item 当信号传播延迟趋近0时，信道利用率趋近100%
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+(2016)如图3.32所示，若Hub再生比特流过程中，会产生1.535μs延时，信号传播速度为200 m/μs，不考虑以太网帧的前导码，则H3与H4之间理论上可以相距的最远距离是\pp （注： 图中Hub为100Base-T集线器）
+\begin{center}
+\includegraphics[width=0.68\textwidth]{pics/p1.2.36.png}
+\end{center}
+
+\begin{choices}
+  \item  200m
+  \item  205m
+  \item  359m
+  \item  512m
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+(2018)IEEE 802.11 无线局域网的 MAC 协议 CSMA/CA 进行信道预约的方法是\pp 
+
+\begin{choices}
+  \item  发送确认帧
+  \item  采用二进制指数退避
+  \item  使用多个 MAC 地址
+  \item  交换 RTS 与 CTS 帧
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+(2019)假设一个采用CSMA/CD协议的100Mbps局域网，最小帧长是128B，则在一个冲突域 内两个站点之间的单向传播延时最多是\pp 
+
+\begin{choices}
+  \item  $2.56\ \mu$s
+  \item  $5.12\ \mu$s
+  \item  $10.24\ \mu$s
+  \item  $20.48\ \mu$s
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+\textfigure[text-width=0.58\textwidth ,fig-pos=right-top]{
+(2020)某 IEEE 802.11 无线局域网中，主机 H 与 AP 之间 发送或接收 CSMA/CA 帧的过程如右图所示。在 H 或 AP 发送帧前等待的帧间间隔时间（IFS）中，最长的是\pp 
+
+\begin{choices}
+  \item  IFS1
+  \item  IFS2
+  \item  IFS3
+  \item  IFS4
+\end{choices}
+}{
+\includegraphics[width=0.4\textwidth]{pics/p3.5.25.png}
+}
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+  (2010)某局域网采用CSMA/CD 协议实现介质访问控制，数据传输速率为10 Mbit/s，主机甲 和主机乙之间的距离为2km，信号传播速度为20km/s。请回答下列问题，要求说明理由 或写出计算过程。
+
+(1)若主机甲和主机乙发送数据时发生冲突，则从开始发送数据时刻起，到两台主机均检测到 冲突时刻止，最短需经过多长时间？最长需经过多长时间（假设主机甲和主机乙发送数据 过程中，其他主机不发送数据）？ 
+
+(2)若网络不存在任何冲突与差错，主机甲总是以标准的最长以太网数据帧（1518B）向主机 乙发送数据，主机乙每成功收到一个数据帧后立即向主机甲发送一个64B 的确认帧，主机 甲收到确认帧后方可发送下一个数据帧。此时主机甲的有效数据传输速率是多少（不考虑 以太网的前导码）？
+\end{question}
+\vfill
+\newpage
+

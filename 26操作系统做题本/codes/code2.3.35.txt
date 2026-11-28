@@ -1,0 +1,3 @@
+boolean flag[2];
+int turn = 0;
+flag[0] = FALSE; flag[1] = FALSE;

@@ -1,0 +1,312 @@
+\chapter{栈、队列和数组}
+
+\section{栈}
+
+% 1
+\begin{question}[index=1]
+   有一个空栈，栈顶指针为 3000H，每个元素需要一个存储单元，执行 Push、Push、Push、Push、Pop、Push、Pop、Push 操作后，栈顶指针的值为\pp
+
+  \begin{choices}
+    \item  3002H
+    \item  3003H
+    \item  3004H
+    \item  3005H
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设 a, b, c, d, e, f 按照顺序进栈，允许随时出栈，则不可能的出栈操作是\pp
+
+  \begin{choices}
+    \item  bcafed
+    \item  fedcba
+    \item  cbadef
+    \item  cadbef
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   用 I 表示进栈，O 表示出栈，则 abcd 顺序进栈，允许随时出栈，得到出栈序列 bcad 的相应的操作是\pp
+
+  \begin{choices}
+    \item  IIOIOOIO
+    \item  IOIOIIOO
+    \item  IIIOOIOO
+    \item  IOIIOOIO
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   设栈的输入序列是 1, 2, 3, 4，则不可能是其出栈序列的是\pp
+
+  \begin{choices}
+    \item  1243
+    \item  2134
+    \item  1432
+    \item  4312
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 5
+\begin{question}
+   设 $n$ 个元素的进栈序列是 $1, 2, 3, \cdots, n$，其输出序列是 $p_1, p_2, p_3, \cdots, p_n$，若 $p_1 = 3$，则 $p_2$ 的值为\pp
+
+  \begin{choices}
+    \item  一定是 2
+    \item  一定是 1
+    \item  不可能是 1
+    \item  以上都不对
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   (多选) 若一个栈的入栈序列是 1, 2, 3, 4，其出栈序列为 $p_1, p_2, p_3, p_4$，则 $p_2$ 和 $p_4$ 可能为\pp
+
+  \begin{choices}
+    \item  2, 4
+    \item  2, 1
+    \item  4, 3
+    \item  3, 4
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   (多选) 共享栈的好处是\pp
+
+  \begin{choices}
+    \item  减少存取时间
+    \item  节省存储空间
+    \item  降低上溢的可能
+    \item  降低下溢的可能
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   一个栈的输入序列为 $1, 2, 3, \cdots, n$，若输出序列的第一个元素是 $n$，输出的第 $i (1 \leq i \leq n)$ 个元素是\pp
+
+  \begin{choices}
+    \item  不确定
+    \item  $n - i$
+    \item  $i$
+    \item  $n - i + 1$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   若进栈序列为1,2,3,4,5,可能得到的出栈序列是\pp
+
+  \begin{choices}
+    \item   12534
+    \item   31254
+    \item   32541
+    \item   14235
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   对于空栈时 top==0 的栈，进栈操作的操作顺序是\pp ，出栈操作的操作顺序是\pp
+
+\begin{choices}[label = \circlednumber*]
+\item 判断栈是否为空栈；
+\item 判断栈是否为满栈；
+\item top 自增；
+\item top 自减；
+\item 插入或删除
+\end{choices}
+
+  \begin{choices}
+    \item  \cone \cfive \cfour 
+    \item  \ctwo \cthree \cfive
+    \item  \ctwo \cfive \cthree 
+    \item  \cone \cfour \cfive
+  \end{choices}
+\end{question}
+\vfill
+
+
+% 11
+\begin{question}
+   一个栈的输入序列为 $1,2,3,\cdots,n$, 若存在 $k>1$ 使第 $k$ 个输出的元素为 $n$, 则输出的第 $i(i>k)$ 个元素是\pp
+
+  \begin{choices}
+    \item  不确定
+    \item  $n−i−k$
+    \item  $n−i+k$
+    \item  $n−i+1$
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   有六个元素 6,5,4,3,2,1 的顺序进栈, 则下列不是合法出栈序列的是\pp
+
+  \begin{choices}
+    \item  543612
+    \item  453126
+    \item  346521
+    \item  234156
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   C 语言标识符的第一个字符不能是数字, 当字符序列 “t3\_” 作为栈的输入时, 输出长度为 3, 且可用做 C 语言标识符的序列有个\pp
+
+  \begin{choices}
+    \item  4
+    \item  5
+    \item  6
+    \item  3
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   若栈采用顺序存储方式存储, 现两栈共享空间 $V[1\cdots m]$, $top[i]$ 代表第 $i$ 个栈栈顶, 栈 1 的底在 $V[1]$, 栈 2 的底在 $V[m]$, 则栈满的条件是\pp
+
+  \begin{choices}
+    \item  |top[2]−top[1]|==0
+    \item  top[1]+1==top[2]
+    \item  top[1]+top[2]==$m$
+    \item  top[1]==top[2]
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   对于单词 bookkeeper, 按字母顺序进栈, 则有多少种出栈顺序使其依然是原单词\pp
+
+  \begin{choices}
+    \item  8
+    \item  20
+    \item  12
+    \item  16
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   设栈的容量为 2, 以 1,2,3,4,5 的顺序入栈 (可随时出栈), 出栈序列可能是\pp
+
+  \begin{choices}
+    \item  12345
+    \item  54321
+    \item  32145
+    \item  21543
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   若采用带头、尾指针的单向链表表示一个堆栈，那么栈顶指针top的设置方法为\pp
+
+  \begin{choices}
+    \item  将表头项设置为top
+    \item  将链表尾设置为top
+    \item  链表头、尾都适合作为top
+    \item  链表头、尾都不适合作为top
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  (2010)若元素a, b, c, d, e, f依次进栈，允许进栈、退栈操作交替进行，但不允许连续三次进行退栈操作，则不可能得到的出栈序列是\pp
+
+  \begin{choices}
+    \item  dcebfa
+    \item  cbdaef
+    \item  bcaefd
+    \item  afedcb
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+  (2011)元素a, b, c, d, e依次进入初始为空的栈中，若元素进栈后可停留、可出栈，直到所有元素都出栈，则在所有可能的出栈序列中，以元素d开头的序列个数是\pp
+
+  \begin{choices}
+    \item  3
+    \item  4
+    \item  5
+    \item  6
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 20
+\begin{question}
+  (2013)一个栈的入栈序列为$1, 2, 3, \cdots, n$，其出栈序列是$p_1, p_2, p_3, \cdots, p_n$。若$p_2=3$，则$p_3$可能取值的个数是\pp
+
+  \begin{choices}
+    \item  $n-3$
+    \item  $n-2$
+    \item  $n-1$
+    \item  无法确定
+  \end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  (2018)若栈$S_1$中保存整数，栈$S_2$中保存运算符，函数F()依次执行下述各步操作：\pp
+
+  \cone 从$S_1$中依次弹出两个操作数$a$和$b$；
+
+\ctwo 从$S_2$中弹出一个运算符op；
+
+\cthree 执行相应操作$b$ op $a$；
+
+\cfour 将运算结果压入$S_1$中。
+
+假定S1中的操作数依次是5, 8, 3, 2（2在栈顶），$S_2$中的运算符依次是$*-+$（+在栈顶）。调用3次F()后，$S_1$栈顶保存的值是\pp
+
+  \begin{choices}
+    \item  -15
+    \item  15
+    \item  -20
+    \item  20
+  \end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  (2020)对空栈S进行Push和Pop操作，入栈序列a, b, c, d, e，经过Push, Push, Pop, Push, Pop, Push, Push, Pop操作后，得到的出栈序列是\pp
+
+  \begin{choices}
+    \item  b, a, c
+    \item  b, a, e
+    \item  b, c, a
+    \item  b, c, e
+  \end{choices}
+\end{question}
+\vfill
+\newpage

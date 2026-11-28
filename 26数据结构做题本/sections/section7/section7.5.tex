@@ -1,0 +1,390 @@
+\section{各种内部排序算法总结}
+
+% 1
+\begin{question}[index=1]
+   对于同等大小的不同的初始序列，总的比较次数一定的是\pp
+
+  \begin{choices}
+    \item  折半插入排序和选择排序
+    \item  基数排序和归并排序
+    \item  冒泡排序和快速排序
+    \item  堆排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   对于不同的初始序列，总的排序趟数会改变的算法有\pp
+
+  \begin{choices}
+    \item  冒泡排序和快速排序
+    \item  基数排序和归并排序
+    \item  插入排序
+    \item  堆排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   对各种内部排序方法来说\pp
+
+  \begin{choices}
+    \item  快速排序时间性能最佳
+    \item  基数排序和归并排序是稳定的排序方法
+    \item  快速排序是一种选择排序
+    \item  堆排序所用的辅助空间较大
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   若需要在O$(n\log_2 n)$的时间内完成对一个数组的排序，且要求排序是稳定的，则可选择的排序方法是\pp
+
+  \begin{choices}
+    \item  快速排序
+    \item  归并排序
+    \item  堆排序
+    \item  直接插入排序
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   在下列的排序算法中，所用辅助空间最大的是\pp
+
+  \begin{choices}
+    \item  归并排序
+    \item  快速排序
+    \item  堆排序
+    \item  希尔排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   在下列排序算法中，平均时间复杂度为O$(n\log_2n)$的是\pp
+
+  \begin{choices}
+    \item  直接插入排序
+    \item  快速排序
+    \item  冒泡排序
+    \item  基数排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   在下列排序算法中，需要线性辅助空间为O($n$)的是\pp
+
+  \begin{choices}
+    \item  堆排序
+    \item  快速排序
+    \item  归并排序
+    \item  希尔排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   若只想得到1000个元素组成的序列中第5个最小元素之前的部分排序的序列，能最快得到结果的排序算法是\pp
+
+  \begin{choices}
+    \item  冒泡排序
+    \item  快速排序
+    \item  希尔排序
+    \item  堆排序
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   以下排序方法中，在一趟结束后不一定能选出一个元素放在其最终位置上的是\pp
+
+  \begin{choices}
+    \item  简单选择排序
+    \item  冒泡排序
+    \item  归并排序
+    \item  堆排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   若要求排序是稳定的，且关键字为实数，则在下列排序方法中应选\pp
+
+  \begin{choices}
+    \item  直接插入排序
+    \item  简单选择排序
+    \item  基数排序
+    \item  快速排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   以下排序方法中时间复杂度为 O$(n\log_2n)$ 且稳定的是\pp
+
+  \begin{choices}
+    \item  堆排序
+    \item  快速排序
+    \item  归并排序
+    \item  直接插入排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   若序列的原始状态为 1, 2, 3, 4, 5, 10, 6, 7, 8, 9, 要想使得排序过程中的元素比较次数最少，则应该采用的方法是\pp
+
+  \begin{choices}
+    \item  直接插入排序
+    \item  简单选择排序
+    \item  希尔排序
+    \item  冒泡排序
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   对一个初始状态为递增的序列进行按递增顺序的排序，用最省时，用（）最费时\pp
+
+  \begin{choices}
+    \item  直接插入排序
+    \item  堆排序
+    \item  快速排序
+    \item  归并排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   下列排序算法中，哪一种可能出现这种情况：在最后一趟开始前，所有关键字都不在其最终位置\pp
+
+  \begin{choices}
+    \item  堆排序
+    \item  冒泡排序
+    \item  快速排序
+    \item  折半插入排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   对一组关键字（84, 47, 25, 15, 21）排序，关键字的排列次序在排序过程中的变化为：（84, 47, 25, 15, 21），（15, 47, 25, 84, 21），（15, 21, 25, 84, 47），（15, 21, 25, 47, 84），则采用的排序是\pp
+
+  \begin{choices}
+    \item  简单选择排序
+    \item  冒泡排序
+    \item  快速排序
+    \item  直接插入排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   关键字序列（8, 9, 10, 4, 5, 6, 20, 1, 2）只能是哪一种算法中两趟排序后的结果\pp
+
+  \begin{choices}
+    \item  简单选择排序
+    \item  冒泡排序
+    \item  直接插入排序
+    \item  堆排序
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   对于关键字序列$(15, 9, 7, 8, 20, -1, 4)$进行排序，进行一趟后关键字序列变为$(9, 15, 7, 8, 20, -1, 4)$，则采用的哪一种算法\pp
+
+  \begin{choices}
+    \item  简单选择排序
+    \item  冒泡排序
+    \item  堆排序
+    \item  直接插入排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   如果一台计算机具有多核CPU, 可以同时执行相互独立的任务。归并排序的各个归并段也可以并行执行, 因此称归并排序是可以并行执行的。以下排序方法不可以并行执行的有\pp
+\begin{choices}[label = \Roman*]
+  \item 基数排序
+  \item 快速排序
+  \item 冒泡排序
+  \item 堆排序
+\end{choices}
+  \begin{choices}
+    \item  I、III
+    \item  I、II
+    \item  I、III、IV
+    \item  II、IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   设线性表中每个元素有两个数据项 $k_{1}$ 和 $k_{2}$, 现对线性表按下列规则进行排序: 先看数据项 $k_{1}$, $k_{1}$ 值小的在前, 大的在后; 在 $k_{1}$ 值相同的情况下, 再看数据项 $k_{2}$, $k_{2}$ 值小的在前, 大的在后。满足这种要求的排序方法是\pp
+
+  \begin{choices}
+    \item  先按 $k_{1}$ 值进行直接插入排序, 再按 $k_{2}$ 值进行简单选择排序。
+    \item  先按 $k_{2}$ 值进行直接插入排序, 再按 $k_{1}$ 值进行简单选择排序。
+    \item  先按 $k_{1}$ 值进行简单选择排序, 再按 $k_{2}$ 值进行直接插入排序。
+    \item  先按 $k_{2}$ 值进行简单选择排序, 再按 $k_{1}$ 值进行直接插入排序。
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  (2009)若数据元素序列$(11,12,13,7,8,9,23,4,5)$是采用下列排序方法之一得到的第二趟排序后的结果，则该排序算法只能是\pp
+
+  \begin{choices}
+    \item  插入排序
+    \item  选择排序
+    \item  冒泡排序
+    \item  二路归并排序
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+  (2010)对一组数据(2, 12, 16, 88, 5, 10)进行排序，若前三趟排序结果如下。第一趟排序结果：2, 12, 16, 5, 10, 88；第二趟排序结果：2, 12, 5, 10, 16, 88；第三趟排序结果：2, 5, 10, 12, 16, 88。则采用的方法可能是\pp
+
+  \begin{choices}
+    \item  冒泡排序
+    \item  希尔排序
+    \item  归并排序
+    \item  基数排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  (2012)在排序过程中，对尚未最终确认最终位置的所有元素进行一遍处理称为一趟排序。下列排序方法中，每一趟排序结束都至少能够确定一个元素的最终位置的方法\pp
+\begin{choices}[label = \Roman*]
+  \item 简单选择排序
+  \item 希尔排序
+  \item 快速排序
+  \item 堆排序
+  \item 二路归并排序
+\end{choices}
+  \begin{choices}
+    \item  仅I、III、IV
+    \item  仅I、III、V
+    \item  仅II、III、IV
+    \item  仅III、IV、V
+  \end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  (2015)下列排序算法中，元素的移动次数与关键字的初始排列次序无关的是\pp
+
+  \begin{choices}
+    \item  直接插入排序
+    \item  冒泡排序
+    \item  基数排序
+    \item  快速排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  (2017)下列排序方法中，若将顺序存储更换为链式存储，则算法的时间效果会降低的是\pp
+\begin{choices}[label = \Roman*]
+  \item 插入排序
+  \item 选择排序
+  \item 冒泡排序
+  \item 希尔排序
+  \item 堆排序
+\end{choices}
+  \begin{choices}
+    \item  仅I、II
+    \item  仅II、III
+    \item  仅III、IV
+    \item  仅IV、V
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  (2019)选择一个排序算法时，除算法的时空效率外，下列因素中，还需要考虑的是\pp
+\begin{choices}[label = \Roman*]
+  \item 数据的规模
+  \item 数据的存储方式
+  \item 算法的稳定性
+  \item 数据的初始状态
+\end{choices}
+  \begin{choices}
+    \item  仅III
+    \item  仅I、II
+    \item  仅II、III、IV
+    \item  I、II、III、IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+  (2020)对大部分元素已有序的数组进行排序时，直接插入排序比简单选择排序效率更高，其原因是\pp
+\begin{choices}[label = \Roman*]
+  \item  直接插入排序过程中元素之间的比较次数更少
+  \item 直接插入排序过程中所需要的辅助空间更少
+  \item 直接插入排序过程中元素的移动次数更少
+\end{choices}
+  \begin{choices}
+    \item  I
+    \item  III
+    \item  I, II
+    \item  I, II, III
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+  (2021)已知某排序算法如下
+  \VerbatimInput[fontsize=\small]{sections/codes/code7.5.27.txt}
+
+请回答下列问题:
+
+(1) 若有 int a[] = {25, -10, 25, 10, 11, 19}, b[6], 则调用 cmpCountSort(a, b, 6) 后数组 b 中的内容是什么?
+
+(2) 若 a 中含有 $n$ 个元素, 则算法执行过程中, 元素之间的比较次数是多少?
+
+(3) 该算法是稳定的吗? 若是, 则阐述理由, 否则, 修改为稳定排序算法.
+\end{question}
+\vfill
+
+\newpage

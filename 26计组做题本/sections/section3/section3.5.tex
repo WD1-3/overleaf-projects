@@ -1,0 +1,242 @@
+\section{外存储器}
+% 1
+\begin{question}[index=1]
+磁盘转速提高一倍，则\pp 
+
+\begin{choices}
+  \item 寻道时间缩小一半
+  \item 存取速度也提高一倍
+  \item 平均查找时间缩小一倍
+  \item 不影响磁盘传输速率
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列选项中，可以提高磁盘的存储容量的是\pp 
+
+\begin{choices}
+  \item  加快磁盘转速
+  \item  提高磁头移动速度
+  \item  增加磁盘 Cache
+  \item  增加位密度
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+已知硬盘的传输速率为10MB/s，磁盘转速为9600RPM，磁盘控制器延时1.5ms，平均寻道时间为10.5ms，则该硬盘写2KB数据的时间为\pp 
+
+\begin{choices}
+  \item  13.825ms
+  \item  15.125ms
+  \item  15.325ms
+  \item  18.45ms
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+假设某磁盘具有16个盘片和8192个柱面，每磁道有512个扇区，每个扇区有512字节，则该磁盘的总容量为\pp 
+
+\begin{choices}
+  \item  32MB
+  \item  32GB
+  \item  16MB
+  \item  16GB
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+假设某磁盘的每磁道有512个扇区，每个扇区有512字节。已知该磁盘转速为9600RPM，则其最大数据传输率为\pp 
+
+\begin{choices}
+  \item  2400MB/s
+  \item  9600KB/s
+  \item  40MB/s
+  \item  256KB/s
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+以下选项不正确的是\pp 
+
+\begin{choices}
+  \item  RAID 通过冗余技术提高磁盘的磁记录密度和磁盘利用率
+  \item  硬盘和U盘格式化后容量会变小
+  \item  U盘和SSD都是基于闪存的存储技术，都属于只读存储器
+  \item  计算磁盘的存取时间时，“寻道时间”和“旋转等待时间”的计算通常取其平均值
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+假定某一磁盘的转速为 6000RPM (转/分)，平均寻道时间为 5ms，平均数据传输率为 4MB/s，不考虑排队时间。那么读一个 512B 扇区的平均时间大约为\pp 
+
+\begin{choices}
+  \item  5.125ms
+  \item  10.125ms
+  \item  15.125ms
+  \item  20.125ms
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下列磁盘阵列模式中，没有容错功能的是\pp 
+
+\begin{choices}
+  \item  RAID0
+  \item  RAID1
+  \item  RAID3
+  \item  RAID5
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+下面关于 RAID (Redundant Array of Inexpensive Disks) 的说法中错误的是\pp 
+
+\begin{choices}
+  \item  RAID0 没有容错能力，但其提高了磁盘的访问速度
+  \item  RAID1 实现了磁盘镜像，磁盘的利用率降低了一半
+  \item  RAID3 采用字节级别的奇偶校验实现容错，奇偶校验位交叉分布在阵列中的各个磁盘中
+  \item  RAID5 采用区块级别的奇偶校验实现容错，奇偶校验位交叉分布在阵列中的各个磁盘中
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+以下正确的叙述是\pp 
+
+\begin{choices}
+  \item  RAID0 采用镜像盘
+  \item  RAID1 无冗余
+  \item  RAID2 采用 CRC 校验
+  \item  RAID3 采用奇偶校验
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+关于SSD 的特点，以下说法不正确的是\pp 
+
+\begin{choices}
+  \item  读写性能明显高于磁盘
+  \item  读写速度较快，常用作主存
+  \item  写入次数有限，需要考虑磨损
+  \item  基于闪存的存储技术
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+关于 SSD 的特点，以下说法不正确的是\pp 
+
+\begin{choices}
+  \item  固态硬盘的读写是以页为单位的
+  \item  固态硬盘的擦除是以页为单位的
+  \item  由于固态硬盘在写入时需要擦除，所以固态硬盘的写入比读取要慢很多
+  \item  由于固态硬盘的写入次数有限，为延长使用寿命，一般引入磨损均衡
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  某磁盘有6个盘面，转速为12000转/分钟，共有200道磁道，最小磁道直径为100mm，道密度为10tpmm，每道记录信息4KB。
+
+(1) 磁盘的存储容量是多少?
+
+(2) 磁盘的数据传输率是多少?
+
+(3) 假定每个扇区的容量为 512B, 每个磁道有 10 个扇区, 平均寻道时间为 5ms, 磁盘的平均存取时间是多少?
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  磁盘有10个面，每面有220道，内层磁道周长70cm，位密度400位/cm，转速12000转/分，问：
+
+(1) 磁盘存储容量是多少？ 
+
+(2)数据传输率是多少？
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+(2013)某磁盘的转速为10000转/分，平均寻道时间是6ms，磁盘传输速率是20MB/s，磁盘控制器延迟为0.2ms，读取一个4KB的扇区所需的平均时间约为\pp 
+
+\begin{choices}
+  \item  9ms
+  \item  9.4ms
+  \item  12ms
+  \item  12.4ms
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+(2013)下列选项中，用于提高RAID可靠性的措施有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  磁盘镜像 
+  \item  条带化 
+  \item  奇偶校验 
+  \item  增加 Cache 机制 
+\end{choices}
+\begin{choices}
+  \item  仅 I、II
+  \item  仅 I、III
+  \item  仅 I、III、IV
+  \item  仅 II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2015)若磁盘转速为7200转/分，平均寻道时间为8ms，每个磁道包含1000个扇区，则访问 一个扇区的平均存取时间大约是\pp 
+
+\begin{choices}
+  \item  8.1ms
+  \item  12.2ms
+  \item  16.3ms
+  \item  20.5ms
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2019)下列关于磁盘存储器的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  磁盘的格式化容量比非格式化容量小
+  \item  扇区中包含数据、地址和校验等信息
+  \item  磁盘存储器的最小读写单位为一个字节
+  \item  磁盘存储器由磁盘控制器、磁盘驱动器和盘片组成
+\end{choices}
+\end{question}
+\vfill
+\newpage
+

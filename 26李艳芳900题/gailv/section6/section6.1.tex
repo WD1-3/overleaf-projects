@@ -1,0 +1,103 @@
+\section{数理统计的基本概念}
+\subsection{A类}
+
+% 1
+\begin{question}[index=1]
+  设二维随机变量$(X,Y)\sim* N(μ,μ;1,1;0)$,则下列说法中,错误的是\pp
+
+  \begin{choices}
+    \item  $\frac{(X-Y)^2}{2}$ 服从$\chi^2$分布.
+    \item  $\frac{(X-2Y+\mu)^2}{5}$ 服从$\chi^2$分布.
+    \item  $(X-\mu)^2+(Y-\mu)^2$ 服从$\chi^2$分布.
+    \item  $(X-\mu)^2+\frac{1}{2}(X+Y-2\mu)^2$ 服从$\chi^2$分布.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设总体$X\sim* N(\mu,1)$,$X_1$,$X_2$,...,$X_{10}$为来自该总体的简单随机样本.记$\overline{X}=\frac{1}{10}\sum_{i=1}^{10}X_i$,则下列统计量中,服从参数为9的$t$分布的是\pp
+
+  \begin{choices}
+    \item  $\frac{X_{10}-\mu}{\sqrt{\displaystyle\frac{1}{9}\displaystyle\sum_{i=1}^{9}(X_{i}-\mu)^{2}}}$.
+    \item  $\frac{\overline{X}-\mu}{\sqrt{\displaystyle\frac{1}{9}\displaystyle\sum_{i=1}^{9}(X_{i}-\mu)^{2}}}$.
+    \item  $\frac{X_{10}-\mu}{\sqrt{\displaystyle\frac{1}{9}\displaystyle\sum_{i=1}^{10}(X_{i}-\overline{X})^{2}}}$.
+    \item  $\frac{\overline{X}-\mu}{\sqrt{\displaystyle\frac{1}{9}\displaystyle\sum_{i=1}^{10}(X_{i}-\overline{X})^{2}}}$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设总体$X\sim* N(\mu,\sigma^2)$,$X_1,X_2,\cdots,X_n$是来自该总体的简单随机样本.记$\overline{X}=\frac{1}{n}\sum_{i=1}^n X_i,S^2=\frac{1}{n-1}\sum_{i=1}^n (X_i-\overline{X})^2$,则$\frac{n(\overline{X}-\mu)^2}{S^2}$服从的分布为\pp
+
+  \begin{choices}
+    \item $F(n-1,1)$. 
+    \item $F(1,n-1)$. 
+    \item $F(n,1)$. 
+    \item $F(1,n)$.  
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  设总体$X\sim* N(\mu,\sigma^2)(\sigma>0),X_1,X_2,\cdots,X_{2n}(n>2)$为来自该总体的简单随机样本. 记$\overline{X}_1=\frac{1}{n}\sum_{i=1}^n X_i,\overline{X}_2=\frac{1}{n}\sum_{j=n+1}^{2n} X_j$,则下列结论中,正确的是\pp
+
+  \begin{choices}
+    \item  $\frac{\overline{X}_{1}-\overline{X}_{2}}{\sigma}\sim* N(0,1)$.
+    \item  $\sum_{i=1}^{n}\frac{(X_{i}-X_{n+i})^{2}}{\sigma^{2}}\sim*\chi^{2}(n)$.
+    \item  $\frac{n(\overline{X}_{2}-\mu)}{\sqrt{\displaystyle\sum_{i=1}^{n}(X_{i}-\mu)^{2}}}\sim* t(n)$.
+    \item  $\frac{\sum_{i=1}^{n}(X_{i}-\overline{X}_{1})^{2}}{\displaystyle\sum_{j=n+1}^{2n}(X_{j}-\overline{X}_{2})^{2}}\sim* F(n,n)$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设$X_{1},X_{2}$是来自非负值总体$X$的简单随机样本,$E(X),E(\sqrt{X})$, $D(\sqrt{X})$均存在,且$D(\sqrt{X})>0$.定义统计量$Y_{1}=\frac{1}{2}(X_{1}+X_{2})$, $Y_{2}=\sqrt{X_{1}X_{2}}$,则下列关于$E(Y_{1})$和$E(Y_{2})$的说法中,正确的是\pp
+
+  \begin{choices}
+    \item  对于任意符合题设条件的总体 $X$, 都有 $E(Y_1) = E(Y_2)$.
+    \item  存在符合题设条件的总体 $X$, 使得 $E(Y_1) = E(Y_2)$.
+    \item  对于任意符合题设条件的总体 $X$, 都有 $E(Y_1) > E(Y_2)$.
+    \item  存在符合题设条件的总体 $X$, 使得 $E(Y_1) < E(Y_2)$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  设总体$X\sim* N(\mu,\sigma^2)(\mu,\sigma>0),X_1,X_2,\cdots,X_n$为来自该总体的简单随机样本,则样本均值$\overline{X}$与总体均值$\mu$的误差不超过$\frac{\mu\sigma}{\sqrt{n}}$的概率$p$\pp
+
+  \begin{choices}
+    \item  随着 $\mu$ 增加而增加.
+    \item  随着 $\mu$ 增加而减少.
+    \item  随着 $n$ 增加而增加.
+    \item  随着 $n$ 增加而减少.  
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设总体$X\sim* N(0,\sigma^2)(\sigma>0)$,$X_1,X_2,\cdots,X_n(n\geq2)$为来自该总体的简单随机样本,$\varepsilon_a$与满足$\alpha=P\{|X|\}\geq\varepsilon_a\}=P\left\{\left|\frac{1}{n}\sum_{i=1}^n X_i\right|\geq\delta_a\right\}$,则\pp
+
+  \begin{choices}
+    \item $\varepsilon_{\alpha}=\sqrt{n}\delta_{\alpha}$.
+    \item $\sqrt{n}\varepsilon_{\alpha}=\delta_{\alpha}$.
+    \item $\varepsilon_{\alpha}=n\delta_{\alpha}$.
+    \item $n\varepsilon_{\alpha}=\delta_{\alpha}$.  
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设总体$X\sim* N(0,\sigma^{2})(\sigma>0),X_{1},X_{2},X_{3},X_{4},X_{5},X_{6},X_{7},X_{8}$为来自该总体的简单随机样本，且\\$Y=\frac{c(X_{1}+X_{2})}{\sqrt{(X_{3}+X_{4}+X_{5})^{2}+(X_{6}+X_{7}+X_{8})^{2}}}$服从$t$分布，则$c=$\blankline.
+\end{question}
+\vfill
+

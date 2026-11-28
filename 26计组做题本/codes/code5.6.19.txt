@@ -1,0 +1,3 @@
+I1: add $r1, $s1, $s0
+I2: sub $r2, $s0, $s3
+I3: add $r1, $r1, $r2

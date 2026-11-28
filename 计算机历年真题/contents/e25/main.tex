@@ -1,0 +1,716 @@
+% 2025年全国硕士研究生招生考试计算机学科专业基础试题
+
+\section{单项选择题(第1\textasciitilde 40小题，每小题2分，共80分。下列每题给出的四个选项中，只有一个选项是符合题目要求的)}
+
+% 1
+\begin{question}[index=1]
+下列程序段的时间复杂度是\pp
+\VerbatimInput[fontsize=\small]{contents/e25/codes/code1.txt}
+\begin{choices}
+    \item O$(\log n)$
+    \item O$(n)$
+    \item O$(n\log n)$
+    \item O$(n^2)$
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+已知算法A用于检查字符串中各类括号是否匹配,A执行过程中使用初始为空的栈保存遇到的括号。若栈的容量是3,则下列选项中,A不能处理的是\pp
+
+\begin{choices}
+    \item (a+[b+(c+d))/e]+f)+9-h
+    \item [(a*(b+c)/(d-e)+/g-h]
+    \item (a*[b-(c-d)*e/(f+g))-h]
+    \item [a-(b+[c*(d+e)-f]+g+h)
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+若二叉树的节点值均为正数, 采用顺序存储方式保存在数组 R 中, 用-1 表示节点不存在, 则下列数组中, 不能表示一棵二叉树的是\pp
+
+\begin{choices}
+    \item \{20, 15, 40, -1, -1, 35\}
+    \item \{15, 40, 10, 18, 35, -1, -1, 12\}
+    \item \{15, 40, 10, -1, -1, -1, 12\}
+    \item \{17, 20, 35, -1, 18, 45, -1, -1, 19, 2\}
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+下列关于二叉树及森林的叙述中，正确的是\pp
+
+\begin{choices}
+    \item 完全二叉树中不存在度为1的节点
+    \item 任意一个森林都可以转换为一棵二叉树
+    \item 二叉树的分支节点个数比叶节点个数少
+    \item 链式树的根中保存的是最先计算的运算符
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+设字符集 S 包含 7 个字符，各字符的出现的的频次分别为 2, 3, 4, 6, 8, 10, 11。为 S 中的各字符构造哈曼编码，编码长度不小于 3 的字符个数是\pp
+
+\begin{choices}
+    \item 2
+    \item 3
+    \item 4
+    \item 5
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列关于图的叙述中，正确的是\pp
+
+\begin{choices}
+    \item 有向图必存在入度为 0 的顶点
+    \item 有向无环图的拓扑有序序列存在且唯一
+    \item 各顶点的度均大于等于 2 的无向图必有回路
+    \item 可用 BFS 算法求出带权图中每一对顶点间的最短路径
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+已知查找表中有400个元素，查找元素概率相同。采用分块查找法找且均匀分块。若采用顺序查找法确定元素所在块，且块内也用顺序查找法，为效率最高，每块包含元素应为\pp
+
+\begin{choices}
+    \item 8
+    \item 10
+    \item 20
+    \item 25
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+给 7 个不同的关键字，能够构成的不同 4 阶 B 树的个数是\pp
+
+\begin{choices}
+    \item 7
+    \item 8
+    \item 9
+    \item 10
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+下列关于散列法处理冲突的叙述中，正确的是\pp
+
+\begin{choices}
+    \item 只要散列表不满，线性探查再散列一定能找到一个空闲位置
+    \item 只要散列表不满，二次探查再散列一定能找到一个空闲位置
+    \item 线性探查再散列处理的冲突，一定是发生在同义词之间
+    \item 二次探查再散列处理的冲突，一定是发生在非同义词之间
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+下列排序算法中，最坏情况下元素移动最少的是\pp
+
+\begin{choices}
+    \item 起泡排序
+    \item 直接插入排序
+    \item 快速排序
+    \item 简单选择排序
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+对含 9 个关键字的初始序列进行排序, 若序列的变化情况如下表所示, 则下列排序算法中, 采用的是\pp
+\begin{center}
+\begin{tblr}{
+colspec = {c c},
+hlines,
+vlines,
+}
+初始序列 & 5, 25, 40, 30, 10, 20, 45, 15, 35 \\
+第1趟排序后的序列 & 5, 10, 20, 30, 15, 35, 45, 25, 40 \\
+第2趟排序后的序列 & 5, 10, 15, 25, 20, 30, 40, 35, 45
+\end{tblr}
+\end{center}
+\begin{choices}
+    \item 希尔排序
+    \item 基数排序
+    \item 归并排序
+    \item 折半插入排序
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+在 32 位计算机上执行下列 C 语言代码, 则 uì 的真值为\pp 
+
+short si = -32767;
+
+unsigned int ui = si;
+
+\begin{choices}
+    \item $2^{13}-1$
+    \item $2^{15}+1$
+    \item $2^{32}-2^{15}-1$
+    \item $2^{32}-2^{15}+1$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+已知 float 型变量用 IEEE754 单精度浮点数格式表示。若 float 型变量 x 的机器数为 4730 0000H；则 x 的值为\pp
+
+\begin{choices}
+    \item $0.375\times2^{14}$
+    \item $1.375\times2^{14}$
+    \item $0.375\times2^{15}$
+    \item $1.375\times2^{15}$
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+假设 8 位字长的计算机中, 两个带符号整数 x 和 y 的补码表示分别为 [x]$_{\text{补}}$=A3H, [y]$_{\text{补}}$=75H, 则通过补码加减运算器得到的 x-y 的值及 OF 标志分别为\pp
+
+\begin{choices}
+    \item $24,0$
+    \item $24,1$
+    \item $46,0$
+    \item $46,1$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+某 32 计算机按字节编制, 采用小端方式存放数据, 编译器按边界对齐方式为下列 C 语言结构型数组变量 employee 分配储存空间。数组 employee 的起始地址为 0000A0B0H, employee[1].id 的机器数为 12345678H, 则 56H 的地址是\pp
+\VerbatimInput[fontsize=\small]{contents/e25/codes/code15.txt}
+
+\begin{choices}
+    \item 0000 A0C3H
+    \item 0000 A0C4H
+    \item 0000 A0C5H
+    \item 0000 A0C6H
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+下列选项中，由指令集体系结构（ISA）规定的是\pp
+
+\begin{choices}
+    \item 是否采用阵列乘法器
+    \item 是否采用定长指令字格式
+    \item 是否采用微程序控制器
+    \item 是否采用单总线数据通路
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+下列关于 RISC 的叙述中，错误的是\pp
+
+\begin{choices}
+    \item 多采用硬连线方式实现控制器
+    \item 通常采用 Load/Store 型指令设计风格
+    \item 难以采用流水线数据通路实现微架构
+    \item 多采用寄存器传递过程调用时的参数
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+下列关于 CPI 和 CPU 时钟周期的叙述中，错误的是\pp
+
+\begin{choices}
+    \item 不同类型指令的 CPI 可能不一样
+    \item 程序的 CPI 和 Cache 缺失率无关
+    \item 单周期 CPU 的时钟周期以最耗时指令所用的时间为准
+    \item 流水线 CPU 的时钟周期以最长流水段所用时间为准
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+下列关于 CPU 中的数据通路和控制器的叙述中，错误的是\pp
+
+\begin{choices}
+    \item 通用寄存器组中应该包含程序计数器
+    \item 控制器中一定包含指令操作码的译码电路
+    \item 单周期 CPU 中的控制器比多周期 CPU 中的更简单
+    \item 流水线 CPU 需解决数据相关和控制相关等冒险问题
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+某处理器总线采用同步,并行传输方式, 每个总线时钟周期传送 4 次数据 (quadpumped 技术), 若该总线的工作频 率为 1333MHz (实际单位是 MT/s, 表示每秒传送 1333M/次), 总线宽度为 64 位, 则总线带宽约为\pp
+
+\begin{choices}
+    \item 10.66GB/s
+    \item 42.66GB/s
+    \item 85.31GB/s
+    \item 341.25 GB/s
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+下列设备中，适合采用 DMA 输入输出的设备是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 键盘
+    \item 网卡
+    \item 固态硬盘
+    \item 针式打印机
+\end{choices}
+
+\begin{choices}
+    \item I、II
+    \item II、III
+    \item II、IV
+    \item III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+下列选项中，会触发外部中断请求的事件是\pp
+
+\begin{choices}
+    \item DMA 传送结束
+    \item 总线事务结束
+    \item 页故障的处理结束
+    \item 执行断点指令
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+在采用页式虚拟存储管理方式的系统中, 当发生上下文切换时, 下列寄存器中操作系统不需要更新的是\pp
+
+\begin{choices}
+    \item 通用寄存器
+    \item 页表基址寄存器
+    \item 程序寄存器
+    \item 内核中断向量表基址寄存器
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+关于虚拟机技术，下列说法错误的是\pp
+
+\begin{choices}
+    \item 操作系统可以在虚拟机上运行
+    \item 一台主机可以支持多个虚拟机
+    \item VMM 与操作系统特权级相同
+    \item 通过虚拟机技术，可以用一台主机上模拟多种 ISA
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+某进程采用优先权调度, 采用单链表保存进程就绪队列, 高优先级进程在队头。就绪队列长度为$n$, 则插入进程、选出进程的时间复杂度分别是\pp
+
+\begin{choices}
+    \item $O(1), O(1)$
+    \item $O(1), O(n)$
+    \item $O(n), O(1)$
+    \item $O(n), O(n)$
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+现有一 LRU 算法, 固定分配局部置换, 已为进程分配 3 个页框, 页面访问序列为 \{0,1,2,0,5,1,4,3,0,2,3,2,0\}, 其中 0,1,2 已调入内存。则缺页次数是\pp
+
+\begin{choices}
+    \item 5
+    \item 6
+    \item 7
+    \item 8
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+确定进程运行所需的最少页框数时，要考虑的指标是\pp
+
+\begin{choices}
+    \item 代码段长
+    \item 虚拟地址空间大小
+    \item 物理地址空间大小
+    \item 指令系统支持的寻址方式
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+关于虚拟文件系统，下列说法正确的是\pp
+
+\begin{choices}
+    \item 虚拟文件系统是运行在虚拟内存的文件系统
+    \item VFS 可以加快文件系统的访问速度
+    \item VFS 定义了可访问不同文件系统的统一接口
+    \item VFS 只能访问本地文件系统，不能访问网络文件系统
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+某文件系统采用索引节点方式。用户在目录中新建文件 F 时，文件系统不会做的是\pp
+
+\begin{choices}
+    \item 初始化文件F的索引节点
+    \item 在目录文件中写入F的索引节点号
+    \item 在目录文件中写入F的访问权限信息
+    \item 在目录文件中增加一条文件F对应的目录项
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+关于内存映射文件，下列说法正确的是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 可实现进程间通信
+    \item 实现了页面到磁盘块的映射
+    \item 将文件映射到进程的虚拟地址空间
+    \item 将文件映射到系统的物理地址空间
+\end{choices}
+
+\begin{choices}
+    \item I、III
+    \item I、IV
+    \item II、III
+    \item I、II、III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+下列选项中，文件系统能够知道外存空闲空间的使用情况是\pp
+
+\begin{choices}
+    \item 目录
+    \item 系统文件打开表
+    \item 文件分配表（FAT）
+    \item 文件控制块（FCB）
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+下列选项中，文件系统能为温彻斯特硬盘和固态硬盘提供的功能是\pp
+
+\begin{choices}
+    \item 划分扇区
+    \item 确定盘块大小
+    \item 降低寻道时间
+    \item 实现均衡磨损
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+如下图所示, 主机 H1 向 H2 发送一个 2MB (1M=$10^6$B)文件有三种方式, \circlednumber{1}电路交换, 建立时间为 32us, 速度为 10Mbps; \circlednumber{2}分组交换, 文件长度为 400B, 忽略首部; \circlednumber{3}报文交换。电路交换的时间为 $T_{cs}$, 报文交换的时间为 $T_{ms}$, 分组交换的时间为 $T_{ps}$, 则三者的大小关系是\pp
+\begin{center}
+\includegraphics[width=0.4\textwidth]{contents/e25/pics/p33.png}
+\end{center}
+\begin{choices}
+    \item $T_{cs} > T_{ms} > T_{ps}$
+    \item $T_{ms} > T_{ps} > T_{cs}$
+    \item $T_{ms} > T_{cs} > T_{ps}$
+    \item $T_{ps} > T_{ms} > T_{cs}$
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+有如下编码集\{1001 1010,0101 1100,1111 0000,0000 1111\}，它的检错和纠错能力是\pp
+
+\begin{choices}
+    \item 不超过2位数错误100\%检错，不超过1位数纠错
+    \item 不超过2位数错误100\%检错，不超过2位数纠错
+    \item 不超过3位数错误100\%检错，不超过1位数纠错
+    \item 不超过3位数错误100\%检错，不超过2位数纠错
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 35
+\begin{question}
+现有一 10BaseT 以太网, 主机甲、乙同属一个冲突域, 连续发生 11 次冲突, 甲再次发送的最大时间间隔为\pp
+
+\begin{choices}
+    \item 0.512ms
+    \item 0.5632ms
+    \item 52.3776ms
+    \item 104.8064ms
+\end{choices}
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+一台新接入网络的主机 H 通过 DHCP 服务器动态请求 IP 地址过程中, 与 DHCP 服务器交换 DHCP 报文过程如下图所示。封装 DHCP 的 REQUEST 报文的 IP 数据报的目的 IP 地址和源 IP 地址分别是\pp
+\begin{center}
+\includegraphics[width=0.4\textwidth]{contents/e25/pics/p36.png}
+\end{center}
+\begin{choices}
+    \item 192.168.5.1, 0.0.0.0
+    \item 192.168.5.1, 192.168.5.9
+    \item 255.255.255.255, 0.0.0.0
+    \item 255.255.255.255, 192.168.5.9
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+假设路由器实现 NAT 功能，内网中主机 H 的 IP 地址为 192.168.1.5/24。若 H 运行某应用向 internet 发送一个 UDP 报文段，则路由器在转发封装该 UDP 报文段的 IP 数据报的过程中，UDP 报文的首部字段会被修改的是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 源端口号
+    \item 目的端口号
+    \item 总长度
+    \item 校验和
+\end{choices}
+
+\begin{choices}
+    \item 仅 I、III
+    \item 仅 I、IV
+    \item 仅 II、III
+    \item 仅 II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+主机甲通过 TCP 向主机乙发送数据的部分过程如下图, seq 为序号,ack-seq 为确认序号, rcwnd 为接收窗口。甲在 $t_0$ 时刻的拥塞窗口和发送窗口均为 2000B,拥塞控制阈值为 8000B, MSS=1000B。甲始终以 MSS 发送 TCP 段。若甲在 $t_1$ 时刻收到如图所示的确认段,则甲在未收到新的确认段之前,还可以继续向乙发送的 TCP 段数是\pp
+\begin{center}
+\includegraphics[width=0.4\textwidth]{contents/e25/pics/p38.png}
+\end{center}
+\begin{choices}
+    \item 2
+    \item 3
+    \item 4
+    \item 5
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+Time 是一个提供时间查询服务的 C/S 架构网络应用, 支持客户通过 UDP 和 TCP 向 Time 服务器请求时间。若某客户与 Time 服务器通信往返时间为 8ms, 则该客户分别通过 UDP 和 TCP 向该服务器请求服务, 所需的最少时间分别是\pp
+
+\begin{choices}
+    \item 8ms, 8ms
+    \item 8ms, 16ms
+    \item 16ms, 8ms
+    \item 16ms, 16ms
+\end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+下列关于 POP3 协议的叙述，正确的是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 支持用户代理从邮件服务读取邮件
+    \item 支持用户代理从邮件服务发送邮件
+    \item 支持邮件服务器之间发送和接收邮件
+    \item 支持通过一条 TCP 连接收取多封邮件
+\end{choices}
+
+\begin{choices}
+    \item I、III
+    \item I、IV
+    \item II、III
+    \item I、II、III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+\section{综合应用题(第 41\textasciitilde 47 小题，共 70 分)}
+
+% 41
+\begin{question}
+(13 分)设有两个长度均为 $n$ 的一维整型数组 A 和 res, 对数组 A 中的每个元素 A[i], 计算 A[i] 与 A[j]($ \leq i \leq j \leq n-1$)乘积的最大值,并将其保存到 res[i]中。例如，若 A[ ]= \{1,4,-9,6\}, 则得到 res[ ]=\{6,24,81,36\}。现给定数组 A,请设计一个时间和空间上尽可能高效的算法calMulMax,求 res 中各元素的值。函数原型为：void calMulMax(intA[ ],int res[ ],int n),
+
+要求：
+
+(1) 给出算法的基本设计思想; (4分)
+
+(2) 根据设计思想, 采用 C 或 C++语言描述算法, 关键之处给出注释; (7 分)
+
+(3) 说明你所设计算法的时间复杂度和空间复杂度。(2 分)
+\end{question}
+\vfill
+\newpage
+
+% 42
+\begin{question}
+(10分)某工程包含 12 活动，使用题 42 图所示的 AOE 网描述，图中各边上标注了活动及其持续时间。
+\begin{center}
+\includegraphics[width=0.4\textwidth]{contents/e25/pics/p42.png}
+\end{center}
+请回答下列问题（活动均用活动名表示）：
+
+(1) 完成该工程的最短时间是多少? 哪些活动是关键活动? (3分)
+
+(2) 若按照最短时间完成工程，则与活动e同时进行的活动可能有哪些？(3分)
+
+(3) 时间余量最大的活动是哪个? 其时间余量是多少? (2分)
+
+(4) 假设工程从时刻 0 启动, 因某种原因, 活动 b 在时刻 6 开始, 为保证工程不延期, 在其他活动持续时间不变的情况下, b 的持续时间最多是多少? 若不改变 b 的持续时间, 则压缩哪个活动的持续时间也能保证工程不延期? (2 分)
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{   
+(12分)现有 C 语言程序 P 的部分代码如题 43 图所示, 假定运行程序 P 的计算机 M 字长为 32 位, 按字节编址, 数据 Cache 的数据区大小为 32KB, 采用 8 路组相联映射方式, 主存块大小为 64B, Cache 命中时间为 2 个时钟周期, 缺失损失为 200 个时钟周期: 采用页式虚拟存储管理方式, 页大小为 4kB, 数组 d 的起始虚拟地址VA$_{31}$-VA$_0$为 0180 0020H。请回答下列问题:
+}{
+\VerbatimInput[fontsize=\small]{contents/e25/codes/code43.txt}
+}
+
+
+(1) 主存地址中cache 组号字段和块内地址字段分别占几位？虚拟地址中哪些位可作为cache 索引？（2 分）
+
+(2) d[100]的虚拟地址为多少? d[100]所在主存块对应的 cache 组号是多少? (3分)
+
+(3) 假设执行 for 语句时对应代码已在 cache, 变量 i 和 x 已装入寄存器, 数组 d 已调入主存但不在 cache, 则 d[0]在其所在主存块内的偏移量是多少 (用十六进制), for 语句执行过程中, 访问数组 d 的 cache 缺失率和数组元素的平均访问时长是多少? (缺失率百分比保留两位) (4 分)
+
+(4) 数组 d 分布在几个页中? 若执行 for 语句时对应代码已经在主存, 但数组 d 还未调入主存, 则执行 for 语句过程中, 访问数组 d 所引起的缺页次数是多少? (3 分)
+\end{question}
+\vfill
+\newpage
+
+% 44
+\begin{question}
+(9分)对于题 43 中计算机 M 和程序 P, 假定 P 的部分机器级代码如题 44(a) 图所示,其中, R0\textasciitilde R4 为通用寄存器, SEXT 表示按符号扩展; M 中补码除法器逻辑结构如题 44(b) 图所示。
+
+\begin{minipage}[c]{0.4\textwidth}
+\VerbatimInput[fontsize=\small]{contents/e25/codes/code44.txt}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+\includegraphics[width=0.9\textwidth]{contents/e25/pics/p44.png}
+\end{minipage}
+
+请回答下列问题，并说明理由。
+
+(1) 若执行题 44(a) 图中 idiv 指令的除运算时, d[i]=0x87654321, x=0xff, 则补码除法器中寄存器 R、Q 和 Y 的初始内容分别是什么 (用十六进制表示)? 题 44(b) 图中哪个部件包含计数器? 在补码除法器执行过程中, 由 ALUop 所控制的 ALU 运算有哪几种? (4 分)
+
+(2) 假设 idiv 指令执行过程中会检测并触发除法异常, 则执行 idiv 指令时, 哪些情况下会发生除法异常 (要求给出此时 d[i] 和 x 的十六进制表示机器数)? 发生除法异常时, 在异常响应过程中 CPU 需要完成哪些操作? (5 分)
+\end{question}
+\vfill
+\newpage
+
+% 45
+\begin{question}
+(8分)三个人一起植树，甲挖坑，乙放树苗入坑并填土，丙负责为新种树苗浇水。步骤依次为：挖树坑，放树苗，填土和浇水。现在有铁锹和水桶各一个，铁锹用于挖树坑，填土。水桶用于浇水。当树坑数量小于3时，甲才可以挖树坑。设初始时树坑的数量为0，铁锹水桶均可用，定义尽可能少的信号量，用wait()和signal()。操作描述植树过程中三人的同步互斥关系，并说明所用信号量的作用及其初值。
+\end{question}
+\vfill
+\newpage
+
+% 46
+\begin{question}
+(本题8分)某系统中进程的虚拟地址空间包括内核区、用户栈、运行时堆、可读写数据段、只读代码段等区域，其布局如题46图所示，图中阴影部分表示未占用区域。现有C语言程序的部分代码如下。
+
+\begin{minipage}[c]{0.4\textwidth}
+\VerbatimInput[fontsize=\small]{contents/e25/codes/code46.txt}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+\includegraphics[width=0.3\textwidth]{contents/e25/pics/p46.png}
+\end{minipage}
+
+(1) 上述程序执行时, PCB 位于哪个区域, 执行 scanf()等待键盘输入时, 该进程处于什么状态? (3分)
+
+(2) main()函数的代码位于哪个区域? 其直接调用的哪些函数的功能需要通过执行驱动程序实现? (3分)
+
+(3) 变量ptr 被分配在哪个区域? 若变量length 没有被分配在寄存器中, 则会被分配在哪个区域? ptr 指向的字符串位于哪个区域? (3 分)
+\end{question}
+\vfill
+\newpage
+
+% 47
+\begin{question}
+(本题 9分)某公司在承建国家重大工程项目时，工程部需要较长时间驻扎在偏远山区，工程部网络需要连接公司总部网络。假设综合考虑方案的技术可行性、安全性与经济成本等因素后，决定租用我国自主建设的天通一号卫星通信链路，连接工程部网络的路由器 R1 和公司总部网络的路由器 R2,如题 47 图所示。S1 和S2 为千兆以太网交换机；TR1 和 TR2 是卫星信号地面收发设备，实现全双工调制解调。天通一号卫星轨道高度是 36 000 km,电磁波信号传播速度为 300 000 km/s。租用的卫星链路为 R1 和 R2 之间提供对称全双工信道，每个方向的数据传输速率为 200 kb/s。
+\begin{center}
+\includegraphics[width=0.6\textwidth]{contents/e25/pics/p47.png}
+\end{center}
+请回答下列问题。
+
+
+(1) 若忽略卫星信号中继以及 TR1 和 TR2 调制解调的时间开销，则 R1 到 R2 之间卫星链路的单向传播时延是多少？主机 H 向总部服务器传输数据时可以达到的最大吞吐量是多少？若忽略各层协议数据包的首部开销以及以太网内的传播时延，则主机 H 向总部服务器上传一个 4000 B 大小的工程进度报告文件，至少需要多长时间？
+
+(2) 现需要基于 GBN 滑动窗口协议为卫星链路设计单向可靠的数据链路层协议 SLP，支持 R1 向 R2 发送数据，SLP 数据帧长为 1500 B，忽略 ACK 帧长度。若要求 SLP 的单向信道利用率不低于 80\%，则 SLP 的发送窗口至少为多少？SLP 帧的序号字段至少需要多少位？
+
+(3) 若公司总部为工程部网络分配的 IP 地址空间是 10.10.10.0/24,
+工程部进一步将该 IP 地址空间分配给 3 个子网，其中生活区子网可分配 IP 地址数不少于 120 个，作业区子网和管理区子网可分配 IP 地址数均不少于 60 个，且主机 H 已正确配置了IP地址，则作业区子网、管理区子网和生活区子网的子网地址分别是什么(给出CIDR地址形式)?(3分)
+\end{question}
+\vfill
+\newpage

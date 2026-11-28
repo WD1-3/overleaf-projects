@@ -1,0 +1,479 @@
+\section{线性表的链式存储}
+
+% 1
+\begin{question}[index=1]
+   在一个单链表中, 若 p 所指的结点不是最后一个结点, 在 p 之后插入 s 所指的结点, 则需要执行 \pp
+
+  \begin{choices}
+    \item  s->next=p; p->next=s;
+    \item  p->next=s; s->next=p;
+    \item  p=s; s->next=p->next;
+    \item  s->next=p->next; p->next=s;
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   将长度为 $n$ 的单向链表链接在长度为 $m$ 的单向链表之后的算法时间复杂度为 \pp
+
+  \begin{choices}
+    \item  $\OO(1)$
+    \item  $\OO(n)$
+    \item  $\OO(m)$
+    \item  $\OO(m+n)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   单链表中, 增加一个头结点的目的是 \pp
+
+  \begin{choices}
+    \item  使单链表至少有一个结点
+    \item  标识表中首结点的位置
+    \item  方便运算的实现
+    \item  说明单链表是线性表的链式存储
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   在一个有尾指针的无头结点单链表上, 则下列与表长有关的操作是 \pp
+
+  \begin{choices}
+    \item  删除头指针所指的元素
+    \item  删除尾指针所指的元素
+    \item  在单链表第一个元素前插入一个元素
+    \item  在单链表最后一个元素后插入一个元素
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   将一个元素插入长度为$n$的有序单链表中，如果插入元素之后，单链表仍保持有序，则该插入操作的时间复杂度为\pp
+
+  \begin{choices}
+    \item  $\OO(1)$
+    \item  $\OO(n^2)$
+    \item  $\OO(\log n)$
+    \item  $\OO(n)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   将两个长度为$n$的有序链表归并成一个有序表，最少比较次\pp
+
+  \begin{choices}
+    \item  $n$
+    \item  $2n-1$
+    \item $2n$
+    \item  $n-1$
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   在一个单链表中，若p所指的结点不是最后一个结点，删除p之后结点，则执行\pp
+
+  \begin{choices}
+    \item  p->next=p;
+    \item  p->next->next=p->next;
+    \item  p->next->next=p;
+    \item  p->next=p->next->next;
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   h为不带头结点的单链表。在h的表头上插入一个新结点t的语句是\pp
+
+  \begin{choices}
+    \item  t->next=h; h=t;
+    \item  h=t; t->next=h;
+    \item  t->next=h->next; h=t;
+    \item  h=t; t->next=h->next;
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  在一个单链表中，已知q指向结点是p指向结点的前驱结点，若在q指向结点和p指向结点之间插入s指向结点，则需执行\pp
+
+  \begin{choices}
+    \item  s->next=p->next; p->next=s;
+    \item  q->next=s; s->next=p;
+    \item  p->next=s->next; s->next=p;
+    \item  p->next=s; s->next=q;
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   在一个单链表中, 已知指针p指向其中某个结点, 若在该结点前插入一个由指针s指向的结点, 则需执行\pp
+
+  \begin{choices}
+    \item  s->next=p->next; p->next=s;
+    \item  p->next=s; s->next=p;
+    \item  r=p->next; p->next=s; s->next=r;
+    \item  仅靠已知条件无法实现
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   对于没有尾指针的单链表, 将$n$个元素采用头插法建立单链表的时间复杂度为, 采用尾插法建立单链表的时间复杂度为\pp
+
+  \begin{choices}
+    \item  $\OO(1)$
+    \item  $\OO(n\log n)$
+    \item  $\OO(n)$
+    \item  $\OO(n^2)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   双链表相比于单链表\pp
+
+  \begin{choices}
+    \item  插入删除操作更简单
+    \item  不需要尾指针
+    \item  访问邻结点更灵活
+    \item  支持随机访问
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   在双链表中, 将s指向的结点插入到p结点之前, 需要完成操作为\pp
+
+  \begin{choices}
+    \item  p->prev->next=s; s->next=p; s->prev=p->prev; p->prev=s;
+    \item  p->next=s; s->prev=p; p->next->prev=s; s->next=p->next;
+    \item  s->next=p; p->next=s; s->prev->next=p; s->next=p;
+    \item  s->next=p->next; p->prev=s; p->next=s; p->next->prev=s;
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   在双链表中, 删除 p 指针所指结点的操作应为\pp
+
+  \begin{choices}
+    \item  p->prev->next=p->next; p->next->prev=p->prev;
+    \item  p->prev->next=p->next; p->next->prev=p->next;
+    \item  p->next=p->next->prev; p->prev=p->prev->next;
+    \item  p->prev->next=p->next; p->next->prev=p->prev->next;
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   在一个双链表中，在p指针所指的结点之后插入s指针所指结点的操作应为\pp
+
+  \begin{choices}
+    \item  p->next=s; s->prev=p; s->next=p->next; p->next->prev=s;
+    \item  s->prev=p; p->next=s; s->next=p->next; s->next=p->next; p->next->prev=s;
+    \item  s->prev=p; p->next=s; p->next->prev=s; s->next=p->next;
+    \item  s->next=p->next; p->next->prev=s; p->next=s; s->prev=p;
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+   带头结点的双循环链表L如果为空，则需要满足的条件为\pp
+
+  \begin{choices}
+    \item  L->prev==L\&\&L->next==NULL
+    \item  L->prev==L\&\&L->next==L
+    \item  L->prev==NULL\&\&L->next==NULL
+    \item  L->prev==NULL\&\&L->next==L
+  \end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+   (多选)某线性表用带头结点的循环单链表存储，头指针为head，当head->next->next->next==head成立时，线性表长度可能是\pp
+
+  \begin{choices}
+    \item  0
+    \item  1
+    \item  2
+    \item  3
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   设单循环链表中结点的结构为(data, next)，且rear是指向非空的带头结点的单循环链表的尾结点的指针。若要删除链表的第一个结点，正确的操作是\pp
+
+  \begin{choices}
+    \item  s=rear; rear=rear->next; free(s);
+    \item  rear=rear->next; free(s);
+    \item  rear=rear->next->next; free(s);
+    \item  s=rear->next->next; rear->next->next=s->next; free(s);
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   若某种用链表实现的数据结构只在第一个元素前插入元素和删除最后一个元素，以下哪种链表最适合实现该数据结构\pp
+
+  \begin{choices}
+    \item  只带队首指针的非循环双链表
+    \item  只带队首指针的循环双链表
+    \item  只带队尾指针的循环双链表
+    \item  只带队尾指针的循环单链表
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+   若一个带头结点的链表经常在末尾进行插入操作，要求尽量不引入额外的变量，则应该选用\pp
+
+  \begin{choices}
+    \item  不带尾指针的双循环链表
+    \item  不带尾指针的单循环链表
+    \item  带尾指针的单循环链表
+    \item  带尾指针的双循环链表
+  \end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   设 p 指向非空单循环链表（带头结点）的终端结点，则 p 满足\pp
+
+  \begin{choices}
+    \item  p->next == L
+    \item  p->next == NULL
+    \item  p->next->next == L
+    \item  p->next == L \&\& p != L
+  \end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+   (多选)以下选项正确的是\pp
+
+  \begin{choices}
+    \item  静态链表既有顺序存储的优点，又有动态链表的优点，所以，它存取表中第 i 个元素的时间与 i 无关
+    \item  静态链表中能容纳的元素个数在表定义时就确定了，在后续操作中不能增加
+    \item  静态链表与动态链表在元素的插入、删除上类似，不需要做元素的移动
+    \item  静态链表相比于动态链表有可能浪费较多存储空间
+  \end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   设线性表中有$n$个元素，选择在单链表上执行相比顺序表更好\pp
+
+  \begin{choices}
+    \item  删除所有值为$e$的元素
+    \item  在最后一个元素后面插入新元素$e$
+    \item  顺序输出线性表
+    \item  交换第$i$个元素和第$j$个元素的值
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 24
+\begin{question}
+   下面关于线性表的叙述中，不正确的是\pp
+
+  I. 线性表在链式存储时，查找第$i$个元素的时间同i的值成正比
+
+II. 线性表在链式存储时，查找第$i$个元素的时间同i的值无关
+
+III. 线性表在顺序存储时，查找第$i$个元素的时间同i的值成正比
+
+IV. 线性表在顺序存储时，查找第$i$个元素的时间同i的值无关
+
+  \begin{choices}
+    \item  I、II
+    \item  II、III
+    \item  III、IV
+    \item  I、IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+   已知一个带头结点的单链表中存储的均为正整数，每个正整数均不大于$N$，链表中结点结构如下：\begin{tblr}[baseline=T]{colspec={cc},hlines,vlines,rowsep = 0pt,} data & next \end{tblr}，链表头结点指针为head。设计一个尽可能高效的算法，将head指向链表中出现次数最多的元素（不考虑出现次数最多的元素有多个的情况）。
+
+(1) 描述算法的基本设计思想。
+
+(2) 根据算法设计思想采用C/C++语言实现算法，关键之处给出注释。
+
+(3) 分析你所实现的算法的时间复杂度和空间复杂度
+\end{question}
+\vfill\vfill\vfill
+\newpage
+
+% 26
+\begin{question}
+  (2013)已知两个长度分别为$m$和$n$的升序链表，若将它们合并为一个长度为$m+n$的降序链表，则最坏情况下的时间复杂度是\pp
+
+  \begin{choices}
+    \item  $\OO(n)$
+    \item  $\OO(mn)$
+    \item  $\OO(\text{min}(m,n))$
+    \item  $\OO(\text{m}ax(m,n))$
+  \end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+  (2016)已知表头元素为c的单链表在内存中的存储状态如下表所示。
+
+  \begin{center}
+  \begin{tblr}{colspec = {ccc}, hlines,vlines}
+    地址 & 元素 & 链接地址 \\
+    1000H & a & 1010H \\
+    1004H & b & 100CH \\
+    1008H & c  & 1000H \\
+    100CH & d  & NULL \\
+    1010H & e & 1004H \\
+    1014H & &
+  \end{tblr}
+  \end{center}
+  
+  现将f存放于1014H处并插入到单链表中，若f在逻辑上位于a和e之间，则a，e，f的“链接地址”依次是\pp
+
+  \begin{choices}
+    \item  1010H，1014H，1004H
+    \item  1010H，1004H，1014H
+    \item  1014H，1010H，1004H
+    \item  1014H，1004H，1010H
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+   已知一个带有表头结点的双向循环链表 L，结点结构为：\begin{tblr}[baseline=T]{colspec={ccc},hlines,vlines,rowsep = 0pt,} prev &data & next \end{tblr}，其中，prev 和 next 分别是指向其直接前驱和直接后继结点的指针。现要删除指针 p 所指的结点，正确的语句序列是\pp
+
+  \begin{choices}
+    \item  p->next->prev=p->prev; p->prev->next=p->prev; free(p)
+    \item  p->next->prev=p->next; p->prev->next=p->next; free(p)
+    \item  p->next->prev=p->next; p->prev->next=p->prev; free(p)
+    \item  p->next->prev=p->prev; p->prev->next=p->next; free(p)
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+  (2021)已知头指针 h 指向一个带头结点的非空单循环链表，结点结构为：\begin{tblr}[baseline=T]{colspec={cc},hlines,vlines,rowsep = 0pt,} data & next \end{tblr}。其中 next 是指向直接后继结点的指针，p 是尾指针，q 是临时指针。现要删除该链表的第一个元素，正确的语句序列是\pp
+
+  \begin{choices}
+    \item  h->next=h->next->next; q=h->next; free(q);
+    \item  q=h->next; h->next=h->next->next; free(q);
+    \item  q=h->next; h->next=q->next; if(p!=q) p=h; free(q);
+    \item  q=h->next; h->next=q->next; if(p==q) p=h; free(q);
+  \end{choices}
+\end{question}
+\vfill
+
+
+% 30
+\begin{question}
+  (2009)已知一个带有表头结点的单链表，结点结构为：\begin{tblr}[baseline=T]{colspec={cc},hlines,vlines,rowsep = 0pt,} data & link \end{tblr}。假设该链表只给出了头指针 list。在不改变链表的前提下，请设计一个尽可能高效的算法，查找链表中倒数第 $k$ 个位置上的结点 ($k$ 为正整数)。若查找成功，算法输出该结点的 data 域的值，并返回 1；否则，只返回 0。要求：
+
+(1) 描述算法的基本设计思想。
+
+(2) 描述算法的详细实现步骤。
+
+(3) 根据设计思想和实现步骤，采用程序设计语言描述算法 (使用 C 或 C++ 或 Java 语言实现)，关键之处请给出简要注释
+\end{question}
+\vfill\vfill\vfill
+\newpage
+
+% 31
+\begin{question}
+  (2012)假定采用带头结点的单链表保存单词，当两个单词有相同的后缀时，则可共享相同的后缀存储空间，例如，“loading”和“being”的存储映像如下图所示。
+
+  \begin{center}
+  \includegraphics[width=0.5\textwidth]{sections/pics/pic1.png}
+  \end{center}
+  
+  设str1和str2分别指向两个单词所在单链表的头结点，链表结点结构为：\begin{tblr}[baseline=T]{colspec={cc},hlines,vlines,rowsep = 0pt,} data & next \end{tblr}。请设计一个时间上尽可能高效的算法，找出由str1和str2所指向两个链表共同后缀的起始位置（如图中字符$i$所在结点的位置$p$）。要求：
+
+(1) 给出算法的基本设计思想；
+
+(2）根据设计思想，采用C或C++语言描述算法，关键之处给出注释；
+
+(3）说明你所设计算法的时间复杂度
+\end{question}
+\vfill
+
+\newpage
+% 32
+\begin{question}
+  (2015)用单链表保存$m$个整数，结点的结构为：\begin{tblr}[baseline=T]{colspec={cc},hlines,vlines,rowsep = 0pt,} data & next \end{tblr},且|data$|\leqslant n(n$ 为正整数 )。
+
+现要求设计一个时间复杂度尽可能高效的算法，对于链表中 data 的绝对值相等的结点，仅保留第一次出现的结点而删除其余绝对值相等的结点。例如，若给定的单链表 HEAD 如下：
+\begin{center}
+  \includegraphics[width=0.5\textwidth]{sections/pics/pic2.png}
+\end{center}
+则删除结点后的HEAD为：
+\begin{center}
+  \includegraphics[width=0.32\textwidth]{sections/pics/pic3.png}
+\end{center}
+要求：
+(1)给出算法的基本设计思想。
+
+(2)使用C或C++语言，给出单链表结点的数据类型定义；
+
+(3)根据设计思想，采用C或C++语言描述算法，关键之处给出注释。
+
+(4）说明你所设计算法的时间复杂度和空间复杂度。
+\end{question}
+\vfill
+\newpage
+% 33
+\begin{question}
+  (2019)设线性表$L=(a_1,a_2,a_3,\cdots,a_{n-2},a_{n-1},a_n)$采用带头结点的单链表保存，链表中结点定义如下：
+  \VerbatimInput[fontsize=\small]{sections/codes/code2.3.33.txt}
+
+请设计一个空间复杂度为 O(1)且时间上尽可能高效的算法，重新排列$L$中的各结点，得到线性表$L^\prime=(a_1, \allowbreak a_n, \allowbreak a_2,\allowbreak a_{n-1},\allowbreak a_3,\allowbreak a_{n-2},\cdots)$。要求：
+
+(1) 给出算法的基本设计思想；
+
+(2)根据设计思想，采用 C或 C+ 语言描述算法，关键之处给出注释；
+
+(3) 说明你所设计的算法的时间复杂度
+\end{question}
+\vfill
+\newpage

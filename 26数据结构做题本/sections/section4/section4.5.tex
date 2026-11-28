@@ -1,0 +1,287 @@
+\section{树与森林}
+
+% 1
+\begin{question}[index=1]
+   $n$ 个结点的 $m$ 叉树转化成对应的二叉树，所需的存储资源比未转化前用定长结点存储节省了个指针\pp
+
+  \begin{choices}
+    \item  $(m - 2)n$
+    \item  $mn$
+    \item  $(m - 1)n$
+    \item  $m$
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设一个森林 $G$ 有 5 个结点，3 棵树，则其边的条数是\pp
+
+  \begin{choices}
+    \item  2
+    \item  3
+    \item  4
+    \item  5
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   下列说法中，正确的是\pp
+
+  I. 对于有 $n$ 个结点的任意形态的二叉树的高度一定是 $\log_2 n$
+
+II. 完全二叉树中，若某个结点没有左孩子，则它一定是叶结点
+
+III. 高度为 $h$ 的完全二叉树转换成对应的森林后，其所含的树的个数一定是 $h$
+
+IV. 一棵树或森林中的叶子数一定等于与其转化后对应的二叉树的叶子数
+
+  \begin{choices}
+    \item  I 和 III
+    \item  IV
+    \item  I 和 II
+    \item  II
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   利用二叉链表存储森林时，根结点的右指针是\pp
+
+  \begin{choices}
+    \item  指向最左兄弟
+    \item  指向最右兄弟
+    \item  一定为空
+    \item  不一定为空
+  \end{choices}
+\end{question}
+\vfill
+
+
+% 5
+\begin{question}
+   设森林$F$中有 3 棵树，第一、第二、第三棵树的结点个数分别为 $M_1$, $M_2$ 和 $M_3$。与森林 $F$ 对应的二叉树根结点的右子树上的结点个数是\pp
+
+  \begin{choices}
+    \item  $M_1$
+    \item  $M_2 + M_2$
+    \item  $M_3$
+    \item  $M_2 + M_3$
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   设森林 $F$ 对应的二叉树为 $B$，它有 $m$ 个结点，$B$ 的根为 $p$，$p$ 的右子树结点个数为 $n$，森林 $F$ 中第一棵树的结点个数是\pp
+
+  \begin{choices}
+    \item  $m - n$
+    \item  $m - n - 1$
+    \item  $n + 1$
+    \item  条件不足，无法判断
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+   将森林$T=(T_1,T_2,\cdots,T_m)$转化为二叉树$BT$的过程如下：若$m$为0，则$BT$为空，若$m$不为0，则\pp
+
+  \begin{choices}
+    \item  将中间子树 $T_{mid}(mid = (1+m)/2)$ 的根作为 $BT$ 的根；将 $(T_1, T_2, \cdots, T_{mid-1})$ 转换为 $BT$ 的左子树；将 $(T_{mid+1}, \cdots, T_m)$ 转换为 $BT$ 的右子树
+    \item  将子树 $T_1$ 的根作为 $BT$ 的根；将 $T_1$ 的子树森林转换成 $BT$ 的左子树；将 $(T_2, T_2, \cdots, T_m)$ 转换成 $BT$ 的右子树
+    \item  将子树 $T_1$ 的根作为 $BT$ 的根；将 $T_1$ 的左子树森林转换成 $BT$ 的左子树；将 $T_1$ 的右子树森林转换为 $BT$ 的右子树；其他以此类推
+    \item  将森林 $T$ 的根作为 $BT$ 的根；将 $(T_1, T_2, \cdots, T_m)$ 转化为该根下的结点，得到一棵树，然后将这棵树再转化为二叉树 $BT$
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   设 $F$ 是一个森林，$B$ 是由 $F$ 变换来的二叉树。若 $F$ 中有 $n$ 个非终端结点，则 $B$ 中右指针域为空的结点有个\pp
+
+  \begin{choices}
+    \item  $n-1$
+    \item  $n$
+    \item  $n+1$
+    \item  $n+2$
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   中序序列列为 $BDAECF$、后序序列列为 $DBEFCA$ 的二叉树对应的森林包含棵树\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 10
+\begin{question}
+   将树 $T$ 转换成对应的二叉树 $B$ 后，树 $T$ 中的一个结点 $X$，在二叉树 $B$ 中变成了其父结点的右孩子。则下列结论中正确的是\pp
+
+  \begin{choices}
+    \item  $T$ 中 $X$ 是其双亲结点的第一或第二个孩子
+    \item  $T$ 中，$X$ 必定有右兄弟
+    \item  $T$ 中，$X$ 必定是一个非叶子结点
+    \item  $T$ 中，$X$ 一定有左兄弟
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   在森林的二叉树表示中，结点 $M$ 和结点 $N$ 是同一父结点的左孩子和右孩子，则\pp
+
+  \begin{choices}
+    \item  $M$ 和 $N$ 有同一双亲
+    \item  $M$ 和 $N$ 可能无公共祖先
+    \item  $M$ 是 $N$ 的儿子
+    \item  $M$ 是 $N$ 的左兄弟
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   如果森林 $F$ 采用“孩子-兄弟”表示法对应的二叉树是 16 个结点的完全二叉树，问：森林 $F$ 中树的数目和最大树的结点个数分别为\pp
+
+  \begin{choices}
+    \item  2 和 8
+    \item  2 和 9
+    \item  4 和 8
+    \item  4 和 9
+  \end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   对于一个共有 $n$ 个结点、$K$ 条边的森林，共有棵树\pp
+
+  \begin{choices}
+    \item  $n-K$
+    \item  $n-K+1$
+    \item  $n-K-1$
+    \item  不确定
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+   一个森林有三棵树，分别有 $M_1$，$M_2$，$M_3$ 个结点，则该森林对应的二叉树的根结点的右子树有 \blankline 个结点
+
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   将森林 $F$ 转换为对应的二叉树 $T$，$F$ 中任何一个没有右兄弟的结点，在 $T$ 中\pp
+
+  \begin{choices}
+    \item  没有左子树
+    \item  没有右子树
+    \item  没有左和右子树
+    \item  以上都不对
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   在下列选项中，不能作为树的存储形式是\pp
+
+  \begin{choices}
+    \item  孩子链表表示法
+    \item  双亲表示法
+    \item  按层次顺序存储表示法
+    \item  孩子兄弟表示法
+  \end{choices}
+\end{question}
+\vfill
+% 17
+\begin{question}
+  (2009)将森林转换为对应的二叉树，若在二叉树中，结点$u$是结点$\nu$的父结点的父结点，则在原来的森林中，$u$和$\nu$可能具有的关系是\pp
+\begin{choices}[label = \Roman*]
+\item 父子关系 
+\item 兄弟关系
+\item $u$ 的父结点与$\nu$ 的父结点是兄弟关系
+\end{choices}
+
+  \begin{choices}
+    \item 只有II
+    \item I和II
+    \item  I 和 III
+    \item I、II和III
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+  (2014)将森林$F$转换为对应的二叉树$T,F$中叶结点的个数等于\pp
+
+  \begin{choices}
+    \item  $T$中叶结点的个数
+    \item  $T$中度为1的结点个数
+    \item  $T$中左孩子指针为空的结点个数
+    \item  $T$中右孩子指针为空的结点个数
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+  (2019)若将一棵树$T$转化为对应的二叉树$BT$，则下列对$BT$的遍历中，其遍历序列与$T$的后根遍历序列相同的是\pp
+
+  \begin{choices}
+    \item  先序遍历
+    \item  中序遍历
+    \item  后序遍历
+    \item  按层遍历
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  (2020)已知森林$F$及与之对应的二叉树$T$，若$F$的先根遍历序列是$abcdef$，后根遍历序列是$badfec$，则$T$的后序遍历序列是\pp
+
+  \begin{choices}
+    \item  $badfec$
+    \item  $bdfeca$
+    \item  $bfedca$
+    \item  $fedcba$
+  \end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  (2021)某森林$F$对应的二叉树为$T$，若$T$的先序遍历序列是$abcdcegf$，中序遍历序列是$bdaegcf$，则$F$中树的棵数是\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

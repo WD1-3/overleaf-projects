@@ -1,0 +1,158 @@
+\section{UDP协议}
+% 1
+\begin{question}[index=1]
+如果用户程序使用UDP 协议进行数据传输，那么\pp 协议必须承担可靠性方面的全部工作
+
+\begin{choices}
+  \item  数据链路层
+  \item  网络层
+  \item  传输层
+  \item  应用层
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列关于 UDP 的说法，正确的是\pp 
+
+\begin{choices}
+  \item  适合对数据丢失率要求不高的实时应用
+  \item  UDP 具有重传机制
+  \item  UDP 无法找到目的进程
+  \item  伪首部是 UDP 首部的一部分
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列关于 UDP 的说法，正确的是\pp 
+
+\begin{choices}
+  \item  UDP数据报长度字段只包含数据部分长度
+  \item  UDP能够保证可靠传输
+  \item  UDP是无连接的
+  \item  UDP首部包含首部部长字段
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+以下说法错误的是\pp 
+
+\begin{choices}
+  \item  UDP 是无连接的，TCP 是面向连接的
+  \item  UDP 比 IP 多了复用分用和数据差错检测的功能
+  \item  一个进程使用 UDP 协议，另一个进程使用 TCP 协议，它们可以同时使用同一端口号，当从网络层获取数据时，可根据协议类型实现分用
+  \item  HTTP 协议通信过程中，客户端和服务端都使用 80 端口
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+下列网络应用中，\pp 不适合使用 UDP 协议
+
+\begin{choices}
+  \item  客户-服务器领域
+  \item  远程调用
+  \item  实时多媒体应用
+  \item  远程登录
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+关于 UDP 伪首部的描述正确的是\pp 
+
+\begin{choices}
+  \item 伪首部不是报文首部而是数据部分的实际数据
+  \item 伪首部字段的内容放在UDP首部的后面
+  \item 伪首部是逻辑上的字段，不会占用UDP额外的报文空间
+  \item 伪首部的作用是标识UDP报文的目的地址和源地址
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+关于 UDP 描述不正确的是\pp 
+
+\begin{choices}
+  \item  UDP 支持端口号
+  \item  UDP 与 TCP 位于同一层
+  \item  UDP 采用尽力交付策略
+  \item  UDP 是面向连接的
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ UDP 数据报比 IP 数据报多提供了\pp 服务
+
+\begin{choices}
+  \item 流量控制
+  \item 拥塞控制
+  \item 端口功能
+  \item 路由转发
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+以下有关 UDP 校验和的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  计算校验和时，需4字节对齐，若数据部分不足，需用零比特填充
+  \item  校验和检查UDP的首部和数据部分
+  \item  检验出UDP数据报错误时，可以丢弃或交付上层
+  \item  UDP检验和能够检验UDP数据报外，还能检验IP数据报的源IP地址和目的IP地址
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  一个 UDP 用户数据报的数据字段为8192字节。要使用以太网来传送。问应当划分为几个数据 报片？说明各个数据报片的数据字段长度和片偏移字段的值（注：IP数据报使用固定首部）
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+(2014)下列关于UDP协议的叙述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  提供无连接服务 
+  \item  提供复用/分用服务 
+  \item  通过差错校验，保障可靠数据传输 
+\end{choices}
+\begin{choices}
+  \item  仅 I
+  \item  仅 I、II
+  \item  仅 II、III
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+(2018)UDP 协议实现分用 (demultiplexing) 时所依据的头部字段是\pp 
+
+\begin{choices}
+  \item  源端口号
+  \item  目的端口号
+  \item  长度
+  \item  校验和
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

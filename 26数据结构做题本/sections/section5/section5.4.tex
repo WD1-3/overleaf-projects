@@ -1,0 +1,977 @@
+\section{图的基本应用}
+
+% 1
+\begin{question}[index=1]
+   用DFS遍历一个无环有向图，并在DFS算法退栈返回时打印相应的顶点，则输出的顶点序列是\pp
+
+  \begin{choices}
+    \item  逆拓扑有序
+    \item  拓扑有序
+    \item  无序的
+    \item  按关键字有序
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   有关拓扑排序的表述，下列说法中不正确的是\pp
+
+  I. 若图的拓扑排序唯一，那么该拓扑排序对应的图也唯一
+
+II. 拓扑排序算法实现时，栈和队列都可以作为保存入度为零的顶点信息的数据结构
+
+III. 若某有向图的拓扑有序序列唯一，那么该图中每个顶点的入度最多为1，出度可以不是1
+
+  \begin{choices}
+    \item  I、III
+    \item  II、III
+    \item  II
+    \item  III
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   在有向图$G$的拓扑序列中，若顶点$v_i$在顶点$v_j$之前，则下列情形不可能出现的是\pp
+
+  \begin{choices}
+    \item  $G$中有弧$<v_i,v_j>$
+    \item  $G$中有一条从$v_i$到$v_j$的路径
+    \item  $G$中没有弧$<v_i,v_j>$
+    \item  $G$中有一条从$v_j$到$v_i$的路径
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   (多选题)下面哪些方法可以判断一个有向图是否有环（回路）\pp
+
+  \begin{choices}
+    \item  深度优先遍历
+    \item  拓扑排序
+    \item  求最短路径
+    \item  求关键路径（涉及拓扑序列算法）
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  (多选题)若一个有向图的顶点不能排在一个拓扑序列中，则可判定该有向图\pp
+
+  \begin{choices}
+    \item  是一个强连通图
+    \item 是一个有根的有向图
+    \item 含有多个入度为 0 的顶点
+    \item 含有多个出度为 0 的顶点 
+    \item 含有顶点数大于 1 的强连通分量
+    \item 有向图必有环
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   如果一个有向图具有拓扑序列，那么该图的邻接矩阵一定是\pp ;如果一个有向图具有有序的拓扑序列，那么该图的邻接矩阵一定是\pp
+
+  \begin{choices}
+    \item  对称矩阵
+    \item  稀疏矩阵
+    \item  三角矩阵
+    \item  普通的矩阵
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+    图 $G$ 利用十字链表法表示如下，请问图 $G$ 可能的拓扑序列为 \pp
+
+    \begin{center}
+        \includegraphics[width=0.5\textwidth]{sections/pics/pic18.png}
+    \end{center}
+    
+    \begin{choices}
+    \item  $V_2, V_0, V_3, V_1, V_4$
+    \item  $V_0, V_3, V_1, V_4, V_2$
+    \item  $V_2, V_0, V_4, V_3, V_1$
+    \item  不存在拓扑序列
+  \end{choices}
+
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  以下与图有关的表述中，正确的是\pp
+
+  I. 邻接矩阵中第$V$行中的 1 的个数就等于有向图中顶点$V$ 的度
+
+II.求最小生成树时，权值为负可能会对结果产生影响
+
+III.在图$G$的最小生成树$G^{\prime}$中，某条边的权值有可能会大于某条未入选边的权值
+
+IV.  如果有向无环图(DAG)的拓扑序列是唯一确定的，那么该DAG也是唯一确定的
+
+  \begin{choices}
+    \item   I,  I 和II
+    \item  II 和 IV
+    \item  III
+    \item  IV
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+\textfigure[text-width=0.5\textwidth ,fig-pos=right-top]{
+    如右图所示有向图的拓扑序列共有\pp 个；若将右图的所有有向边反向，则此时该有向图的拓扑序列有\pp 个( 即逆拓扑序列的个数 )
+
+  \begin{choices}
+    \item 4
+    \item 6
+    \item 5
+    \item 7
+  \end{choices}
+    }{
+    \includegraphics[width=0.5\textwidth]{sections/pics/pic19.png}
+    }
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   已知有向图$G=(V,E)$，其中$V=\{v_{1},v_{2},v_{3},v_{4},v_{5},v_{6},v_{7}\}$，$E=\{<v_{1},v_{2}>,<v_{1},v_{3}>,<v_{1},v_{4}>,<v_{2},v_{5}>,<v_{3},v_{5}>,<v_{3},v_{6}>,<v_{4},v_{6}>,<v_{5},v_{7}>,<v_{6},v_{7}>\}$，$G$的拓扑序列是\pp
+
+  \begin{choices}
+    \item  $v_{1},v_{3},v_{4},v_{6},v_{2},v_{5},v_{7}$
+    \item  $v_{1},v_{3},v_{2},v_{6},v_{4},v_{5},v_{7}$
+    \item  $v_{1},v_{3},v_{4},v_{5},v_{2},v_{6},v_{7}$
+    \item  $v_{1},v_{2},v_{5},v_{3},v_{4},v_{6},v_{7}$
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   以下对于最小生成树的描述，正确的是\pp
+
+  I. 所有无向连通图的最小生成树一定有多个
+
+II. Prim和Kruskal算法构造出的最小生成树一定相同
+
+III. 只要无向图中不存在相同权值的边，则该无向图的最小生成树唯一
+
+IV. 只要无向图中存在权值相同的边，则该无向图的最小生成树一定不唯一
+
+V. 在具有$n$个顶点的无向图$G$中，含有$n$个顶点，$n-1$条边的$G$的子图就是图$G$的生成树
+
+VI. 生成树就是最小生成树
+
+ \begin{choices}
+    \item  III
+    \item  III、IV
+    \item 全部正确
+    \item  全部错误
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   对于含有$n$个顶点的带权连通图，其最小生成树是指图中任一\pp
+
+  \begin{choices}
+    \item  由$n-1$条权值最小的边构成的子图
+    \item  由$n-1$条权值之和最小的边构成的子图
+    \item  由$n-1$条权值之和最小的边构成的连通子图
+    \item  由$n$个顶点构成的边的权值之和最小的连通子图
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   若一带权的连通无向图中$V=\{v_{1},v_{2},v_{3},v_{4},v_{5},v_{6},v_{7}\}$, $E=\{(v_{1},v_{2}),\allowbreak(v_{1},v_{3}),\allowbreak (v_{3},v_{4}),(v_{3},v_{6}), \allowbreak(v_{2},v_{5}),(v_{4},v_{5}),\allowbreak (v_{4},v_{6}), \allowbreak(v_{5},v_{7}),(v_{6},v_{7})\}$,其边对应的权值分别是$\{10,2,2,11,1,4,6,7,3\}$,请问从$v_{1}$到$v_{7}$的最短路径所经过的顶点序列(包含$v_{1}$和$v_{7}$)的第3个顶点和最短路径长度分别为\pp
+
+  \begin{choices}
+    \item  $v_{5};18$
+    \item  $v_{4};13$
+    \item  $v_{4};15$
+    \item  $v_{5};24$
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   以下的说法正确的是\pp
+
+I. 求解Floyd算法的时间复杂度为O$(n^3)$
+
+II. 当各条边上的权值均相等时，BFS算法可以用来求解单源最短路径问题
+
+III. 最短路径一定是简单路径
+
+IV. Dijkstra算法不适用于含有边权为负的图求解最短路径问题，且要求所求的图不能有回路。该算法一般用于求解单源最短路径问题
+
+V. Floyd算法不适用于含有负权圈的图求解最短路径问题。该算法一般用于求解多源最短路径问题
+
+VI. Floyd算法求解两个顶点的最短路径时，$path^{k-1}$一定是$path^k$的子集
+
+  \begin{choices}
+    \item  I、II、III、V
+    \item  I、II、III
+    \item  全部正确
+    \item  全部错误
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   若某带权图为$G=(V,E)$, $V=\{v_1, v_2, v_3, v_4, v_5, v_6, v_7, v_8, v_9, v_{10}\}$, $E=\{<v_1, v_2>5, <v_1, v_3>6, <v_2, v_5>3, <v_3, v_5>6, <v_3, v_4>3, <v_4, v_5>3, <v_4, v_7>1, <v_4, v_8>4, <v_5, v_6>4, <v_5, v_7>2, <v_6, v_{10}>4, <v_7, v_9>5, <v_8, v_9>2, <v_9, v_{10}>2\}$ (注: 边括号外的数据表示边上的权值), 则$G$的关键路径的长度为\pp
+
+  \begin{choices}
+    \item  19
+    \item  20
+    \item  21
+    \item  22
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   下面关于关键路径的说法，错误的是\pp
+
+  \begin{choices}
+    \item  求关键路径是以拓扑排序为基础的
+    \item  一个事件的最早发生时间与以该事件为始的弧的活动的最早开始时间相同
+    \item  一个事件的最迟发生时间是以该事件为尾的弧的活动的最迟开始时间与该活动的持续时间之差
+    \item  关键活动一定位于关键路径上
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   下列关于关键路径的说法中，正确的是\pp
+
+I. AOE网的某条关键路径上的任意一个关键活动，则关键路径一定会发生变化，并产生新的关键路径
+
+II. 关键路径上关键活动的花费增加了多少，整个工程的花费也一定会增加多少；增加非关键路径的花费也可能影响最终关键路径的花费
+
+III. 如果减少关键路径上任一关键活动的花费，则关键路径的长度（花费）会减少；但减少非关键路径的花费一定不会影响关键路径的花费
+
+IV. 若减少所有关键路径上共有的任一关键活动的花费，则关键路径的长度（花费）会减少
+
+V. 只有增加所有关键路径上共有的关键活动的花费，关键路径的长度（花费）会增加；增加非关键路径的花费不会影响最终的关键路径的长度（花费）
+
+  \begin{choices}
+    \item  II 和 V
+    \item  I、II和IV
+    \item  II和IV
+    \item I和IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   关键路径是 AOE 网中\pp
+
+  \begin{choices}
+    \item  从起始点到终点的最短路径
+    \item  从起始点到终点的最长路径
+    \item  从起始点到终点的边数最多的路径
+    \item  从起始点到终点的边数最少的路径
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   下列关于 AOE 网的描述中，错误的是\pp
+
+  \begin{choices}
+    \item  关键活动不按期完成就会影响整个工程的完成时间
+    \item  任何一个关键活动提前完成，那么整个工程将会提前完成
+    \item  所有的关键活动提前完成，那么整个工程将会提前完成
+    \item  某些关键活动若提前完成，那么整个工程将会提前完成
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   在求边稠密的图的最小生成树时，采用什么算法会比较合适\pp
+
+  \begin{choices}
+    \item  Prim
+    \item  Kruskal
+    \item  Dijkstra
+    \item  其他
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+以下说法错误的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item 求从指定源点到其余各顶点的迪杰斯特拉(Dijkstra)最短路径算法中弧上权不能为负的原因是在实际应用中无意义 
+  \item 若图用邻接矩阵表示,则利用Dijkstra算法求每一对不同顶点之间的最短路径的算法时间是O($n^3$) 
+  \item Floyd算法求每对不同顶点对的算法中允许弧上的权为负,但不能有权和为负的回路 
+\end{choices}
+\begin{choices}
+  \item I、II、III
+  \item I
+  \item I、III
+  \item II、III
+\end{choices}
+\end{question}
+\vfill
+
+
+
+% 22
+\begin{question}
+   求解有向图的关键路径时，若该有向图用邻接矩阵表示且第$i$ 列值全部为无穷，则\pp
+
+  \begin{choices}
+    \item 若关键路径存在，第$i$ 个顶点一定是起点 
+    \item  若关键路径存在，第$i$ 个顶点一定是终点
+    \item 该有向图对应的无向图存在多个连通分量
+    \item  关键路径不存在
+  \end{choices}
+\end{question}
+\vfill
+
+
+% 23
+\begin{question}
+  下列各选项能用于求无向图的所有连通分量的是\pp
+
+  \begin{choices}
+    \item  BFS
+    \item  拓扑排序
+    \item  求最短路径
+    \item  求关键路径
+  \end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  带权连通图$G=(V,E)$，其中$V=\{v_1,v_2,v_3,v_4,v_5\}$，$E=\{(v_1,v_2),\allowbreak(v_1,v_3), \allowbreak (v_1,v_4),\allowbreak(v_2,v_3),\allowbreak(v_2,v_4), \allowbreak(v_2,v_5),(v_3,v_4),\allowbreak(v_4,v_5)\}$(注:边的权值为顶点对中下标较大的数字)，$G$的最小生成树的权值之和为\pp
+
+  \begin{choices}
+    \item  11
+    \item  12
+    \item  14
+    \item  15
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  在一个带权图$G$中权值最小的边一定包含在$G$的\pp
+
+  \begin{choices}
+    \item  深度优先生成树中
+    \item  某棵最小生成树中
+    \item  广度优先生成树中
+    \item  任一最小生成树中
+  \end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+\textfigure[text-width=0.5\textwidth ,fig-pos=right-top]{
+    右图 AOE 网表示一项包含 8 个活动的工程。通过同时加快若干活动的进度可以缩短整个工程的工期。下列选项中，加快进度就可以缩短工期的是\pp
+
+  \begin{choices}
+    \item  $c$和 $e$
+    \item  $d$和$c$
+    \item  $f$和$d$
+    \item  $f$和$h$
+  \end{choices}
+    }{
+    \includegraphics[width=0.5\textwidth]{sections/pics/pic20.png}
+    }
+   
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+  存在一张无向连通图$G=(V,E),|V|=n,|E|=e$。分别使用 Prim 算法和 Kruskal 算法来产生图$ G$ 的最小生成树，则时间复杂度分别是\pp
+
+  \begin{choices}
+    \item  O$(n^{2})$和 O$(ne)$
+    \item  O($ne$)和 O($n\log_2n)$ 
+    \item  O($ne$)和 O($e\log_2e)$ 
+    \item  O($n^2)$和 O($e\log_2e)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+\textfigure[text-width=0.5\textwidth ,fig-pos=right-top]{
+    存在一张无向图$ G$ 如右图所示，现使用 Prim 算法和 Kruskal 算法来求解图 $G$ 的最小生成树，则使用两个算法每次产生的边顺序相同的个数为(假设 Prim 算法以顶点 A 为起点 )\pp
+
+  \begin{choices}
+    \item 1
+    \item 2
+    \item 3
+    \item 0
+  \end{choices}
+    }{
+    \includegraphics[width=0.5\textwidth]{sections/pics/pic21.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+  在图采用邻接表存储时，求最小生成树的 Prim 算法时间复杂度为(假设图有$n$ 个顶点，$e$ 条边)\pp
+
+  \begin{choices}
+    \item  O$(n)$
+    \item O$(n+e)$ 
+    \item O$(n^2)$ 
+    \item  O$(n^3)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  （选做题）图$G$含有6个顶点，18条边，则利用Dijkstra算法求解图$G$的单源最短路径时，使用结构保存候选最短路径耗费，性能最好\pp
+
+  \begin{choices}
+    \item  无序线性表
+    \item  有序线性表
+    \item  最小堆
+    \item  二叉搜索树
+  \end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+   已知7个城市（分别编号为0～6）之间修建道路的耗费分别为：0～1：22，0～2：9，0～3：10，1～3：15，1～4：7，1～6：12，2～3：4，2～5：3，3～5：5，3～6：23，4～6：20，5～6：32，要修建路网让每两个城市之间都可以互通（直达或经过其他城市），最小的耗费是\pp
+
+  \begin{choices}
+    \item  50
+    \item  55
+    \item  35
+    \item  38
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 32
+\begin{question}
+   迪杰斯特拉（Dijkstra）算法的基本思想是\pp
+
+  \begin{choices}
+    \item  按路径长度递减的次序产生最短路径
+    \item  按路径长度递增的次序产生最短路径
+    \item  按广度优先遍历的次序产生最短路径
+    \item  按深度优先遍历的次序产生最短路径
+  \end{choices}
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+   求解单源最短路径的Dijkstra算法和所有顶点对最短路径的Floyd-Warshall算法分别使用了设计算法的哪两种技术\pp
+
+  \begin{choices}
+    \item  贪心、动态规划
+    \item  动态规划、贪心
+    \item  贪心、贪心
+    \item  动态规划、动态规划
+  \end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+   下列哪种图的邻接矩阵是对称矩阵？\pp
+
+  \begin{choices}
+    \item  有向图
+    \item  无向图
+    \item  AOV网
+    \item  AOE网
+  \end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+   问法一：若有一张有向图表示成的十字链表如左下所示。
+
+问法二：若有一张有向图如右下图所示。
+
+问法三：若有一张有向图 $G=(V,E)$，其中 $V=\{V1,V2,V3,V4,V5\}$, $E=\{<V1,V2>,<V1,V4>,<V1,V5>,<V3,V1>,<V3,V2>,<V3,V4>,<V5,V2>\}$。
+
+\begin{multifigures}
+    \item \includegraphics[width=0.5\textwidth]{sections/pics/pic22.png}
+    \item \includegraphics[width=0.3\textwidth]{sections/pics/pic23.png}
+\end{multifigures}
+
+请回答下列问题：
+(1) 请分别用邻接矩阵和邻接表表示该有向有权图并给出定义的相关代码（每条弧的权值为弧尾顶点的标号，如弧 $<V1, V4>$ 的权值为 1）。
+
+(2) 请问该有向图可以用邻接多重表表示吗？若可以的话，请进行表示。
+
+(3) 从顶点 $V1$ 开始，写出该图的深度优先遍历的所有序列（并给出代码以及分析复杂度）。
+
+(4) 从顶点 $V1$ 开始，写出该图的广度优先遍历的所有序列（并给出代码以及分析复杂度）。
+
+(5) 求该有向图的强连通分量数目。
+
+(6) 现要对一个有向图的所有顶点重新编号，使所有表示边的非 0 元素集中到邻接矩阵数组的上三角部分。根据什么顺序对顶点进行编号可以实现这个功能？
+
+(7) 该有向图有拓扑序列吗？若有的话，请写出该图的所有拓扑序列。
+
+(8) 该图有关键路径吗？若有的话，请求出该图的关键路径，给出关键路径的路径长度，并提供缩短工期的方案（每条弧的权值为弧尾顶点的标号，如弧 $<V1, V4>$ 的权值为 1）。
+
+(9) 该图能利用 Dijkstra 算法求出顶点对之间的最短路径吗？满足什么情况可以，满足什么条件则不可以？若可以的话，利用 Dijkstra 算法求出从顶点 $V3$ 到顶点 $V5$ 的最短路径（每条弧的权值为弧头顶点的标号，如弧 $<V1, V4>$ 的权值为 4）。
+
+(10) 该图能利用 Floyd 算法求出顶点对之间的最短路径吗？满足什么情况可以，满足什么条件则不可以？若可以的话，求出该图所有顶点对的最短路径（每条弧的权值为弧头顶点的标号，如弧 $<V1, V4>$ 的权值为 4）。
+
+(11) 若该图变成无向有权图时, 是否存在拓扑序列? 是否能用 Dijkstra 算法和 Floyd 算法求解最短路径? 是否存在关键路径? (每条边的权值为边两端顶点标号较小一方的标号, 如边 $(V4, V1)$ 的权值为 1)
+
+(12) 若该图变成无向有权图, 请分别写出以 $V1$ 为起始顶点的所有深度优先遍历序列和以 $V1$ 为起始顶点进行广度优先遍历的序列个数, 并和 (3)、(4) 小题的结果进行对比。
+
+(13) 若该图变成无向有权图时, 请分别利用 Prim 算法和 Kruskal 算法求出该图的最小生成树。假设 Prim 算法以顶点 $V1$ 为起点 (每条边的权值为边两端顶点标号较小一方的标号, 如边 $(V4, V1)$ 的权值为 1)。
+
+(14) 对于一个带权连通图, 可以采用 Prim 算法构造出从某个顶点 $v$ 出发的最小生成树, 问该最小生成树是否一定包含从顶点 $v$ 到其他所有顶点的最短路径。如果答案是, 请予以证明; 如果回答不是, 则请给出反例。
+\end{question}
+\vfill
+\newpage
+\newpage
+~
+\newpage
+
+% 36
+\begin{question}
+\textfigure[text-width=0.5\textwidth ,fig-pos=right-top]{
+    (2010)对右图进行拓扑排序，可得不同拓扑排序的个数是\pp
+
+  \begin{choices}
+    \item 4
+    \item 3
+    \item 2
+    \item 1
+  \end{choices}
+    }{
+    \includegraphics[width=0.5\textwidth]{sections/pics/p5.4.36.png}
+    }
+\end{question}
+\vfill
+
+% 37
+\begin{question}
+  (2011)下列关于图的叙述中，正确的是\pp
+
+  I. 回路是简单路径
+
+II. 存储稀疏图，用邻接矩阵比邻接表更省空间
+
+III.若有向图中存在拓扑序列，则该图不存在回路
+
+  \begin{choices}
+    \item 仅II
+    \item 仅I、II
+    \item 仅III
+    \item 仅I、III
+  \end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+  (2012)若用邻接矩阵存储有向图，矩阵中主对角线以下的元素均为零，则关于该图的拓扑序列的结论是\pp
+
+  \begin{choices}
+    \item  存在，且唯一
+    \item  存在，且不唯一
+    \item  存在，可能不唯一
+    \item  无法确定是否存在
+  \end{choices}
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+    (2014)对右图所示的有向图进行拓扑排序，得到的拓扑序列可能是\pp
+
+  \begin{choices}
+    \item  3,1,2,4,5,6
+    \item  3,1,2,4,6,5
+    \item  3,1,4,2,5,6
+    \item  3,1,4,2,6,5
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.39.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 40
+\begin{question}
+  (2016)若$n$个顶点、$e$条弧的有向图用邻接表存储，则拓扑排序算法时间复杂度是\pp
+
+  \begin{choices}
+    \item  O$(n) $
+    \item  O$(n+e) $
+    \item  O$(n^{2}$) 
+    \item  O$(ne)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+   (2018)下列选项中不是右侧有向图的拓扑序列的是\pp
+
+  \begin{choices}
+    \item  1,5,2,3,6,4
+    \item  5,1,2,6,3,4
+    \item  5,1,2,3,6,4
+    \item  5,2,1,6,3,4
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.41.png}
+    }
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+\textfigure[text-width=0.7\textwidth ,fig-pos=right-top]{
+   (2021)给定右侧有向图，该图的拓扑有序序列的个数是\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/p4.4.42.png}
+    }
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+  (2012)下列关于最小生成树的陈述中，正确的是\pp
+
+  I. 最小生成树的代价唯一
+
+II. 所有权值最小的边一定会出现在所有的最小生成树中
+
+III. 使用Prim算法从不同顶点开始得到的最小生成树一定相同
+
+IV. 使用Prim算法和Kruskal算法得到的最小生成树总不相同
+
+  \begin{choices}
+    \item  仅I
+    \item  仅II
+    \item  仅I、III
+    \item  仅II、IV
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 44
+\begin{question}
+\textfigure[text-width=0.7\textwidth ,fig-pos=right-top]{
+    (2015)求右侧带权图的最小(代价)生成树时, 可能是Kruskal算法第2次选中但不是Prim算法(从$V_4$开始)第2次选中的边是\pp
+
+  \begin{choices}
+    \item  $(V_1, V_3)$
+    \item  $(V_1, V_4)$
+    \item  $(V_2, V_3)$
+    \item  $(V_3, V_4)$
+  \end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/p5.4.44.png}
+    }
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+    (2020)已知无向图$G$如右所示，使用克鲁斯卡尔(Kruskal)算法求图$G$的最小生成树，加到最小生成树中的边依次是\pp
+
+  \begin{choices}
+    \item  $(b,f),(b,d),(a,e),(c,e),(b,e)$
+    \item  $(b,f),(b,d),(b,e),(a,e),(c,e)$
+    \item  $(a,e),(b,e),(c,e),(b,d),(b,f)$
+    \item  $(a,e),(c,e),(b,e),(b,f),(b,d)$
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.45.png}
+    }
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+   (2012)对右图所示的有向带权图，若采用Dijkstra算法求从源点$a$到其他各顶点的最短路径，则得到的第一条最短路径的目标顶点是$b$，第二条最短路径的目标顶点是$c$，后续得到的其余各最短路径的目标顶点依次是\pp
+
+  \begin{choices}
+    \item  $d, e, f$
+    \item  $e, d, f$
+    \item  $f, d, e$
+    \item  $f, e, d$
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.46.png}
+    }
+\end{question}
+\vfill
+
+% 47
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+    (2016)使用Dijkstra算法求右图中从顶点1到其他各顶点的最短路径，依次得到的各最短路径的目标顶点是\pp
+
+  \begin{choices}
+    \item  5,2,3,4,6
+    \item  5,2,3,6,4
+    \item  5,2,4,3,6
+    \item  5,2,6,3,4
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.47.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 48
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+    (2021)使用Dijkstra算法求右图中从顶点1到其余各顶点的最短路径，将当前找到的从顶点1到顶点2,3,4,5的最短路径长度保存在数组dist中，求出第二条最短路径后，dist内容更新为\pp
+
+  \begin{choices}
+    \item  26,3,14,6
+    \item  25,3,14,6
+    \item  21,3,14,6
+    \item  15,3,14,6
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.48.png}
+    }
+\end{question}
+\vfill
+
+% 49
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+    (2013)右侧的AOE网表示一项包含8个活动的工程。通过同时加快若干活动的进度可以缩短整个工程的工期。下列选项中，加快其进度就可以缩短工期工程的是\pp
+
+  \begin{choices}
+    \item  $c$和$e$
+    \item  $d$和$c$
+    \item  $f$和$d$
+    \item  $f$和$h$
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.49.png}
+    }
+\end{question}
+\vfill
+
+% 50
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+   (2019)如右图所示的AOE网表示一项包含8个活动的工程。活动d的最早开始时间和最迟开始时间分别是\pp
+
+  \begin{choices}
+    \item  3和7
+    \item  12和12
+    \item  12和14
+    \item  15和15
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.50.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 51
+\begin{question}
+  (2020)若使用 AOE 网估算工程进度，则下列叙述中正确的是\pp
+
+  \begin{choices}
+    \item  关键路径是从源点到汇点边数最多的一条路径
+    \item  关键路径是从源点到汇点路径长度最长的路径
+    \item  增加任一关键活动的时间不会延长工程的工期
+    \item  缩短任一关键活动的时间将会缩短工程的工期
+  \end{choices}
+\end{question}
+\vfill
+
+% 52
+\begin{question}
+  (2019)用有向无环图描述表达式 $(x+y)*((x+y)/x)$, 需要的顶点个数至少是\pp
+
+  \begin{choices}
+    \item  5
+    \item  6
+    \item  8
+    \item  9
+  \end{choices}
+\end{question}
+\vfill
+
+% 53
+\begin{question}
+  (2020)修改递归方式实现的图的深度优先搜索（DFS）算法，将输出（访问）顶点信息的语句移到退出递归前（即执行输出语句后立刻退出递归）。采用修改后的算法遍历有向无环图$G$，若输出结果中包含$G$中的全部顶点，则输出的顶点序列是$G$的\pp
+
+  \begin{choices}
+    \item  拓扑有序序列
+    \item  逆拓扑有序序列
+    \item  广度优先搜索序列
+    \item  深度优先搜索序列
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 54
+\begin{question}
+  (2009)带权图（权值非负，表示边连接的两顶点间的距离）的最短路径问题是找出从初始顶点到目标顶点之间的一条最短路径，假设从初始顶点到目标顶点之间存在路径，现有一种解决该问题的方法：
+
+(1) 设最短路径初始时仅包含初始顶点，令当前顶点$u$为初始顶点。
+
+(2) 选择离$u$最近且尚未在最短路径中的一个顶点$v$，加入最短路径，修改当前顶点$u=v$。
+
+(3) 重复步骤(2)，直到$u$是目标顶点时为止。
+
+请问上述方法能否求得最短路径？若该方法可行，请证明；否则，请举例说明
+\end{question}
+\vfill
+
+% 55
+\begin{question}
+(2011)已知有6个顶点（顶点编号为0～5）的有向带权图$G$，其邻接矩阵$A$为上三角矩阵，按行为主序（行优先）保存在如下的一维数组中。
+
+\begin{tblr}[baseline=T]{colspec={|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|Q[20pt]|},hlines,vlines,rowsep = 0pt,} 4 & 6 & $+\infty$ &$+\infty$ &$+\infty$ &5 & $+\infty$ &$+\infty$ &$+\infty$ &4 &3& $+\infty$ &$+\infty$ &3 & 3  \end{tblr}
+
+要求：
+
+(1) 写出图$G$的邻接矩阵$A$。
+
+(2) 画出有向带权图$G$。
+
+(3) 求图$G$的关键路径，并计算该关键路径的长度
+\end{question}
+\vfill
+\newpage
+
+% 56
+\begin{question}
+  (2014)某网络中的路由器运行 OSPF 路由协议, 表6.13是路由器R1维护的主要链路状态信息 (LSI), R1构造的网络拓扑图(如图6.28所示)是根据表6.13及R1的接口名构造出来的网络拓扑。请回答下列问题:
+  
+\begin{tblr}{
+width = \textwidth,
+colspec = {X[1] X[1] X[2] X[2] X[2] X[2] X[4.3]},
+hlines,
+vlines,
+cell{1}{1} = {r=1, c=2}{c},
+cell{2}{1} = {r=1, c=2}{c},
+cell{3}{1} = {r=3, c=1}{c},
+cell{6}{1} = {r=3, c=1}{c},
+cell{9}{1} = {r=2, c=1}{c},
+}
+          &   &    R1的LSI & R2的LSI & R3的LSI & R4的LSI & 备注 \\
+ RouterID &   & 10.1.1.1 & 10.1.1.2 & 10.1.1.5 & 10.1.1.6 & 标识路由器的IP地址 \\
+ Link1    & ID& 10.1.1.2 & 10.1.1.1 & 10.1.1.6 & 10.1.1.5 & 所连路由器的RouterID \\
+         & IP & 10.1.1.1 & 10.1.1.2 & 10.1.1.5 & 10.1.1.6 & Link1的本地IP地址 \\
+         & Metric & 3 & 3 & 6 & 6 & Link1的费用 \\
+Link2    & ID & 10.1.1.5 & 10.1.1.6 & 10.1.1.1 & 10.1.1.2 & 所连路由器的RouterID \\
+        & IP & 10.1.1.9 & 10.1.1.13 & 10.1.1.10 & 10.1.1.14 & Link2的本地IP地址 \\
+        & Metric & 2 & 4 & 2 & 4 & Link2的费用 \\
+Net1   & Prefix & 192.1.1.0/24 & 192.1.6.0/24 & 192.1.5.0/24 & 192.1.7.0/24 & 直连网络的Net1的网络前缀 \\
+ & Metric & 1 & 1 & 1 & 1 & 到达直连网络Net1的费用
+\end{tblr}
+
+\begin{center}
+\includegraphics[width=0.7\textwidth]{sections/pics/p5.4.56.png}
+\end{center}
+
+(1) 本题中的网络可抽象为数据结构中的哪种逻辑结构?
+
+(2) 针对表中的内容,设计合理的链式存储结构,以保存表中的链路状态信息 (LSI)。要求给出链式存储结构的数据类型定义,并画出对应表的链式存储结构示意图(示意图中可仅以ID标识结点)。
+
+(3) 按照Dijkstra算法的策略,依次给出R1到达子网192.1.x.x的最短路径及费用
+\end{question}
+\vfill
+\newpage
+
+% 57
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+    (2017)使用Prim算法求带权连通图的最小（代价）生成树（MST）。请回答下列问题：
+
+(1) 右图$G$，从顶点$A$开始求$G$的MST，依次给出按算法选出的边。
+
+(2) 图$G$的MST是唯一的吗？
+
+(3) 对任意的带权连通图，满足什么条件时，其MST是唯一的？
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p5.4.57.png}
+    }
+\end{question}
+\vfill
+
+% 58
+\begin{question}
+\textfigure[text-width=0.67\textwidth ,fig-pos=right-top]{
+    (2018)拟建设一个光通信骨干网络连通 BJ, CS, XA, QD, N, NJ, TL 和 WH等 8 个城市，右图中无向边上的权值表示两个城市之间备选光缆的铺设费用。请回答下列问题
+
+(1) 仅从铺设费用角度出发, 给出所有可能的最经济的光缆铺设方案(用带权图表示), 并计算相应方案的总费用。
+
+(2) 该图可采用图的哪种存储结构? 给出求解问题(1)所用的算法名称。
+
+(3) 假设每个城市采用一个路由器按(1)中得到的最经济方案组网, 主机H1直接连接在TL的路由器上, 主机H2直接连接在BJ的路由器上。若H1向H2发送一个TTL=5的IP分组, 则H2是否可以收到该IP分组?
+    }{
+    \includegraphics[width=0.33\textwidth]{sections/pics/p5.4.58.png}
+    }
+\end{question}
+\vfill
+
+\newpage

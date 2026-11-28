@@ -1,0 +1,343 @@
+\section{异常和中断机制}
+% 1
+\begin{question}[index=1]
+下列关于隐指令的说法中，正确的是\pp 
+
+\begin{choices}
+  \item 隐指令是操作数隐含在操作码中的指令
+  \item 隐指令可以在一个机器周期里完成全部操作
+  \item 隐指令是一种特殊的、允许用户使用的指令
+  \item  隐指令是指令系统中没有的指令
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列关于中断的说法中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  中断标志触发器用来指示CPU进入中断周期 
+  \item  允许中断触发器用来开放/关闭中断系统 
+  \item  响应中断的条件是中断源有请求或者中断允许触发器置“1”时 
+  \item  响应中断的时机是每条指令执行周期的结束时刻 
+\end{choices}
+\begin{choices}
+  \item  I、II、III
+  \item  I、II、IV
+  \item  II、III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+单级中断系统中, CPU 一旦响应中断, 应立即执行下面的\pp 动作, 以避免在中断响应的过程中响应其他中断源造成的干扰
+
+\begin{choices}
+  \item  关中断
+  \item  清除中断请求标志
+  \item  禁止 DMA
+  \item  清除该中断源的中断屏蔽位
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+在单级中断系统中，CPU 一旦响应中断，则立即把\pp 标志置1，以防本次中断服务结束前 同级的其他中断源产生另一次中断进行干扰
+
+\begin{choices}
+  \item  中断允许
+  \item  中断请求
+  \item  中断屏蔽
+  \item  中断保护
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+以下操作通过中断隐指令完成的是\pp 
+
+\begin{choices}
+  \item 保护现场
+  \item 保护断点
+  \item 设置中断屏蔽字
+  \item 从I/O接口取数据
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ CPU 响应中断的时间是\pp 
+
+\begin{choices}
+  \item 取址周期结束
+  \item 中断源提出请求
+  \item 执行周期结束
+  \item 存储周期结束
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+中断向量给出的是\pp 
+
+\begin{choices}
+  \item  程序断点
+  \item  中断码
+  \item  中断屏蔽码
+  \item  中断服务程序的入口地址
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+时钟中断事件属于\pp 
+
+\begin{choices}
+  \item  自愿性中断事件
+  \item  程序性中断事件
+  \item  I/O 中断事件
+  \item  外部中断事件
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+中断发生时，必须保护的信息有\pp 
+
+\begin{choices}
+  \item  处理器状态和所有寄存器内容
+  \item  返回地址和所有寄存器内容
+  \item  处理器状态和返回地址
+  \item  处理器状态、返回地址和所有寄存器内容
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+由程序中执行了中断指令引起的中断，也称为\pp 
+
+\begin{choices}
+  \item  内部异常中断
+  \item  外部中断
+  \item  I/O 中断
+  \item  软中断
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+缺页中断就是访问的页面不在主存而需要操作系统通过 I/O 将其调入主存引起的中断。这种中断属于\pp 
+
+\begin{choices}
+  \item  内部异常中断
+  \item  外部中断
+  \item  用户请求得到中断
+  \item  软中断
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+在中断处理或子程序调用过程中，一般将返回地址保存在\pp 
+
+\begin{choices}
+  \item  程序计数器中
+  \item  通用寄存器中
+  \item  堆栈中
+  \item  地址寄存器中
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+有关中断的论述不正确的是\pp 
+
+\begin{choices}
+  \item  CPU 及 I/O 设备可实现并行工作，但设备之间不可并行工作
+  \item  可以实现多道程序、分时操作、实时操作等
+  \item  对高速外设（如磁盘）采用中断可能引起数据丢失
+  \item  计算机的中断源可来自主机，也可以来自外设
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  请根据对多周期 CPU 的异常和中断处理的理解, 回答下列问题:
+
+(1) CPU 分别可以在哪些指令的哪个时钟周期检测出下列中断或异常：\circlednumber{1}除数为0；\circlednumber{2}溢出；\circlednumber{3} 无效指令地址；\circlednumber{4}无效指令操作码；\circlednumber{5}无效数据地址；\circlednumber{6}缺页；\circlednumber{7}越权访问；\circlednumber{8}外部中断。 
+
+(2) 在检测到某个中断或异常发生后，CPU通常要完成哪些工作？并简要说明如何完成这些工作
+\end{question}
+\vfill\vfill\vfill
+
+% 15
+\begin{question}
+(2009)下列选项中，能引起外部中断的事件是\pp 
+
+\begin{choices}
+  \item 键盘输入
+  \item 除数为0
+  \item 浮点运算下溢
+  \item 访存缺页
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+(2010)单级中断系统中，中断服务程序内的执行顺序是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  保护现场 
+  \item 开中断
+  \item 关中断
+  \item 保存断点 
+  \item 中断事件处理 
+  \item 恢复现场
+  \item 中断返回 
+\end{choices}
+\begin{choices}
+  \item  I→V→VI→II→VII
+  \item  III→I→V→VII
+  \item  III→IV→V→VI→VII
+  \item  IV→I→V→VI→VII
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2012)响应外部中断的过程中，中断隐指令完成的操作，除保护断点外，还包括\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  关中断 
+  \item  保存通用寄存器的内容 
+  \item  形成中断服务程序入口地址并送PC 
+\end{choices}
+\begin{choices}
+  \item  仅 I、II
+  \item  仅 I、III
+  \item  仅 II、III
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2012)中断处理和子程序调用都需要压栈以保护现场，中断处理一定会保存而子程序调用不需要保存其内容的是\pp 
+
+\begin{choices}
+  \item  程序计数器
+  \item  程序状态字寄存器
+  \item  通用数据寄存器
+  \item  通用地址寄存器
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+(2015)内部异常(内中断)可分为故障(fault)、陷阱(trap)和终止(abort)三类。下列有关内部异常的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  内部异常的产生与当前执行指令相关
+  \item  内部异常的检测由CPU 内部逻辑实现
+  \item  内部异常的响应发生在指令执行过程中
+  \item  内部异常处理后返回到发生异常的指令继续执行
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+(2015)处理外部中断时，应该由操作系统保存的是\pp 
+
+\begin{choices}
+  \item  程序计数器(PC)的内容
+  \item  通用寄存器的内容
+  \item  快表 (TLB) 中的内容
+  \item  Cache 中的内容
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+(2015)假定下列指令已装入指令寄存器，则执行时不可能导致CPU从用户态变为内核态(系统态)的是\pp 
+
+\begin{choices}
+  \item  DIV R0, R1; (R0)/(R1)→R0
+  \item  INT n; 产生软中断
+  \item  NOT R0; 寄存器 R0 的内容取非
+  \item  MOV R0, addr; 把地址 addr 处的内存数据放入寄存器 R0 中
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+(2020)下列关于“自陷”(Trap,也称陷阱)的叙述中,错误的是\pp 
+
+\begin{choices}
+  \item  自陷是通过陷阱指令预先设定的一类外部中断事件
+  \item  自陷可用于实现程序调试时的断点设置和单步跟踪
+  \item  自陷发生后CPU将转去执行操作系统内核相应程序
+  \item  自陷处理完成后返回到陷阱指令的下一条指令执行
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+(2020)下列事件中，属于外部中断事件的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  访存时缺页 
+  \item  定时器到时 
+  \item  网络数据包到达 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅I、III
+  \item  仅II、III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+(2020)外部中断包括不可屏蔽中断（NMI）和可屏蔽中断，下列关于外部中断的叙述中，错误 的是\pp 
+
+\begin{choices}
+  \item  CPU 处于关中断状态时，也能响应 NMI 请求
+  \item 一旦可屏蔽中断请求信号有效，CPU 将立即响应
+  \item 不可屏蔽中断的优先级比可屏蔽中断的优先级高
+  \item 可通过中断屏蔽字改变可屏蔽中断的处理优先级
+\end{choices}
+\end{question}
+\vfill
+\newpage
+

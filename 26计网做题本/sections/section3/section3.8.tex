@@ -1,0 +1,222 @@
+\section{数据链路层设备}
+% 1
+\begin{question}[index=1]
+交换机能比集线器提供更好的网络性能的主要原因是\pp 
+
+\begin{choices}
+  \item  交换机支持多对用户同时通信
+  \item  交换机使用差错控制减少出错率
+  \item  交换机使网络的覆盖范围更大
+  \item  交换机无须设置，使用更方便
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+以太网交换机按照自学习算法建立转发表，它通过\pp 进行地址学习
+
+\begin{choices}
+  \item  ARP协议
+  \item  帧中的源MAC地址和目的MAC地址
+  \item  帧中的目的MAC地址
+  \item  帧中的源MAC地址
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列网络设备工作涉及数据链路层的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  集线器 
+  \item  中继器 
+  \item  交换机 
+  \item  路由器 
+\end{choices}
+\begin{choices}
+  \item  I、III、IV
+  \item  I、IV
+  \item  I、III
+  \item  III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+通过交换机连接的一组工作站\pp 
+
+\begin{choices}
+  \item  组成一个冲突域，但不是一个广播域
+  \item  组成一个广播域，但不是一个冲突域
+  \item  既是一个冲突域，又是一个广播域
+  \item  既不是冲突域，也不是广播域
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+在下图所示的网络中（缺省配置），广播域和冲突（碰撞）域的个数分别是\pp 
+\begin{center}
+\includegraphics[width=0.45\textwidth]{pics/p3.7.5.png}
+\end{center}
+\begin{choices}
+  \item  $2$、$2$
+  \item  $2$、$6$
+  \item  $6$、$6$
+  \item  $8$、$8$
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+以太网交换机某端口收到数据帧时，如果在转发表中未找到目的MAC地址，则\pp 
+
+\begin{choices}
+  \item  将帧传送到特定端口进行ARP 查询
+  \item  丢弃该帧
+  \item  将帧发送到除本端口以外的所有端口
+  \item  将帧发送给 DHCP 服务器
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+在使用以太网交换机的局域网中，以下表述哪个是正确的\pp 
+
+\begin{choices}
+  \item  局域网中只包含一个冲突域
+  \item  交换机的多个端口可以并行传输
+  \item  交换机可以隔离广播域
+  \item  交换机根据LLC目的地址转发
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+以太网交换机使用生成树算法，其最终目的是为了避免产生转发的帧在网络中的\pp 
+
+\begin{choices}
+  \item  通信量问题
+  \item  通信负载问题
+  \item  广播风暴问题
+  \item  兜圈子问题
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+以下关于高速以太网中二层交换机的论述,正确的是\pp 
+
+\begin{choices}
+  \item 二层交换机用于连接属于不同IP网段的以太网
+  \item 二层交换机相当于一个多端口的网桥
+  \item 二层交换机不支持以太网的广播操作
+  \item 二层交换机不能支持虚拟子网的设置
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+一台交换机具有24个10/100Mbps的端口和两个1Gbps端口, 如果所有端口都工作在全双工状态, 那么交换机的最大带宽为\pp 
+
+\begin{choices}
+  \item  4.4G
+  \item  6.4G
+  \item  6.8G
+  \item  8.8G
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+(2009)以太网交换机进行转发决策时使用的PDU地址是\pp 
+
+\begin{choices}
+  \item  目的物理地址
+  \item  目的IP地址
+  \item  源物理地址
+  \item  源IP地址
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+(2013)对于100Mbps的以太网交换机，当输出端口无排队，以直通交换（cut-through switching） 方式转发一个以太网帧（不包括前导码）时，引入的转发延迟至少是\pp 
+
+\begin{choices}
+  \item  $0\mu$s
+  \item  $0.48\mu$s
+  \item  $5.12\mu$s
+  \item  $121.44\mu$s
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+(2014)某以太网拓扑及交换机当前转发表如下图所示，主机00-e1-d5-00-23-a1向主机00-e1-d5-00-23-c1发送1个数据帧，主机00-e1-d5-00-23-c1收到该帧后，向主机00-e1-d5-00-23-a1发送1个确认帧，交换机对这两个帧的转发端口分别是\pp 
+
+\begin{multifigures}
+\item \includegraphics[width=0.6\textwidth]{pics/p3.7.13.png}
+\item \begin{tblr}{
+hlines,
+vlines,
+colspec = {c c}
+}
+目的地址 & 端口 \\
+00-e1-d5-00-23-b1 & 2
+\end{tblr}
+\end{multifigures}
+
+\begin{choices}
+  \item  \{3\} 和 \{1\}
+  \item  \{2, 3\} 和 \{1\}
+  \item  \{2, 3\} 和 \{1, 2\}
+  \item  \{1, 2, 3\} 和 \{1\}
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+(2015)下列关于交换机的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  以太网交换机本质上是一种多端口网桥
+  \item  通过交换机相连的一组工作站构成一个冲突域
+  \item  交换机每个端口所连网络构成一个独立的广播域
+  \item  以太网交换机可实现采用不同网络层协议的网络互联
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+(2016)如下图所示，若主机H2向主机H4发送1个数据帧，主机H4向主机H2立即发送一个确认帧，则除H4外，从物理层上能够收到该确认帧的主机还有\pp 
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p1.2.36.png}
+\end{center}
+\begin{choices}
+  \item  仅H2
+  \item  仅H3
+  \item  仅H1、H2
+  \item  仅H2、H3
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

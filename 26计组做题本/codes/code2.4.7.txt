@@ -1,0 +1,3 @@
+short si = -32768;
+unsigned short usi = si;
+int i = usi;

@@ -1,0 +1,7 @@
+1 loop: sll $t1,$s0, 2      # R[$t1]←R[$s0]<<2, 即R[$t1]=x4
+2       add $t1,$t1,$s3     # R[$t1]←R[$t1]+R[$s3], 即R[$t1]=arr[i]的地址
+3       lw  $t0, 0($t1)     # R[$t0]←M[R[$t1]+0], 即R[$t0]=arr[i]
+4       bne $t0, $s2, exit  # if R[$t0] != R[$s2]then goto exit
+5       addi $s0, $s0, 1    # R[$s0]←R[$s0]+1, 即i=i+1
+6       j loop              # goto loop
+7 exit:

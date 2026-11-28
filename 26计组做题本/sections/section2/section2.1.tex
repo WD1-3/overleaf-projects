@@ -1,0 +1,217 @@
+\chapter{数据的表示和运算}
+
+\section{数制与编码}
+
+% 1
+\begin{question}[index=1]
+引入八进制和十六进制的目的是\pp 
+
+\begin{choices}
+  \item  节约元器件
+  \item  可以表示更大范围的数
+  \item  比二进制运算速度快
+  \item  便于表示和阅读二进制
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 107 对应的二进制和十六进制形式是\pp 
+
+\begin{choices}
+  \item  1101010B, 6BH
+  \item  1101011B, 6BH
+  \item  1101100B, 6CH
+  \item  1101101B, 6DH
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+$(\text{35A98127})_{16} + (\text{B612AC85})_{16}$\pp
+
+\begin{choices}
+  \item  $(17745552242)_8$
+  \item  $(35357026654)_8$
+  \item  $(36210512022)_8$
+  \item  $(37745552242)_8$
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+下列各种进位计数制的数中，最小的数是\pp 
+
+\begin{choices}
+  \item  $(10010111)_{2}$
+  \item  $(77)_{8}$
+  \item  $(107)_{10}$
+  \item  $(\text{3E})_{16}$
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+下列关于原码、补码、移码的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  计算机使用原码实现加减法
+  \item  计算机用补码对有符号整数编码
+  \item  移码通常用来表示浮点数的尾数
+  \item  原码通常用来表示浮点数的阶
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列有关补码的描述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  在计算机中用来表示无符号数 
+  \item  符号位和数值位一起参与运算 
+  \item  实现了加减法的统一 
+  \item  机器数的大小可以直观反映真值的大小 
+\end{choices}
+\begin{choices}
+  \item  仅I、III、V
+  \item  仅I、II、III
+  \item  仅II、III、IV
+  \item  仅I、II和V
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下列有关补码表示的一些常见二进制形式中，错误的是\pp 
+
+\begin{choices}
+  \item  补码表示0的二进制为000$\cdots$00
+  \item  补码表示$-1$的二进制为111$\cdots$11
+  \item  补码表示的最小整数的形式为100$\cdots$00
+  \item  补码表示的最大整数的形式为111$\cdots$11
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下列关于$n$位补码和移码(偏置常数为$2^{n-1}$)的描述中,错误的是\pp 
+
+\begin{choices}
+  \item  两者有相同的表示范围
+  \item  两者对零的表示相同
+  \item  移码为补码的符号位取反
+  \item  移码通常表示浮点数的阶
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+数$X$在计算机中的机器数为10001000，若$X=-01111000$B，则$X$的编码方式为\pp 
+
+\begin{choices}
+  \item  原码
+  \item  补码
+  \item  反码
+  \item  移码
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+下列有关编码转换的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  $[X]_{\text{原}}=01011110$，则 $[X]_{\text{补}}=01011110$
+  \item  $[X]_{\text{原}}=11011110$，则 $[X]_{\text{补}}=10100010$
+  \item  $[X]_{\text{补}}=01011110$，则 $[-X]_{\text{补}}=10100010$
+  \item  $[X]_{\text{补}}=11011110$，则 $[-X]_{\text{补}}=10100010$
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+下列机器数中，真值最大的数是\pp 
+
+\begin{choices}
+  \item  $[x]_{\text{原}}=1101101$
+  \item  $[x]_{\text{反}}=1101101$
+  \item  $[x]_{\text{补}}=1101101$
+  \item  $[x]_{\text{移}}=1101101$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+  完成以下进制转换:
+
+(1) $(37.375)_{10} = \pp_{2} = \pp_{8} = \pp_{16}$
+
+(2) $(127.8125)_{10} = \pp_{2} = \pp_{8} = \pp_{16}$
+
+(3) $(1011011.1011)_{2} = \pp_{10} = \pp_{8} = \pp_{16}$
+
+(4) $(\text{AB.C})_{16} = \pp_{2} = \pp_{10} = \pp_{8}$
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+  使用十六进制会给数的表示和运算带来方便。类比十进制加减法，利用十六进制完成以下算术题。（提示：加减法规则不变，只需将基数改成16即可）
+
+(1) 503CH + 40H = \pp H
+
+(2) 503CH + 10000111B = \pp H
+
+(3) 503CH - 128 = \pp H
+
+(4) 602DH - 503CH = \pp H
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  用二进制表示下列无符号整数至少需要几位? 107, 511, 1000, 1024, 65535
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  用补码表示下列有符号整数至少需要几位？ $$-107, +511, +1000, -1024, -65536, +65535$$
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+(2018)冯·诺依曼计算机中的数据采用二进制编码表示，其主要原因是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  二进制的运算规则简单 
+  \item  制造两个稳态的物理器件较容易 
+  \item  便于用逻辑门电路实现算术运算 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅I、III
+  \item  仅II、III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

@@ -1,0 +1,411 @@
+\section{外存管理}
+
+% 1
+\begin{question}[index=1]
+ 已知磁带中每条记录的大小为50B，磁带的记录密度为每英寸100B，块与块之间存在0.2英寸的间隔，如果现在需要存储2000条记录，则存储这些记录需要的磁带长度和磁带的利用率分别为\pp 
+
+\begin{choices}
+  \item  1400 英寸，71.4\%
+  \item  1600 英寸，71.4\%
+  \item  1400 英寸，70.5\%
+  \item  1600 英寸，70.5\%
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 在设计针对传统机械式硬盘的磁盘调度算法时，主要考虑下列哪种因素对磁盘I/O的性能影响最为显著\pp 
+
+\begin{choices}
+  \item  移动磁头的延迟
+  \item  单个磁块的读写时间
+  \item  磁盘平均旋转延迟
+  \item  磁盘最大旋转延迟
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 在磁盘的物理格式化阶段所执行的操作是\pp 
+
+\begin{choices}
+  \item  建立文件系统根目录
+  \item  初始化磁盘空闲空间管理的数据结构
+  \item  建立管理已分配空间的数据结构
+  \item  初始化扇区的数据结构
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ 下列算法中不能随时改变磁头的运动方向的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  SSTF算法 
+  \item  FCFS算法 
+  \item  SCAN算法 
+  \item  CSCAN算法 
+\end{choices}
+\begin{choices}
+  \item  II、III、IV
+  \item  I、III、IV
+  \item  I、II、IV
+  \item  III、IV
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ 已知当前磁道访问序列为23，56，59，51，67，102，136，140，194，磁头当前所在位置为100，若采用SSTF（最短寻道时间优先）算法，则磁头总共需要移动的磁道数是\pp 
+
+\begin{choices}
+  \item  95
+  \item  174
+  \item  347
+  \item  265
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 下列算法会导致“饥饿”现象出现的是\pp 
+
+\begin{choices}
+  \item  SCAN算法
+  \item  SSTF算法
+  \item  CSCAN算法
+  \item  FCFS算法
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ 假定某磁盘有1000个柱面，编号从0到999，当前磁头正在734处，若请求队列的先后顺序是：164，845，911，165，788，432，396，700，25。用SCAN算法（初始时磁头向磁道号增加的方向移动）和SSTF算法完成上述请求，磁臂分别需要移动的柱面数是\pp 
+
+\begin{choices}
+  \item  1865，1543
+  \item  1688，1738
+  \item  1239，1131
+  \item  1239，1738
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ 假设磁头当前位于100号磁道，正在向磁道号增大的方向移动。当前的访问请求序列为23，64，65，16，45，102，53，99，采用SCAN算法得到的磁道访问序列是\pp 
+
+\begin{choices}
+  \item  102→99→65→64→53→45→23→16  
+  \item  102→65→99→45→64→53→23→16
+  \item  102→99→65→53→64→45→16→23  
+  \item  102→64→65→45→53→16→23→99
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+ 假设磁头当前处于90号磁道，磁头正向磁道号减小的方向移动，磁道号从0到99。现有一个磁盘读写请求队列：98，83，73，22，46，24，65，53。若采用SCAN算法依次响应请求，平均寻道长度是\pp 
+
+\begin{choices}
+  \item  24
+  \item  32.5
+  \item  23.5
+  \item  28
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+ 假设磁头当前处于90号磁道，磁头正向磁道号增大的方向移动，磁道号从0到99。现有一个磁盘读写请求队列：92，85，78，24，47，26，65，51。若采用CSCAN算法依次响应请求，磁头总共需要移动的磁道数是\pp 
+
+\begin{choices}
+  \item  24
+  \item  135
+  \item  280
+  \item  193
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+ 假设磁头当前处于64号磁道，磁头正向磁道号减小的方向移动，磁道号从0到99。现有一个磁盘读写请求队列：88，94，26，43，55，3。若采用LOOK算法依次响应请求，磁头总共需要移动的磁道数是\pp 
+
+\begin{choices}
+  \item  152
+  \item  127
+  \item  160
+  \item  275
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+ 已知磁道号从0到199，假设当前磁头位置为64号磁道，且正向磁道号增大的方向移动。若磁头移动到相邻磁道所需时间为2ms，数据传输时间为5ms，旋转延迟可以忽略不计。现有一个磁盘读写请求队列为：165，134，126，189，86，53，71，99。若采用LOOK算法依次响应这些请求，则总耗时为\pp 
+
+\begin{choices}
+  \item  370ms
+  \item  562ms
+  \item  450ms
+  \item  275ms
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+ 已知磁道号从0到99，假设当前磁头位置为78号磁道，且正向磁道号增大的方向移动。现有一个磁盘读写请求队列为：65，34，24，89，86，53，74，98。若采用CLOOK算法依次响应这些请求，则平均移动的磁道数是\pp 
+
+\begin{choices}
+  \item  16
+  \item  17
+  \item  18
+  \item  19
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+ 如果当前读写磁头在67号磁道上执行I/O操作，依次有4个等待者分别要访问的磁道号为35、77、55、121，当采用\pp 调度算法时，下一次读写磁头才可能到达55号磁道
+
+\begin{choices}
+  \item  循环扫描算法（磁头向大磁道号方向移动时处理I/O）
+  \item  最短寻道时间优先
+  \item  电梯调度（当前正向小磁道号方向移动）
+  \item  先来先服务
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+下列说法正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  当发现系统中存在抖动(Thrashing)时，应更换一块更大的磁盘用于页面置换 
+  \item  内存分页管理方式不会产生外部碎片 
+  \item  磁盘访问时间主要由旋转时延和传输时延组成 
+  \item  FCFS算法可用于实现磁盘调度 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  III、IV
+  \item  II、IV
+  \item  I、III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+下列关于固态硬盘的说法中，错误的是\pp 
+
+\begin{choices}
+  \item  固态硬盘是基于闪存的存储技术
+  \item  固态硬盘的读写性能比磁盘更好
+  \item  固态硬盘在写入前必须进行擦除
+  \item  固态硬盘的寿命比机械硬盘更长
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+下列关于固态硬盘的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  固态硬盘的读写性能低于磁盘的读写性能
+  \item  固态硬盘比磁盘的能耗更大
+  \item  固态硬盘写入时,每次都选择擦写次数少的存储块
+  \item  固态硬盘需要进行磨损均衡,而磁盘不需要
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+下列方法中不能改善磁盘系统的可靠性的是\pp 
+
+\begin{choices}
+  \item  后备系统
+  \item  磁盘容错技术
+  \item  磁盘高速缓存
+  \item  RAID阵列
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+   假定某磁盘共有50个柱面，每个柱面上有10个磁道，每个磁道包含8个扇区。柱面、磁道、扇区均从0开始编址，请计算2734号扇区的柱面号、磁道号和扇区号
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   已知一磁盘共有40个磁道，相邻磁道的磁臂移动时间为5μs。若某文件逻辑上相邻的数据块平均相隔20个磁道，每块数据的旋转延迟时间及传输时间分别为100μs和20μs，计算读取一份大小为100块的文件需要多长时间
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+\textfigure[text-width=0.78\textwidth ,fig-pos=right-top]{
+   某磁盘的扇区编号如下图所示。已知每个磁道有8个扇区，每个扇区大小为1KB，旋转速度为3000r/min。盘片按逆时针方向旋转，0扇区转到磁头下需要1/2转，设备控制器采用半双工方式进行输入/输出，数据从控制器传送至内存期间，磁头扫过,请计算
+
+(1)依次读取一个磁道上的所有扇区的总耗时；
+
+(2)磁盘的数据传输率
+    }{
+    \includegraphics[width=0.2\textwidth]{pics/p5.3.21.png}
+    }
+\end{question}
+\vfill\vfill\vfill
+
+% 22
+\begin{question}
+(2009)假设磁头当前位于第105道，正在向磁道序号增加的方向移动。现有一个磁道访问序列为35，45，12，68，110，180，170，195，采用SCAN调度(电梯调度)算法得到的磁道访问序列是\pp 
+
+\begin{choices}
+  \item  110，170，180，195，68，45，35，12
+  \item  110，68，45，35，12，170，180，195
+  \item  110，170，180，195，12，35，45，68
+  \item  12，35，45，68，110，170，180，195
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+(2012)下列选项中，不能改善磁盘设备I/O性能的是\pp 
+
+\begin{choices}
+  \item  重排I/O请求次序
+  \item  在一个磁盘上设置多个分区
+  \item  预读和滞后写
+  \item  优化文件物理块的分布
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+(2015)某硬盘有200个磁道(最外侧磁道号为0)，磁道访问请求序列为：130，42，180，15，199，当前磁头位于第58号磁道并从外侧向内侧移动。按照SCAN调度方法处理完上述请求后，磁头移过的磁道数是\pp 
+
+\begin{choices}
+  \item  208
+  \item  287
+  \item  325
+  \item  38
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+(2017)下列选项中，磁盘逻辑格式化程序所做的工作是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  对磁盘进行分区 
+  \item  建立文件系统的根目录 
+  \item  确定磁盘扇区校验码所占位数 
+  \item  对保存空闲磁盘块信息的数据结构进行初始化 
+\end{choices}
+\begin{choices}
+  \item  仅 II
+  \item  仅 II、IV
+  \item  仅 III、IV
+  \item  仅 I、II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+(2018)系统总是访问磁盘的某个磁道而不响应对其他磁道的访问请求,这种现象称为磁臂粘着。下列磁盘调度算法中,不会导致磁臂粘着的是\pp 
+
+\begin{choices}
+  \item  先来先服务 (FCFS)
+  \item  最短寻道时间优先 (SSTF)
+  \item  扫描算法 (SCAN)
+  \item  循环扫描算法 (CSCAN)
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+(2021)某系统中磁盘的磁道数为 200 (0 \textasciitilde
+ 199),磁头当前在 184 号磁道上。用户进程提出的磁盘访问请求对应的磁道号依次为 184, 187, 176, 182, 199。若采用最短寻道时间优先调度算法 (SSTF) 完成磁盘访问,则磁头移动的距离 (磁道数) 是\pp 
+
+\begin{choices}
+  \item  37
+  \item  38
+  \item  41
+  \item  42
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+  (2010)假设计算机系统采用CSCAN（循环扫描）磁盘调度策略，使用2KB的内存空间记录16384个磁盘块的空闲状态。
+
+(1) 请说明在上述条件下如何进行磁盘块空闲状态的管理。
+
+(2) 设某单面磁盘旋转速度为6000r/min，每个磁道有100个扇区，相邻磁道间的平均移动时间为1ms。若在某时刻，磁头位于100号磁道处，并沿着磁道号增大的方向移动（如下图所示），磁道号请求队列为50，90，30，120，对请求队列中的每个磁道需读取1个随机分布的扇区，则读完这4个扇道共需要多少时间？要求给出计算过程。
+
+(3) 如果将磁盘替换为随机访问的Flash半导体存储器（如U盘、SSD等），是否有比CSCAN更高效的磁盘调度策略？若有，给出磁盘调度策略的名称并说明理由；若无，说明理由
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p5.3.28.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+  (2019)某计算机系统中的磁盘有300个柱面，每个柱面有10个磁道，每个磁道有200个扇区，扇区大小为512B。文件系统的每个簇包含2个扇区。请回答下列问题：
+
+(1)磁盘的容量是多少?
+
+(2)假设磁头在85号柱面上，此时有4个磁盘访问请求，簇号分别为：100260，60005，101660和110560。若采用最短寻道时间优先（SSTF）调度算法，则系统访问簇的先后次序是什么?
+
+(3)第100530簇在磁盘上的物理地址是什么?将簇号转换成磁盘物理地址的过程是由I/O系统的什么程序完成的?
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}
+  (2021)某计算机用硬盘作为启动盘，硬盘第一个扇区存放主引导记录，其中包含磁盘引导程序和分区表。磁盘引导程序用于选择要引导哪个分区的操作系统，分区表记录硬盘上各分区的位置等描述信息。硬盘被划分成若干个分区，每个分区的第一个扇区存放分区引导程序，用于引导该分区中的操作系统。系统采用多阶段引导方式，除了执行磁盘引导程序和分区引导程序外，还需要执行ROM中的引导程序。请回答下列问题：
+
+(1)系统启动过程中操作系统的初始化程序、分区引导程序、ROM中的引导程序、磁盘引导程序的执行顺序是什么?
+
+(2) 把硬盘制作作为启动盘时，需要完成操作系统的安装、磁盘的物理格式化、逻辑格式化、对磁盘进行分区，执行这4个操作的正确顺序是什么？
+
+(3) 磁盘扇区的划分和文件系统根目录的建立分别是在第(2)问的哪个操作中完成的？
+\end{question}
+\vfill
+
+\newpage

@@ -1,0 +1,207 @@
+\section{选择类排序}
+
+% 1
+\begin{question}[index=1]
+   在以下排序算法中，每次从未排序的记录中选取最小关键字的记录，加入已排序记录的末尾，该排序方法是\pp
+
+  \begin{choices}
+    \item  简单选择排序
+    \item  冒泡排序
+    \item  堆排序
+    \item  直接插入排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   对$n$个记录的文件进行堆排序，最坏情况下的执行时间是\pp
+
+  \begin{choices}
+    \item  O$(\log_2n)$
+    \item  O$(n)$
+    \item  O$(n\log_2n)$
+    \item  O$(n^2)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   一组关键字为（46,79,56,38,40,84），则利用堆排序的方法建立大顶堆的初始堆为\pp
+
+  \begin{choices}
+    \item  79,46,56,38,40,84
+    \item  84,79,56,38,40,46
+    \item  84,79,56,46,40,38
+    \item  84,79,56,46,38,40
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   有一组数据$(15,9,7,8,20,-1,7,4)$，用堆排序的筛选方法建立的初始小根堆为\pp
+
+  \begin{choices}
+    \item  $-1,4,8,9,20,7,15,7$
+    \item  $-1,7,15,7,4,8,20,9$
+    \item  $-1,4,7,8,20,15,7,9$
+    \item  A、B、C都不符合
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   下列哪一个序列可以是一个堆\pp
+
+  \begin{choices}
+    \item  $20,76,35,27,98,57$
+    \item  $98,27,35,76,20,57$
+    \item  $20,57,27,98,35,76$
+    \item  $20,35,27,98,57,76$
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   对序列$(22,16,71,59,24,7,67,70,51)$进行堆排序形成小根堆，删除2个堆顶元素后的剩余小根堆是\pp
+
+  \begin{choices}
+    \item  $22,71,59,24,67,70,51$
+    \item  $22,24,51,59,70,71,67$
+    \item  $70,24,22,51,59,71,67$
+    \item  $22,24,67,51,59,71,70$
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   已知大根堆$(62,34,53,12,8,46,22)$删除堆顶元素后需重新调整堆，此过程中关键字的比较次数为\pp
+
+  \begin{choices}
+    \item  2
+    \item  3
+    \item  4
+    \item  5
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   哪种数据结构是从根结点到任意叶结点的路径都是有序的？\pp
+
+  \begin{choices}
+    \item  AVL
+    \item  二叉查找树
+    \item  哈夫曼树
+    \item  堆
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   对相同的 $n$ 个整数构成的二叉排序树和小根堆，下面那个说法是不正确的?\pp
+
+  \begin{choices}
+    \item  二叉排序树高度大于等于小根堆高度
+    \item  对该二叉排序树进行中序遍历可得到从小到大的序列
+    \item  从小根堆根结点到其任何叶结点的路径上的结点值构成从小到大的序列
+    \item  对该小根堆进行按层次（level order）遍历可得到从小到大的序列
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  (2009)已知关键字序列（5，8，12，19，28，20，15，22）是小根堆（最小堆），插入关键字3，调整后得到的小根堆是\pp
+
+  \begin{choices}
+    \item  3，5，12，8，28，20，15，22，19
+    \item  3，5，12，19，20，15，22，8，28
+    \item  3，8，12，5，20，15，22，28，19
+    \item  3，12，5，8，28，20，15，22，19
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  (2011)已知序列（25，13，10，12，9）是大根堆，在序列尾部插入新元素18，将其再调整为大根堆，调整过程中元素之间进行的比较次数是\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  4
+    \item  5
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  (2015)已知小根堆为(8, 15, 10, 21, 34, 16, 12)，删除关键字8之后需重建堆，在此过程中，关键字之间的比较次数是\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  (2018)在将数据序列(6, 1, 5, 9, 8, 4, 7)建成大根堆时，正确的序列变化过程是\pp
+
+  \begin{choices}
+    \item  6,1,7,9,8,4,5→6,9,7,1,8,4,5→9,6,7,1,8,4,5→9,8,7,1,6,4,5
+    \item  6,9,5,1,8,4,7→6,9,7,1,8,4,5→9,6,7,1,8,4,5→9,8,7,1,6,4,5
+    \item  6,9,5,1,8,4,7→9,6,5,1,8,4,7→9,6,7,1,8,4,5→9,8,7,1,6,4,5
+    \item  6,1,7,9,8,4,5→7,1,6,9,8,4,5→7,9,6,1,8,4,5→9,7,6,1,8,4,5→9,8,6,1,7,4,5
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  (2020)以下关于大根堆(至少含2个元素)的叙述中正确的是\pp
+\begin{choices}[label = \Roman*]
+  \item 可以将堆看成一棵完全二叉树
+  \item 可以采用顺序存储方式保存堆
+  \item 可以将堆看成一棵二叉排序树
+  \item 堆中的次大值一定在根的下一层
+\end{choices}
+  \begin{choices}
+    \item  I, II
+    \item  II, III
+    \item  I, II, IV
+    \item  I, III, IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  (2021)将关键字6, 9, 1, 5, 8, 4, 7依次插入到初始为空的大根堆$H$，得到的$H$是\pp
+
+  \begin{choices}
+    \item  9, 8, 7, 6, 5, 4, 1
+    \item  9, 8, 7, 5, 6, 1, 4
+    \item  9, 8, 7, 5, 6, 4, 1
+    \item  9, 6, 7, 5, 8, 4, 1
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

@@ -1,0 +1,299 @@
+\section{路由协议}
+% 1
+\begin{question}[index=1]
+ 以下关于自治系统的描述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  自治系统划分区域后，洪泛法交换链路状态信息的范围由整个自治系统局限为每个区域内 
+  \item  采用分层划分区域的方法后，采用OSPF协议的主机之间交换信息的种类增多了，OSPF协议也变得更复杂了 
+  \item  OSPF协议将一个自治系统再划分为更小的区域 
+  \item  在一个区域内部的使用OSPF协议的路由器既知道本区域的网络拓扑结构，同时也知道其他区域的网络拓扑 
+\end{choices}
+\begin{choices}
+  \item  I、II、III
+  \item  I、II、IV
+  \item  I、III、IV
+  \item  II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+用于自治系统内部的链路状态路由协议是\pp 
+
+\begin{choices}
+  \item  RIP
+  \item  OSPF
+  \item  BGP
+  \item  EGP
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+关于 RIP, 以下选项错误的是\pp 
+
+\begin{choices}
+  \item  RIP 使用距离-向量算法计算最佳路由
+  \item  RIP 规定的最大跳数为 16
+  \item  RIP 按照一定的时间间隔更新路由信息
+  \item  RIP 是一种内部网关协议
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+下列有关 Internet 路由协议的描述,正确的是\pp 
+
+\begin{choices}
+  \item  RIP 和 OSPF 协议都是网络层协议
+  \item  RIP 要求网络中的每个路由器都建立一个全网的拓扑结构图，通过该拓扑图建立每个路由器的路由表
+  \item  OSPF 协议要求网络中的每个路由器都建立一个全网的拓扑结构图，通过该拓扑图建立每个路由器的路由表
+  \item OSPF 协议的特点是“好消息传递的快，坏消息传递的慢”
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+ OSPF 协议使用\pp 分组来保持与其邻居的连接
+
+\begin{choices}
+  \item  Hello
+  \item  Keepalive
+  \item  SPF(最短路径优先)
+  \item  LSU(链路状态更新)
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+以下关于OSPF协议的描述中，最准确的是\pp 
+
+\begin{choices}
+  \item  OSPF 协议根据链路状态法计算最佳路由
+  \item  OSPF 协议是用于自治系统之间的外部网关协议
+  \item OSPF 协议不能根据网络通信情况动态地改变路由
+  \item OSPF 协议只适用于小型网络
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+关于OSPF 和RIP,下列哪种说法是正确的\pp 
+
+\begin{choices}
+  \item  OSPF 适合于在小型的、静态的互联网上使用，RIP 适合于在大型的、动态的互联网上使用
+  \item  OSPF 适合于在大型的、动态的互联网上使用，RIP 适合于在小型的、静态的互联网上使用
+  \item  OSPF 和 RIP 都适合在规模庞大的、动态的互联网上使用
+  \item  OSPF 和 RIP 都比较适合于在小型的、静态的互联网上使用
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下面有关BGP的描述中，不正确的是\pp 
+
+\begin{choices}
+  \item  BGP 支持 CIDR
+  \item  BGP 是自治系统之间的路由协议
+  \item  BGP 得到的路由即为最佳路由
+  \item  BGP 封装在 TCP 段中传送
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+ RIP、OSPF 协议、BGP 的路由选择过程分别使用\pp 
+
+\begin{choices}
+  \item  路径向量协议、链路状态协议、距离向量协议
+  \item  距离向量协议、路径向量协议、链路状态协议
+  \item  路径向量协议、距离向量协议、链路状态协议
+  \item  距离向量协议、链路状态协议、路径向量协议
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  在某个使用 RIP 协议的网络中, B 和 C 互为相邻路由器. 其中表 (a) 为 B 的原路由表, 表 (b) 为 C 广播的距离向量报文 < 目的网络, 距离 >。
+\begin{multifigures}
+\item \begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+目的网络 & 距离 & 下一跳 \\
+N1 & 7 & A \\
+N2 & 2 & C \\
+N6 & 8 & F \\
+N8 & 4 & E \\
+N9 & 4 & D \\
+\end{tblr}
+\item \begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]},
+}
+目的网络 & 距离 \\
+N2 & 15 \\
+N3 & 2 \\
+N4 & 8 \\
+N8 & 2 \\
+N7 & 4 \\
+\end{tblr}
+\end{multifigures}
+(1) 试求出路器B更新后的路由表并说明主要步骤。
+
+(2) 当路由器B收到发往网络N2的IP分组时, 应该做何处理?
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  某单位的网络拓扑结构如下图所示。该单位下属多个部门，使用5台路由器（R1～R5）连接各 部门的局城网。并通过路由器R3连接到Internet。路由器之间按图所示相互连接，各路由器 均使用RIP协议交换路由信息并更新路由表。部门一和部门二分别有需联网计算机18台和25 台，其局域网分别连接到路由器R1的接口D1和D2上。可供这两个部门局域网使用的IP地 地段为211.72.32.0/26。路由器间互连接口L1～L13的IP地址如图所示，各互连链路的网络前 缀均为/30。
+
+(1) 请为部门一、部门二局域网分配 IP 地址, 用 CIDR 记法给出分配结果。
+
+(2) 以部门一局域网为例, 其计算机在进行网络设置时, 除设置 IP 地址外, 还需设置正确的子网掩码和缺省网关地址, 请给出这两项的值。
+
+(3) 路由器的路由表结构如下所示, 在各路由器及链路正常工作时, 各路由器中路由表收敛后, 请分别给出路由器 R1 和 R4 中目的网络对应部门一、部门二和 Internet 访问的路由表项, 要求表项数尽可能少。
+
+(4) 假设网络稳定运行一段时间后, 路由器 R2 由于故障停机, 请简要回答其他路由器如何能够适应这一变化, 并给出路由器 R1 中路由表收敛后目的网络对应 Intenet 访问的路由表项, 路由表结构同上
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.5.11.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+(2010)某自治系统内采用RIP协议，若该自治系统内的路由器R1收到其邻居路由器R2的距离矢量，距离矢量中包含信息<net1,16>，则能得出的结论是\pp 
+
+\begin{choices}
+  \item  R2 可以经过 R1 到达 net1, 跳数为 17
+  \item  R2 可以到达 net1, 跳数为 16
+  \item  R1 可以经过 R2 到达 net1, 跳数为 17
+  \item  R1 不能经过 R2 到达 net1
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+(2016)假设下图中的R1、R2、R3 采用RIP 交换路由信息，且均已收敛。若R3检测到网络 201.1.2.0/25 不可达，并向R2 通告一次新的距离向量，则R2 更新后，其到达该网络的距离应 是\pp 
+\begin{center}
+\includegraphics[width=0.67\textwidth]{pics/p1.2.36.png}
+\end{center}
+\begin{choices}
+  \item  2
+  \item  3
+  \item  16
+  \item  17
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+(2017)直接封装 RIP、OSPF、BGP 报文的协议分别是\pp 
+
+\begin{choices}
+  \item  TCP、UDP、IP
+  \item  TCP、IP、UDP
+  \item  UDP、TCP、IP
+  \item  UDP、IP、TCP
+\end{choices}
+\end{question}
+\vfill
+\newpage
+\newpage\newpage\newpage
+
+% 15
+\begin{question}
+  (2013)假设Internet的两个自治系统构成的网络如下图所示，自治系统AS1由路由器R1连接 两个子网构成；自治系统AS2由路由器R2、R3互联并连接3个子网构成。各子网地址、R2的 接口名、R1与R3的部分接口IP地址如下图所示。
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.5.15.png}
+\end{center}
+请回答下列问题。
+
+(1) 假设路由表结构如下图所示。请利用路由聚合技术，给出R2的路由表，要求包括到达题15图中所有子网的路由，且路由表中的路由项尽可能少。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]},
+}
+目的网络 & 下一跳&接口 \\
+\end{tblr}
+\end{center}
+(2)若R2收到一个目的IP地址为194.17.20.200的IP分组，则R2会通过哪个接口转发该IP分组?
+
+(3) R1 与 R2 之间利用哪个路由协议交换路由信息？该路由协议的报文被封装到哪个协议的分 组中进行传输？
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  (2014)某网络中的路由器运行OSPF路由协议，下表是路由器R1维护的主要链路状态信息（LSI），下图是根据表格及R1的接口名构造出来的网络拓扑。
+\begin{center}
+\begin{tblr}{
+width = \textwidth,
+colspec = {X[1] X[1] X[2] X[2] X[2] X[2] X[4.3]},
+hlines,
+vlines,
+cell{1}{1} = {r=1, c=2}{c},
+cell{2}{1} = {r=1, c=2}{c},
+cell{3}{1} = {r=3, c=1}{c},
+cell{6}{1} = {r=3, c=1}{c},
+cell{9}{1} = {r=2, c=1}{c},
+}
+          &   &    R1的LSI & R2的LSI & R3的LSI & R4的LSI & 备注 \\
+ RouterID &   & 10.1.1.1 & 10.1.1.2 & 10.1.1.5 & 10.1.1.6 & 标识路由器的IP地址 \\
+ Link1    & ID& 10.1.1.2 & 10.1.1.1 & 10.1.1.6 & 10.1.1.5 & 所连路由器的RouterID \\
+         & IP & 10.1.1.1 & 10.1.1.2 & 10.1.1.5 & 10.1.1.6 & Link1的本地IP地址 \\
+         & Metric & 3 & 3 & 6 & 6 & Link1的费用 \\
+Link2    & ID & 10.1.1.5 & 10.1.1.6 & 10.1.1.1 & 10.1.1.2 & 所连路由器的RouterID \\
+        & IP & 10.1.1.9 & 10.1.1.13 & 10.1.1.10 & 10.1.1.14 & Link2的本地IP地址 \\
+        & Metric & 2 & 4 & 2 & 4 & Link2的费用 \\
+Net1   & Prefix & 192.1.1.0/24 & 192.1.6.0/24 & 192.1.5.0/24 & 192.1.7.0/24 & 直连网络的Net1的网络前缀 \\
+ & Metric & 1 & 1 & 1 & 1 & 到达直连网络Net1的费用
+\end{tblr}
+\end{center}
+请回答下列问题。
+
+(1) 假设路由表结构如下表所示, 请给出 R1 的路由表, 要求包括到达图中子网 192.1.x.x 的路由, 且路由表中的路由项尽可能少。
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]},
+}
+目的网络 & 下一跳 & 接口 \\
+\end{tblr}
+\end{center}
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.5.16.png}
+\end{center}
+(2)当主机192.1.1.130向主机192.1.7.211发送一个TTL=64的IP分组时，R1通过哪个接口 转发该IP分组？主机192.1.7.211收到的IP分组TTL是多少？
+
+(3)若R1增加一条Metric为10的链路连接Internet,则表中R1的LSI需要增加哪些信息?
+\end{question}
+\vfill
+
+\newpage

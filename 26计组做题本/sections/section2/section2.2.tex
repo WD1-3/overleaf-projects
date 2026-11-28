@@ -1,0 +1,374 @@
+\section{整数表示和运算}
+
+% 1
+\begin{question}[index=1]
+假设寄存器有8位， $(-46)_{10}$ 以补码形式存放，其中符号位占一位，则存放在寄存器中的内容为 \pp 
+
+\begin{choices}
+  \item  46H
+  \item  B2H
+  \item  D2H
+  \item  AEH
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+若定点整数有64位，含1位符号位，补码表示，则所能表示的绝对值最大的负数是\pp 
+
+\begin{choices}
+  \item  $-2^{64}$
+  \item  $-2^{63}$
+  \item  $-(2^{64}-1)$
+  \item  $-(2^{63}-1)$
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 假设一个16位的寄存器，用于存放无符号整数，则它能存放的最大数是\pp 
+
+\begin{choices}
+  \item  65535
+  \item  65536
+  \item  32767
+  \item  32768
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+假设一个16位的寄存器，用于存放补码表示的定点整数，则它能存放的整数范围是\pp 
+
+\begin{choices}
+  \item  $-65535 \sim* +65536$
+  \item  $-65536 \sim* +65535$
+  \item  $-32768 \sim* +32767$
+  \item  $-32767 \sim* +32768$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+若用定点整数表示数据 $(-134)_{10}$ 并存入寄存器中，则寄存器至少要有\pp 位
+
+\begin{choices}
+  \item  8
+  \item  9
+  \item  10
+  \item  16
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+整数$x$的机器数为C007H，下列说法中错误的是\pp 
+
+\begin{choices}
+  \item  逻辑左移一位的机器数为800EH
+  \item  逻辑右移一位的机器数为6003H
+  \item  算术左移一位的机器数为8003H
+  \item  算术右移一位的机器数位E003H
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+关于补码右移，说法正确的是\pp 
+
+\begin{choices}
+  \item  定点数右移1bit，最高位用0补充
+  \item  定点数右移1bit，最高位用1补充
+  \item  定点数右移1bit，最高位用原最低位补充
+  \item  定点数右移1bit，最高位用原符号位补
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+设机器字长为8位，$[x]_{\text{补}}=10101100$，$[y]_{\text{补}}=01000110$，$[x]_\text{补}-[y]_\text{补}$的运算结果是\pp 
+
+\begin{choices}
+  \item  10100110
+  \item  01000110
+  \item  负溢出、出错
+  \item  正溢出、出错
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+两个有符号整数$A$、$B$用8位补码表示。已知$A=92$，$B=-51$，则$A-B$的机器数和溢出标志OF分别为\pp 
+
+\begin{choices}
+  \item  29H、0
+  \item  29H、1
+  \item  8FH、0
+  \item  8FH、1
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+某计算机字长为8位，带符号整数$A$和$B$用补码表示。已知$[A]_{\text{补}} =$ B4H、$[B]_{\text{补}} = $2EH，则$4A + B/2$的机器数为\pp 
+
+\begin{choices}
+  \item  E7H
+  \item  BAH
+  \item  7FH
+  \item  DBH
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+在某8位计算机中，两个带符号整数变量$x$、$y$的机器数分别为34H、2DH，则$x-2y$的机器数 以及溢出标志OF分别是\pp 
+
+\begin{choices}
+  \item  8EH、0
+  \item  8EH、1
+  \item  DAH、0
+  \item  DAH、1
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+在某8位计算机中，两个带符号整数变量$x$、$y$的机器数分别为34H、CDH，则$x/2+2y$的机器数以及溢出标志OF分别是\pp 
+
+\begin{choices}
+  \item  B4H, 0
+  \item  B4H, 1
+  \item  A4H, 0
+  \item  A4H, 1
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+在某8位计算机中，两个带符号整数变量 $r_{1}$、$r_{2}$ 的机器数分别为F4H、E4H，则下列运算中会发生溢出的是\pp 
+
+\begin{choices}
+  \item  $r_{1}+r_{2}$
+  \item  $r_{1}-r_{2}$
+  \item  $r_{1}\times r_{2}$
+  \item  $r_{1}/r_{2}$
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+在补码定点加法运算中，若采用一位符号位，则当\pp 时，表示结果溢出
+
+\begin{choices}
+  \item 符号位产生进位
+  \item 符号位进位和最高数位进位异或结果为0
+  \item 符号位为1
+  \item 符号位进位和最高数位进位异或结果为1
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+运算器中判断补码加减法运算结果是否溢出时, 可采用判断进位的方式, 在符号位的进位为 $C_0$, 最高数值位进位为 $C_1$ 时, 结果溢出的判定方法是\pp 
+
+\begin{choices}
+  \item  $C_{0}$ 产生进位
+  \item  $C_{1}$ 产生进位
+  \item  $C_{0}C_{1}$ 都同时产生进位
+  \item  $C_{0}C_{1}$ 中仅有一个产生进位
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+若采用双符号位补码运算，运算结果的符号位为01，则\pp 
+
+\begin{choices}
+  \item  产生了负溢出（下溢）
+  \item  产生了正溢出（上溢）
+  \item  结果正确，为正数
+  \item  结果正确，为负数
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+机器运算发生溢出的根本原因是\pp 
+
+\begin{choices}
+  \item  寄存器的位数有限
+  \item  运算中将符号位的进位丢弃
+  \item  运算中将符号位的借位丢弃
+  \item  数据运算中发生错误
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+一个8位的二进制整数由2个“0”和6个“1”组成，采用补码或者移码表示，则下列说法中正确的是\pp 
+
+\begin{choices}
+  \item  若采用移码表示，偏置值为127，则此整数最小为$-64$
+  \item  若采用移码表示，偏置值为128，则此整数最大为123
+  \item  若采用补码表示，则此整数最小为$-96$
+  \item  若采用补码表示，则此整数最大为252
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+设 $[x]_{\text{补}}=1x_{1}x_{2}x_{3}x_{4}x_{5}x_{6}$ ， $x_{i}$ 取0或1，若要 $x>-32$ ，应该满足条件\pp 
+
+\begin{choices}
+  \item  $x_{1}$ 为0，其他各位任意
+  \item  $x_{1}$ 为1，$x_{2}x_{3}x_{4}x_{5}x_{6}$ 中至少有一个为1
+  \item  $x_{1}$ 为1，其他各位任意
+  \item  $x_{1}$ 为0，$x_{2}x_{3}x_{4}x_{5}x_{6}$ 中至少有一个为1
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+  利用补码位权回答以下问题:
+
+(1)若 $[x]_{\text{补}}=1.x_{1}x_{2}x_{3}x_{4}$, 其中最高位为符号位, 当 $x_{1}x_{2}x_{3}x_{4}$ 满足什么条件时, $x<-0.75$ 成立?
+
+(2)若 $[x]_{\text{补}}=1, x_{1}x_{2}x_{3}x_{4}$, 其中最高位为符号位, 当 $x_{1}x_{2}x_{3}x_{4}$ 满足什么条件时, $x>-8$ 成立?
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  利用补码位权回答以下问题:
+
+(1) 利用位权写出补码 [1011]、[11011]、[111011] 的展开式和真值。
+
+(2) 从位权的角度简述为何补码符号扩展后不影响真值
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  某一个8位的计算机，数据以补码形式表示，并且机器数含1位符号位，现有整数$x$、$y$、$z$，其中 $[x]_{\text{补}}=$36H，$[y]_{\text{补}}=$54H，$[z]_{\text{补}}=$D5H，请分别求$x-2y$ 的机器数和$x/4+2z$ 的机器数，并 指明计算结束后溢出标志OF 的值
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+(2010)假定有4个整数用8位补码分别表示： $r_{1}=\mathrm{FEH}$ 、 $r_{2}=\mathrm{F2H}$ 、 $r_{3}=90\mathrm{H}$ 、 $r_{4}=\mathrm{F8H}$ ，若将 运算结果存放在一个8位寄存器中，则下列运算发生溢出的是\pp 
+
+\begin{choices}
+  \item  $r_{1} \times r_{2}$
+  \item  $r_{2} \times r_{3}$
+  \item  $r_{1} \times r_{4}$
+  \item  $r_{2} \times r_{4}$
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+(2013)某字长为8位的计算机中，已知整型变量$x$、$y$的机器数分别为$[x]_{\text{补}}=11110100$，$[y]_{\text{补}}=10110000$。若整型变量$z=2x+y/2$，则$z$的机器数为\pp 
+
+\begin{choices}
+  \item  11000000
+  \item  00100100
+  \item  10101010
+  \item  溢出
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+(2014)若$x=103$，$y=-25$，则下列表达式采用8位定点补码运算时，会发生溢出的是\pp 
+
+\begin{choices}
+  \item  $x+y$
+  \item  $-x+y$
+  \item  $x-y$
+  \item  $-x-y$
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+(2015)由3个“1”和5个“0”组成的8位二进制补码，能表示的最小整数是\pp 
+
+\begin{choices}
+  \item  $-126$
+  \item  $-125$
+  \item  $-32$
+  \item  $-3$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+(2018)假定有符号整数采用补码表示，若 int 型变量 $x$ 和 $y$ 的机器数分别是 FFFF FFDFH 和 0000 0041H，则 $x$、$y$ 的值及 $x-y$的机器数分别是\pp 
+
+\begin{choices}
+  \item  $x=-65$，$y=41$，$x-y$ 的机器数溢出
+  \item  $x=-33$，$y=65$，$x-y$ 的机器数为 FFFF FF9DH
+  \item  $x=-33$，$y=65$，$x-y$ 的机器数为 FFFF FF9EH
+  \item  $x=-65$，$y=41$，$x-y$ 的机器数为 FFFF FF96H
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+(2018)整数$x$的机器数为11011000，分别对$x$进行逻辑右移1位和算术右移1位操作，得到 的机器数各是\pp 
+
+\begin{choices}
+  \item  1110 1100、1110 1100
+  \item  0110 1100、1110 1100
+  \item  1110 1100、0110 1100
+  \item  0110 1100、0110 1100
+\end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+(2021)已知带符号整数用补码表示，变量$x$，$y$，$z$的机器数分别为FFFDH，FFDFH，7FFCH下列结论中，正确的是\pp 
+
+\begin{choices}
+  \item  若$x$，$y$和$z$为无符号整数，则$z<x<y$
+  \item  若$x$，$y$和$z$为无符号整数，则$x<y<z$
+  \item  若$x$，$y$和$z$为带符号整数，则$x<y<z$
+  \item  若$x$，$y$和$z$为带符号整数，则$y<x<z$
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

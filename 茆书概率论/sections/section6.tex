@@ -1,0 +1,420 @@
+\section{参数估计}
+
+\subsection{点估计的概念与无偏性}
+
+
+% 1
+\begin{question}[index=1]
+   设 $x_1, x_2, x_3$ 是取自某总体容量为 3 的样本, 试证下列统计量都是该总体均值 $\mu$ 的无偏估计, 在方差存在时指出哪一个估计的有效性最差.
+
+(1) $\hat{\mu}_1 = \frac{1}{2}x_1 + \frac{1}{3}x_2 + \frac{1}{6}x_3$;
+
+(2)$\hat{\mu}_2 = \frac{1}{3}x_1 + \frac{1}{3}x_2 + \frac{1}{3}x_3$;
+\end{question}
+
+(3) $\hat{\mu}_3 = \frac{1}{6}x_1 + \frac{1}{6}x_2 + \frac{2}{3}x_3$.
+% 2
+\begin{question}
+设 $x_1, x_2, \cdots, x_n$ 是来自 $Exp(\lambda)$ 的样本, 已知 $\overline{x}$ 为 $1/\lambda$ 的无偏估计, 试说明 $1/\overline{x}$ 是否为 $\lambda$ 的无偏估计.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+设 $\hat{\theta}$ 是参数 $\theta$ 的无偏估计, 且有 $\text{Var}(\hat{\theta}) > 0$, 试证 $(\hat{\theta})^2$ 不是 $\theta^2$ 的无偏估计.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   设总体 $X \sim* N(\mu, \sigma^2)$, $x_1, x_2, \cdots, x_n$ 是来自该总体的一个样本, 确定常数 $c$ 使 $c\sum_{i=1}^{n-1}(x_{i+1} - x_i)^2$ 为 $\sigma^2$ 的无偏估计.
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   设 $x_1, x_2, \cdots, x_n$ 是来自下列总体的简单样本,$p(x, \theta) = \begin{cases} 1, & \theta - \frac{1}{2} \leqslant x \leqslant \theta + \frac{1}{2}, \\ 0, & \text{其他,} \end{cases}$证明样本均值$\overline{x}$及$\frac{1}{2}(x_{(1)}+x_{(n)})$都是$\theta$的无偏估计，问何者更有效？
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+   设$x_{1},x_{2},x_{3}$服从均匀分布$U(0,\theta)$，试证$\frac{4}{3}x_{(3)}$及$4x_{(1)}$都是$\theta$的无偏估计，哪个更有效？
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   设从均值为$\mu$，方差为$\sigma^2>0$的总体中分别抽取容量为$n_1$和$n_2$的两独立样本，$\overline{x}_1$和$\overline{x}_2$分别是这两个样本的均值，试证：对于任意常数$a,b$，$a+b=1$，$Y=a\overline{x}_1+b\overline{x}_2$都是$\mu$的无偏估计，并确定常数$a,b$使$\text{Var}(Y)$达到最小
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   设总体$X$的均值为$\mu$，方差为$\sigma^2$，$x_1,x_2,\cdots,x_n$是来自该总体的一个样本，$T(x_1,x_2,\cdots,x_n)$为$\mu$的任一线性无偏估计量，证明$\overline{x}$与$T$的相关系数为$\sqrt{\text{Var}(\overline{x})/\text{Var}(T)}$
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   设有$k$台仪器，已知用第$i$台仪器测量的标准差为$\sigma_i$，$i=1,2,\cdots,k$。用这些仪器独立地对某一物理量$\theta$各观察一次，分别得到$x_1,x_2,\cdots,x_k$，设仪器都没有系统偏差。问$a_1,a_2,\cdots,a_k$应取何值，方能使$\widehat{\theta}=\sum_{i=1}^{k}a_ix_i$成为$\theta$的无偏估计量，且方差达到最小？
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   设$x_1,x_2,\cdots,x_n$是来自$N(\theta,1)$的样本，证明$g(\theta)=|\theta|$没有无偏估计（提示：利用$g(\theta)$在$\theta=0$处不可导）
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   设总体$X$服从正态分布$N(\mu,\sigma^2)$，$x_1,x_2,\cdots,x_n$为来自总体$X$的样本，为了得到标准差$\sigma$的估计量，考虑统计量：$y_1=\frac{1}{n}\sum_{i=1}^{n}|x_i-\overline{x}|,\quad\overline{x}=\frac{1}{n}\sum_{i=1}^{n}x_i,n\geqslant2,$$y_2=\frac{1}{n(n-1)}\sum_{i=1}^{n}\sum_{j=1}^{n}|x_i-x_j|,n\geqslant2,$常数$C_1$与$C_2$，使得$C_1y_1$与$C_2y_2$都是$\sigma$的无偏估计
+\end{question}
+\vfill
+\newpage
+
+\subsection{矩估计及相合性}
+% 1
+\begin{question}[index=1]
+   从一批电子元件中抽取8个进行寿命测试, 得到如下数据(单位:h):
+$$1050 \quad 1100 \quad 1130 \quad 1040 \quad 1250 \quad 1300 \quad 1200 \quad 1080$$
+试对这批元件的平均寿命及寿命分布的标准差给出矩估计.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设总体$X\sim* U(0,\theta)$, 现从该总体中抽取容量为10的样本, 样本值为:
+$$0.5 \quad 1.3 \quad 0.6 \quad 1.7 \quad 2.2 \quad 1.2 \quad 0.8 \quad 1.5 \quad 2.0 \quad 1.6$$
+试对参数$\theta$给出矩估计.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+   设总体分布如下, $x_{1},x_{2},\cdots,x_{n}$是样本, 试求未知参数的矩估计:
+
+(1) $P(X=k)=\frac{1}{N},k=0,1,2,\cdots,N-1,N$ (正整数是未知参数);
+
+(2) $P(X=k)=(k-1)\theta^{2}(1-\theta)^{k+2},k=2,3,\cdots,0<\theta<1$.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   设总体密度函数如下, $x_{1},x_{2},\cdots,x_{n}$是样本, 试求未知参数的矩估计:
+
+(1) $p(x;\theta)=\frac{2}{\theta^{2}}(\theta-x),0<x<\theta,\theta>0$;
+
+(2) $p(x;\theta)=(\theta+1)x^{\theta},0<x<1,\theta>0$;
+
+(3) $p(x;\theta)=\sqrt{\theta}x^{\sqrt{\theta}-1},0<x<1,\theta>0$.
+
+(4) $p(x,\theta,\mu)=\frac{1}{\theta}\eu^{-\frac{x-\mu}{\theta}},x>\mu,\theta>0$
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   设总体为 $N(\mu,1)$, 现对该总体观测 $n$ 次, 发现有 $k$ 次观测值为正, 使用频率替换方法求 $\mu$ 的估计.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   甲、乙两个校对员彼此独立对同一本书的样稿进行校对, 校完后, 甲发现 $a$ 个错字, 乙发现 $b$ 个错字, 其中共同发现的错字有 $c$ 个, 试用矩估计给出如下两个未知参数的估计:
+
+(1) 该书样稿的总错字个数
+
+(2) 未被发现的错字数.
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   设总体 $X$ 服从二项分布 $b(m,p)$, 其中 $m,p$ 为未知参数, $x_{1},x_{2},\cdots,x_{n}$ 为 $X$ 的一个样本, 求 $m$ 与 $p$ 的矩估计.
+\end{question}
+\vfill
+\newpage
+
+\subsection{最大似然估计与EM算法}
+% 1
+\begin{question}[index=1]
+   设总体概率函数如下, $x_{1}, x_{2}, \cdots, x_{n}$ 是样本, 试求未知参数的最大似然估计.
+
+(1) $p(x, \theta) = \sqrt{\theta} x^{\sqrt{\theta}-1}, 0 < x < 1, \theta > 0$;
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  $p(x, \theta) = \theta c^{\theta} x^{-(\theta+1)}, x > c, c > 0$ 已知, $\theta > 1$.
+
+2. 设总体概率函数如下, $x_{1}, x_{2}, \cdots, x_{n}$ 是样本, 试求未知参数的最大似然估计.
+
+(1) $p(x, \theta) = c \theta^{x} x^{-(c+1)}, x > \theta, \theta > 0, c > 0$ 已知;
+
+(2) $p(x, \theta, \mu) = \frac{1}{\theta} \eu^{-\frac{x-\mu}{\theta}}, x > \mu, \theta > 0$;
+
+(3)$p(x, \theta) = (k \theta)^{-1}, \theta < x < (k+1) \theta, \theta > 0, k > 0$ 已知.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+设总体概率函数如下, $x_{1}, x_{2}, \cdots, x_{n}$ 是样本, 试求未知参数的最大似然估计.
+
+(1) $p(x, \theta) = \frac{1}{2 \theta} \eu^{-|x| / \theta}, \theta > 0$;
+
+(2) $p(x, \theta) = 1, \theta - 1/2 < x < \theta + 1/2$;
+
+(3) $p(x, \theta_{1}, \theta_{2}) = \frac{1}{\theta_{2} - \theta_{1}}, \theta_{1} < x < \theta_{2}$.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   一地质学家为研究密歇根湖的湖滩地区的岩石成分, 随机地自该地区取 100 个样品, 每个样品有 10 块石子, 记录了每个样品中属石灰石的石子数. 假设这 100 次观察相互独立, 求这地区石子中石灰石的比例 $p$ 的最大似然估计. 该地质学家所得的数据如下:
+\begin{center}
+\begin{tblr}{width=0.7\textwidth,colspec={|X[6]|X|X|X|X|X|X|X|X|X|X|X|},hlines,vlines,rowsep = 0pt,}
+样本中的石子数 &0 &1 &2 &3 &4 &5 &6 &7 &8 &9 &10 \\
+样品个数 & 0& 1& 6&7 &23 & 26 & 21& 12& 3& 1& 0
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   在遗传学研究中经常要从截尾二项分布中抽样, 其总体概率函数为$P(X = k; p) = \frac{\displaystyle\binom{m}{k} p^{k} (1 - p)^{m - k}}{1 - (1 - p)^{m}}, \quad k = 1, 2, \cdots, m.$若已知 $m = 2, x_{1}, x_{2}, \cdots, x_{n}$ 是样本, 试求 $p$ 的最大似然估计.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   已知在文学家萧伯纳的 "The Intelligent Woman's Guide to Socialism and Capitalism" 一书中, 一个句子的单词数 $X$ 近似地服从对数正态分布, 即 $Z = \ln X \sim* N(\mu, \sigma^2)$. 今从该书中随机地取 20 个句子, 这些句子中的单词数分别为
+
+\begin{center}
+    \begin{tblr}{width=0.5\textwidth,colspec={X X X X X X X X X X},rowsep = 0pt,}
+52 & 24 & 15 & 67 & 15 & 22 & 63 & 26 & 16 & 32 \\
+7  & 33 & 28 & 14 & 7 & 29 & 10 & 6 & 59 & 30
+    \end{tblr}
+\end{center}
+求该书中一个句子单词数均值 $E(X) = \eu^{\mu + \sigma^2 / 2}$ 的最大似然估计.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+设总体 $X \sim* U(\theta, 2\theta)$, 其中 $\theta > 0$ 是未知参数, $x_1, x_2, \cdots, x_n$ 为取自该总体的样本, $\overline{x}$ 为样本均值.
+
+(1) 证明 $\widehat{\theta} = \frac{2}{3} \overline{x}$ 是参数 $\theta$ 的无偏估计和相合估计;
+
+(2) 求 $\theta$ 的最大似然估计, 它是无偏估计吗? 是相合估计吗?
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   设 $x_1, x_2, \cdots, x_n$ 是来自密度函数为 $p(x; \theta) = \eu^{-(x - \theta)}, x > \theta$ 的总体的样本.
+
+(1) 求 $\theta$ 的最大似然估计 $\widehat{\theta}_1$, 它是否是相合估计? 是否是无偏估计?
+
+(2)求$\theta$的矩估计$\hat{\theta}_{2}$,它是否是相合估计？是否是无偏估计？
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  为了估计湖中有多少条鱼，从中捞出1000 条，标上记号后放回湖中，然后再捞出 150 条鱼发现其中有 10 条鱼有记号.问湖中有多少条鱼，才能使 150 条鱼中出现 10 条带记号的鱼的概率最大？
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   证明：对正态分布 $N(\mu,\sigma^2)$,若只有一个观测值，则 $\mu,\sigma^2$ 的最大似然估计不存在.
+\end{question}
+\vfill
+\newpage
+
+\subsection{区间估计}
+
+% 1
+\begin{question}[index=1]
+   某厂生产的化纤强度服从正态分布，长期以来其标准差稳定在 $\sigma=0.85$，现抽取了一个容量为 $n=25$ 的样本，测定其强度，算得样本均值为 $\bar{x}=2.25$，试求这批化纤平均强度的置信水平为 $0.95$ 的置信区间
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   总体 $X\sim* N(\mu,\sigma^2)$，$\sigma^2$ 已知，问样本容量 $n$ 取多大时才能保证 $\mu$ 的置信水平为 95\% 的置信区间的长度不大于 $k$
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+   $0.50,1.25,0.80,2.00$ 是取自总体 $X$ 的样本，已知 $Y=\ln X$ 服从正态分布 $N(\mu,1)$。
+
+(1) 求 $\mu$ 的置信水平为 95\% 的置信区间；
+
+(2) 求 $X$ 的数学期望的置信水平为 95\% 的置信区间
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   用一个仪表测量某一物理量 $9$ 次，得样本均值 $\bar{x}=56.32$，样本标准差 $s=0.22$。
+
+(1) 测量标准差 $\sigma$ 的大小反映了测量仪表的精度，试求 $\sigma$ 的置信水平为 $0.95$ 置信区间；
+
+(2) 求该物理量真值的置信水平为 $0.99$ 的置信区间
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   已知某种材料的抗压强度 $X\sim* N(\mu,\sigma^2)$，现随机地抽取 $10$ 个试件进行抗压试验，测得数据如下：
+
+482 493 457 471 510 446 435 418 394 469。
+
+(1) 求平均抗压强度 $\mu$ 的置信水平为 95\% 的置信区间；
+
+(2) 若已知 $\sigma=30$，求平均抗压强度 $\mu$ 的置信水平为 95\% 的置信区间；
+
+(3) 求 $\sigma$ 的置信水平为 95\% 的置信区间
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   在一批货物中随机抽取 $80$ 件，发现有 $11$ 件不合格品，试求这批货物的不合格品率的置信水平为 $0.90$ 的置信区间
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}[index=8]
+   某商店某种商品的月销售量服从泊松分布，为合理进货，必须了解销售情况。现记录了该商店过去的一些销售量，数据如下：
+\begin{center}
+\begin{tblr}{width=0.7\textwidth,colspec={|X[4]|X|X|X|X|X|X|X|X|},hlines,vlines,rowsep = 0pt,}
+月销售量 &9 &10 &11 &12 &13 &14 &15 &16 \\
+月份数 & 1& 6& 13&12 &9 & 4 & 2& 1
+\end{tblr}
+\end{center}
+
+试求平均月销售量的置信水平为 0.95 的置信区间.
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   设从总体 $X\sim* N(\mu_{1}, \sigma_{1}^{2}$) 和总体 $Y～N(\mu_{2}, \sigma_{2}^{2}$) 中分别抽取容量为 $n_{1}$ = 10, $n_{2}$ = 15 的独立样本, 可计算得 $\bar{x}$ = 82, $s_{1}^{2}$ = 56.5, $\bar{y}$ = 76, $s_{2}^{2}$ = 52.4.
+
+(1) 若已知 $σ_{1}^{2}$ = 64, $σ_{2}^{2}$ = 49, 求 $μ_{1}$ - $μ_{2}$ 的置信水平为 95\% 的置信区间;
+
+(2) 若已知 $σ_{1}^{2}$ = $σ_{2}^{2}$, 求 $μ_{1}$ - $μ_{2}$ 的置信水平为 95\% 的置信区间;
+
+(3) 若对 $σ_{1}^{2}$, $σ_{2}^{2}$ 一无所知, 求 $μ_{1}$ - $μ_{2}$ 的置信水平为 95\% 的近似置信区间;
+
+(4) 求 $σ_{1}^{2}$ / $σ_{2}^{2}$ 的置信水平为 95\% 的置信区间.
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+   假设人体身高服从正态分布, 今抽测甲、乙两地区 18 岁～25 岁女青年身高得数据如下: 甲地区抽取 10 名, 样本均值 1.64 m, 样本标准差 0.2 m; 乙地区抽取 10 名, 样本均值 1.62 m, 样本标准差 0.4 m. 求:
+
+(1) 两正态总体方差比的置信水平为 95\% 的置信区间;
+
+(2) 两正态总体均值差的置信水平为 95\% 的置信区间.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   设总体 $X$ 的密度函数为 $\lambda \eu^{-\lambda x} I_{[x>0]}$，其中 $\lambda>0$ 为未知参数，$x_1, x_2, \cdots, x_n$ 为抽自此总体的简单随机样本，求 $\lambda$ 的置信水平为 $1-\alpha$ 的置信区间.
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   设某电子产品的寿命服从指数分布，其密度函数为 $\lambda \eu^{-\lambda x} I_{[x>0]}$，现从此批产品中抽取容量为 9 的样本，测得寿命为（单位：千小时）
+
+15 45 50 53 60 65 70 83 90
+
+求平均寿命 $1/\lambda$ 的置信水平为 0.9 的置信区间和置信上、下限.
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   设总体 $X$ 的密度函数为$p(x;\theta)=\frac{1}{\pi[1+(x-\theta)^2]},\quad -\infty<x<\infty,\quad -\infty<\theta<\infty,$$x_1, x_2, \cdots, x_n$ 为抽自此总体的简单随机样本，求位置参数 $\theta$ 的置信水平近似为 $1-\alpha$ 的置信区间.
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   设 $x_1, x_2, \cdots, x_n$ 为抽自正态总体 $N(\mu,16)$ 的简单随机样本，为使得 $\mu$ 的置信水平为 $1-\alpha$ 的置信区间的长度不大于给定的 $L$，试问样本容量 $n$ 至少要多少?
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+   设 $x_1, x_2, \cdots, x_n$ 为抽自正态总体 $N(\mu,\sigma^2)$ 的简单随机样本. 试证：
+
+$$\left[\overline{x}-(\mu+k\sigma)\right] \Bigg/\left(\sum_{i=1}^{n}(x_i-\overline{x})^2\right)^{1/2}$$
+
+为枢轴量，其中 $k$ 为已知常数.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   设 $x_1, x_2, \cdots, x_n$ 是来自 $U(\theta-1/2,\theta+1/2)$ 的样本，求 $\theta$ 的置信水平为 $1-\alpha$ 的置信区间（提示：证明 $\frac{x_{(n)}+x_{(1)}}{2}-\theta$ 为枢轴量，并求出对应的密度函数).
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   设 $x_1, x_2, \cdots, x_n$ 为抽自均匀分布 $U(\theta_1,\theta_2)$ 的简单随机样本，记 $x_{(1)}\leqslant x_{(2)}\leqslant\cdots\leqslant x_{(n)}$ 为其次序统计量. 求：
+
+(1) $\theta_2-\theta_1$ 的置信水平为 $1-\alpha$ 的置信区间；
+
+(2) $\frac{\theta_2+\theta_1}{2}$ 的置信水平为 $1-\alpha$ 的置信区间.
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   设 $x_{1}, x_{2}, \cdots, x_{n}$ i.i.d. $\sim* U(0, \theta_{1})$, $y_{1}, y_{2}, \cdots, y_{n}$ i.i.d. $\sim* U(0, \theta_{2})$, $\theta_{1} > 0$, $\theta_{2} > 0$ 皆未知, 且两样本独立. 求 $\frac{\theta_{1}}{\theta_{2}}$ 的一个置信水平为 $1-\alpha$ 的置信区间 (提示: 令 $T_{1} = x_{(n)}$, $T_{2} = y_{(n)}$, 证明 $\frac{T_{2}}{T_{1}} \frac{\theta_{1}}{\theta_{2}}$ 的分布与 $\theta_{1}, \theta_{2}$ 无关, 并求出对应的密度函数).
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+   设总体 $X$ 的密度函数为$p(x_{1}, \theta) = \eu^{-(x-\theta)} I_{|x| > \theta}$, $-\infty < \theta < \infty$,$x_{1}, x_{2}, \cdots, x_{n}$ 为抽自此总体的简单随机样本.
+
+(1) 证明: $x_{(1)} - \theta$ 的分布与 $\theta$ 无关, 并求出此分布;
+
+(2) 求 $\theta$ 的置信水平为 $1-\alpha$ 的置信区间.
+\end{question}
+\vfill
+
+\newpage

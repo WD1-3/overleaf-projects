@@ -1,0 +1,249 @@
+\section{网络层设备}
+% 1
+\begin{question}[index=1]
+下列选项中，路由器主要实现\pp 的功能
+
+\begin{choices}
+  \item  物理层和数据链路层
+  \item  物理层、数据链路层与网络层
+  \item  物理层、数据链路层、网络层和传输层
+  \item  数据链路层和网络层
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下面关于路由器的结构和功能，说法正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  路由器分为路由选择部分和分组转发部分，其中分组转发部分由输入端口、输出端口和交换结构构成 
+  \item  使用路由器能控制网络中的广播风暴 
+  \item  路由表是通过路由算法计算得到，转发表是基于路由表得到的 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅I、III
+  \item  仅II、III
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+当连接两个网络层协议不同的网络时，必须使用\pp 
+
+\begin{choices}
+  \item  中继器
+  \item  集线器
+  \item  路由器
+  \item  网桥
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+关于路由器的下列说法中，正确的是\pp 
+
+\begin{choices}
+  \item  路由器处理的信息量比交换机少，因而转发速度比交换机快
+  \item  对于同一目标，路由器只提供延迟最小的最佳路由
+  \item  通常的路由器可以支持多种网络层协议，并提供不同协议之间的分组转发
+  \item  路由器不但能够根据IP地址进行转发，而且可以根据物理地址进行转发
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+以下设备中，能隔离冲突域但不能隔离广播域的为\pp ，既能隔离冲突域又能隔离广播域的为\pp
+
+\begin{choices}
+  \item  集线器
+  \item  交换机
+  \item  路由器
+  \item  中继器
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+一个路由器的路由表通常包含\pp 
+
+\begin{choices}
+  \item  需要包含到达所有主机的完整路径信息
+  \item  需要包含所有到达目的网络的完整路径信息
+  \item  需要包含到达目的网络的下一跳路径信息
+  \item  需要包含到达所有主机的下一跳路径信息
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+当路由器没有匹配到目的IP地址对应的路由表项时，会使用默认路由，默认路由的目的地址 和子网掩码应分别置为\pp 
+
+\begin{choices}
+  \item  255.255.255.255, 255.255.255.255
+  \item  255.255.255.255, 0.0.0.0
+  \item  0.0.0.0, 0.0.0.0
+  \item  0.0.0.0, 255.255.255.255
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下列关于交换机连接的网络和路由器连接的网络的描述，\pp 是错误的
+
+\begin{choices}
+  \item  交换机连接的网络中，帧以MAC地址为转发去向的依据
+  \item  路由器连接的网络中，IP分组以IP地址为转发去向的依据
+  \item  交换机必须要能解析分组中所使用的网络协议
+  \item  路由器必须要能解析分组中所使用的网络协议
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   下表是某台路由器中的路由表, 现该路由收到了几个数据报, 其目的IP地址分别如下所示, 请给出每个数据报的下一跳。
+
+(1) C4.5E.13.87 (2) C4.51.80.02 (3) 3E.43.91.12
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]},
+}
+网络/掩码长度 & 下一跳 \\
+C4.50.0.0/12 & A \\
+C4.60.0.0/12 & B \\
+C4.68.0.0/14 & C \\
+80.0.0.0/1 & D \\
+40.0.0.0/2 & E \\
+0.0.0.0/0 & F \\
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+(2010)下列网络设备中，能够抑制广播风暴的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  中继器 
+  \item  集线器 
+  \item  网桥 
+  \item  路由器 
+\end{choices}
+\begin{choices}
+  \item  仅I和II
+  \item  仅III
+  \item  仅III和IV
+  \item  仅IV
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+(2011)某网络拓扑如下图所示，路由器R1 只有到达子网192.168.1.0/24 的路由。为使R1 可 以将IP 分组正确地路由到图中所有子网，则在R1 中需要增加的一条路由（目的网络，子网掩 码，下一跳）是\pp 
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.8.11.png}
+\end{center}
+\begin{choices}
+  \item  192.168.2.0 255.255.255.128 192.168.1.1
+  \item  192.168.2.0 255.255.255.0 192.168.1.1
+  \item  192.168.2.0 255.255.255.128 192.168.1.2
+  \item  192.168.2.0 255.255.255.0 192.168.1.2
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+(2012)下列关于IP路由器功能的描述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  运行路由协议，设置路由表 
+  \item  监测到拥塞时，合理丢弃IP分组 
+  \item  对收到的IP分组头进行差错校验，确保传输的IP分组不丢失 
+  \item  根据收到的IP分组的目的IP地址，将其转发到合适的输出线路上 
+\end{choices}
+\begin{choices}
+  \item  仅III、IV
+  \item  仅I、II、III
+  \item  仅I、II、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+(2020)下图所示的网络中，冲突域和广播域的个数分别是\pp 
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p4.8.13.png}
+\end{center}
+\begin{choices}
+  \item  2,2
+  \item  2,4
+  \item  4,2
+  \item  4,4
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+(2021)某网络中的所有路由器均采用距离向量路由算法计算路由。若路由器E与邻居路由器A，B，C和D之间的直接链路距离分别是8，10，12和6，且E收到邻居路由器的距离向量如下表所示，则路由器E更新后的到达目的网络Net1-Net4的距离分别是\pp 
+\begin{center}
+\begin{tblr}{
+  hlines,
+  vlines,
+  colspec={Q[c]Q[c]Q[c]Q[c]Q[c]},
+}
+目的网络 & A的距离向量 & B的距离向量 & C的距离向量 & D的距离向量 \\
+Net1 & 1 & 23 & 20 & 22 \\
+Net2 & 12 & 35 & 30 & 28 \\
+Net3 & 24 & 18 & 16 & 36 \\
+Net4 & 36 & 30 & 8 & 24 \\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  9, 10, 12, 6
+  \item  9, 10, 28, 20
+  \item  9, 20, 12, 20
+  \item  9, 20, 28, 20
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  (2019)某网络拓扑如下图所示，其中R为路由器，主机H1$\sim*$H4的IP地址配置以及R的各接 口IP地址配置如图中所示。现有若干以太网交换机（无VLAN功能）和路由器两类网络互连 设备可供选择。
+\begin{center}
+\includegraphics[width=0.75\textwidth]{pics/p4.8.15.png}
+\end{center}
+请回答下列问题:
+
+(1) 设备1、设备2和设备3分别应选择什么类型的网络设备?
+
+(2) 设备1、设备2和设备3中，哪几个设备的接口需要配置IP地址？为对应的接口配置正确的IP地址。
+
+(3) 为确保主机H1～H4能够访问Internet，R需要提供什么服务？
+
+(4) 若主机H3发送一个目的地址为192.168.1.127的IP数据报，网络中哪几个主机会接收该数据报？
+\end{question}
+\vfill
+\newpage
+

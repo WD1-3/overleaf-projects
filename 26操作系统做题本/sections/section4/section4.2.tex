@@ -1,0 +1,316 @@
+\section{目录}
+
+
+% 1
+\begin{question}[index=1]
+ 在现代操作系统中，文件系统都有效地解决了重名（即允许不同用户的文件可以具有相同的文件名）问题。系统是通过\pp 来实现这一功能的
+
+\begin{choices}
+  \item  重名翻译结构
+  \item  建立索引表
+  \item  树形目录结构
+  \item  建立指针
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 下面有关文件目录说法错误的是\pp 
+
+\begin{choices}
+  \item  文件目录是用于检索文件的，由若干目录项组成
+  \item  文件目录的组织和管理应便于检索和防止冲突
+  \item  工作目录即当前目录
+  \item  文件目录需要长期保存在主存中
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 文件的绝对路径名由\pp 组成
+
+\begin{choices}
+  \item  一系列目录名和该文件的文件名
+  \item  文件名及扩展名
+  \item  从根目录到对应文件所经历的全部目录名和文件名
+  \item  相对路径名和文件名
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ 在文件系统中引入“当前目录”的主要目的是\pp 
+
+\begin{choices}
+  \item  方便用户
+  \item  提高系统性能
+  \item  增强系统安全性
+  \item  支持共享访问
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ 下面的说法中，错误的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  打开文件的基本操作是把文件信息从辅存读到内存 
+  \item 对一个文件的访问，常由用户访问权限和用户优先级共同限制 
+  \item 文件系统采用树形目录结构后，对于不同用户的文件，其文件名可以相同 
+  \item 为了防止系统故障对文件的破坏，常采用存取控制矩阵方法保护文件 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅II、III、IV
+  \item  仅I、II、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 以下关于文件系统的描述，正确的是\pp 
+
+\begin{choices}
+  \item  文件的逻辑结构是指文件在硬盘空间的存储模式
+  \item  文件控制块FCB包含了文件的说明信息与文件内容
+  \item  多级目录结构能有效解决文件命名冲突的问题
+  \item  修改某个文件内容时，无需执行打开文件的操作
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ 在树形目录结构中，文件已被打开后，对文件的访问采用\pp 
+
+\begin{choices}
+  \item  文件符号名
+  \item  从根目录开始的路径名
+  \item  从当前目录开始的路径名
+  \item  用户文件描述符
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ 设文件F1的当前引用计数为1，先建立F1的硬链接文件F2，再建立F1的符号链接文件F3，然后删除F2，则此时文件F1、F3的引用计数值分别是\pp 
+
+\begin{choices}
+  \item  1、1
+  \item  1、2
+  \item  1、0
+  \item  2、2
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   用户甲有两个文件 A、B,用户乙有 3 个文件 B、C、D。其中甲的文件 B 和乙的文件 B 不是同一个文件，甲通过文件名 B、乙通过文件名 D 共享同一个文件，请为这种文件共享情况拟定一个合适的目录组织方案，并画图说明
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  有文件系统如下图所示，图中的框表示目录，圆圈表示普通文件。
+
+(1) 可否建立 F 与 R 的链接？试加以说明。
+
+(2) 能否删除 R？为什么？
+
+(3) 能否删除 N？为什么？
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p4.2.10.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+   某文件系统以硬盘作为文件存储器，物理块大小为 512B。有文件 A 包括 590 个逻辑记录，每个记录占 255B,每个物理块存 2 个记录。文件 A 在该多级目录中的位置如下图所示。每个目录项占 127B,根目录内容常驻内存。
+\begin{center}
+\includegraphics[width=0.4\textwidth]{pics/p4.2.11.png}
+\end{center}
+(1) 若文件采用链指分配方式，链指针地址占2B，如果要将文件A全部读入内存，至少要访问多少次硬盘？
+
+(2) 若文件采用连续分配方式，如果要读取逻辑记录号为480的记录，至少要访问多少次硬盘？
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   如下图所示，某磁盘文件系统使用链接分配方式组织文件，簇大小为1KB，目录文件的每个目录项包括文件名和文件的第一个簇号，其他簇号存放在文件分配表FAT中。
+\begin{multifigures}
+\item \includegraphics[width=0.3\textwidth]{pics/p4.2.12.png}
+\item \begin{tblr}{
+width=0.4\textwidth,
+hlines,
+vlines,
+colspec = {c l}
+}
+ 文件名 & 簇号 \\
+ dir1 & 2 \\
+ dir2 & 34 \\
+ file1 & 63 32 365 332 112 \\
+ file2 & 32 10 23 42 \\
+ file3 & 53 24 75 213 454 872 
+\end{tblr}
+\end{multifigures}
+
+(1) 假定目录树如上图所示，各文件占用的簇号及顺序如上表所示，其中 dirl, dir2 是目录文件，file1、file2、file3 是用户文件。请给出所有目录文件的内容。
+
+(2) 删除 file3 的过程
+
+(3) 若 FAT 的每个表项仅存放簇号，占 4 个字节，则 FAT 的最大长度为多少字节？该文件系统支持的文件长度最大是多少？
+
+(4) 假设仅 FAT 和 dir1 目录文件已读入内存，若需读文件 dir1/dir2/file2 的第 2000 个字节，需要读几次磁盘
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  某树形目录结构的文件系统如图所示。该图中的方框表示目录，圆圈表示文件。
+
+(1)可否进行下列操作：\circlednumber{1}在目录D中建立一个文件，取名为A；\circlednumber{2}将目录C改名为A。
+
+(2)若E和G分别为两个用户的目录：\circlednumber{1}用户E欲共享文件Q，应有什么条件？如何操作？\circlednumber{2}在一段时间内用户G主要使用文件S和T。为简化操作和提高速度，应如何处理？\circlednumber{3}用户E欲对文件I加以保护，不许别人使用，能否实现？如何实现？
+\begin{center}
+\includegraphics[width=0.65\textwidth]{pics/p4.2.13.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  有一个文件系统如图4.18所示。图中的方框表示目录，圆圈表示普通文件。根目录常驻内存，目录文件组成链接文件，不设FCB，普通文件组织成索引文件。目录指示下一级文件名及其磁盘地址（各占2B，共4B）。下级文件是目录文件时，指示其第一个磁盘地址。下级文件是普通文件时，指示其FCB的磁盘地址。每个目录的磁盘块的最后4B供链接使用。下级文件在上级目录文件中的次序在图中从左至右。每个磁盘块有512B，与普通文件的一页等长。普通文件的FCB组织如下表所示。其中，每个磁盘地址占2B，前10个地址直接指示该文件前10页的地址。第11个地址指示一级索引表地址，一级索引表中的每个磁盘地址指示一个文件页地址；第12个地址指示二级索引表地址，二级索引表中的每个地址指示一个一级索引表地址；第13个地址指示三级索引表地址，三级索引表中的每个地址指示一个二级索引表地址。
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+% colspec = {c c}
+}
+ 序号 & 该文件的有关描述信息 & 序号 & 该文件的有关描述信息 \\
+ 1 & 磁盘地址 & 11 & 磁盘地址  \\
+ 2 & 磁盘地址 & 12 & 磁盘地址 \\
+ 3 & 磁盘地址 & 13 & 磁盘地址 \\
+ … & 磁盘地址 &  &  
+\end{tblr}
+\end{center}
+  请问：
+
+(1)一个普通文件最多可有多少个文件页？
+
+(2)若要读文件 J 中的某一页，最多启动磁盘多少次？
+
+(3) 若要读文件 W 中的某一页，最少启动磁盘多少次？
+
+(4)根据(3),为最大限度地减少磁盘启动次数，可采用什么方法？此时，磁盘最多启动多少次？
+\begin{center}
+\includegraphics[width=0.68\textwidth]{pics/p4.2.14.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+(2009)设文件F1的当前引用计数值为1，先建立F1的符号链接（软链接）文件F2，再建立F1的硬链接文件F3，然后删除F1。此时，F2和F3的引用计数值分别是\pp 
+
+\begin{choices}
+  \item  0，1
+  \item  1，1
+  \item  1，2
+  \item  2，1
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+(2010)设置当前工作目录的主要目的是\pp 
+
+\begin{choices}
+  \item  节省外存空间
+  \item  节省内存空间
+  \item  加快文件的检索速度
+  \item  加快文件的读/写速度
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2017)若文件f1的硬链接为f2，两个进程分别打开f1和f2，获得对应的文件描述符为fd1和fd2，则下列叙述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  f1和f2的读写指针位置保持相同 
+  \item f1和f2共享同一个内存索引结点 
+  \item fd1和fd2分别指向各自的用户打开文件表中的一项 
+\end{choices}
+\begin{choices}
+  \item  仅 III
+  \item  仅 II, III
+  \item  仅 I, II
+  \item  I, II和 III
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2021)若目录dir下有文件file1，则为删除该文件内核不必完成的工作是\pp 
+
+\begin{choices}
+  \item  删除file1的快捷方式
+  \item  释放file1的文件控制块
+  \item  释放file1占用的磁盘空间
+  \item  删除目录dir中与file1对应的目录项
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  (2016)某磁盘文件系统使用链接分配方式组织文件，簇大小为 4KB。目录文件的每个目录项包括文件名和文件的第一个簇号，其他簇号存放在文件分配表 FAT 中。
+
+\begin{multifigures}
+\item \includegraphics[width=0.3\textwidth]{pics/p4.2.19.png}
+\item \begin{tblr}{
+hlines,
+vlines,
+colspec = {c c}
+}
+文件名&簇号 \\
+dir&1 \\
+dir1&48 \\
+file1&100、106、108 \\
+file2&200、201、202
+\end{tblr}
+\end{multifigures}
+
+(1) 假定目录树如上图所示, 各文件占用的簇号及顺序如上表所示, 其中 dir, dir1 是目录, file1, file2 是用户文件。请给出所有目录文件的内容。
+
+(2) 若 FAT 的每个表项仅存放簇号, 占 2 个字节, 则 FAT 的最大长度为多少字节? 该文件系统支持的文件长度最大是多少?
+
+(3) 系统通过目录文件和 FAT 实现对文件的按名存取, 说明 file1 的 106, 108 两个簇号分别存放在 FAT 的哪个项中。
+
+(4) 假设仅 FAT 和 dir 目录文件已读入内存, 若需将文件 dir/dir1/file1 的第 5000 个字节读入内存, 则要访问哪几个簇?
+\end{question}
+\vfill
+
+\newpage

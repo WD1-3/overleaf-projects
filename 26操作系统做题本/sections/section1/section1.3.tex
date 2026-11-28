@@ -1,0 +1,504 @@
+\section{程序的运行环境}
+
+% 1
+\begin{question}[index=1]
+  下列说法中,正确的是\pp
+
+  I. 使用read系统调用读取文件不需要文件名
+
+II. 用户模式下不可以执行I/O指令
+
+III. 中断过程中不需要硬件的参与
+
+IV. 采用多道程序设计技术可以提高系统交互能力
+
+  \begin{choices}
+    \item  仅I、II
+    \item  仅II、III
+    \item  II、IV
+    \item  II、III和IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  操作系统必须提供的功能是\pp
+
+  \begin{choices}
+    \item  程序编译
+    \item  中断处理
+    \item  图形用户界面
+    \item  虚拟内存管理
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   用户程序执行时, 使模式切换的原因不可能是\pp
+
+  \begin{choices}
+    \item  出现中断事件
+    \item  发生异常
+    \item  执行系统调用
+    \item  程序内跳转
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   如果 CPU 取出一条指令后拒绝执行, 并形成“非法操作”时间, 可能的原因是\pp
+
+  I. 从应用程序中取到了特权指令
+
+II. 从编译程序中取到了特权指令
+
+III. 用户态取到了“启动 I/O”指令
+
+IV. 内核态取到了“启动 I/O”指令
+
+  \begin{choices}
+    \item  I、II 和 III
+    \item  I、III 和 IV
+    \item  I、II 和 IV
+    \item  II、III 和 IV
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   下列选项中, 可以执行特权指令的是\pp
+
+  \begin{choices}
+    \item  普通用户程序
+    \item  设备驱动程序
+    \item  动态库函数
+    \item  管理员用户程序
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   下列选项中, 必须在 CPU 内核态下运行的程序是\pp
+
+  \begin{choices}
+    \item  虚拟机
+    \item  网络浏览器
+    \item  中断处理程序
+    \item  库函数
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   操作系统中, 存在用户态和内核态之间的相互转换。下列选项中, 不能引起用户态到内核态的转换的是\pp
+
+  \begin{choices}
+    \item  read 函数调用
+    \item  read 系统调用
+    \item  网络数据包到达
+    \item  缺页异常
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   操作系统中某些操作需要使用特权指令完成。下列操作中不需要使用特权指令的是\pp
+
+  \begin{choices}
+    \item  设置时钟初值
+    \item  关中断
+    \item  修改界地址寄存器
+    \item  触发访管指令
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   时钟中断事件属于\pp
+
+  \begin{choices}
+    \item  自愿性中断事件
+    \item  程序性中断事件
+    \item  I/O 中断事件
+    \item  外部中断事件
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   下列关于 (外) 中断和异常的描述, 正确的是\pp
+
+  \begin{choices}
+    \item  异常可被屏蔽
+    \item  (外) 中断又称同步中断
+    \item  访管中断是异常的一种
+    \item  异常又称内中断, 或异步中断
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   用户程序在用户态下要使用系统调用命令引起的中断属于\pp
+
+  \begin{choices}
+    \item  可屏蔽中断
+    \item  外部中断
+    \item  访管中断
+    \item  硬件故障
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   CPU 执行两类指令——特权指令和非特权指令，下列选项中可以使用特权指令的是\pp
+
+  \begin{choices}
+    \item  普通用户
+    \item  操作系统
+    \item  用户程序
+    \item  超级用户
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   操作系统由多个功能模块组成。下列选项中，不需要硬件支持的是\pp
+
+  \begin{choices}
+    \item  地址转换
+    \item  进程调度
+    \item  中断处理
+    \item  设备驱动
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   下列指令中，只能在内核态执行的是\pp
+
+  \begin{choices}
+    \item  读时钟指令
+    \item  I/O 指令
+    \item  加法指令
+    \item  陷入指令
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   下列指令中，只能在内核态执行的是\pp
+
+  \begin{choices}
+    \item  跳转指令
+    \item  取数指令
+    \item  寄存器清零
+    \item  清理内存指令
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   当操作系统处于内核态时，可以执行的指令是\pp
+
+  \begin{choices}
+    \item  只有特权指令
+    \item  只有非特权指令
+    \item  只有陷入指令
+    \item  除了陷入指令之外的所有指令
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   发生中断后，进入中断处理的程序属于\pp
+
+  \begin{choices}
+    \item  用户程序
+    \item  操作系统程序
+    \item  可能是应用程序，也可能是操作系统程序
+    \item  既不是应用程序，也不是操作系统程序
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   下面关于 UNIX 系统中用户接口的描述正确的是\pp
+
+  \begin{choices}
+    \item  shell命令是用户与UNIX系统的接口
+    \item  终端用户可以直接使用系统调用取得操作系统服务
+    \item  终端用户通过trap指令可以取得UNIX系统的服务
+    \item  用户程序通过shell命令使用系统，终端用户通过系统调用使用系统
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   用户程序在读取文本文件时，使用的操作系统提供的接口是\pp
+
+  \begin{choices}
+    \item  图形用户接口
+    \item  系统调用
+    \item  库函数
+    \item  应用程序
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   下列关于系统调用的说法中，正确的是\pp
+
+  I. 系统调用是操作系统向用户程序提供的接口
+
+II. 系统调用命令经过编译后，形成若干参数和屏蔽中断指令
+
+III. 执行陷入指令前，要传入系统调用参数
+
+IV. 用户模式下不可以执行系统调用命令
+
+  \begin{choices}
+    \item  仅I、II
+    \item  仅II、III
+    \item  II、IV
+    \item  I、III和IV
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+   在程序运行前，先将一个程序的所有模块以及所需要的库函数链接成一个完整的装配模块。这种链接程序的链接与装入方式称为\pp
+
+  \begin{choices}
+    \item  静态链接
+    \item  装入时动态链接
+    \item  可重定位链接
+    \item  运行时动态链接
+  \end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+   多道程序设计中，中断的作用是什么？
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  (2009)下列选项中，能引起外部中断的事件是\pp
+
+  \begin{choices}
+    \item  键盘输入
+    \item  除数为 0
+    \item  浮点运算下溢
+    \item  访存缺页
+  \end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  (2010)下列选项中，操作系统提供给应用程序的接口是\pp
+
+  \begin{choices}
+    \item  系统调用
+    \item  中断
+    \item  库函数
+    \item  原语
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  (2011)下列选项中，在用户态执行的是\pp
+
+  \begin{choices}
+    \item  命令解释程序
+    \item  缺页处理程序
+    \item  进程调度程序
+    \item  时钟中断处理程序
+  \end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+  (2012)下列选项中，不可能在用户态发生的事件是\pp
+
+  \begin{choices}
+    \item  系统调用
+    \item  外部中断
+    \item  进程切换
+    \item  缺页
+  \end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+  (2012)中断处理和子程序调用都需要压栈以保护现场，中断处理一定会保存而子程序调用不需要保存其内容的是\pp
+
+  \begin{choices}
+    \item  程序计数器
+    \item  程序状态字寄存器
+    \item  通用数据寄存器
+    \item  通用地址寄存器
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+  (2013)下列选项中，会导致用户进程从用户态切换到内核态的操作是\pp
+\begin{choices}[label = \Roman*]
+  \item 整数除以零
+  \item sin() 函数调用
+  \item read 系统调用
+\end{choices}
+
+  \begin{choices}
+    \item  仅 I、II
+    \item  仅 I、III
+    \item  仅 II、III
+    \item  I、II 和 III
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+  (2014)下列指令中，不能在用户态执行的是\pp
+
+  \begin{choices}
+    \item  trap 指令
+    \item  跳转指令
+    \item  压栈指令
+    \item  关中断指令
+  \end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  (2015)处理外部中断时，应该由操作系统保存的是\pp
+
+  \begin{choices}
+    \item  程序计数器 (PC) 的内容
+    \item  通用寄存器的内容
+    \item  快表 (TLB) 中的内容
+    \item  Cache 中的内容
+  \end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+  (2015)假定下列指令已装入指令寄存器，则执行时不可能导致 CPU 从用户态变为内核态 (系统态) 的是\pp
+
+  \begin{choices}
+    \item  DIV R0, R1;   (R0)/(R1)→R0
+    \item  INT n;         产生软中断
+    \item  NOT R0;        寄存器 R0 的内容取非
+    \item  MOV R0, addr; 把地址 addr 处的内存数据放入寄存器 R0 中
+  \end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+  (2017)执行系统调用的过程包括如下主要操作
+  (1) 返回用户态 \quad\quad (2) 执行陷入 (trap) 指令 \quad\quad(3) 传递系统调用参数\quad\quad (4) 执行相应的服务程序
+  
+正确的执行顺序是：
+  \begin{choices}
+  \item  (2)→(3)→(1)→(4)
+    \item  (2)→(4)→(3)→(1)
+    \item  (3)→(2)→(4)→(1)
+    \item  (3)→(4)→(2)→(1)
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+
+% 33
+\begin{question}
+  (2018)定时器产生时钟中断后，由时钟中断服务程序更新的部分内容是\pp
+\begin{choices}[label = \Roman*]
+  \item  内核中时钟变量的值
+  \item 当前进程占用 CPU 的时间
+  \item 当前进程在时间片内的剩余执行时间
+\end{choices}
+
+  \begin{choices}
+    \item  仅 I、II
+    \item  仅 II、III
+    \item  仅 I、III
+    \item  I、II 和 III
+  \end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+  (2019)下列关于系统调用的叙述中，正确的是\pp
+
+  I. 在执行系统调用服务程序的过程中，CPU 处于内核态
+
+II. 操作系统通过提供系统调用避免用户程序直接访问外设
+
+III. 不同的操作系统为应用程序提供了统一的系统调用接口
+
+IV. 系统调用是操作系统内核为应用程序提供服务的接口
+
+  \begin{choices}
+    \item  仅 I、IV
+    \item  仅 II、III
+    \item  仅 I、II 和 IV
+    \item  I、III 和 IV
+  \end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+  (2021)下列指令中，只能在内核态执行的是\pp
+
+  \begin{choices}
+    \item  trap 指令
+    \item  I/O 指令
+    \item  数据传送指令
+    \item  设置断点指令
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

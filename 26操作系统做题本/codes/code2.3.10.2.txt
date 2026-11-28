@@ -1,0 +1,11 @@
+P1() {
+    do {
+        flag[1] = 1;
+        (2);
+        while(flag[0]&&(turn == 0))
+            skip;
+        临界区;
+        flag[1] = 0;
+        其余代码;
+    } while(1);
+};

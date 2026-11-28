@@ -1,0 +1,6 @@
+for (i = 0; i <= 9; i++) {
+    temp = 1;
+    for( j = 0; j <= i; j++)
+        temp *= a[j];
+    sum += temp;
+}

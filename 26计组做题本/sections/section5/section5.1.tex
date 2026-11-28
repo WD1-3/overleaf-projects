@@ -1,0 +1,209 @@
+\chapter{中央处理器(CPU)}
+
+\section{CPU的功能和基本结构}
+% 1
+\begin{question}[index=1]
+在CPU中，以下部件，不属于控制器的是\pp 
+
+\begin{choices}
+  \item  时序电路
+  \item  存储器数据寄存器
+  \item  程序状态字寄存器
+  \item  程序计数器
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+在CPU中，\pp 可用于传送和暂存用户数据，为ALU执行算术逻辑运算提供工作区
+
+\begin{choices}
+  \item  程序计数器
+  \item  累加寄存器
+  \item  程序状态字寄存器
+  \item  地址寄存器
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+CPU 内部, 多个部件如果要共享 1 条总线, 则每个器件与总线之间需要设置 1 个常用的器件, CPU 控制该器件的状态, 实现某个部件与总线的连接或断开。该常用的器件是\pp 
+
+\begin{choices}
+  \item 触发器
+  \item 多路选择器
+  \item 三态门
+  \item 分线器
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+转移指令的主要操作是\pp 
+
+\begin{choices}
+  \item  改变地址缓存器的值
+  \item  改变程序计数器的值
+  \item  改变堆栈指针的值
+  \item  改变指令寄存器的值
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+某机的机器字长为32位，存储器按字编址，读取一条双字长指令后，PC值应自动加\pp 
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  4
+  \item  8
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+在某计算机系统中，已知A为累加器，SP为堆栈指示器，Msp为SP指示的栈顶单元，如果进栈操作的顺序是(A)→Msp，(SP)+1→SP，那么出栈操作的顺序应为\pp 
+
+\begin{choices}
+  \item  (Msp)→A, (SP) $-$ 1→SP
+  \item  (Msp)→A, (SP) + 1→SP
+  \item  (SP) $-$ 1→SP, (Msp)→A
+  \item  (SP) + 1→SP, (Msp)→A
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+已知某计算机为定点整数计算机，其中中央处理器的通用寄存器为16位，若（R0）=FFF9H，则 有如下结论\pp 
+
+\begin{choices}
+  \item  中央处理机的位数为16位；寄存器R0的真值为65529
+  \item  中央处理机的位数为16位；寄存器R0的真值无法确定
+  \item  中央处理机的位数为16位；寄存器R0的真值为-7
+  \item  中央处理机的位数无法确定；寄存器R0的真值为-7
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+用以指定待执行指令所在地址的是\pp 
+
+\begin{choices}
+  \item  PC
+  \item  IR
+  \item  SP
+  \item  PSW
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+当执行一条指令时, 先把它从指令 Cache 存储器读出, 然后再传送至\pp 
+
+\begin{choices}
+  \item  IR寄存器
+  \item  AC寄存器
+  \item  PC寄存器
+  \item  SP寄存器
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+程序计数器 PC 的位数决定了\pp 
+
+\begin{choices}
+  \item  机器字长
+  \item  可寻址的最大内存空间
+  \item  指令字长
+  \item  数据总线的宽度
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  标志寄存器中通常的标志位有：OF、ZF、CF、SF、IF。请回答下列问题：
+
+(1) OF、ZF、CF、SF、IF各代表什么含义?
+
+(2) 当执行2个数的加法操作时，CF的含义是什么？当执行2个数的减法操作时，CF的含义又 是什么？减法运算后的CF的值与加法运算后CF值有什么关系?
+
+(3) CMP R1，R2的功能是用R1减去R2，根据结果设置标志位，不保存结果。假定R1的内容 为78H，R2的内容为89H，则该指令运行后，标志位OF、ZF、CF、SF分别是多少？
+\end{question}
+\vfill\vfill
+
+% 12
+\begin{question}
+(2010)下列寄存器中，汇编语言程序员可见的是\pp 
+
+\begin{choices}
+  \item  存储器地址寄存器（MAR）
+  \item  程序计数器（PC）
+  \item  存储器数据寄存器（MDR）
+  \item  指令寄存器（IR）
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+(2016)某计算机主存空间为4GB，字长为32位，按字节编址，采用32位定长指令字格式。若 指令按字边界对齐存放，则程序计数器（PC）和指令寄存器（IR）的位数至少分别是\pp 
+
+\begin{choices}
+  \item  30、30
+  \item  30、32
+  \item  32、30
+  \item  32、32
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+(2019)下列有关处理器时钟脉冲信号的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  时钟脉冲信号由机器脉冲源发出的脉冲信号经整形和分频后形成
+  \item  时钟脉冲信号的宽度称为时钟周期，时钟周期的倒数为机器主频
+  \item  时钟周期以相邻状态单元间组合逻辑电路的最大延迟为基准确定
+  \item  处理器总是在每来一个时钟脉冲信号时就开始执行一条新的指令
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+(2021)下列寄存器中，汇编语言程序员可见的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  指令寄存器 
+  \item  微指令寄存器 
+  \item  基址寄存器 
+  \item  标志/状态寄存器 
+\end{choices}
+\begin{choices}
+  \item  仅 I、II
+  \item  仅 I、IV
+  \item  仅 II、IV
+  \item  仅 III、IV
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

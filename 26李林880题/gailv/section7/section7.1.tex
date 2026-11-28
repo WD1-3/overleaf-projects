@@ -1,0 +1,219 @@
+\section{参数估计}
+
+\subsection{基础题}
+
+% 1
+\begin{question}[index=1]
+  设总体$X$与$Y$均服从$N(\mu,\sigma^{2})$,从总体$X$与$Y$中抽取容量均为$n$的两组相互独立的简单随机样本,其样本方差分别为$S_{X}^{2}$与$S_{Y}^{2}$.若$Z=aS_{X}^{2}+bS_{Y}^{2}$是$\sigma^{2}$的无偏估计量,当$DZ$达到最小时,$a=$\blankline,$b=$\blankline
+\end{question}
+\vfill
+
+% 1
+\begin{question}[index=1]
+  设总体$X$的概率分布为
+\begin{center}
+    \begin{tblr}{width=0.3\textwidth,colspec={|X|X|},hlines,vlines}
+  $X$ & 1 & 2 & 3 \\
+  $p$ & $\theta^2$  & $2\theta(1-\theta)$ & $(1-\theta)^2$
+  \end{tblr}
+\end{center}
+  
+  已知容量为3的样本值为$x_{1}=1$,$x_{2}=2$,$x_{3}=1$,求$\theta$的矩估计值和最大似然估计值.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设总体$X$的概率密度为$f(x;\lambda)=\begin{cases}-\lambda^x\ln\lambda,\  & x\geq0,\\0, &x<0\end{cases}$($0<\lambda<1$),$(X_1,X_2,\cdots,X_n)$为总体$X$的简单随机样本,求$\lambda$的矩估计量.
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+  设总体$X$的概率密度为$f(x;\theta)=\begin{cases}\sqrt{\theta}\cdot x^{\sqrt{\theta}-1},&0\leqslant x\leqslant1,\\0, & \text{其他}\end{cases}$其中$\theta>0$为未知参数,$(x_1,x_2,\cdots,x_n)$为$X$的简单随机样本值.求:
+
+(I) $θ$ 的矩估计值;
+
+(II) $θ$ 的最大似然估计值.  
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  设$X_{1},X_{2},\cdots,X_{n}$是来自总体$X$的简单随机样本,$X$的概率密度为$f ( x ) = \frac { 1 } { 2 \theta } \mathrm { e } ^{- \frac { | x |} { \theta } } , - \infty < x < + \infty , \theta > 0 .$求参数 $\theta$ 的矩估计量 $\hat{\theta}$ 及 $E(\hat{\theta}^{2})$.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  设总体$X$的概率密度为$f(x;\theta)=\begin{cases}\frac{1}{\theta}, & 0\leqslant x\leqslant\theta,\\0, & \text{其他}\end{cases}$其中$\theta>0$为未知参数,$(X_1,X_2,\cdots,X_n)$为$X$的简单随机样本.求:
+
+(I) $\theta$ 的最大似然估计量 $\hat{\theta}$;  
+
+(II) $E\hat{\theta}$ 和 $D\hat{\theta}$.  
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  某射击进行独立重复射击,每次击中目标的概率为$p>0$,设他在第$X$次射击时首次击中目标,以$X$为总体,$(X_1,X_2,\cdots,X_n)$为$X$的简单随机样本.求:
+
+(I) $X$ 的概率分布;
+
+(II) 参数 $p$ 的矩估计量和最大似然估计量.  
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设$(X_1,X_2,\cdots,X_{10})$为总体$X\sim* N(0,\sigma^2)$的简单随机样本,$\sigma>0$为未知参数.
+
+(I) 求 $\sigma^{2}$ 的最大似然估计量 $\hat{\sigma^2}$;  
+
+(II)若记$U=\sum_{i=1}^{6}X_{i},V=\sum_{i=5}^{10}X_{i}$,利用最大似然估计量$\hat{\sigma^2}$,求相关系数$\rho_{UV}$.  
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设总体$X$的概率密度为$f(x)=\begin{cases}\frac{1}{\sqrt{2\pi}x}\eu^{\frac{(\ln x-\mu)^2}{2}}&x>0,\\0,&x\leq0\end{cases}$,$(X_1,X_2,\cdots,X_n)$为总体$X$的简单随机样本.
+
+(I)求$\mu$的最大似然估计量$\hat{\mu}$;  
+
+(II) 记 $Y=\ln X$, 求 $Y$ 的分布函数和 $E\hat{\mu}$.  
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  设$X_{1}, X_{2}, \cdots, X_{n}$为来自总体$X$的简单随机样本,$EX=\mu$, $DX=\sigma^{2}$,若$\hat{\theta}=k\sum_{i=1}^{n-1}(X_{i+1}-X_{i})^{2}$为$\sigma^{2}$的无偏估计量,求$k$的值.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  设总体$X$的概率密度为$f(x;\theta)=\begin{cases}\frac{3x^{2}}{\theta^{3}},&0\leqslant x\leqslant\theta,\\0,&\text{其他}\end{cases}$其他,$X$的简单随机样本,$\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_{i},Y_{n}=\max\{X_{1},X_{2},\cdots,X_{n}\}$,证明:$\frac{3n+1}{3n}Y_{n}$与$\frac{4}{3}\overline{X}$都是$\theta$的无偏估计量.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  设总体 $X \sim* B(1,p)$, 参数 $p \in \left[\frac{1}{4}, \frac{3}{4}\right]$, 样本容量为 1, 求 $p$ 的最大似然估计值.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  设总体$X$在$[\theta-\frac{1}{2},\theta+\frac{1}{2}]$上服从均匀分布,$\theta$为未知参数,$(X_1,X_2,\cdots,X_n)$为总体$X$的样本,求$\theta$的矩估计量$\hat{\theta}_1$和最大似然估计量$\hat{\theta}_2$.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  设总体$X$服从参数为$\lambda$的泊松分布,$(X_1,X_2,\cdots,X_n)$是总体$X$的样本,$\overline{X}$是样本均值,$S^2$是样本方差.
+
+(I) 对任意实数 $C$, 证明: 统计量 $T = \overline{CX} + (1 - C)S^2$ 是参数 $\lambda$ 的无偏估计;  
+
+(II) 求概率 $P\{X \geqslant 1\}$ 的最大似然估计量.  
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  设总体$X\sim* U(0,\theta)(\theta>0)$,$(X_1,X_2,\cdots,X_n)$为$X$的简单随机样本,$X_{(n)}=\max\{X_1,X_2,\cdots,X_n\}$.
+
+(I) 证明: $\hat{\theta}_{1}=2 \overline{X}, \hat{\theta}_{2}=\frac{n+1}{n} X_{(n)}$ 是 $\theta$ 的无偏估计;  
+
+(II)当$n\geqslant2$时，$\hat{\theta}_{1}$和$\hat{\theta}_{2}$哪一个有效?  
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  设总体$X\sim* N(\mu,\sigma^2)$,$\mu,\sigma^2$为未知参数,$(X_1,X_2,\cdots,X_n)$为总体$X$的简单随机样本值,求$\mu,\sigma^2$的最大似然估计量.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  设随机变量$X$的概率密度为$f(x)=\frac{1}{2}\mathrm{e}^{-|x-\mu|}$, $-\infty<x<+\infty$, $\mu$ 为未知参数, 由样本值:1 028, 968, 1 007, 求$\mu$的矩估计值和最大似然估计值.
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  设总体$X$的概率密度为$f ( x ; \lambda _ { 1 } , \lambda _ { 2 } ) = \frac { 1 } { \lambda _ { 2 } } \mathrm { e } ^{- \frac { x - \lambda _ { 1} } { \lambda _ { 2 } } } , \; - \infty < \lambda _ { 1 } < x < + \infty , \; \lambda _ { 2 } > 0 ,$ $(X_1, X_2, \cdots, X_n)$ 为 $X$ 的简单随机样本.
+
+(I)当$\lambda_{1}$已知时,求$\lambda_{2}$的矩估计量和最大似然估计量;  
+
+(II)求$\lambda_{1},\lambda_{2}$的矩估计量和最大似然估计量.  
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  设$T$是连续型随机变量,$P\{T\leqslant a\}=\theta$,$P\{T>b\}=\theta$,其中$\theta\in(0,\frac{1}{2})$,$a<b$.令$X = \left\{ \begin{array}{ll} { { - 1 , } } & { { T \leqslant a , } } \\{ { 1 , } } & { { T > a , } } \end{array} \right.  Y = \left\{ \begin{array}{ll} { { - 1 , } } & { { T \leqslant b , } } \\{ { 1 , } } & { { T > b . } } \end{array} \right.$
+
+(I)求$(X,Y)$的概率分布及$Z=X+Y$的概率分布;  
+
+(II)若$\theta$为未知参数,利用总体$Z$的样本值$-2,0,0,0,2,2$,求$\theta$的矩估计值与最大似然估计值
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  设二维随机变量$(X,Y)$的概率密度为$f ( x , y ) = \frac { 1 } { 2 \pi \sigma ^{2} } \mathrm { e } ^{- \frac { x ^ { 2} + y ^{2} } { 2 \sigma ^{2} } } ,  ( x , y ) \in \mathbf { R } ^{2} , \sigma > 0 .$记$Z=X^{2}+Y^{2}$.
+
+(I)求$Z$的概率密度$f_{Z}(z)$;
+
+(II)若$Z_{1},Z_{2},\cdots,Z_{n}$为来自总体$Z$的简单随机样本,求$\sigma^{2}$的最大似然估计量$\hat{\sigma^{2}}$,并证明$\hat{\sigma^{2}}$是$\sigma^{2}$的无偏估计量.
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  设随机变量$X$与$Y$相互独立,$X\sim* N(0,\sigma^{2})(\sigma>0)$,$Y$的分布律为$P\{Y=-1\}=P\{Y=1\}=\frac{1}{2}$,记$Z=XY,Z_{1},Z_{2},\cdots,Z_{n}$为来自总体$Z$的简单随机样本.
+
+(I)求$Z$的概率密度$f_{Z}(z)$;
+
+(II)求$\sigma^{2}$的最大似然估计量$ \hat{\sigma^{2}}$;
+
+(III)若$U=\sum_{i=1}^{n}a_{i}Z_{i}$,其中$a_{i}\geqslant0$,$\sum_{i=1}^{n}a_{i}=1$,求$DU$的最小值.  
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+  设0.50,1.25,0.80,2.00为来自总体$X$的简单随机样本值,$Y=\ln X$服从正态分布$N(\mu,1)$,已知$\Phi(1.96)=0.975$.求:
+
+(I) $EX$;
+
+(II) $μ$ 的置信度为 0.95 的置信区间;
+
+(III) $EX$ 的置信度为 0.95 的置信区间.  
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  设总体$X\sim* U(0,\theta)$,$\theta>0$,$X_1$,$X_2$,$\cdots$,$X_n$为来自总体$X$的简单随机样本,若$\theta$的最大似然估计量为$\hat{\theta}$.
+
+(I)求$E\hat{\theta}$和$D\hat{\theta}$;
+
+(II)证明,对任意$\varepsilon>0$,有$\lim_{n\to\infty}P\left\{|\hat{\theta}-\theta|\geq\varepsilon\right\}=0$;
+
+(III)若以$(\hat{\theta},a\hat{\theta})$($a>0$)作为$\theta$的置信区间,置信度为0.95,求$a$的值.  
+\end{question}
+\vfill
+\newpage
+

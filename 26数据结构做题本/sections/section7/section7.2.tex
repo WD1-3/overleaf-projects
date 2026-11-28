@@ -1,0 +1,195 @@
+\section{交换类排序}
+
+% 1
+\begin{question}[index=1]
+   对数据序列 {8, 9, 10, 4, 5, 6, 20, 1, 2} 采用冒泡排序 (从后向前次序进行, 要求升序), 需要进行的趟数至少是 \pp
+
+  \begin{choices}
+    \item  3
+    \item  4
+    \item  5
+    \item  6
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   在一次遍历比较序列中找最大值、最小值, 最大值放在最右端, 最小的放在最左端, 同样缩小范围再次比较, 放在次右端、次左端, 对数组 4, 7, 8, 3, 5, 6, 10, 9, 1, 2 进行双向起泡排序, 求排序趟数 \pp
+
+  \begin{choices}
+    \item  7
+    \item  6
+    \item  8
+    \item  9
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   一组记录的关键码为 (46, 79, 56, 38, 40, 84), 则利用快速排序的方法, 以第一个记录为基准, 从小到大得到的一次划分结果为 \pp
+
+  \begin{choices}
+    \item  (38, 40, 46, 56, 79, 84)
+    \item  (40, 38, 46, 79, 56, 84)
+    \item  (40, 38, 46, 56, 79, 84)
+    \item  (40, 38, 46, 84, 56, 79)
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   下列关于快速排序的说法中, 正确的是 \pp
+\begin{choices}[label = \Roman*]
+  \item 快速排序算法的平均时间复杂度为 O$(n\log_2 n)$
+  \item 快速排序是一个不稳定的排序算法
+  \item  快速排序算法的性能关键在于划分操作的好坏
+  \item 快速排序的空间复杂度平均为 O(1)
+\end{choices}
+  \begin{choices}
+    \item  I, II, III
+    \item  I, II, IV
+    \item  II, III
+    \item  I, III, IV
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   $n$ 个关键字进行快速排序, 最大递归深度为 , 最小递归深度为 \pp
+
+  \begin{choices}
+    \item  1
+    \item  $n$
+    \item  $\log_2 n$
+    \item  $n\log_2 n$
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   下列序列中, 可能是执行第一趟快速排序后所得的序列 \pp
+
+  \begin{choices}
+    \item  68, 11, 18, 69, 23, 93, 73
+    \item  93, 73, 68, 11, 69, 23, 18
+    \item  68, 73, 93, 11, 69, 23, 18
+    \item  68, 11, 69, 23, 18, 93, 73
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   快速排序在最坏情况下的时间复杂度与下列哪个算法最坏情况下的时间复杂度相同 \pp
+
+  \begin{choices}
+    \item  希尔排序
+    \item  堆排序
+    \item  冒泡排序
+    \item  基数排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   对下列关键字序列用快速排序法进行排序时，速度最快的情形是\pp
+
+  \begin{choices}
+    \item  21, 25, 5, 17, 9, 23, 30
+    \item  25, 23, 30, 17, 21, 5, 9
+    \item  21, 9, 17, 30, 25, 23, 5
+    \item  5, 9, 17, 21, 23, 25, 30
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   已知对于$n$个元素组成的线性表进行快速排序时，所需进行的比较次数与这$n$个元素的初始排序有关。问：
+
+(1)当$n=7$时，在最好情况下需进行多少次比较？请说明理由。
+
+(2)当$n=7$时，给出一个最好情况的初始排序的实例。
+
+(3)当$n=7$时，在最坏情况下需进行多少次比较？请说明理由。
+
+(4)当$n=7$时，给出一个最坏情况的初始排序的实例
+\end{question}
+\vfill\vfill\vfill\vfill
+
+% 10
+\begin{question}
+  (2010)用递归方式对顺序表进行快速排序。下列关于递归次数的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  递归次数与初始数据的排列次序无关
+    \item  每次划分后，先处理较长的分区可以减少递归次数
+    \item  每次划分后，先处理较短的分区可以减少递归次数
+    \item  递归次数与每次划分后得到的分区的处理顺序无关
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  (2011)为实现快速排序算法，待排序序列宜采用的存储方式是\pp
+
+  \begin{choices}
+    \item  顺序存储
+    \item  散列存储
+    \item  链式存储
+    \item  索引存储
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  (2014)下列选项中，不可能是快速排序第2趟排序结果的是\pp
+
+  \begin{choices}
+    \item  2, 3, 5, 4, 6, 7, 9
+    \item  2, 7, 5, 6, 4, 3, 9
+    \item  3, 2, 5, 4, 7, 6, 9
+    \item  4, 2, 3, 5, 7, 6, 9
+  \end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+  (2019)排序过程中，对尚未确定最终位置的所有元素进行一遍处理称为一“趟”。下列序列中，不可能是快速排序第二趟结果的是\pp
+
+  \begin{choices}
+    \item  5, 2, 16, 12, 28, 60, 32, 72
+    \item  2, 16, 5, 28, 12, 60, 32, 72
+    \item  2, 12, 16, 5, 28, 32, 72, 60
+    \item  5, 2, 12, 28, 16, 32, 72, 60
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  (2016)已知由 $n (n \geq 2)$ 个正整数构成的集合 $A = \{a_k | 0 \leq k < n\}$，将其划分为两个不相交的子集 $A_1$ 和 $A_2$，元素个数分别是 $n_1$ 和 $n_2$，$A_1$ 和 $A_2$ 中元素之和分别为 $S_1$ 和 $S_2$。设计一个尽可能高效的划分算法，满足 $|n_1 - n_2|$ 最小且 $|S_1 - S_2|$ 最大。要求：
+
+(1) 给出算法的基本设计思想；
+
+(2) 根据设计思想，采用 C 或 C++ 语言描述算法，关键之处给出注释；
+
+(3) 说明你所设计算法的时间复杂度和空间复杂度
+\end{question}
+\vfill
+
+\newpage

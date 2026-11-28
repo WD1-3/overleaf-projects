@@ -1,0 +1,7 @@
+int get_sum(int arr[N]) {
+    int i;
+    int sum = 0;
+    for(i = 0; i < N; i++)
+        sum += arr[i];
+    return sum;
+}

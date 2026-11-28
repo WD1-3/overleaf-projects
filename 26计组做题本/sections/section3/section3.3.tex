@@ -1,0 +1,269 @@
+\section{半导体随机存储器}
+% 1
+\begin{question}[index=1]
+关于半导体存储器的组织，以下选项中不正确的是\pp 
+
+\begin{choices}
+  \item  同一个存储器中，每个存储单元的宽度可以不同
+  \item  所谓“编址”是指给每个存储单元一个编号
+  \item  存储器的核心部分是存储阵列，由若干存储单元构成
+  \item  每个存储单元由若干个存储元件构成，每个存储元件存放一个0或1的比特位
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+某 1024K×32 位的存储器由若干片 128K×16 位的 SRAM 芯片构成, 每次读写 4 字节数据。若存储器按字节编址, 则该存储器的地址线和数据线分别有 \pp  条
+
+\begin{choices}
+  \item  20, 8
+  \item  22, 8
+  \item  20, 32
+  \item  22, 32
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+关于 SRAM 和 DRAM 的特点，以下选项不正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  SRAM 不需要刷新，而 DRAM 需要刷新，因此 DRAM 的功耗更高 
+  \item  DRAM 比 SRAM 集成度更高，因此读写速度也更快 
+  \item  SRAM 是易失性存储器，而 DRAM 是非易失性存储器 
+  \item  Cache 由 SRAM 构成，主存由 DRAM 构成 
+\end{choices}
+\begin{choices}
+  \item  II、III 和 IV
+  \item  I、III 和 IV
+  \item  I、II 和 III
+  \item  I、II、III 和 IV
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ DRAM 具有破坏性读出的特性，需要定时刷新，因此被称为动态随机存储器。以下选项中不正确的是\pp 
+
+\begin{choices}
+  \item  刷新是以行为单位的
+  \item  刷新是为了给 DRAM 存储单元中的存储电容重新充电
+  \item  刷新是通过对存储单元进行“读但不输出数据”，即“假读”的操作来实现的
+  \item  DRAM 内部设有专门的刷新电路，不会影响到 CPU 的正常访存
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+对于某存储芯片，假定动态刷新间隔为 2ms，读写周期和刷新周期均为 0.2μs，该芯片中包含 128 行，每个刷新周期可以完成 1 行存储单元的刷新，如果该芯片采用异步刷新方式工作，那么其读写周期和刷新周期可以安排为\pp 
+
+\begin{choices}
+  \item  3999 次读写周期后，安排一次刷新操作
+  \item  2000 次读写周期后，安排一次刷新操作
+  \item  128 次读写周期后，安排一次刷新操作
+  \item  64 次读写周期后，安排一次刷新操作
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+关于 RAM 和 ROM 芯片, 以下选项不正确的是\pp 
+
+\begin{choices}
+  \item  ROM 和 RAM 都采用随机访问方式进行读写
+  \item  RAM 是可读可写存储器，ROM 是只读存储器
+  \item  系统的主存由 RAM 和 ROM 组成
+  \item  系统的主存都用 DRAM 芯片实现
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+关于半导体存储器的特点，以下选项不正确的是\pp 
+
+\begin{choices}
+  \item  ROM 芯片采用随机存取方式进行读写
+  \item  ROM 芯片属于半导体随机存储器芯片
+  \item  SRAM 是半导体静态随机访问存储器，可用作 Cache 和 TLB
+  \item  DRAM 是半导体动态随机访问存储器，可用作主存
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下列存储芯片无法多次写入信息的是\pp 
+
+\begin{choices}
+  \item  RAM
+  \item  MROM
+  \item  FLASH
+  \item  EEPROM
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+以下对半导体存储器的叙述正确的是\pp 
+
+\begin{choices}
+  \item  Flash 存储器功耗低，集成度高，读写速度一样快，目前得到了广泛使用
+  \item  SRAM 是易失性半导体存储器，需要刷新，用作Cache
+  \item  DRAM 集成度高、功耗低，用作主存
+  \item  EEPROM 是一种需要通过紫外线擦除的存储器
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+下列关于存储器的叙述正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  动态存储器是利用电容电荷来存储信息的，需要周期性逐个刷新每一个存储单元 
+  \item  FLASH 具有不易失特性，所以它是ROM 且无法更新存储单元 
+  \item  DRAM 是动态存储器，采用随机存取方式，存取地址需分两次送入 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  I、II
+  \item  II、III
+  \item  III
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+ SRAM 芯片的引脚类型有电源线、接地端、地址线、数据线、片选线和读写控制线。求除去电 源和接地端外，一个容量为16K×8位的SRAM 芯片的引脚数量最少为\pp 条
+
+\begin{choices}
+  \item  22
+  \item  23
+  \item  24
+  \item  25
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+存储容量为 16K×4 位的 DRAM 芯片, 其地址引脚和数据引脚数各是\pp 
+
+\begin{choices}
+  \item  7, 1
+  \item  7, 4
+  \item  14, 1
+  \item  14, 4
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  一个8K×8位的存储器由1K×4位的DRAM芯片组成。该DRAM内部结构为64×64的形式， 若最大刷新间隔为2ms，存取周期为0.2μs，请回答以下问题：
+
+(1) 使用集中刷新方式时, 死时间率是多少?
+
+(2) 使用分散刷新方式时, 若刷新周期为 2μs, 则刷新完整一次 DRAM 的时间是多少?
+
+(3) 使用分散刷新和集中刷新相结合的方式时, 每相邻两行的刷新间隔为多少?
+\end{question}
+\vfill\vfill
+
+% 14
+\begin{question}
+(2010)下列有关RAM和ROM的叙述中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  RAM 是易失性存储器，ROM 是非易失性存储器 
+  \item RAM 和 ROM 都采用随机存取方式进行信息访问 
+  \item RAM 和 ROM 都可用作 Cache 
+  \item RAM 和 ROM 都需要进行刷新 
+\end{choices}
+\begin{choices}
+  \item  仅I和II
+  \item  仅II和III
+  \item  仅I、II和IV
+  \item  仅II、III和IV
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+(2011)下列各类存储器中，不采用随机存取方式的是\pp 
+
+\begin{choices}
+  \item  EPROM
+  \item  CD-ROM
+  \item  DRAM
+  \item  SRAM
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}
+(2012)下列关于闪存（Flash Memory）的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  信息可读可写，并且读、写速度一样快
+  \item  存储元由 MOS 管组成，是一种半导体存储器
+  \item  掉电后信息不丢失，是一种非易失性存储器
+  \item  采用随机访问方式，可替代计算机外部存储器
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2014)某容量为256MB的存储器由若干4M×8位的DRAM芯片构成，该DRAM芯片的地址引脚和数据引脚总数是\pp 
+
+\begin{choices}
+  \item  19
+  \item  22
+  \item  30
+  \item  36
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2015)下列存储器中，在工作期间需要周期性刷新的是\pp 
+
+\begin{choices}
+  \item  SRAM
+  \item  SDRAM
+  \item  ROM
+  \item  FLASH
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+(2018)假定DRAM 芯片中存储阵列的行数为r、列数为c，对于一个2K×1位的DRAM芯片， 为保证其地址引脚数最少，并尽量减少刷新开销，则r、c的取值分别是\pp 
+
+\begin{choices}
+  \item  2048、1
+  \item  64、32
+  \item  32、64
+  \item  1、2048
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

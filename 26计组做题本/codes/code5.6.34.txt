@@ -1,0 +1,4 @@
+I1: add s2, s1, s0 // R[s2]←R[s1]+R[s0]
+I2: load s3, 0(t2) // R[s3]←M[R[t2]+0]
+I3: add s2, s2, s3 // R[s2]←R[s2]+R[s3]
+I4: store s2, 0(t2) // M[R[t2]+0]←R[s2]

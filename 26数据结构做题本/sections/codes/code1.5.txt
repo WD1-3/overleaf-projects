@@ -1,0 +1,4 @@
+for (k =n-1; k >= l; --k)
+    for (t = 1; t < k; ++t)
+        if (A[t] > A[t+1])
+            swap(A[t],A[t+1])；//将A[t]和A[t+1]对换

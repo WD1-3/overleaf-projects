@@ -1,0 +1,4 @@
+int S(int n)
+{ return (n<=0)?0:s(n-1)+n; }
+void main()
+{ cout<<S(1); }

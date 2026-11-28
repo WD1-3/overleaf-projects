@@ -1,0 +1,136 @@
+\section{数组与矩阵压缩存储}
+
+% 1
+\begin{question}[index=1]
+   用足够容量的一维数组 $B$ 对 $n \times n$ 阶对称矩阵 $A$ 进行压缩存储，若 $B$ 中只存储对称矩阵 $A$ 的下三角元素，则 $A[i,j]$ $(i < j, 0 \leq i,j \leq n-1)$ 存储在 $B$ 中对应的元素为\pp
+
+  \begin{choices}
+    \item  $B[j * n/2 + i]$
+    \item  $B[i * (i+1)/2 + j]$
+    \item  $B[j * (j+1)/2 + i]$
+    \item  $B[i * n/2 + j]$
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   下三角矩阵 $A(n \times n)$ 按列优先顺序压缩在数组 $S[(n+1) * n/2]$ 中，若非零元素 $a_{ij}$ $(0 \leq i,j < n)$ 存放在 $S[k]$ 中，则 $i,j,k$ 的关系为\pp
+
+  \begin{choices}
+    \item  $k = i * n + j$
+    \item  $k = (2n - j + 1) * j/2 + i - 1$
+    \item  $k = (i + 1) * i/2 + j$
+    \item  $k = (2n - j + 1) * j/2 + i - j$
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   若将 $6 \times 6$ 的上三角矩阵 $A$（下标从 1 起）的上三角元素按行优先存储在一维数组 $b$ 中，且 $b[1] = A_{11}$，那么 $A_{35}$ 在 $b$ 的下标是\pp
+
+  \begin{choices}
+    \item  12
+    \item  13
+    \item  14
+    \item  15
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   稀疏矩阵的压缩存储缺点在于\pp
+
+  \begin{choices}
+    \item  无法得到矩阵的维数信息
+    \item  无法根据行列号查找矩阵元素
+    \item  无法随机存取
+    \item  使矩阵的逻辑关系变得更复杂
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   若以行优先顺序存储三维数组 $A[80][20][40]$，其中元素 $A[0][0][0]$ 所在地址为 0，且每个元素占 4 个存储单元，则 $A[20][10][30]$ 的地址为\pp
+
+  \begin{choices}
+    \item  65720
+    \item  65724
+    \item  65716
+    \item  65728
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  (2016)有一个100阶的三对角矩阵$M$，其元素$m_{i,j}(1\leqslant i\leqslant 100,1\leqslant j\leqslant 100)$按行优先次序压缩存入下标从0开始的一维数组$N$中。元素$m_{30,30}$在$N$中的下标是\pp
+
+  \begin{choices}
+    \item  86
+    \item  87
+    \item  88
+    \item  89
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+  (2017)适用于压缩存储稀疏矩阵的两种存储结构是\pp
+
+  \begin{choices}
+    \item  三元组表和十字链表
+    \item  三元组表和邻接矩阵
+    \item  十字链表和二叉链表
+    \item  邻接矩阵和十字链表
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+  (2018)设有一个12×12的对称矩阵$M$，将其上三角部分的元素$m_{i,j}(1\leqslant i\leqslant j\leqslant 12)$按行优先存入C语言的一维数组$N$中，元素$m_{6,6}$在$N$中的下标是\pp
+
+  \begin{choices}
+    \item  50
+    \item  51
+    \item  55
+    \item  66
+  \end{choices}
+\end{question}
+\vfill
+
+
+% 9
+\begin{question}
+  (2020)将一个10×10对称矩阵$M$的上三角部分的元素$m_{i,j}(1\leqslant i\leqslant j\leqslant 10)$按列优先存入C语言的一维数组$N$中，元素$m_{7,2}$在$N$中的下标是\pp
+
+  \begin{choices}
+    \item  15
+    \item  16
+    \item  22
+    \item  23
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  (2021)已知二维数组$A$按行优先方法存储，每个元素占用1个存储单元，若元素$A[0][0]$的存储地址为100，$A[3][3]$的存储地址为220，则元素$A[5][5]$的存储地址是\pp
+
+  \begin{choices}
+    \item  295
+    \item  300
+    \item  301
+    \item  306
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

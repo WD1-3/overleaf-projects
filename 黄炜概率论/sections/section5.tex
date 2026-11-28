@@ -1,0 +1,156 @@
+\section{大数定律及中心极限定理}
+\subsection{A类}
+
+% 1
+\begin{question}[index=1,label=A\arabic*]
+   设 $X_{1}, X_{2}, \cdots, X_{n}, \cdots$ 相互独立, 均服从参数为 2 的指数分布. 问当 $n \rightarrow +\infty$ 时, $\frac{1}{n} \sum_{i=1}^{n} X_{i}^{2}$ 依概率收敛于何值?
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=A\arabic*]
+   设随机变量序列 $\{X_{n}, n \geqslant 1\}$, 当 $n \rightarrow +\infty$ 时, $X_{n}$ 依概率收敛于 3. 问当 $n \rightarrow +\infty$ 时, 下列随机变量序列依概率收敛于何值:
+
+(1) $X_{n}^{2}$;
+
+(2) $2X_{n}-3$.
+\end{question}
+\vfill
+
+% 3
+\begin{question}[label=A\arabic*]
+   设 $X_1$ 与 $X_2$ 相互独立, 均值都为 2, 方差都为 4, 用切比雪夫不等式求 $P\{ |X_1 - X_2| \geqslant 4 \}$ 的上界.
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}[label=A\arabic*]
+   设 $X_{1}, X_{2}, \cdots, X_{315}$ 独立同分布, $X_{1}$ 的密度函数为$f ( x ) = \left\{ \begin{array}{ll} { { \frac { 2 } { 3 } x , } } & { { 1 < x < 2 , } } \\{ { 0 , } } & { { \text{其他} } } \end{array} \right.$.$Y$ 表示 $\{X_{i}<1.5\}$ $(i=1,2,\cdots,315)$ 出现的个数, 求 $P\{Y<140\}$ 的近似值.
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=A\arabic*]
+设$X_{1}$,$X_{2}$,$\cdot\cdot\cdot$,$X_{240}$独立同分布,$P(X_{1}=-2)=0.3$,$P(X_{1}=0)=0.4$,$P(X_{1}=2)=0.3$.令$Y=X_{1}+X_{2}+\cdot\cdot\cdot+X_{240}$,求$P(|Y|>24)$的近似值.
+\end{question}
+\vfill
+\newpage
+
+\subsection{B类}
+
+% 1
+\begin{question}[index=1,label=B\arabic*]
+   某种类的昆虫每周产卵数为随机变量 $X$ (以个计), 若已知其平均周产卵数为 36 个.
+
+(1) 用马尔可夫不等式求一周内该昆虫产卵数不少于 50 个的概率的上界;
+
+(2)若又已知该昆虫每周产卵数的标准差为 2 个,用切比雪夫不等式求一周内产卵数在 (32,40) 内的概率的下界.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=B\arabic*]
+   一种遗传病的隔代发病率为 10\%, 在得病家庭中选取 500 户进行研究, 试用切比雪夫不等式估计这 500 户中隔代发病的比例与发病率之差的绝对值小于 5\% 的概率下界.
+\end{question}
+\vfill
+
+% 3
+\begin{question}[label=B\arabic*]
+   设随机变量 $X_{i}$ 的密度函数$f _ { i } ( x ) = \left\{ \begin{array}{ll} { \frac { i | x | ^{i - 1} } { 2 } , } & { | x | \leqslant 1 , } \\{ 0 , } & { \text{其他} , } \end{array} \right.  i = 1 , 2 , \cdots , n .$且 $X_{1}, X_{2}, \cdots, X_{n}$ 相互独立. 令 $Y_{n} = X_{1}X_{2} \cdots X_{n}$, 用切比雪夫不等式求使 $P\left\{ |Y_{n}| \geqslant \frac{1}{2} \right\} \leqslant \frac{1}{9}$ 成立的最小的 $n$.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}[label=B\arabic*]
+   设随机变量序列 $\{X_{n}, n \geqslant 1\}$ 独立同分布, 都服从 $U(0, a)$, 其中 $a > 0$. 令 $X_{(n)} = \max _{1 \leqslant i \leqslant n} X_{i}$, 证明: $X_{(n)} \xrightarrow{P} a$, $n \rightarrow +\infty$.
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=B\arabic*]
+   设随机变量序列 $\{X_i, i \geqslant 1\}$ 独立同分布, 数学期望与方差均存在, 证明:$\frac { 2 } { n ( n + 1 ) } \sum _ { i = 1 } ^{n} i \cdot X _ { i } \; \; \stackrel { P } { \longrightarrow } \; E ( X _ { 1 } ) ,  n \rightarrow + \infty .$
+\end{question}
+\vfill
+\newpage
+
+% 6
+\begin{question}[label=B\arabic*]
+   设 $\{X_{i}, i \geqslant 1\}$ 为独立同分布的正态随机变量序列, 若 $X_{1} \sim* N(\mu, \sigma^{2})$, 其中 $\sigma > 0$. 问以下的随机变量序列当 $n \rightarrow +\infty$ 时依概率收敛吗? 若收敛, 请给出收敛的极限值, 否则请说明理由:
+
+\begin{mcol}
+(1) $\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}$;
+\end{mcol}
+\hfill
+\begin{mcol}
+(2) $\frac{1}{n}\sum_{i=1}^{n}(X_{i}-\mu)^{2}$;    
+\end{mcol}
+\vfill
+
+\begin{mcol}
+(3) $\frac{X_{1}+X_{2}+\cdots+X_{n}}{X_{1}^{2}+X_{2}^{2}+\cdots+X_{n}^{2}}$;
+\end{mcol}
+\hfill
+\begin{mcol}
+(4) $\frac{X_{1}+X_{2}+\cdots+X_{n}}{\sqrt{n\displaystyle\sum_{i=1}^{n}(X_{i}-\mu)^{2}}}$.
+\end{mcol}
+\end{question}
+\vfill
+
+% 7
+\begin{question}[label=B\arabic*]
+   设随机变量序列 $\{X_i, i \geqslant 1\}$ 独立同分布, 都服从期望为 $\frac{1}{\lambda}$ 的指数分布, 其中 $\lambda > 0$.
+
+(1) 若对任意的 $\varepsilon > 0$, 均有
+$$
+\lim_{ n \to + \infty } P \left\{ \left| { \frac { X _ { 1 } ^{2} + X _ { 2 } ^{2} + \cdots + X _ { n } ^{2} } { n } } - a \right| < \varepsilon \right\} = 1
+$$
+
+成立, 求 $a$;
+
+(2) 给出 $\frac{1}{50} \sum_{i=1}^{100} X_{i}$ 的近似分布;
+
+(3) 求 $P\left\{\frac{1}{100}\sum_{i=1}^{100}X_{i}^{2}\leqslant\frac{2}{\lambda^{2}}\right\}$ 的近似值.
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}[label=B\arabic*]
+   抛掷一枚硬币 10 000 次, 出现了 5 325 次 “正面”, 是否可以断言此硬币是不均匀的?
+\end{question}
+\vfill
+
+% 9
+\begin{question}[label=B\arabic*]
+   设随机变量 $X$ 服从辛普森 (Simpson) 分布 (亦称三角分布),密度函数为
+$$
+f(x) = \left\{ \begin{array}{ll} { x , } & { 0 \leqslant x < 1 , } \\{ 2 - x , } & { 1 \leqslant x < 2 , } \\{ 0 , } & { \text{其他} } \end{array} \right.
+$$
+
+(1) 对 $X$ 进行 100 次独立观察, 事件 $\{0.95 < X < 1.05\}$ 出现的次数记为 $Y$, 试用三种方法 $(Y$ 的精确分布、用泊松分布来作为 $Y$ 的近似分布、中心极限定理) 分别求 $P\{Y > 2\}$;
+
+(2) 要保证至少有 95\% 的把握使事件 $\left\{\frac{1}{2}<X<\frac{3}{2}\right\}$ 出现的次数不少于 80, 问至少需要进行多少次观察?
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}[label=B\arabic*]
+   某企业庆祝百年华诞, 邀请了一些社会名流及企业的相关人士来参加庆典, 被邀请人独自一人或携伴 (一位同伴) 出席, 也有可能因故缺席, 这三种情况出现的概率分别为 0.3, 0.5, 0.2. 若此次庆典事先发出了 800 份邀请函, 若每位被邀请人参加庆典的行为相互独立, 问有超过千人出席该庆典的可能性有多大?
+\end{question}
+\vfill
+
+% 11
+\begin{question}[label=B\arabic*]
+   某次 “知识竞赛” 规则如下: 参赛选手最多可抽取 3 个相互独立的问题一一回答: 如果答错就被淘汰, 进而失去回答下一题的资格; 每答对一题得 1 分, 若 3 题都对则再加 1 分 (即共得 4 分). 现有 100 名参赛选手, 每人独立答题.
+
+(1)若每人至少答对一题的概率为0.7,用中心极限定理计算“最多有35人得0分”的概率;
+
+(2) 若题目的难易程度类似, 每人答对每题的概率均为 0.8, 求这 100 名参赛选手的总分超过 220 分的概率.
+\end{question}
+\vfill
+
+\newpage

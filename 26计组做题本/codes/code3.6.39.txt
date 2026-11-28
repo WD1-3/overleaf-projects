@@ -1,0 +1,11 @@
+程序 A:                           程序 B:
+int a[256][256];                   int a[256][256];
+...                                ...
+int sum_array1()                   int sum_array2()
+{                                  {
+    int i,j,sum=0;                     int i,j,sum=0;
+    for(i=0;i<256;i++)                 for(j=0;j<256;j++)
+        for(j=0;j<256;j++)                 for(i=0;i<256;i++)
+            sum += a[i][j];                    sum += a[i][j];
+    return sum;                         return sum;
+}                                  }

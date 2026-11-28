@@ -1,0 +1,177 @@
+\section{文件系统}
+
+% 1
+\begin{question}[index=1]
+ 从用户的角度看，操作系统中引入文件系统主要是实现\pp 
+
+\begin{choices}
+  \item  数据存储
+  \item  按名存取
+  \item  数据保护
+  \item  数据共享
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 以下说法正确的是\pp 
+
+\begin{choices}
+  \item  一个文件系统可以存放的文件数量受限于文件控制块的数量
+  \item  一个文件系统的容量一定等于承载该文件系统的磁盘容量
+  \item  一个文件系统中单个文件的大小只受磁盘剩余空间大小的限制
+  \item  一个文件系统不能将数据放置在多个磁盘上
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 成组链接法是用于\pp 
+
+\begin{choices}
+  \item  文件的逻辑组织
+  \item  文件的物理组织
+  \item  文件存储器空闲空间的组织
+  \item  文件的目录组织
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ 关于文件存储空间的管理方式，\pp 需要使用空闲盘块栈
+
+\begin{choices}
+  \item  空闲表法
+  \item  空闲链表法
+  \item  位示图法
+  \item  成组链接法
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+ 位示图可用于 \pp 
+
+\begin{choices}
+  \item  实现文件的保护和保密
+  \item  文件目录的查找
+  \item  磁盘空间的管理
+  \item  主存空间的共享
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 若用 8 个字 (字长 32 位) 组成的位示图管理内存，字号、位号、块号均从 0 开始算起，则块号为 100 的内存块对应的位示图位置为 \pp 
+
+\begin{choices}
+  \item  字号为 3，位号为 5
+  \item  字号为 3，位号为 4
+  \item  字号为 4，位号为 4
+  \item  字号为 4，位号为 5
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ 有一磁盘，共有 10 个柱面，每个柱面 20 个磁道，每个磁道分为 16 个扇区。采用位示图对其存储空间进行管理。如果字长是 16 个二进制位，那么位示图共需 \pp  字
+
+\begin{choices}
+  \item  200
+  \item  128
+  \item  256
+  \item  512
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ 虚拟文件系统 VFS 中的对象类型不包括 \pp 
+
+\begin{choices}
+  \item  超级块 (superblock) 对象
+  \item  索引节点 (inode) 对象
+  \item  数据 (data) 对象
+  \item  文件 (file) 对象
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+
+% 9
+\begin{question}
+   某操作系统的外存空间共有512块磁盘块，若用字长为32位的位示图管理磁盘空间，0表示磁盘块空闲。请回答下列问题。
+
+(1) 位示图需多少个字？
+
+(2) 第$i$字第$j$位对应的块号是多少（假定块号、字号和位号都从0开始）？第$b$块对应的字号和位号是多少？
+
+(3) 说明分配和回收一个盘块的工作流程
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   某系统采用成组链接法管理磁盘的空间，目前盘块的链接情况处于图4.27所示的状态，先由进程A释放物理块181、135、192，再由进程B申请4个物理块。试分别画图说明进程A释放物理块后和进程B申请物理块后的盘块链接情况
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p4.3.10.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+(2014)现有一个容量为10GB的磁盘分区，磁盘空间以簇(Cluster)为单位进行分配，簇的大小为4KB，若采用位图法管理该分区的空闲空间，即用一位(bit)标识一个簇是否被分配，则存放该位图所需簇的个数为\pp 
+
+\begin{choices}
+  \item  80
+  \item  320
+  \item  80K
+  \item  320K
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+(2015)文件系统用位图法表示磁盘空间的分配情况，位图存于磁盘的32$\sim*$ 127块中，每个盘块占1024个字节，盘块和块内字节均从0开始编号。假设要释放的盘块号为409612，则位图中要修改的位所在的盘块号和块内字节序号分别是\pp 
+
+\begin{choices}
+  \item  81，1
+  \item  81，2
+  \item  82，1
+  \item  82，2
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+(2019)下列选项中，可用于文件系统管理空闲磁盘块的数据结构是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  位图 
+  \item  索引节点 
+  \item  空闲磁盘块链 
+  \item  文件分配表（FAT） 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅I、III、IV
+  \item  仅I、III
+  \item  仅II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

@@ -1,0 +1,14 @@
+Semaphore S;
+
+wait(S){
+    关中断;
+    while(S<=0);
+    S=S-1;
+    开中断;
+}
+
+signal(S){
+    关中断;
+    S=S+1;
+    开中断;
+}

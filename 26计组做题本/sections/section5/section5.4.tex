@@ -1,0 +1,252 @@
+\section{控制器的功能和工作原理}
+% 1
+\begin{question}[index=1]
+在微程序控制方式中，由\pp 形成微程序的入口地址
+
+\begin{choices}
+  \item  机器指令的地址码
+  \item  机器指令的操作码
+  \item  微指令的微地址
+  \item  微指令的操作码
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列关于微指令的说法中，错误的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  字段直接编码方式可以用较少的二进制位数表示较多的微操作命令。如果有两组互斥的微命 令，每组微命令的个数分别为4和9，则分别只需要2位和4位即可表示 
+  \item  直接编码方式不用进行译码操作，微命令字段中的每一位都代表一个微命令 
+  \item  垂型型微指令用较长的微程序结构换取较短的微指令结构，所以在执行效率和灵活性两方 面都高于水平型微指令 
+  \item  在字段间接编码方式中，某个字段的译码输出需要依靠另外某个字段的输入 
+\end{choices}
+\begin{choices}
+  \item  只有II
+  \item  I、II
+  \item  I、III
+  \item  II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列关于同步控制和异步控制的说法中，错误的是\pp 
+
+\begin{choices}
+  \item  同步控制适用于CPU 内部控制
+  \item  同步控制是所有指令执行时间都相同的方式
+  \item  异步控制没有基准时钟信号，没有固定的周期节拍和严格的时钟同步
+  \item  异步控制常用于CPU 访问外围设备时
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+下列关于机器指令与微指令关系的陈述中，正确的是\pp 
+
+\begin{choices}
+  \item  每条机器指令通过一条微指令解释执行
+  \item  每条机器指令由一段微程序解释执行
+  \item  每条微指令由若干条机器指令解释执行
+  \item  每条机器指令由若干段微程序解释执行
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+下列关于微操作的描述正确的是\pp 
+
+\begin{choices}
+  \item  同一CPU 周期中，可以并行执行的微操作叫相容性微操作
+  \item  同一CPU 周期中，可以并行执行的微操作叫相斥性微操作
+  \item  在执行过程中可能会引起总线冲突的微操作叫相斥性微操作
+  \item  同一CPU 周期中，不可以并行执行的微操作叫相容性微操作
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列叙述中\pp 是错误的
+
+\begin{choices}
+  \item  采用微程序控制器的处理器称为微处理器
+  \item  在微指令编码中，编码效率最低的是直接编码方式
+  \item  在各种微地址形成方式中，增量计数器法需要的顺序控制字段较短
+  \item  CMAR 是控制器中存储地址寄存器
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+控制存储器用来存放\pp 
+
+\begin{choices}
+  \item  控制程序
+  \item  微程序
+  \item  汇编语言程序
+  \item  高级语言程序
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+从总体上看，微程序控制器的速度相比组合逻辑电路要慢，主要原因在于\pp 
+
+\begin{choices}
+  \item  增加了从指令寄存器读取微指令的时间
+  \item  增加了从控制存储器读取微指令的时间
+  \item  增加了从磁盘存储器读取微指令的时间
+  \item  增加了从主存储器读取微指令的时间
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+某计算机采用微程序控制器。微指令中的操作控制字段采用字段直接编码方式，共有34个微 命令，构成5个互斥段，分别包含8、3、12、5和6个微命令，则微指令的操作控制字段至少 有\pp 
+
+\begin{choices}
+  \item  5位
+  \item  6位
+  \item  16位
+  \item  15位
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+在微程序控制器设计中，微指令采用单地址格式，控制存储器为 16K×4bit，那么微程序计数器 $\mu$PC 应设计为\pp 位
+
+\begin{choices}
+  \item  14
+  \item  16
+  \item  24
+  \item  32
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+水平型微指令的特点是\pp 
+
+\begin{choices}
+  \item  采用微程序
+  \item  控制信号直接控制
+  \item  采用微操作码
+  \item  多层次表示
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+垂直型微指令的特点是\pp 
+
+\begin{choices}
+  \item  微指令格式垂直表示
+  \item  控制信号经过编码
+  \item  采用微操作码
+  \item  多层次表示
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+组合逻辑控制器中，微操作信号的形成主要与\pp 有关
+
+\begin{choices}
+  \item  指令操作码
+  \item  指令译码信号和时钟信号
+  \item  指令地址码
+  \item  状态信号与条件
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+  某机的指令系统共有10条指令，指令周期由取指周期、间址周期、执行周期、中断周期（程序断点存入主存的0地址单元，且采用硬件向量法寻找入口地址）组成，CPU内部结构包括MAR、MDR、PC、IR、CU、ALU、ACC，采用非总线结构链接，请写出间址周期和中断周期的微操作。如果该机采用微程序方式实现，其指令系统共有28个微命令、6个互斥的可判定外部条件，控制存储器容量为512×40位，试画出微指令格式并说明理由
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  设某机共有50个微操作控制信号，按8，12，14，16分成4组互斥的微命令组，并有3个互斥的可判定的外部条件，微指令长度为32位。
+
+(1) 写出采用字段直接编码方式的微指令格式并说明理由。
+
+(2) 求控存容量。
+
+(3) 这种方式比直接编码方式节省多少存储空间?
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+(2009)相对于微程序控制器，硬布线控制器的特点是\pp 
+
+\begin{choices}
+  \item  指令执行速度慢，指令功能的修改和扩展容易
+  \item  指令执行速度慢，指令功能的修改和扩展难
+  \item  指令执行速度快，指令功能的修改和扩展容易
+  \item  指令执行速度快，指令功能的修改和扩展难
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2012)某计算机的控制器采用微程序控制方式，微指令中的操作控制字段采用字段直接编码法，共有33个微命令，构成5个互斥类，分别包含7、3、12、5和6个微命令，则操作控制字段至少有\pp 
+
+\begin{choices}
+  \item  5位
+  \item  6位
+  \item  15位
+  \item  33位
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2014)某计算机采用微程序控制器，共有32条指令，公共的取指令微程序包含2条微指令，各指令对应的微程序平均由4条微指令组成，采用断定法（下地址字段法）确定下条微指令地址，则微指令中下址字段的位数至少是\pp 
+
+\begin{choices}
+  \item  5
+  \item  6
+  \item  8
+  \item  9
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+(2017)下列关于主存储器（MM）和控制存储器（CS）的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  MM 在CPU外，CS在CPU内
+  \item  MM按地址访问，CS按内存访问
+  \item  MM存储指令和数据，CS存储微指令
+  \item  MM用RAM和ROM实现，CS用ROM实现
+\end{choices}
+\end{question}
+\vfill
+\newpage
+

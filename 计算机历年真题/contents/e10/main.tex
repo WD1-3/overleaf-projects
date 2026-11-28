@@ -1,0 +1,779 @@
+% 2010年全国硕士研究生入学统一考试
+% 计算机科学与技术学科联考计算机学科专业基础综合试题
+
+\section{单项选择题(第1\textasciitilde 40小题，每小题2分，共80分。下列每题给出的四个选项中，只有一个选项最符合试题要求)}
+
+% 1
+\begin{question}[index=1]
+若元素 a, b, c, d, e, f 依次进栈, 允许进栈、退栈操作交替进行, 但不允许连续三次进行退栈操作, 则不可能得到的出栈序列是\pp
+
+\begin{choices}
+    \item dcebfa
+    \item cbdaef
+    \item bcaefd
+    \item afedcb
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+某队列允许在其两端进行入队操作, 但仅允许在一端进行出队操作。若元素 a, b, c, d, e 依次入此队列后再进行出队操作, 则不可能得到的出队序列是\pp
+
+\begin{choices}
+    \item bacde
+    \item dbace
+    \item dbcae
+    \item ecbad
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+下列线索二叉树中（用虚线表示线索），符合后序线索树定义的是\pp
+
+\begin{center}
+\includegraphics[width=0.6\textwidth]{contents/e10/pics/p3.png}
+\end{center}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+\textfigure[text-width=0.65\textwidth ,fig-pos=right-top]{
+在右图所示的平衡二叉树中, 插入关键字 48 后得到一棵新平衡二叉树。在新平衡二叉树中, 关键字 37 所在结点的左、右子结点中保存的关键字分别是\pp
+
+\begin{choices}
+    \item $13,48$
+    \item $24,48$
+    \item $24,53$
+    \item $24,90$
+\end{choices}
+    }{
+    \includegraphics[width=0.27\textwidth]{contents/e10/pics/p4.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+在一棵度为4的树T中，若有20个度为4的结点，10个度为3的结点，1个度为2的结点，10个度为1的结点，则树T的叶结点个数是\pp
+
+\begin{choices}
+    \item 41
+    \item 82
+    \item 113
+    \item 122
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+对 $n(n \geqslant 2)$ 个权值均不相同的字符构造成哈夫曼树。下列关于该哈夫曼树的叙述中，错误的是\pp
+
+\begin{choices}
+    \item 该树一定是一棵完全二叉树
+    \item 树中一定没有度为1的结点
+    \item 树中两个权值最小的结点一定是兄弟结点
+    \item 树中任一非叶结点的权值一定不小于下一层任一结点的权值
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+若无向图 G = (V, E)中含有 7 个顶点, 要保证图 G 在任何情况下都是连通的, 则需要的边数最少是\pp
+
+\begin{choices}
+    \item 6
+    \item 15
+    \item 16
+    \item 21
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+对右图进行拓扑排序, 可以得到不同的拓扑序列的个数是\pp
+
+\begin{choices}
+    \item 4
+    \item 3
+    \item 2
+    \item 1
+\end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{contents/e10/pics/p8.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+已知一个长度为 16 的顺序表 L, 其元素按关键字有序排列。若采用折半查找法查找一个 L 中不存在的元素, 则关键字的比较次数最多是\pp
+
+\begin{choices}
+    \item 4
+    \item 5
+    \item 6
+    \item 7
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+采用递归方式对顺序表进行快速排序。下列关于递归次数的叙述中，正确的是\pp
+
+\begin{choices}
+    \item 递归次数与初始数据的排列次序无关
+    \item 每次划分后，先处理较长的分区可以减少递归次数
+    \item 每次划分后，先处理较短的分区可以减少递归次数
+    \item 递归次数与每次划分后得到的分区的处理顺序无关
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+对一组数据（2, 12, 16, 88, 5, 10）进行排序，若前三趟排序结果如下：
+
+第一趟排序结果：2, 12, 16, 5, 10, 88
+
+第二趟排序结果：2, 12, 5, 10, 16, 88
+
+第三趟排序结果：2, 5, 10, 12, 16, 88
+
+则采用的排序方法可能是\pp
+
+\begin{choices}
+    \item 冒泡排序
+    \item 希尔排序
+    \item 归并排序
+    \item 基数排序
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+下列选项中，能缩短程序执行时间的措施是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 提高 CPU 时钟频率
+    \item 优化数据通路结构
+    \item 对程序进行编译优化
+\end{choices}
+
+\begin{choices}
+    \item 仅I和II
+    \item 仅I和III
+    \item 仅II和III
+    \item I、II和III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+假定有4个整数用8位补码分别表示r1=FEH，r2=F2H，r3=90H，r4=F8H，若将运算结果存放在一个8位寄存器中，则下列运算中会发生溢出的是\pp
+
+\begin{choices}
+    \item r1×r2
+    \item r2×r3
+    \item r1×r4
+    \item r2×r4
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+假定变量 i、f 和 d 的数据类型分别为 int、float 和 double (int 用补码表示, float 和 double 分别用 IEEE 754 单精度和双精度浮点数格式表示), 已知 i = 785, f = 1.5678e3, d = 1.5e100。若在 32 位机器中执行下列关系表达式, 则结果为 “真” 的是\pp
+
+\begin{choices}[label=\Roman*]
+    \item i==(int)(float)i
+    \item i==(float)(int)i
+    \item f==(float)(double)f
+    \item (d+f)-d==f
+\end{choices}
+
+\begin{choices}
+    \item 仅 I 和 II
+    \item 仅 I 和 III
+    \item 仅 II 和 III
+    \item 仅 III 和 IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+假定用若干2K×4位的芯片组成一个8K×8位的存储器，则地址0B1FH所在芯片的最小地址是\pp
+
+\begin{choices}
+    \item 0000H
+    \item 0600H
+    \item 0700H
+    \item 0800H
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+下列有关 RAM 和 ROM 的叙述中，正确的是\pp
+
+\begin{choices}[label=\Roman*]
+    \item RAM 是易失性存储器，ROM 是非易失性存储器
+    \item RAM 和 ROM 都采用随机存取方式进行信息访问
+    \item RAM 和 ROM 都可用作 Cache
+    \item RAM 和 ROM 都需要进行刷新
+\end{choices}
+
+\begin{choices}
+    \item 仅I和II
+    \item 仅II和III
+    \item 仅I、II和IV
+    \item 仅II、III和IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+下列命中组合情况中，一次访存过程中不可能发生的是\pp
+
+\begin{choices}
+    \item TLB 未命中, Cache 未命中, Page 未命中
+    \item TLB 未命中, Cache 命中, Page 命中
+    \item TLB 命中, Cache 未命中, Page 命中
+    \item TLB 命中, Cache 命中, Page 未命中
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+下列寄存器中，汇编语言程序员可见的是\pp
+
+\begin{choices}
+    \item 存储器地址寄存器（MAR）
+    \item 程序计数器（PC）
+    \item 存储器数据寄存器（MDR）
+    \item 指令寄存器（IR）
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+下列选项中，不会引起指令流水线阻塞的是\pp
+
+\begin{choices}
+    \item 数据旁路（转发）
+    \item 数据相关
+    \item 条件转移
+    \item 资源冲突
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+下列选项中的英文缩写均为总线标准的是\pp
+
+\begin{choices}
+    \item PCI、CRT、USB、EISA
+    \item ISA、CPI、VESA、EISA
+    \item ISA、SCSI、RAM、MIPS
+    \item ISA、EISA、PCI、PCI-Express
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+单级中断系统中，中断服务程序内的执行顺序是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 保护现场
+    \item 开中断
+    \item 关中断
+    \item 保存断点
+    \item 中断事件处理
+    \item 恢复现场
+    \item 中断返回
+\end{choices}
+
+\begin{choices}
+    \item I→V→VI→II→VII
+    \item III→I→V→VII
+    \item III→IV→V→VI→VII
+    \item IV→I→V→VI→VII
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+假定一台计算机的显示存储器用 DRAM 芯片实现, 若要求显示分辨率为 1600×1200, 颜色深度为 24 位, 帧频为 85Hz, 显存总带宽的 50\% 用来刷新屏幕, 则需要的显存总带宽至少约为\pp
+
+\begin{choices}
+    \item 245Mbps
+    \item 979Mbps
+    \item 1 958Mbps
+    \item 7 834Mbps
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+下列选项中，操作系统提供给应用程序的接口是\pp
+
+\begin{choices}
+    \item 系统调用
+    \item 中断
+    \item 库函数
+    \item 原语
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+下列选项中，导致创建新进程的操作是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 用户登录成功
+    \item 设备分配
+    \item 启动程序执行
+\end{choices}
+
+\begin{choices}
+    \item 仅 I 和 II
+    \item 仅 II 和 III
+    \item 仅 I 和 III
+    \item I、II 和 III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+设与某资源关联的信号量初值为3，当前值为1。若$M$表示该资源的可用个数，$N$表示等待该资源的进程数，则$M$、$N$分别是\pp
+
+\begin{choices}
+    \item 0、1
+    \item 1、0
+    \item 1、2
+    \item 2、0
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+下列选项中，降低进程优先级的合理时机是\pp
+
+\begin{choices}
+    \item 进程的时间片用完
+    \item 进程刚完成I/O，进入就绪队列
+    \item 进程长期处于就绪队列中
+    \item 进程从就绪状态转为运行状态
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+进程 $P_0$ 和 $P_1$ 的共享变量定义及其初值为: 
+\VerbatimInput[fontsize=\small]{contents/e10/codes/code27.1.txt}
+
+若进程 $P_0$ 和 $P_1$ 访问临界资源的类 C 伪代码实现如下:
+
+\begin{minipage}[t]{0.4\textwidth}
+\VerbatimInput[fontsize=\small]{contents/e10/codes/code27.2.txt}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.4\textwidth}
+\VerbatimInput[fontsize=\small]{contents/e10/codes/code27.3.txt}
+\end{minipage}
+
+则并发执行进程 $P_{0}$ 和 $P_{1}$ 时产生的情形是\pp
+
+\begin{choices}
+    \item 不能保证进程互斥进入临界区，会出现“饥饿”现象
+    \item 不能保证进程互斥进入临界区，不会出现“饥饿”现象
+    \item 能保证进程互斥进入临界区，会出现“饥饿”现象
+    \item 能保证进程互斥进入临界区，不会出现“饥饿”现象
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+某基于动态分区存储管理的计算机, 其主存容量为 55MB (初始为空闲), 采用最佳适配 (Best Fit) 算法, 分配和释放的顺序为: 分配 15MB, 分配 30MB, 释放 15MB, 分配 8MB, 分配 6MB, 此时主存中最大空闲分区的大小是\pp
+
+\begin{choices}
+    \item 7MB
+    \item 9MB
+    \item 10MB
+    \item 15MB
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+某计算机采用二级页表的分页存储管理方式, 按字节编址, 页大小为 $2^{10}$B, 页表项大小为 2B, 逻辑地址结构为
+\begin{center}
+\begin{tblr}{
+colspec = {c c c},
+hlines,
+vlines,
+}
+页目录号 & 页号 & 页内偏移量
+\end{tblr}
+\end{center}
+逻辑地址空间大小为$2^{16}$页，则表示整个逻辑地址空间的页目录表中包含表项的个数至少是\pp
+
+\begin{choices}
+    \item 64
+    \item 128
+    \item 256
+    \item 512
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+设文件索引结点中有 7 个地址项, 其中 4 个地址项是直接地址索引, 2 个地址项是一级间接地址索引, 1 个地址项是二级间接地址索引, 每个地址项大小为 4B。若磁盘索引块和磁盘数据块大小均为 256B, 则可表示的单个文件最大长度是\pp
+
+\begin{choices}
+    \item 33KB
+    \item 519KB
+    \item 1 057KB
+    \item 16 513KB
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+设置当前工作目录的主要目的是\pp
+
+\begin{choices}
+    \item 节省外存空间
+    \item 节省内存空间
+    \item 加快文件的检索速度
+    \item 加快文件的读/写速度
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+本地用户通过键盘登录系统时，首先获得键盘输入信息的程序是\pp
+
+\begin{choices}
+    \item 命令解释程序
+    \item 中断处理程序
+    \item 系统调用服务程序
+    \item 用户登录程序
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+下列选项中，不属于网络体系结构所描述的内容是\pp
+
+\begin{choices}
+    \item 网络的层次
+    \item 每层使用的协议
+    \item 协议的内部实现细节
+    \item 每层必须完成的功能
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+在右图所示的采用 “存储-转发” 方式的分组交换网络中, 所有链路的数据传输速率为 100Mbps, 分组大小为 1000B, 其中分组头大小为 20B。若主机 H1 向主机 H2 发送一个大小为 980000B 的文件, 则在不考虑分组拆装时间和传播延迟的情况下，从H1发送开始到H2接收完为止，需要的时间至少是\pp
+
+\begin{choices}
+    \item 80ms
+    \item 80.08ms
+    \item 80.16ms
+    \item 80.24ms
+\end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{contents/e10/pics/p34.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 35
+\begin{question}
+某自治系统内采用 RIP 协议, 若该自治系统内的路由器 R1 收到其邻居路由器 R2 的距离矢量, 距离矢量中包含信息 < net1,16>, 则能得出的结论是\pp
+
+\begin{choices}
+    \item R2 可以经过 R1 到达 net1, 跳数为 17
+    \item R2 可以到达 net1, 跳数为 16
+    \item R1 可以经过 R2 到达 net1, 跳数为 17
+    \item R1 不能经过 R2 到达 net1
+\end{choices}
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+若路由器 R 因为拥塞丢弃 IP 分组, 则此时 R 可向发出该 IP 分组的源主机发送的 ICMP 报文类型是\pp
+
+\begin{choices}
+    \item 路由重定向
+    \item 目的不可达
+    \item 源点抑制
+    \item 超时
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+某网络的 IP 地址空间为 192.168.5.0/24, 采用定长子网划分, 子网掩码为 255.255.255.248, 则该网络中的最大子网个数、每个子网内的最大可分配地址个数分别是\pp
+
+\begin{choices}
+    \item $32,8$
+    \item $32,6$
+    \item $8,32$
+    \item $8,30$
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+下列网络设备中，能够抑制广播风暴的是\pp
+
+\begin{choices}[label=\Roman*]
+    \item 中继器
+    \item 集线器
+    \item 网桥
+    \item 路由器
+\end{choices}
+
+\begin{choices}
+    \item 仅 I 和 II
+    \item 仅 III
+    \item 仅 III 和 IV
+    \item 仅 IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+主机甲和主机乙之间已建立了一个 TCP 连接, TCP 最大段长度为 1000B。若主机甲的当前拥塞窗口为 4000B, 在主机甲向主机乙连续发送两个最大段后, 成功收到主机乙发送的第一个段的确认段, 确认段中通告的接收窗口大小为 2000B, 则此时主机甲还可以向主机乙发送的最大字节数是\pp
+
+\begin{choices}
+    \item 1000
+    \item 2000
+    \item 3000
+    \item 4000
+\end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+如果本地域名服务器无缓存，当采用递归方法解析另一网络某主机域名时，用户主机、本地域名服务器发送的域名请求消息数分别为\pp
+
+\begin{choices}
+    \item 一条、一条
+    \item 一条、多条
+    \item 多条、一条
+    \item 多条、多条
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+\section{综合应用题(第 41\textasciitilde 47 题，共 70 分)}
+
+% 41
+\begin{question}
+(10 分) 将关键字序列 (7, 8, 30, 11, 18, 9, 14) 散列存储到散列表中。散列表的存储空间是一个下标从 0 开始的一维数组, 散列函数为 H(key) = (key×3) mod 7, 处理冲突采用线性探测再散列法, 要求装填 (载) 因子为 0.7。
+
+(1) 请画出所构造的散列表。
+
+(2) 分别计算等概率情况下查找成功和查找不成功的平均查找长度。
+\end{question}
+\vfill
+\newpage
+
+% 42
+\begin{question}
+(13 分) 设将 $n$ ($n > 1$) 个整数存放到一维数组 R 中。试设计一个在时间和空间两方面都尽可能高效的算法。将 R 中保存的序列循环左移 $p$ ($0 < p < n$) 个位置，即将 R 中的数据由 $(X_0,X_1,\dots,X_{n-1})$ 变换为 $(X_p,X_{p+1},\dots,X_{n-1},X_0,X_1,\allowbreak\dots,X_{p-1})$。要求:
+
+(1) 给出算法的基本设计思想。
+
+(2) 根据设计思想，采用C、C++或Java语言描述算法，关键之处给出注释。
+
+(3) 说明你所设计算法的时间复杂度和空间复杂度。
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+(11 分) 某计算机字长为 16 位, 主存地址空间大小为 128KB, 按字编址。采用单字长指令格式, 指令各字段定义如下图所示。
+
+\begin{center}
+\includegraphics[width=0.6\textwidth]{contents/e10/pics/p43.png}
+\end{center}
+
+转移指令采用相对寻址方式，相对偏移量用补码表示，寻址方式定义见下表。
+
+\begin{center}
+\begin{tblr}{
+colspec = {c c c},
+hlines,
+vlines,
+}
+时钟 & 功能 & 有效控制信号 \\
+\end{tblr}
+\end{center}
+
+\begin{center}
+\begin{tblr}{
+colspec = { c c c l},
+hlines,
+vlines,
+}
+Ms/Md & 寻址方式 & 助记符 & 含义 \\
+000B & 寄存器直接 & Rn & 操作数 = (Rn) \\
+001B & 寄存器间接 & (Rn) & 操作数 = ((Rn)) \\
+010B & 寄存器间接、自增 & (Rn)+ & 操作数 = ((Rn)), (Rn) + 1 → Rn \\
+011B & 相对 & D(Rn) & 转移目标地址 = (PC) + (Rn)
+\end{tblr}
+\end{center}
+
+注：(X)表示存储器地址 X 或寄存器 X 的内容。
+
+请回答下列问题:
+
+(1) 该指令系统最多可有多少条指令？该计算机最多有多少个通用寄存器？存储器地址寄存器（MAR）和存储器数据寄存器（MDR）至少各需要多少位？
+
+(2) 转移指令的目标地址范围是多少？
+
+(3) 若操作码 0010B 表示加法操作（助记符为 add），寄存器 R4 和 R5 的编号分别为 100B 和 101B，R4 的内容为 1234H，R5 的内容为 5678H，地址 1234H 中的内容为 5678H，地址 5678H 中的内容为 1234H，则汇编语言为 “add (R4),(R5)+”（逗号前为源操作数，逗号后为目的操作数）对应的机器码是什么（用十六进制表示）？该指令执行后，哪些寄存器和存储单元中的内容会改变？改变后的内容是什么？
+\end{question}
+\vfill
+\newpage
+
+% 44
+\begin{question}
+(12 分) 某计算机的主存地址空间大小为 256MB, 按字节编址。指令 Cache 和数据 Cache 分离, 均有 8 个 Cache 行, 每个 Cache 行大小为 64B, 数据 Cache采用直接映射方式。现有两个功能相同的程序 A 和 B, 其伪代码如下:
+\begin{minipage}[t]{0.4\textwidth}
+\VerbatimInput[fontsize=\small]{contents/e10/codes/code44.1.txt}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.4\textwidth}
+\VerbatimInput[fontsize=\small]{contents/e10/codes/code44.2.txt}
+\end{minipage}
+
+假定 int 类型数据用 32 位补码表示，程序编译时 i、j、sum 均分配在寄存器中，数组 a 按行优先方式存放，其首地址为 320（十进制数）。请回答下列问题，要求说明理由或给出计算过程。
+
+(1) 若不考虑用于Cache一致性维护和替换算法的控制位，则数据Cache的总容量为多少？
+
+(2) 数组元素 a[0][31]和 a[1][1]各自所在的主存块对应的 Cache 行号分别是多少（Cache 行号从 0 开始）？
+
+(3) 程序A和B的数据访问命中率各是多少？哪个程序的执行时间更短？
+\end{question}
+\vfill
+\newpage
+
+% 45
+\begin{question}
+(7 分) 假设计算机系统采用 CSCAN (循环扫描) 磁盘调度策略, 使用 2KB 的内存空间记录 16384 个磁盘块的空闲状态。
+
+(1) 请说明在上述条件下如何进行磁盘块空闲状态的管理。
+
+(2) 设某单面磁盘旋转速度为 6000rpm，每个磁道有 100 个扇区，相邻磁道间的平均移动时间为 1ms。若在某时刻，磁头位于 100 号磁道处，并沿着磁道号增大的方向移动（见下图），磁道号请求队列为 50,90,30,120，对请求队列中的每个磁道需读取 1 个随机分布的扇区，则读完这 4 个扇区点共需要多少时间？要求给出计算过程。
+
+(3) 如果将磁盘替换为随机访问的 Flash 半导体存储器 (如 U 盘、SSD 等), 是否有比 CSCAN 更高效的磁盘调度策略? 若有, 给出磁盘调度策略的名称并说明理由; 若无, 说明理由。
+\begin{center}
+\includegraphics[width=0.4\textwidth]{contents/e10/pics/p45.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 46
+\begin{question}
+(8 分) 设某计算机的逻辑地址空间和物理地址空间均为 64KB, 按字节编址。若某进程最多需要 6 页 (Page) 数据存储空间, 页的大小为 1KB, 操作系统采用固定分配局部置换策略为此进程分配 4 个页框 (Page Frame)。在时刻 260 前的该进程访问情况见下表 (访问位即使用位)。
+\begin{center}
+\begin{tblr}{
+colspec = {c c c c},
+hlines,
+vlines,
+}
+页号 & 页框号 & 装入时刻 & 访问位 \\
+0 & 7 & 130 & 1 \\
+1 & 4 & 230 & 1 \\
+2 & 2 & 200 & 1 \\
+3 & 9 & 260 & 1 \\
+\end{tblr}
+\end{center}
+当该进程执行到时刻260时，要访问逻辑地址为17CAH的数据。请回答下列问题：
+
+(1) 该逻辑地址对应的页号是多少？
+
+(2) 若采用先进先出（FIFO）置换算法，该逻辑地址对应的物理地址是多少?要求给出计算过程。
+
+(3) 若采用时钟（CLOCK）置换算法，该逻辑地址对应的物理地址是多少？要求给出计算过程（设搜索下一页的指针沿顺时针方向移动，且当前指向2号页框，示意图见下图）。
+\begin{center}
+\includegraphics[width=0.2\textwidth]{contents/e10/pics/p46.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 47
+\begin{question}
+(9 分) 某局域网采用 CSMA/CD 协议实现介质访问控制, 数据传输速率为 10Mbps, 主机甲和主机乙之间的距离为 2km, 信号传播速度为 200000km/s。请回答下列问题, 要求说明理由或写出计算过程。
+
+(1) 若主机甲和主机乙发送数据时发生冲突，则从开始发送数据时刻起，到两台主机均检测到冲突时刻止，最短需经过多长时间？最长需经过过多长时间（假设主机甲和主机乙发送数据过程中，其他主机不发送数据）？
+
+(2) 若网络不存在任何冲突与差错，主机甲总是以标准的最长以太网数据帧（1518B）向主机乙发送数据，主机乙每成功收到一个数据帧后立即向主机甲发送一个64B的确认帧，主机甲收到确认帧后方可发送下一个数据帧。此时主机甲的有效数据传输速率是多少（不考虑以太网的前导码）？
+\end{question}
+\vfill
+\newpage

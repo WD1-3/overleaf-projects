@@ -1,0 +1,547 @@
+\section{一元函数积分学及其应用}
+
+\subsection{基础题}
+
+% 1
+\begin{question}[index=1]
+  设$f(x)$是连续函数,且$f(x)\neq0$,若$\int xf(x)\mathrm{d}x=\arcsin x+C$,则$\int\frac{\mathrm{d}x}{f(x)}=$\pp
+
+  \begin{choices}
+    \item  $\frac{1}{3}(1-x^{2})^{\frac{3}{2}}+C$
+    \item  $\frac{2}{3}(1-x^{2})^{\frac{3}{2}}+C$
+    \item  $-\frac{1}{3}(1-x^{2})^{\frac{3}{2}}+C$
+    \item  $-\frac{2}{3}(1-x^{2})^{\frac{3}{2}}+C$  
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设$f(x)$是连续函数,$F(x)$是$f(x)$的原函数,则\pp
+
+  \begin{choices}
+    \item  当 $f(x)$ 为奇函数时, $F(x)$ 必为偶函数
+    \item  当 $f(x)$ 为偶函数时, $F(x)$ 必为奇函数
+    \item  当 $f(x)$ 为周期函数时, $F(x)$ 必为周期函数
+    \item  当 $f(x)$ 为单调函数时, $F(x)$ 必为单调函数  
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设$F(x)$是$\sin x^{2}$的一个原函数,则$\mathrm{d}[F(x^{2})]=$\pp
+
+  \begin{choices}
+    \item  $\sin x^{4}\mathrm{d}x$ 
+    \item $\sin x^{2}\mathrm{d}(x^{2})$ 
+    \item $2x\sin x^{2}\mathrm{d}x$ 
+    \item $2x\sin x^{4}\mathrm{d}x$  
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  设$f(x)=\begin{cases}\sin x, & 0\leqslant x<\pi,\\2, & \pi\leqslant x\leqslant2\pi,\end{cases}$$F(x)=\int_{0}^{x}f(t)\mathrm{d}t$,则\pp
+
+  \begin{choices}
+    \item  $x=\pi$ 是 $F(x)$ 的跳跃间断点
+    \item  $x=\pi$ 是 $F(x)$ 的可去间断点
+    \item  $F(x)$ 在 $x=\pi$ 处连续但不可导
+    \item  $F(x)$ 在 $x=\pi$ 处可导  
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  $f(x)=\begin{cases}x^{2}+1, & x\leqslant0,\\\cos x, & x>0\end{cases}$的一个原函数为\pp
+
+  \begin{choices}
+    \item  $F(x)=\begin{cases}\frac{1}{3}x^{3}+x, & x\leqslant0\\\sin x+1, & x>0\\\end{cases}$
+    \item  $F(x)=\begin{cases}\frac{1}{3}x^{3}+x+1, & x\leqslant0\\\sin x+2, & x>0\\\end{cases}$
+    \item  $F(x)=\begin{cases}\frac{1}{3}x^{3}+x+1, & x\leqslant0\\\sin x, & x>0\\\end{cases}$
+    \item  $F(x)=\begin{cases}\frac{1}{3}x^{3}+x, & x\leqslant0\\\sin x, & x>0\\\end{cases}$  
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  $\lim _{n \rightarrow \infty} \sum_{k=1}^{n} \int_{k}^{k+1} \frac{\mathrm{d}x}{x \sqrt{x -1}} =$\pp
+
+  \begin{choices}
+    \item  1
+    \item  $\frac{\pi}{2}$
+    \item  $\pi$
+    \item  $2\pi$  
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设$f(x)$在$[0,1]$上连续,$f(x)>0$,$f'(x)<0$,$f''(x)>0$,记$M=\int_0^1f(x)\mathrm{d}x$,$N=f(1)$,$P=\frac{1}{2}[f(0)+f(1)]$,则\pp
+
+  \begin{choices}
+    \item  $M < N < P$
+    \item  $N < M < P$
+    \item  $P < M < N$
+    \item  $P < N < M$  
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设$I_{1}=\int_{0}^{\pi}\frac{x\sin^{2}x}{1+\mathrm{e}^{\cos^{2}x}}\mathrm{d}x$, $I_{2}=\int_{0}^{\pi}\frac{\sin^{2}x}{1+\mathrm{e}^{\cos^{2}x}}\mathrm{d}x$, $I_{3}=\int_{0}^{\frac{\pi}{2}}\frac{\cos^{2}x}{1+\mathrm{e}^{\sin^{2}x}}\mathrm{d}x$, 则\pp
+
+  \begin{choices}
+    \item  $I_{1} > I_{2} > I_{3}$
+    \item  $I_{3} > I_{2} > I_{1}$
+    \item  $I_{2} > I_{1} > I_{3}$
+    \item  $I_{3} > I_{1} > I_{2}$  
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  设$\lim _{x \rightarrow 0} \frac{1}{\sin x-x a} \int_{b}^{x} \frac{t^{2}}{\sqrt{1+t^{2}}} \mathrm{d} t=c$,且$c \neq 0$,则\pp
+
+  \begin{choices}
+    \item  $a=1$, $b=0$, $c=-2$
+    \item  $a=1$, $b=-2$, $c=-2$
+    \item  $a=0$, $b=1$, $c=-2$
+    \item  $a=1$, $b=1$, $c=1$  
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  设函数 $y=f(x)$ 由 $\begin{cases}x=\int_{0}^{t}2e^{-u^{2}}\mathrm{d}u, \\ y=\int_{0}^{t}\sin(t-u)\mathrm{d}u\end{cases}$ 确定,则当 $x\rightarrow0$ 时, $f(x)$ 是 $x^{2}$ 的  \pp
+
+  \begin{choices}
+    \item  高阶无穷小
+    \item  等价无穷小
+    \item  同阶但不等价无穷小
+    \item  低阶无穷小  
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  下列反常积分中收敛的是\pp
+
+  \begin{choices}
+    \item  $\int_{1}^{+\infty}\frac{\mathrm{d}x}{x^{2}\sqrt{1+x}}$ 
+    \item  $\int_{0}^{1}\frac{\mathrm{d}x}{\ln(1+x)}$
+    \item  $\int_{-1}^{1}\frac{\mathrm{d}x}{\sin x}$ 
+    \item  $\int_{-\infty}^{+\infty}\frac{x}{\sqrt{1+x^{2}}}\mathrm{d}x$  
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  已知$\int_{1}^{+\infty}\left(\frac{2x^{2}+ax+b}{2x^{2}+bx}-1\right)\mathrm{d}x=1(b>0)$,则(4)\pp
+
+  \begin{choices}
+    \item  $a = e-1$, $b = e$
+    \item  $a = b = 2(e-1)$
+    \item  $a = e$, $b = e-1$
+    \item  $a = b = 2e-1$  
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 1
+\begin{question}[index=1]
+  设$F(x)$是$f(x)$的一个原函数,$F\left(\frac{\pi}{4}\right)=0$,当$\frac{\pi}{4}<x<\frac{\pi}{2}$时,$F(x)>0$,$F(x)f(x)=\frac{\ln(\tan x)}{\sin x\cos x}$,则$f(x)=$\blankline.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设对任意$x$,有$f(x+4)=f(x)$,且$f'(x)=1+|x|,x\in[-2,2]$,$f(0)=1$,则$f(9)=$\blankline.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设$F(x)=\int_{0}^{x}tf(x^{2}-t^{2})dt$, $f(x)$在$x=0$某邻域内可导, 且 $f(0)=0$, $f'(0)=1$, 则$\lim_{x\to0}\frac{F(x)}{x^{4}}=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+  设$f(x)$在$[0,+\infty)$上可导,$f(0)=0,y=f(x)$的反函数为$g(x)$,若$\int_{x}^{x+f(x)}g(t-x)\mathrm{d}t=x^{2}\ln(1+x)$,则$f(1)=$\blankline
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  极限$\lim _{x \rightarrow 0}\dfrac{\left[\displaystyle\int_{0}^{x}\left[\displaystyle\int_{0}^{u^{2}} \arctan (1+t) d t\right] d u\right]}{x(1 - \cos x)}=$ \blankline
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+    $\lim_{x \to +\infty} \frac{\displaystyle\int_0^{x} |\sin t| \mathrm{d}t}{x} = $ \blankline
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  函数 $y=\frac{x^{2}}{\sqrt{1-x^{2}}}$ 在 $\left[\frac{1}{2}, \frac{\sqrt{3}}{2}\right]$ 上的平均值为\blankline
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设 $f(x)=\int_{0}^{a-x}\mathrm{e}^{t(2a-t)}\mathrm{d}t(a>0)$, $x\in[0,a]$, 则曲线 $y=f(x)$ 与两坐标轴所围成图形的面积为\blankline
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  曲线 $y=\frac{\sqrt{x}}{1+x^{2}}$ 绕 $x$ 轴旋转一周所得的旋转体,将它在 $x=0$ 与 $x=\xi(\xi>0)$ 之间部分的体积记为 $V(\xi)$,且 $V(a)=\frac{1}{2}\lim _{\xi \to +\infty} V(\xi)$,则 $a=$ \blankline
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  曲线 $r=a\sin^{3}\frac{\theta}{3}(a>0,0\leqslant\theta\leqslant3\pi)$ 的弧长 $s=$ \blankline
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  曲线 $y=\int_{-\frac{\pi}{2}}^{x}\sqrt{\cos t}\ \mathrm{d}t$ 的全长 $s=$\blankline
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  设$D$是由曲线$y=\sin x+1$与直线$x=0,x=\pi,y=0$所围平面图形,则$D$绕$x$轴旋转一周所得旋转体的体积$V=$\blankline
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  设$n$为正数,$\lim_{x\to0}\left(\frac{n-x}{n+x}\right)^{\frac{2}{x}}=\int_{\frac{1}{n}}^{+\infty}x\,\mathrm{e}^{-4x}\,\mathrm{d}x$,则$n=$\blankline
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  设质点以速度$\sqrt{t}e^{-\sqrt{t}}$($t \geq 0)$m/s做直线运动，则质点从开始运动到停止运动经过的路程为\blankline m,它从$t=0$到$t=4$s时间段内的平均速度为\blankline m/s.
+\end{question}
+\vfill
+
+% 1
+\begin{question}[index=1]
+  求下列积分:
+
+\begin{mcol}
+    (I) $\int\frac{2^{x}\cdot3^{x}}{9^{x}-4^{x}}\mathrm{d}x;$
+\end{mcol}
+\hfill
+\begin{mcol}
+    (II)$\int\frac{\mathrm{d}x}{x^{2}(1-x^{4})};$
+\end{mcol}
+\vfill
+
+\begin{mcol}
+    (III) $\int \frac{\mathrm{d}x}{x^{4}(1+x^{2})}$
+\end{mcol}
+\hfill
+\begin{mcol}
+    (IV)  $\int\frac{\arctan x}{x^2(1+x^2)}\mathrm{d}x;$
+\end{mcol}
+\vfill
+\newpage
+
+(V) $\int\frac{x+\ln(1-x)}{x^{2}}\mathrm{d}x$.
+
+\vfill
+
+\end{question}
+
+% 2
+\begin{question}
+  求下列积分:
+
+\begin{mcol}
+    (I) $\int\frac{\mathrm{d}x}{x(1+\sqrt{x})}$;
+\end{mcol}
+\hfill
+\begin{mcol}
+    (II) $\int\frac{x\,\mathrm{e}^{x}}{\sqrt{\mathrm{e}^{x}-1}}\mathrm{d}x$;
+\end{mcol}
+\vfill
+
+\begin{mcol}
+   (III) $\int\frac{x^{3}}{\sqrt{1+x^{2}}}\mathrm{d}x$;
+\end{mcol}
+\hfill
+\begin{mcol}
+   (IV) $\int\frac{\mathrm{d}x}{(2x^{2}+1)\sqrt{1+x^{2}}}$;
+\end{mcol}
+\vfill
+\begin{mcol}
+    (V) $\int\frac{\arctan\sqrt{x-1}}{x\,\sqrt{x-1}}\mathrm{d}x$;
+\end{mcol}
+\hfill
+\begin{mcol}
+    (VI) $\int \sqrt{\frac{x}{1-x\sqrt{x}}}\mathrm{d}x$.  
+\end{mcol}
+\vfill
+\end{question}
+
+% 3
+\begin{question}
+  求下列积分:
+
+\begin{mcol}
+   (I)$\int\frac{\mathrm{d}x}{\sin^{2}x\cos^{4}x}$;
+\end{mcol}
+\hfill
+\begin{mcol}
+     (II)$\int\frac{\mathrm{d}x}{1+\sin x}$;
+\end{mcol}
+\vfill
+
+\newpage
+
+\begin{mcol}
+   (III)$\int\frac{\sin x}{\sin x+\cos x}\mathrm{d}x$; 
+\end{mcol}
+\hfill
+\begin{mcol}
+     (IV)$\int\frac{3\sin x+\cos x}{\sin x+2\cos x}\mathrm{d}x$; 
+\end{mcol}
+\vfill
+\begin{mcol}
+   (V)$\int\frac{\mathrm{d}x}{\sin 2x+2\sin x}$;
+\end{mcol}
+\hfill
+\begin{mcol}
+    (VI)$\int\frac{\mathrm{d}x}{a^{2}\sin^{2}x+b^{2}\cos^{2}x}(a^{2}+b^{2}>0)$. 
+\end{mcol}
+\vfill
+ 
+\end{question}
+
+% 4
+\begin{question}
+  求下列积分:
+
+\begin{mcol}
+  (I) $\int \arctan \sqrt{x} \, \mathrm{d}x$;
+\end{mcol}
+\hfill
+\begin{mcol}
+   (II) $\int \frac{\ln x}{(1-x)^2} \, \mathrm{d}x$;
+\end{mcol}
+\vfill
+\begin{mcol}
+   (III) $\int \frac{x^2 e^x}{(x+2)^2} \, \mathrm{d}x$;
+\end{mcol}
+\hfill
+\begin{mcol}
+    (IV) $\int \sin(\ln x) \, \mathrm{d}x$;
+\end{mcol}
+\vfill
+\begin{mcol}
+   (V) $\int \frac{1}{x^2} \sqrt{\frac{1-x}{1+x}} \, \mathrm{d}x$;
+\end{mcol}
+\hfill
+\begin{mcol}
+    (VI) $\int e^{2x} (1+\tan x)^2 \, \mathrm{d}x$.
+\end{mcol}
+\vfill
+\end{question}
+\newpage
+
+% 5
+\begin{question}
+  求下列积分:
+
+\begin{mcol}
+ ( I )$\int_{-\frac{\pi}{4}}^{\frac{\pi}{4}}\left(x^{2} \ln \frac{1+x}{1-x}-\cos x\right) \mathrm{d} x$; 
+\end{mcol}
+\hfill
+\begin{mcol}
+   ( II )$\int_{-1}^{1}(2+\sin x) \sqrt{1-x^{2}} \mathrm{d} x$; 
+\end{mcol}
+\vfill
+\begin{mcol}
+   ( III )$\int_{-2}^{2}(x+|x|$) $\mathrm{e}^{-|x|} \mathrm{d} x$; 
+\end{mcol}
+\hfill
+\begin{mcol}
+    ( IV )$\int_{-1}^{1} \frac{2 x^{2}+x\left(e^{x}+\mathrm{e}^{-x}\right)}{1+\sqrt{1-x^{2}}} \mathrm{d} x$.  
+\end{mcol}
+\vfill
+\end{question}
+
+
+% 6
+\begin{question}
+  求下列积分:
+
+\begin{mcol}
+ (I)$\int_{0}^{2}(x-1)^{2}\sqrt{2x-x^{2}}\mathrm{d}x$ ; 
+\end{mcol}
+\hfill
+\begin{mcol}
+  (II)$\int_{0}^{\pi}(\mathrm{e}^{-\cos x}-\mathrm{e}^{\cos x})\mathrm{d}x$. 
+\end{mcol}
+\vfill
+\end{question}
+
+% 7
+\begin{question}
+  求下列积分:
+
+\begin{mcol}
+ (I) $\int_{-3}^{2} \min \{2, x^{2}\} \mathrm{d}x$；
+\end{mcol}
+\hfill
+\begin{mcol}
+   (II) $\int_{-1}^{x} (1-|t|) \mathrm{d}t (x \geqslant -1)$；
+\end{mcol}
+\vfill
+\newpage
+
+\begin{mcol}
+   (III)$\int_{-1}^{1} |x-y| e^{x} \mathrm{d}x (|y| \leqslant 1)$；
+\end{mcol}
+\hfill
+\begin{mcol}
+    (IV)$\int_{0}^{\pi} \sqrt{1-\sin x} \mathrm{d}x$．
+\end{mcol}
+\vfill
+\end{question}
+
+% 8
+\begin{question}
+  求下列积分:
+
+\begin{mcol}
+ (I) $\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}(x+\sin^{2}x)\cos^{2}x\,\mathrm{d}x$; 
+\end{mcol}
+\hfill
+\begin{mcol}
+   (II) $\int_{0}^{1}x(1-x^{4})^{\frac{3}{2}}\mathrm{d}x$;
+\end{mcol}
+\vfill
+
+\begin{mcol}
+(III) $\int_{0}^{\pi} t \sin t \mathrm{d}t$;
+\end{mcol}
+\hfill
+\begin{mcol}
+(IV)$\int_0^1\Bigl[\sqrt{2x-x^2}+\sqrt{\left(1-x^2\right)^3}\Bigr]\mathrm{d}x.$
+\end{mcol}
+\vfill
+\end{question}
+
+% 9
+\begin{question}
+  求下列积分:
+
+  \begin{mcol}
+ (I) $\int_{1}^{+\infty}\frac{\mathrm{d}x}{\mathrm{e}^{x+1}+\mathrm{e}^{3-x}}$; 
+\end{mcol}
+\hfill
+\begin{mcol}
+   (II) $\int_{\frac{1}{2}}^{\frac{3}{2}} \frac{\mathrm{d}x}{\sqrt{|x - x^2|}}$
+\end{mcol}
+\vfill
+\end{question}
+\newpage
+
+% 10
+\begin{question}
+  设$f(x)=\int_{0}^{\frac{\pi}{2}}|x-t|\sin t\mathrm{d}t,x\in(-\infty,+\infty)$,求$f(x)$的单调区间与极值.
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  设$f(x)$在$[0,a]$上具有二阶导数$(a>0)$,且$f(x)>0$, $f''(x)>0$,证明:  $\int _ { 0 } ^{a} f ( x ) \mathrm { d } x > a f \left( { \frac { a } { 2 } } \right) .$
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  设$f(x)$在$[a,b]$上连续且单调增加,证明:$\int_{a}^{b}xf(x)\mathrm{d}x\geqslant\frac{a+b}{2}\int_{a}^{b}f(x)\mathrm{d}x$.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  设$f(x)$在$[a,b]$上连续,且$y=f(x)$的图形关于直线$x=\frac{a+b}{2}$对称,证明:  $\int _ { a } ^{b} x f ( x ) \mathrm { d } x = { \frac { a + b } { 2 } } \int _ { a } ^{b} f ( x ) \mathrm { d } x .$
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  设$f(x)$在$[0,+\infty)$上连续,且单调增加,证明:当$0<a<b$时,有$\int _ { a } ^{b} x f ( x ) \mathrm { d } x \geqslant \frac { 1 } { 2 } \left[ b \int _ { 0 } ^{b} f ( x ) \mathrm { d } x - a \int _ { 0 } ^{a} f ( x ) \mathrm { d } x \right] .$
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  求$f(x)=\int_{0}^{x}\frac{2t-1}{t^{2}-t+1}dt$在$[-1,1]$上的最大值与最小值.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  设点$A(a,0)(a>0)$,梯形$OABC$的面积为$S$,曲边梯形$OABC$的面积为$S_{1}$,其曲边由$y=\frac{1}{2}+x^{2}$确定,证明:$\frac{S}{S_{1}}<\frac{3}{2}$.
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  设曲线$y=\sin x\left(0\leqslant x\leqslant\frac{\pi}{2}\right)$,直线$y=k\left(0\leqslant k\leqslant1\right)$与$x=0$所围面积为$S_{1}$,$y=\sin x\left(0\leqslant x\leqslant\frac{\pi}{2}\right)$,$y=k$与$x=\frac{\pi}{2}$所围面积为$S_{2}$,求$S=S_{1}+S_{2}$的最小值.
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+  设星形线$\begin{cases}x=a\cos^{3}t,\\y=a\sin^{3}t\end{cases}$($0\leqslant t\leqslant2\pi,a>0$).求:
+
+(I)所围面积$A$;
+
+(II)弧长$L$;
+
+(III)绕$x$轴旋转一周所得体积$V$和表面积$S$.  
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+  设立体图形的底是介于 $y=x^{2}-1$ 和 $y=0$ 之间的平面区域,而它的垂直于 $x$ 轴的任一截面是等边三角形,求立体体积 $V$.
+\end{question}
+\vfill
+
+\newpage

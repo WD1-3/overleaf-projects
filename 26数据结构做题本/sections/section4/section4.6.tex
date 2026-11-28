@@ -1,0 +1,439 @@
+\section{树与二叉树的应用}
+
+% 1
+\begin{question}[index=1]
+  下列关于并查集的说法正确的是\pp
+
+  \begin{choices}
+    \item  并查集可用于实现Prim算法
+    \item  通过路径优化后的并查集在最坏情况下的高度仍是O($n$)
+    \item  Find操作返回集合元素个数的相反数，它用来当作代表某集合的标志
+    \item  并查集基于双亲表示法
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   下列关于并查集的说法正确的是\pp
+
+  \begin{choices}
+    \item  如果同时使用路径压缩算法和Union优化算法的话，对有$n$个元素的并查集上进行$m$次查询和合并操作，其时间复杂度是O$(m\log_2n)$
+    \item  并查集不能处理是否存在环路的问题
+    \item  并查集可以用来验证树的边数+1=结点数的规律
+    \item  并查集可以用来计算两个结点间的路径长度
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   下列不可能是某哈夫曼树的结点个数的是\pp
+
+  \begin{choices}
+    \item  803
+    \item  308
+    \item  83
+    \item  以上皆错
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   在共有$n$个叶子结点哈夫曼树内，非叶结点的总数是\pp
+
+  \begin{choices}
+    \item  $n-1$
+    \item  $n$
+    \item  $n+1$
+    \item  $2n-1$
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   设某哈夫曼树内有199个结点，则该哈夫曼树中有个叶子结点\pp
+
+  \begin{choices}
+    \item  99
+    \item  100
+    \item  101
+    \item  102
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   若用 4、5、6、7、8 作叶结点权值构建哈夫曼树，其 WPL 是\blankline
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   下列编码中，不是前缀码\pp
+
+  \begin{choices}
+    \item  00，01，10，11
+    \item  0，1，00，11
+    \item  0，10，110，111
+    \item  10，110，1110，1111
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   设哈夫曼编码的长度不超过 4，若已对两个字符编码为 1 和 01，则还最多可对\pp 个字符进行编码
+
+  \begin{choices}
+    \item  2
+    \item  3
+    \item  4
+    \item  5
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   哈夫曼树总共有 107 个内部结点，那么其能表示\pp 个不同的码字
+
+  \begin{choices}
+    \item  215
+    \item  108
+    \item  109
+    \item  107
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   以下对于哈夫曼树的说法中，错误的是\pp
+
+  \begin{choices}
+    \item  同一组权值相应的构造出来的哈夫曼树可能不是唯一的
+    \item  权值越小的结点离根结点越远
+    \item  WPL 最小的树不一定就是按哈夫曼树构造方法构造出来的
+    \item  度为 $m$ 的哈夫曼树中除度为 0 和 $m$ 的结点外，还可以有度为 1 到 $m-1$ 的结点
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   如果度为 $m$ 的哈夫曼树内，其叶子结点个数是 $n$，那么其非叶子结点的个数是\pp
+
+  \begin{choices}
+    \item  $\lceil n/(m-1)\rceil - 1$
+    \item  $\lfloor n/m\rfloor - 1$
+    \item  $\lceil (n-1)/(m-1) \rceil $
+    \item  $\lceil (n-1)/m \rceil - 1$
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   $N$ 个不同权值的关键字对应的哈夫曼树的结点总数是\pp
+
+  \begin{choices}
+    \item  $N - 1$
+    \item  $2N - 1$
+    \item  $2N$
+    \item  $2N + 1$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   下列编码不是哈夫曼编码的是\pp
+
+  \begin{choices}
+    \item  111，110，10，01，00
+    \item  000，001，010，011，1
+    \item  110，11，10，1，0
+    \item  000，001，01，10，11
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   假设哈夫曼二叉树中只有度为 0 或 2 的结点，根据频率为 5 个字符设计的哈夫曼编码，不可能的是\pp
+
+  \begin{choices}
+    \item  000，001，010，011，1
+    \item  0000，0001，001，01，1
+    \item  000，001，01，10，11
+    \item  00，100，101，110，111
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   含有10个元素的并查集，按$1-2$、$3-4$、$5-6$、$7-8$、$0-9$、$1-8$、$9-5$、$1-9$的顺序进行查找合并操作，最终得到个不同的集合\pp
+
+  \begin{choices}
+    \item  1
+    \item  2
+    \item  3
+    \item  4
+  \end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+   设一段文本中包含对象$a$，$b$，$c$，$d$，$e$，其出现次数相应为3，2，5，1，1，则经过哈夫曼编码后，该文本所占总位数为\pp
+
+  \begin{choices}
+    \item  40
+    \item  36
+    \item  25
+    \item  12
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+   在为$n$个对象设计最优编码时，如果相应的哈夫曼树有67个结点，则可知$n$的值为\pp
+
+  \begin{choices}
+    \item  22
+    \item  33
+    \item  34
+    \item  不确定
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+   从权值分别为9，2，5，7的四个叶子结点构造一棵哈夫曼(Huffman)树，则该树的带权路径长度WPL为\pp
+
+  \begin{choices}
+    \item  23
+    \item  37
+    \item  44
+    \item  46
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   有6个字符出现的频率分别是2、1、4、5、7、3，如果采用哈夫曼方法进行最优编码，那么字符编码长度最长的位数是\pp
+
+  \begin{choices}
+    \item  3
+    \item  4
+    \item  5
+    \item  6
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   下面关于Huffman树的说法中错误的是\pp
+
+  \begin{choices}
+    \item  对应一组权重构造出来的Huffman树一般不是唯一的
+    \item  Huffman树具有最小的带权路径长度
+    \item  Huffman树中没有度为1的结点
+    \item  Huffman树中除度为1的结点外，还有度为2的结点和叶结点
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+   有4叉哈夫曼树，结点到其四个孩子结点的路径分别编码为00、01、10、11。现对关键字序列1、1、2、3、5、8、13、21构造4叉哈夫曼树并进行编码，下列说法中正确的是\pp
+
+  \begin{choices}
+    \item  最小带权路径长度为108
+    \item  关键字2对应的编码长度为6
+    \item  编码长度为6的关键字有4个
+    \item  0100000, 010001, 0101, 0110, 0111, 00, 10, 11是一个合法的编码序列
+  \end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+   对$N$个出现频率均$a$的字符构造哈夫曼树（设$N$为2的整数次幂，$a$为正整数）并编码，则：
+
+(1) 一定可以得到所有字符对应的编码长度都相同的哈夫曼树吗？若不是，说明某个字符的最长编码长度为多少，最短编码长度为多少？
+
+(2) 最小WPL是多少？
+
+(3) 对长度为$M$的字符序列进行编码，设所有字符均出现且频率相同，则编码后的长度最少是多少bit？压缩比是多少（假设原字符采用ASCII编码）？
+\end{question}
+\vfill\vfill\vfill\vfill\vfill
+\newpage
+
+% 23
+\begin{question}
+   伊格邀请了很多朋友来聚餐，但他的朋友们并非彼此都认识，并且每个朋友只愿意坐在有认识朋友的一桌上。例如：$A$认识$B$、$B$认识$C$，则他们可以坐在一桌上。假设朋友个数为$num$，关系数为$relations$，朋友之间关系的两个对象分别存在数组$relaA[relations]$、$relaB[relations]$中。例如：$relaA[1]=a$，$relaB[1]=b$，则说明$a$、$b$互相认识。请设计算法求伊格至少需要准备的桌子数
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  利用并查集实现克鲁斯卡尔返回最小生成树权值的算法（可在学习完图章节后回顾该题）
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  (2010)对$n(n\geqslant2)$个权值均不相同的字符构造成哈夫曼树。下列关于该哈夫曼树的叙述中，错误的是\pp
+
+  \begin{choices}
+    \item  该树一定是一棵完全二叉树
+    \item  树中一定没有度为1的结点
+    \item  树中两个权值最小的结点一定是兄弟结点
+    \item  树中任一非叶结点的权值一定不小于下一层任一结点的权值
+  \end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+  (2013)已知三叉树$T$中6个叶结点的权分别是2、3、4、5、6、7，$T$的带权（外部）路径长度最小是\pp
+
+  \begin{choices}
+    \item  27
+    \item  46
+    \item  54
+    \item  56
+  \end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+  (2014)5个字符有如下4种编码方案，不是前缀编码的是\pp
+
+  \begin{choices}
+    \item  01, 0000, 0001, 001, 1
+    \item  011, 000, 001, 010, 1
+    \item  000, 001, 010, 011, 100
+    \item  0, 100, 110, 1110, 1100
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+  (2015)下列选项给出的是从根分别到达两个叶结点路径上的权值序列，能属于同一棵哈夫曼树的是\pp
+
+  \begin{choices}
+    \item  24, 10, 5和24, 10, 7
+    \item  24, 10, 5和24, 12, 7
+    \item  24, 10, 10和24, 14, 11
+    \item  24, 10, 5和24, 14, 6
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 29
+\begin{question}
+  (2017)已知字符集$\{a,b,c,d,e,f,g,h\}$，若各字符的哈夫曼编码依次是0100、10、0000、0101、001、011、11、0001，则编码序列0100011001001011110101的译码结果是\pp
+
+  \begin{choices}
+    \item  $acgabfh$
+    \item  $adbagbb$
+    \item  $afbeagd$
+    \item  $afeefgd$
+  \end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  (2018)已知字符集$\{a,b,c,d,e,f,g,h\}$，若各字符出现的次数分别为6、3、8、2、10、4，则对应字符集中各字符的哈夫曼编码可能是\pp
+
+  \begin{choices}
+    \item  00, 1011, 01, 1010, 11, 100
+    \item  00, 100, 110, 000, 0010, 01
+    \item  10, 1011, 11, 0011, 00, 010
+    \item  0011, 10, 11, 0010, 01, 000
+  \end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+  (2019)对$n$个互不相同的符号进行哈夫曼编码。若生成的哈夫曼树共有115个结点，则n的值是\pp
+
+  \begin{choices}
+    \item  56
+    \item  57
+    \item  58
+    \item  60
+  \end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+  (2021)若某二叉树有5个叶子结点，其权值分别为10、12、16、21、30，则其最小的带权路径长度(WPL)是\pp
+
+  \begin{choices}
+    \item  89
+    \item  200
+    \item  208
+    \item  289
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+% 33
+\begin{question}
+  (2012)设有6个有序表$A$、$B$、$C$、$D$、$E$、$F$，分别含有10、35、40、50、60和200个数据元素，各表中的元素按升序排列。要求通过5次两两合并，将6个表最终合并成1个升序表，并在最坏情况下比较的总次数最小。请回答下列问题：
+
+(1) 给出完整的合并过程，并求出最坏情况下比较的总次数。
+
+(2) 根据你的合并过程，描述$N(N \geq 2)$个不等长升序表的合并策略，并说明理由
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+  (2014)二叉树的带权路径长度(WPL)是二叉树中所有叶结点的带权路径长度之和。给定一棵二叉树T，采用二叉链表存储，其结点结构为：  \begin{tblr}[baseline=T]{colspec={ccc},hlines,vlines,rowsep = 0pt,} left & weight & right \end{tblr}
+。其中叶结点的weight域保存该结点的非负权值。设root为指向T的根结点的指针，请设计求T的WPL的算法，要求：
+
+(1) 给出算法的基本设计思想。
+
+(2) 使用 C 或 C++ 语言，给出二叉树结点的数据类型定义。
+
+(3) 根据设计思想，采用 C 或 C++ 语言描述算法，关键之处给出注释
+\end{question}
+\vfill
+\newpage
+% 35
+\begin{question}
+  (2020)若任一字符的编码都不是其他字符编码的前缀，则称这种编码具有前缀特性，现有某字符集(字符个数$\geq 2$)的不等长编码，每个字符的编码均为二进制的 0，1 序列，最长为 L 位，且具有前缀特性。请回答下列问题：
+
+(1) 哪种数据结构适宜保存上述具有前缀特性的不等长编码？
+
+(2) 基于你所设计的数据结构，简述从 0/1 串到字符串的译码过程。
+
+(3) 简述判定某字符集的不等长编码是否具有前缀特性的过程。
+\end{question}
+\vfill
+

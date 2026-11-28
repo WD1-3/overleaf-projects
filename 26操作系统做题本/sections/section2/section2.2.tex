@@ -1,0 +1,792 @@
+\section{处理器调度与上下文切换}
+
+
+% 1
+\begin{question}[index=1]
+ 某单处理器系统支持多道程序设计，若此刻有多个就绪态进程，则下列叙述中错误的是\pp
+
+\begin{choices}
+  \item  进程调度的目标是让进程轮流使用处理器
+  \item  当一个进程运行结束后，会调度下一个就绪进程运行
+  \item  上下文切换是进程调度的实现手段
+  \item  处于临界区的进程在退出临界区前，无法被调度
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 下列各级调度中，发生频率最高的是\pp
+
+\begin{choices}
+  \item  低级调度
+  \item  中级调度
+  \item  高级调度
+  \item  三者发生频率相近
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 下列场合中，一定会发生调度的时机有\pp
+
+\begin{choices}[label = \Roman*]
+  \item  新进程被创建时 
+  \item  进程运行完毕 
+  \item  可抢占式系统中高优先级进程进入就绪队列 
+  \item  时间片耗尽 
+  \item  进程运行中发生错误 
+\end{choices}
+\begin{choices}
+  \item  I、II、III 和 IV
+  \item  II、III、IV 和 V
+  \item  I、III、IV 和 V
+  \item  全部都是
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ 在非剥夺调度方式下，必定会引起进程调度的情况是\pp
+
+\begin{choices}
+  \item  一个新进程被创建
+  \item  一个进程从执行态进入阻塞态
+  \item  一个进程从阻塞态进入就绪态
+  \item  一个进程从就绪态进入阻塞态
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ 下列调度算法中，一定是抢占式调度的是\pp
+
+\begin{choices}
+  \item  时间片轮转
+  \item  先来先服务
+  \item  优先级
+  \item  短进程优先
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 下列调度算法中，既可以设计成抢占式调度，也可以设计成非抢占式调度的是\pp
+
+\begin{choices}
+  \item  短进程优先
+  \item  优先级
+  \item  高响应比优先
+  \item  A、B、C均可
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ 以下哪些指标是调度算法设计时可以考虑的\pp
+
+\begin{choices}[label = \Roman*]
+  \item  公平性 
+  \item  资源利用率 
+  \item  互斥性 
+  \item  平均周转时间 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  I、II、IV
+  \item  I、III、IV
+  \item  全部都是
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ 下列关于时间片轮转调度算法的叙述，错误的是\pp
+
+\begin{choices}
+  \item  考虑了调度的公平性
+  \item  能够及时对多个用户做出响应
+  \item  系统的平均周转时间是最优的
+  \item  每次时间片耗尽时，会进行调度
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+ 下面关于调度算法的叙述中，不正确的是\pp
+
+\begin{choices}
+  \item  可以提高处理器利用率
+  \item  可以提高设备利用率
+  \item  进程调度发生地越频繁，系统吞吐量越高
+  \item  调度算法需要对多个指标进行折中
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+ 一个单处理器单道操作系统上，有4个作业，到达时间和执行时间如下表所示，调度算法选用先来先服务。求系统平均周转时间\pp
+
+\begin{center}
+    \begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|},hlines,vlines}
+    & 到达时间 & 执行时间 \\
+    进程1 & 0 & 2 \\
+    进程2 & 0 & 2 \\
+    进程3 & 1 & 2 \\
+    进程4 & 1 & 2 
+  \end{tblr}
+\end{center}
+
+\begin{choices}
+  \item  2
+  \item  3.5
+  \item  4.5
+  \item  8
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+关于进程优先级的论述中，错误的是\pp
+
+\begin{choices}
+  \item  系统进程的优先级一般高于用户进程
+  \item  I/O 密集型进程优先级高于处理器密集型进程
+  \item  对资源要求少的进程优先级一般高于对资源要求多的进程
+  \item  优先级可以由用户自定义，但是只能是静态的
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+ 一个好的 CPU 调度算法应当可以 \pp
+
+\begin{choices}
+  \item  降低系统吞吐率
+  \item  提高系统 CPU 利用率
+  \item  提高进程周转时间
+  \item  提高进程等待时间
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+ 下列选项中，不应该提高进程优先级的场合是 \pp
+
+\begin{choices}
+  \item  进程发生“饥饿”现象
+  \item  用户需要一个进程在规定时间内完成
+  \item  进程等待的 I/O 操作完成，进入就绪队列
+  \item  进程时间片耗尽
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+ 某服务器系统中，一个低优先级进程被提交后等待了 6 年尚未被运行，这一现象在操作系统的 CPU 调度中被称为 ( ? )、( ? ) 调度算法可以避免这一问题。以上问题的正确选项是 \pp
+
+\begin{choices}[label = \Roman*]
+  \item  同步 
+  \item  饥饿 
+  \item  并行 
+  \item  死锁 
+\end{choices}
+\begin{choices}[label = \Roman*]
+\item  静态优先级 
+  \item  最短剩余时间优先 
+  \item  短进程优先 
+  \item  高响应比优先 
+\end{choices}
+\begin{choices}
+  \item  I、IV
+  \item  II、I
+  \item  III、IV
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+ 高响应比优先的进程调度算法综合考虑了进程的等待时间和计算时间，响应比的定义是 \pp
+
+\begin{choices}
+  \item  进程周转时间与等待时间之比
+  \item  进程周转时间与计算时间之比
+  \item  进程等待时间与计算时间之比
+  \item  进程计算时间与等待时间之比
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+ 某系统内存中，共有五个进程，则该系统的就绪队列、阻塞队列中最多能同时存在的 PCB 数量分别是 \pp
+
+\begin{choices}
+  \item  5 个、5 个
+  \item  5 个、4 个
+  \item  4 个、5 个
+  \item  4 个、1 个
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+下列调度算法中，有利于处理器密集型进程，不利于I/O密集型进程的是\pp
+
+\begin{choices}
+  \item  先来先服务
+  \item  时间片轮转
+  \item  多级反馈队列
+  \item  优先级
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+下列关于调度算法的叙述中，错误的是\pp
+
+\begin{choices}
+  \item  优先级调度算法偏向于用户的紧急作业
+  \item  短进程优先调度算法不利于长作业
+  \item  时间片轮转算法利于人机交互
+  \item  多级反馈队列调度算法偏向长作业
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+现在有三个同时到达的作业$J_1$，$J_2$和$J_3$，它们的执行时间分别是$T_1, T_2, T_3$，且$T_1<T_2<T_3$。系统按单道方式运行且采用短作业优先调度算法，则平均周转时间是\pp
+
+\begin{choices}
+  \item  $T_1+T_2+T_3$
+  \item  $(T_1+T_2+T_3)/3$
+  \item  $(T_1+2T_2+3T_3)/3$
+  \item  $(3T_1+2T_2+T_3)/3$
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+某单处理器单道操作系统中，使用优先级调度算法，有三个进程在0时刻到达，则平均周转时间为\pp
+
+\begin{center}
+    \begin{tblr}{
+    width=0.3\textwidth,
+  colspec = {c c c},
+  hlines, vlines,
+}
+& 执行时间 & 优先级（数字越大优先级越高） \\
+作业1 & $t_{1}$ & 1 \\
+作业2 & $t_{2}$ & 2 \\
+作业3 & $t_{3}$ & 3 \\
+\end{tblr}
+\end{center}
+
+\begin{choices}
+  \item  $t_{1} + t_{2} + t_{3}$
+  \item  $(t_{1} + t_{2} + t_{3})/3$
+  \item  $(3t_{1} + 2t_{2} + t_{3})/3$
+  \item  $(t_{1} + 2t_{2} + 3t_{3})/3$
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 21
+\begin{question}
+
+时间片轮转调度算法中，时间片的大小会影响算法效率。当时间片过小时，算法效率\pp
+\begin{choices}
+  \item  不变
+  \item  下降
+  \item 提高
+\end{choices}
+
+当时间片过大时，该算法转换为\pp 调度算法。
+
+\begin{choices}
+  \item  先来先服务
+  \item  优先级
+  \item  高响应比优先
+  \item  其他
+\end{choices}
+
+\end{question}
+\vfill
+% 22
+\begin{question}
+下列各个调度算法中，能够较好满足各类进程的是\pp
+
+\begin{choices}
+  \item  多级反馈队列调度算法
+  \item  短进程优先调度算法
+  \item  最短剩余时间优先调度算法
+  \item  先来先服务调度算法
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+某单处理器单道操作系统中，0时刻5个批处理作业同时到达。分别使用短作业优先调度算法和先来先服务调度算法（按3-1-2-5-4顺序调度）时，平均周转时间分别为\pp
+
+\begin{center}
+    \begin{tblr}{
+ width=0.3\textwidth,
+  colspec = {c c c c c c},
+  hlines, vlines,
+}
+              & 作业1 & 作业2 & 作业3 & 作业4 & 作业5 \\
+执行时间 & 7 & 1 & 4 & 2 & 5 \\
+\end{tblr}
+\end{center}
+
+\begin{choices}
+  \item  8.4、12.4
+  \item  8.4、12.6
+  \item  8.6、12.4
+  \item  8.6、12.6
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+下列关于时间片轮转算法的叙述中，不正确的是\pp
+
+\begin{choices}
+  \item  在时间片轮转算法中，系统将CPU的处理时间划分成一个个时间片
+  \item  就绪队列中的各个进程轮流在CPU上运行，每次运行一个时间片
+  \item  时间片结束时，运行进程自动让出CPU并进入阻塞队列
+  \item  如果时间片长度很小，则调度程序抢占CPU的次数频繁，增加了系统开销
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+多级反馈(Feed Back)进程调度算法不具备的特性是\pp
+
+\begin{choices}
+  \item  资源利用率高
+  \item  响应速度快
+  \item  系统开销小
+  \item  并行度高
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+ 以下进程使用最短剩余时间调度算法进行调度，进程周转时间之和为\pp
+ \begin{center}
+     \begin{tblr}{
+width=0.4\textwidth,
+  colspec = {c c c},
+  hlines, vlines,
+  }
+进程名 & 到达时间 & 预计运行时间 \\
+$P_1$ & 0 & 3 \\
+$P_2$ & 1 & 1 \\
+$P_3$ & 2 & 4 \\
+$P_4$ & 3 & 5 \\
+$P_5$ & 4 & 2 \\
+\end{tblr}
+ \end{center}
+\begin{choices}
+  \item  25 
+  \item  26 
+  \item  27 
+  \item  28
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+ 设有4个作业同时到达，若采用最短作业优先调度算法，则作业的平均周转时间为\pp
+\begin{center}
+    \begin{tblr}{
+    width=0.4\textwidth,
+  colspec = {c c c},
+  hlines, vlines,
+}
+作业号 & 所需运行时间（小时） & 优先数 \\
+1 & 2 & 2 \\
+2 & 5 & 3 \\
+3 & 8 & 7 \\
+4 & 3 & 5 \\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  1.5h 
+  \item  10.5h 
+  \item  8.75h 
+  \item  10.25h
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+ 在单道程序环境中，有4个作业A、B、C、D，它们的提交时间与预计运行时间如下表。如果按短作业优先算法调度，它们的运行顺序为\pp
+\begin{center}
+    \begin{tblr}{
+    width=0.4\textwidth,
+  colspec = {c c c},
+  hlines, vlines,
+}
+作业 & 提交时刻 & 执行时间(min) \\
+A & 9:00 & 26 \\
+B & 9:10 & 4 \\
+C & 9:12 & 15 \\
+D & 9:20 & 13 \\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  A-B-C-D
+  \item  B-C-D-A
+  \item  B-A-D-C
+  \item  A-B-D-C
+\end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+ 某单处理器单道操作系统中，使用多级反馈队列调度算法，队列1、2、3优先级递减，具体见下表。则这4个作业的周转时间之和为\pp
+
+\begin{center}
+    \begin{tblr}{
+    width = 0.6\textwidth,
+  colspec = {|c|c|c|c|},
+  row{1} = {font=\bfseries},
+  hlines, vlines,
+  cell{1}{1} = {r = 4, c = 1}{c},
+  cell{5}{1} = {r = 5, c = 1}{c}
+}
+多级反馈队列 & 队列级数 & 调度算法 & 时间片大小 \\
+              & 1 & 时间片轮转 & 2 \\
+              & 2 & 时间片轮转 & 4 \\
+              & 3 & 先来先服务 & 无 \\
+任务 & 作业 & 到达时间 & 运行时间 \\
+              & $J_{1}$ & 0 & 5 \\
+              & $J_{2}$ & 2 & 1 \\
+              & $J_{3}$ & 3 & 2 \\
+              & $J_{4}$ & 4 & 8 \\
+\end{tblr}
+\end{center}    
+
+\begin{choices}
+  \item  25
+  \item  27
+  \item  28
+  \item  29
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}
+  一个动态优先级调度算法（优先数大的优先级低，优先级相同时选序号小的进行调度），根据等待时间和运行时间对优先数进行动态变化，算法如下：
+
+\circlednumber{1} 处于就绪队列中的进程的优先数$p$根据等待时间$t$（单位秒）进行变化，$p=p-t$；
+
+\circlednumber{2} 处于运行状态的进程的优先数$p$根据运行时间$t$（单位秒）进行变化，$p=p+2 \times t$；
+
+\circlednumber{3} 优先数$p$每隔1秒重新计算；
+
+\circlednumber{4} 采用抢占式调度策略。
+
+根据下表给出的5个进程的到达时间和执行时间，回答下面的问题。（时间单位：秒）
+
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c }
+}
+进程 & 执行时间 & 到达时间 & 优先级$p$ \\
+$P_1$ & 3 & 0 & 8 \\
+$P_2$ & 2 & 1 & 4 \\
+$P_3$ & 3 & 2 & 6 \\
+$P_4$ & 1 & 3 & 2 \\
+$P_5$ & 2 & 4 & 10
+\end{tblr}
+\end{center}
+
+(1) 画出5个进程执行的顺序图。
+
+(2) 根据以上的调度算法，分别计算出每个进程的周转时间和响应时间
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+(2009)下列进程调度算法中，综合考虑进程等待时间和执行时间的是\pp
+
+\begin{choices}
+  \item  时间片轮转调度算法
+  \item  短进程优先调度算法
+  \item  先来先服务调度算法
+  \item  高响应比优先调度算法
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+(2010)下列选项中，降低进程优先级的合理时机是\pp
+
+\begin{choices}
+  \item  进程的时间片用完
+  \item  进程刚完成 I/O，进入就绪队列
+  \item  进程长期处于就绪队列中
+  \item  进程从就绪转为运行态
+\end{choices}
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+(2011)下列选项中，满足短任务优先且不会发生饥饿现象的调度算法是\pp
+
+\begin{choices}
+  \item  先来先服务
+  \item  高响应比优先
+  \item  时间片轮转
+  \item  非抢占式短任务优先
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 34
+\begin{question}
+(2012)一个多道批处理系统中仅有 $P_1$ 和 $P_2$ 两个作业，$P_2$ 比 $P_1$ 晚 5ms 到达，它们的计算和 I/O 操作顺序如下：$P_1$：计算 60ms，I/O 80ms，计算 20ms.$P_2$：计算 120ms，I/O 40ms，计算 40ms若不考虑调度和切换时间，则完成两个作业需要的时间最少是\pp
+
+\begin{choices}
+  \item  240ms
+  \item  260ms
+  \item  340ms
+  \item  360ms
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+(2013)某系统正在执行三个进程 $P_1$、$P_2$ 和 $P_3$，各进程的计算（CPU）时间和 I/O 时间比例如下表所示。为提高系统资源利用率，合理的进程优先级设置应为\pp
+
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c }
+}
+进程 & 计算时间 & I/O 时间 \\
+$P_1$ & 90\% & 10\% \\
+$P_2$ & 50\% & 50\% \\
+$P_3$ & 15\% & 85\%
+\end{tblr}
+\end{center}
+
+\begin{choices}
+  \item  $P_1 > P_2 > P_3$
+  \item  $P_3 > P_2 > P_1$
+  \item  $P_2 > P_1 = P_3$
+  \item  $P_1 > P_2 = P_3$
+\end{choices}
+\end{question}
+\vfill
+% 36
+\begin{question}
+(2014)下列调度算法中，不可能导致饥饿现象的是\pp
+
+\begin{choices}
+  \item  时间片轮转
+  \item  静态优先数调度
+  \item  非抢占式短作业优先
+  \item  抢占式短作业优先
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+(2016)某单CPU系统中有输入和输出设备各1台，现有3个并发执行的作业，每个作业的输入、计算和输出时间均分别为2ms、3ms和4ms，且都按输入、计算和输出的顺序执行，则执行完3个作业需要的时间最少是\pp
+
+\begin{choices}
+  \item  15ms
+  \item  17ms
+  \item  22ms
+  \item  27ms
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+(2017)假设4个作业到达系统的时刻和运行时间如下表所示。系统在$t=2$时开始作业调度。若分别采用先来先服务和短作业优先调度算法，则选中的作业分别是\pp
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c }
+}
+作业 & 到达时刻 & 运行时间 \\
+$J_1$ & 0 & 3 \\
+$J_2$ & 1 & 3 \\
+$J_3$ & 1 & 2 \\
+$J_4$ & 3 & 1
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  $J_2$、$J_3$
+  \item  $J_1$、$J_4$
+  \item  $J_2$、$J_4$
+  \item  $J_1$、$J_3$
+\end{choices}
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+(2018)某系统采用基于优先权的非抢占式进程调度策略，完成一次进程调度和进程切换的系统时间开销为1μs。在T时刻就绪队列中有3个进程$P_1$、$P_2$和$P_3$。其在就绪队列中的等待时间、需要的CPU时间和优先权见下表。若优先权值大的进程优先获得CPU，从$T$时刻起系统开始进程调度，则系统的平均周转时间为\pp
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c}
+}
+进程 & 等待时间 & 需要的 CPU 时间 & 优先权 \\
+$P_1$ & 30μs & 12μs & 10 \\
+$P_2$ & 15μs & 24μs & 30 \\
+$P_3$ & 18μs & 36μs & 20
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  54μs
+  \item  73μs
+  \item  74μs
+  \item  75μs
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 40
+\begin{question}
+(2019)系统采用二级反馈队列调度算法进行进程调度。就绪队列$Q_1$采用时间片轮转调度算法，时间片为10ms；就绪队列$Q_2$采用短进程优先调度算法；系统优先调度$Q_1$队列中的进程，当$Q_1$为空时系统才会调度$Q_2$中的进程；新创建的进程首先进入$Q_1$；$Q_1$中的进程执行一个时间片后，若未结束，则转入$Q_2$。若当前$Q_1$、$Q_2$为空，系统依次创建进程$P_1$、$P_2$后即开始进程调度。$P_1$、$P_2$需要的CPU时间分别为30ms和20ms，则进程$P_1$、$P_2$在系统中的平均等待时间为\pp
+
+\begin{choices}
+  \item  25ms
+  \item  20ms
+  \item  15ms
+  \item  10ms
+\end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+(2020)下列与进程调度有关的因素中，在设计多级反馈队列调度算法时需要考虑的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  就绪队列的数量 
+  \item  就绪队列的优先级 
+  \item  各就绪队列的调度算法 
+  \item  进程在就绪队列间的迁移条件 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅III、IV
+  \item  仅II、III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+(2021)下列内核的数据结构程序中，分时系统实现时间片轮转调度需要使用的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  进程控制块 
+  \item  时钟中断处理程序 
+  \item  进程就绪队列 
+  \item  进程阻塞队列 
+\end{choices}
+\begin{choices}
+  \item  仅II、III
+  \item  仅I、IV
+  \item  仅I、II、III
+  \item  仅I、II、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+(2021)下列事件中，可引起进程调度程序执行的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  中断处理结束 
+  \item  进程阻塞 
+  \item  进程执行结束 
+  \item  进程的时间片用完 
+\end{choices}
+\begin{choices}
+  \item  仅I、III
+  \item  仅II、IV
+  \item  仅III、IV
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+  (2016)某进程调度程序采用基于优先数（priority）的调度策略，即选择优先数最小的进程运行，进程创建时由用户指定一个nice作为静态优先数。为了动态调整优先数，引入运行时间cpuTime和等待时间waitTime，初值均为0。进程处于执行态时，cpuTime定时加1，且waitTime置0；进程处于就绪态时，cpuTime置0，waitTime定时加1。请回答下列问题。
+
+(1) 若调度程序只将nice的值作为进程的优先数，即priority = nice，则可能会出现饥饿现象，为什么？
+
+(2) 使用nice、cpuTime和waitTime设计一种动态优先数计算方法，以避免产生饥饿现象，并说明waitTime的作用
+\end{question}
+\vfill\vfill\vfill
+
+\newpage

@@ -1,0 +1,131 @@
+\chapter{排序}
+
+\section{插入类排序}
+
+
+
+% 1
+\begin{question}[index=1]
+   直接插入排序$n$个不同的元素，最多要进行次比较\pp
+
+  \begin{choices}
+    \item  $n$
+    \item  $n-1$
+    \item  $n+1$
+    \item  $n(n-1)/2$
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   对序列 {12, 8, 4, 6, 21, -9, 5} 进行第一趟的直接插入排序后，得到的序列是\pp
+
+  \begin{choices}
+    \item  8, 12, 4, 6, 21, -9, 5
+    \item  12, 8, 4, 6, 21, 5, -9
+    \item  12, 4, 8, 6, 21, -9, 5
+    \item  8, 12, 21, -9, 6, -9, 5
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   下列关于直接插入排序和折半插入排序算法的说法中，正确的有\pp
+\begin{choices}[label = \Roman*]
+  \item 直接插入排序的平均时间复杂度为 O$(n^2)$
+  \item 折半插入排序的时间复杂度为 O$(n\log_2 n)$
+  \item 希尔排序是不稳定的排序算法
+  \item 折半插入排序每趟的比较次数的数量级是确定的，而直接插入排序每趟的比较次数不确定
+\end{choices}
+  \begin{choices}
+    \item  I, II, III, IV
+    \item  I, III, IV
+    \item  I, II, IV
+    \item  II, III, IV
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+   对序列 $\{15, 9, 7, 8, 20, -1, 4\}$ 用希尔排序方法排序，经过一趟排序后序列变为 $\{15, -1, 4, 8, 20, 9, 7\}$，则该次采用的增量是\pp
+
+  \begin{choices}
+    \item  1
+    \item  4
+    \item  3
+    \item  2
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   用希尔排序对数组 $\{98, 36, -9, 0, 47, 23, 1, 8, 10, 7\}$ 进行排序，给出的步长（也称增量序列）依次是 4, 2, 1，第一趟结束后数组中数据的排序次序\pp
+
+  \begin{choices}
+    \item  $10, 7, -9, 0, 47, 23, 1, 8, 98, 36$
+    \item  $-9, 0, 36, 98, 1, 8, 23, 47, 7, 10$
+    \item  $36, 98, -9, 0, 23, 47, 1, 8, 7, 10$
+    \item  $10, 7, -9, 47, 0, 23, 1, 8, 98, 36$
+  \end{choices}
+\end{question}
+\vfill
+% 6
+\begin{question}
+  (2012)对同一待排序序列分别进行折半插入排序和直接插入排序，两者之间可能的不同之处是\pp
+
+  \begin{choices}
+    \item  排序总趟数
+    \item  元素的移动次数
+    \item  使用辅助空间的数量
+    \item  元素之间的比较次数
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  (2014)用希尔排序方法对一个数据序列进行排序时，若第1趟排序结果为$\{9,1,4,13,7,8,20,23,15\}$，则该趟排序采用的增量（间隔）可能是\pp
+
+  \begin{choices}
+    \item  2
+    \item  3
+    \item  4
+    \item  5
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  (2015)希尔排序的组内排序采用的是\pp
+
+  \begin{choices}
+    \item  直接插入排序
+    \item  折半插入排序
+    \item  快速排序
+    \item  归并排序
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  (2018)对初始数据序列（8,3,9,11,2,1,4,7,5,10,6）进行希尔排序。若第一趟排序结果为（1,3,7,5,2,6,4,9,11,10,8），第二趟排序结果为（1,2,6,4,3,7,5,8,11,10,9），则两趟排序采用的增量（间隔）依次是\pp
+
+  \begin{choices}
+    \item  3, 1
+    \item  3, 2
+    \item  5, 2
+    \item  5, 3
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

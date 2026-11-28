@@ -1,0 +1,305 @@
+\section{图的遍历}
+
+% 1
+\begin{question}[index=1]
+   从无向图的任意顶点出发进行一次深度优先搜索便可访问所有顶点，则该图一定是\pp
+
+  \begin{choices}
+    \item  完全图
+    \item  连通图
+    \item  有回路
+    \item  一棵树
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   以下说法，正确的是\pp
+
+I. 用邻接表存储的图的深度优先遍历类似于树的先序遍历；而用邻接矩阵存储的图的广度优先遍历类似于树的层次遍历
+  
+II. 用邻接矩阵存储的图的深度优先遍历类似于树的先序遍历；而用邻接表存储的图的广度优先遍历类似于树的层次遍历
+
+III. 从连通图中任一顶点出发进行图的遍历（包含DFS和BFS）一定可访问到所有顶点
+
+IV. 对于一张非连通图而言，对该图进行深度优先遍历，需调用DFS函数（以教辅所给的函数而言）的次数刚好是图的连通分量数
+
+V. 深度优先遍历和广度优先遍历既适用于无向图，也适用于有向图；既适用于无权图，也适用于有权图
+
+  \begin{choices}
+    \item  除IV以外皆正确
+    \item  I、II、V
+    \item  除V以外皆正确
+    \item  全部正确
+  \end{choices}
+\end{question}
+\vfill
+% 3
+\begin{question}
+
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+在下面序列中，满足右图的深度优先遍历规则的序列是\pp
+
+\begin{choices}[label = \circlednumber*]
+\item $afbdecg$
+\item $acfdebg$
+\item $afbcdeg$
+\item $agefdbc$
+\item $afbcgde$
+\end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/pic12.png}
+    }
+
+  \begin{choices}
+    \item  1,3,5
+    \item  1,3,4
+    \item  全部
+    \item  1,2,3
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+\textfigure[text-width=0.5\textwidth ,fig-pos=right-top]{
+    一个有向图 $G$用邻接表表示如右图所示，以顶点1为起始点，以下满足深度优先遍历规则的序列是\pp
+    }{
+    \includegraphics[width=0.5\textwidth]{sections/pics/pic13.png}
+    }
+
+  \begin{choices}
+    \item 125436 
+    \item 124536
+    \item 124563
+    \item 362514
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   无向图$G=(V,E)$，其中$V=\{a,b,c,d,e,f\}$，$E=\{(a,b),(a,e),(a,c),(b,e),(c,f),(f,d),(e,d)\}$，以$a$为源点，对其进行深度优先遍历，得到顶点序列正确的是\pp
+
+  \begin{choices}
+    \item  $a,b,e,c,d,f$
+    \item  $a,c,f,e,b,d$
+    \item  $a,e,b,c,f,d$
+    \item  $a,e,d,f,c,b$
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+    如右图所示，在下面的5个序列中，符合广度优先遍历的序列有个\pp
+  
+\begin{choices}[label = \circlednumber*]
+\item $abcfdge$
+\item $acfgdeb$
+\item $afcbgde$
+\item $agbecdf$
+\item $acbefdg$
+\end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/pic12.png}
+    }
+
+  \begin{choices}
+    \item  5
+    \item  4
+    \item  3
+    \item  2
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+\textfigure[text-width=0.5\textwidth ,fig-pos=right-top]{
+   有向图G用邻接表表示如右图所示，若对该图按照广度优先算法从顶点1出发开始遍历（不一定按照该邻接表遍历），下列说法正确的是\pp
+    }{
+    \includegraphics[width=0.5\textwidth]{sections/pics/pic13.png}
+    }
+
+  \begin{choices}
+    \item  图$G$的强连通分量数为2
+    \item  广度优先遍历的一个序列是142536
+    \item  广度优先遍历的所有序列是124536
+    \item  广度优先遍历的一个序列是125436
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   无向图 $G = (V, E)$，其中：$V = \{a, b, c, d, e, f\}$, $E = \{(a, b), (a, e), (a, c), (b, e), (c, f), (f, d), (e, d)\}$, 以顶点 $a$ 为源点，对该图进行广度优先遍历，得到的顶点序列正确的是\pp
+
+  \begin{choices}
+    \item  $a, b, e, c, d, f$
+    \item  $a, c, f, e, b, d$
+    \item  $a, e, b, c, f, d$
+    \item  $a, e, d, f, c, b$
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   现有图 $G$，含有$ n$ 个顶点、$e$ 条边。若使用邻接矩阵存储图$ G$，则进行 DFS 遍历所需的时间复杂度为\pp ，进行 BFS 遍历所需的时间复杂度为\pp ；若使用邻接表存储图$ G$，则进行 DFS 遍历所需的时间复杂度为\pp ，空间复杂度为\pp ，进行 BFS 遍历所需的时间复杂度为 \pp，空间复杂度为\pp
+
+  \begin{choices}
+    \item  $\OO(n)$
+    \item  $\OO(e)$
+    \item  $\OO(n + e)$
+    \item  $\OO(n^2)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   执行\pp 操作时，需要使用队列作为辅助空间
+
+  \begin{choices}
+    \item  查找哈希表
+    \item  广度优先搜索图
+    \item  先序（根）遍历二叉树
+    \item  深度优先搜索图
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+
+% 11
+\begin{question}
+  存在图$G$,采用邻接表表示，现需要一个算法来判断从顶点$V_i$ 到顶点$V_j$ 是否存在至少一条简单路径。请回答下列问题：
+
+(1)给出能实现该功能的算法(算法思想)。
+
+(2) 根据算法思想写出具体的算法步骤。
+
+(3) 根据算法步骤分析算法的时间复杂度和空间复杂度
+\end{question}
+\vfill
+
+
+% 12
+\begin{question}
+  存在图$G$,使用邻接表表示如下图所示，如果以顶点 1为起始点，请画出图$G$ 中符合相关遍历规则的深度(以及广度)优先生成树
+
+\begin{center}
+    \includegraphics[width=0.5\textwidth]{sections/pics/pic14.png}
+\end{center}
+  
+\end{question}
+\vfill
+
+\newpage
+
+% 13
+\begin{question}
+  存在图$G$ ,采用邻接表表示。在此基础上，现需实现深度优先遍历的非递归版本。
+
+(1)给出能实现该功能的算法(算法思想)。
+
+(2) 根据算法思想写出具体的算法步骤。
+
+(3) 根据算法步骤分析算法的时间复杂度和空间复杂度
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+   图的 DSK 搜索类似于 BFS. 不同之处在于使用栈替代 BFS 中的队列，出入队列的操作改为出入栈的操作，即当一个顶点的所有邻接点被搜索之后，下一个搜索出发点应该是最近入栈(栈顶)的顶点。
+
+请回答下列问题：
+
+(1) 用邻接表做存储结构，写一个DSK 搜索算法；
+
+（2）用DSK搜索方法搜索右图，设初始出发点为1，写出顶点的访问次序和相应的生成树，当从某顶点出发搜索它的邻接点时，请按邻接点序号递增序搜索，以使答案唯一。
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/pic15.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+   根据图的广度优先搜索法写出一个算法，用于判断以邻接矩阵存储的有向图中是否存在由顶点 $v_i$ 到顶点 $v_j$ 的路径 $(i \neq j)$
+\end{question}
+\vfill\vfill\vfill\vfill\vfill
+
+% 16
+\begin{question}
+  (2012)对有$n$ 个结点、$e$ 条边且使用邻接表存储的有向图进行广度优先遍历，其算法时间复杂\pp
+
+  度是( )。
+
+  \begin{choices}
+    \item   O$(n)$
+    \item  O$(e)$
+    \item   O$( n+ e)$
+    \item   O$( n* e)$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+\textfigure[text-width=0.58\textwidth ,fig-pos=right-top]{
+    (2013)若对右图所示的无向图进行遍历，则下列选项中，不是广度优先遍历序列的是\pp
+
+  \begin{choices}
+    \item  $h, c, a, b, d, e, g, f$
+    \item  $e, a, f, g, b, h, c, d$
+    \item  $d, b, c, a, h, e, f, g$
+    \item  $a, b, c, d, h, e, f, g$
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/pic16.png}
+    }
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  (2015)设有向图$G=(V,E)$,顶点集$V=\{v_0,v_1, v_2, v_3\}$,边集$E=\{ < v_0,v_1 > , < v_0,v_2> ,< v_0,v_3 > ,< v_1,v_3 > \}$。若从顶点$v_0$开始对图进行深度优先遍历，则可得的遍历序列个数是\pp
+
+  \begin{choices}
+    \item 2
+    \item 3
+    \item 4
+    \item 5
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+    (2016)下列选项中，不是右图深度优先搜索序列的是\pp
+
+  \begin{choices}
+    \item  $V_{1}, V_{5}, V_{4}, V_{3}, V_{2}$
+    \item $ V_{1}, V_{3}, V_{2}, V_{5}, V_{4}$
+    \item  $V_{1}, V_{2}, V_{5}, V_{4}, V_{3}$
+    \item  $V_{1}, V_{2}, V_{3}, V_{4}, V_{5}$
+  \end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/pic17.png}
+    }
+\end{question}
+\vfill
+
+
+\newpage

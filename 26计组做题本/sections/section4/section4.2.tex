@@ -1,0 +1,69 @@
+\section{数据的对齐和大/小端存放方式}
+
+% 1
+\begin{question}[index=1]
+ 假设某计算机采用小端方式存储，按字节编址。某数组起始地址为1500H，有10个int类型元 素（大小为4字节），则数组第9个元素的最高有效字节（MSB）所在的地址应为\pp 
+
+\begin{choices}
+  \item  1520H
+  \item  1523H
+  \item  1524H
+  \item  1527H
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+设机器数字长16位，C语言程序段如下，其中CPU为大端方式，则执行完程序片段后m的高位字节内容为\pp 
+\VerbatimInput[fontsize=\small]{codes/code4.2.2.txt}
+\begin{choices}
+  \item  50H
+  \item  A1H
+  \item  B6H
+  \item  DBH
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+假设计算机采用大端方式存储，按字节编码， 若一维数组 $a$ 有100个元素，其类型为double， 存放在地址0C001000H开始的连续区域中，则最后一个数组元素LSB（最低有效字节）所在 的地址为\pp 
+
+\begin{choices}
+  \item  0C00 1792H
+  \item  0C00 1799H
+  \item  0C00 1318H
+  \item  0C00 131FH
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+(2018)假设某32位计算机按字节编址，采用小端(Little Endian)方式。若语句“int i = 0;”对应指令的机器代码为“C7 45 FC 00 00 00 00”，则语句“int i = $-64$;”对应指令的机器代码是\pp 
+
+\begin{choices}
+  \item  C7 45 FC C0 FF FF FF
+  \item  C7 45 FC 0C FF FF FF
+  \item  C7 45 FC FF FF FF C0
+  \item  C7.45 FC FF FF FF 0C
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+(2020)在按字节编址，采用小端方式的32位计算机中，按边界对齐方式为以下C语言结构型 变量a分配存储空间，若a的首地址为2020FE00H，a的成员变量x2的机器数为12340000H， 则其中34H所在的存储单元的地址是\pp 
+\VerbatimInput[fontsize=\small]{codes/code4.2.5.txt}
+\begin{choices}
+  \item  2020 FE03H
+  \item  2020 FE04H
+  \item  2020 FE05H
+  \item  2020 FE06H
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

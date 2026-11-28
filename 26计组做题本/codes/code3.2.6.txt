@@ -1,0 +1,19 @@
+typedef struct{                void init1(point *a,int n){
+    int row[3] ;                   int i, j;
+    int col[3] ;                   for(j = 0; j < 3; j++){
+} point;                               for(i = 0; i < n; i++)
+                                            a[i].row[j] = 0;
+point a[10] ;                          for (i = 0; i < n; i++)
+                                            a[i].col[j] = 0;
+                                       }
+                                   }
+
+void init2(point *a,int n){     void init3(point *a,int n){
+    int i, j;                       int i, j;
+    for(i = 0; i < n; i++ ){        for(i = 0; i < n; i++){
+        for(j = 0; j < 3; j++ )        for(j = 0; j < 3; j++){
+            a[i].row[j] = 0;               a[i].row[j] = 0;
+        for(j = 0; j < 3; j++ )            a[i].col[j] = 0;
+            a[i].col[j] = 0;           }
+    }                            }
+}                              

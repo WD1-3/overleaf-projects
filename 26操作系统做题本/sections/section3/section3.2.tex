@@ -1,0 +1,1211 @@
+\section{虚拟内存管理}
+
+% 1
+\begin{question}[index=1]
+ 基于程序的一般特点, 采用请求分页存储方式一般都可以有较好的效果, 但在以下的哪一种情况下, 不适合采用这一管理方式\pp 
+
+\begin{choices}
+  \item  冒泡排序
+  \item  二分搜索
+  \item  顺序搜索
+  \item  数组初始化
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 以下说法中正确的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  由于进程某段时间只会使用到部分页面, 所以虚拟存储中为了提高系统并发率, 只调入进程的部分页面到内存 
+  \item 请求分页存储管理方式与基本分页存储管理方式中, 页面大小都是相同的 
+  \item  段页式存储管理方式中逻辑地址空间的管理单位是段, 物理地址空间的管理单位是页, 一个进程一张段表, 一个段一张页表 
+  \item 虚拟存储器的大小只与内存和外存的容量和有关 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  II、III
+  \item  全部
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 为使虚拟存储管理系统具有良好的性能, 应用程序应具备的特征是\pp 
+
+\begin{choices}
+  \item  程序模块化程度高, 由许多小模块组成
+  \item  良好的局部性
+  \item  程序的I/O操作较少
+  \item  程序实际大小应小于实际物理内存容量
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ 系统采用请求分页式存储管理方式, 分配给进程的页框数固定为4。某一时刻进程的4个页框都已经存在页面, 此时访问页面A, 该页面不存在于内存中。请问操作系统接下来会如何处理\pp 
+
+\begin{choices}
+  \item  选择淘汰页、缺页中断、调出淘汰页、调入访问页
+  \item  缺页中断、选择淘汰页、调出淘汰页、调入访问页
+  \item  选择淘汰页、调出淘汰页、缺页中断、调入访问页
+  \item  选择淘汰页、调出淘汰页、调入访问页、缺页中断
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ 以下对虚存和分页存储管理方式的描述中错误的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  请求分页存储管理方式中, 如将页面的大小缩减为原来的一半, 则缺页中断的次数将增加为原来的两倍 
+  \item 基本分页存储管理方式在逻辑上增大内存的容量, 解决了大作业无法调入内存的问题。 
+  \item 基本分页存储管理中, 增大页面大小, 会导致产生更多的内部碎片, 造成内存浪费, 所以页面大小的选择应当越小越好 
+  \item 外存容量加上内存容量有多大, 虚拟存储器的地址空间的大小就有多大 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  I、II
+  \item  II、III
+  \item  全部
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 在采用请求分页式存储管理方式的计算机系统中，使用TLB且页表只有一级。从CPU给出逻辑地址到取得内存中相应的数据，这一过程中最少和最多分别需要\pp 次内存访问（包括写内存和读内存，且不考虑cache）
+
+\begin{choices}
+  \item  2,4
+  \item  1,4
+  \item  2,3
+  \item  1,3
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ 采用请求分页存储方式的计算机系统，在发生缺页中断后，会执行缺页中断处理程序。在缺页中断处理程序执行完成后系统将会执行以下哪一条指令\pp 
+
+\begin{choices}
+  \item  产生缺页中断的指令
+  \item  产生缺页中断的指令的前一条
+  \item  产生缺页中断的指令的后一条
+  \item  产生缺页中断的进程的第一条指令
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+计算机系统采用请求分页式存储管理方式。某一时刻运行进程A需要访问页面M,由于页面M此时还未被调入内存,系统发生缺页,转入缺页处理程序。请问在缺页处理时,以下操作一定会发生的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  修改页表 
+  \item 分配页框 
+  \item 磁盘I/O 
+  \item 页面置换 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  II、III
+  \item  I、II、III
+  \item  全部
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+计算机系统按字节编址(从0开始编址),采用请求分页式存储管理方式。物理内存大小为256KB,被划分为64个内存块。进程A大小为2MB,某一时刻有页号为15、3、7三个页面分别被存放在物理块0、1、2中,请问逻辑地址[7,30]的数据对应的物理地址是\pp 
+
+\begin{choices}
+  \item  8222
+  \item  4126
+  \item  28702
+  \item  28672
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+关于(进程)页表的页表项,基本分页存储管理方式和请求分页存储管理方式均须设立的字段为\pp 
+
+\begin{choices}
+  \item  状态位
+  \item  访问字段
+  \item  修改位
+  \item  物理块号
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+虚拟分页存储管理中有页表若干项,当内存中某一页被淘汰时,可能根据下列哪项来决定是否将该页面写回外存?\pp 
+
+\begin{choices}
+  \item  “是否在内存中”标志
+  \item  外存地址
+  \item  “修改”标志
+  \item  “访问”标志
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+采用固定分配局部置换策略时,若物理页面数增加,则作业的缺页率\pp 
+
+\begin{choices}
+  \item  升高
+  \item  降低
+  \item  不变
+  \item  以上都有可能
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+下列内存分配策略中不可行的是\pp 
+
+\begin{choices}
+  \item  固定分配局部置换
+  \item  可变分配局部置换
+  \item  固定分配全局置换
+  \item  可变分配全局置换
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+以下关于页面调入策略的说法中错误的是\pp 
+
+\begin{choices}
+  \item  由于进程的页面多是在磁盘空间中连续存储的,所以可以采用预调页策略提高效率
+  \item  对换区采用连续分配的组织形式可连续读写,所以对换区I/O效率比文件区高
+  \item  UNIX方式中未运行过的页面存放在文件区并直接从文件区调入,换出的页面才放入对换区
+  \item  请求调页策略实现简单,但存在无用调入页
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+系统采用请求分页式存储管理方式，页框的分配和置换采用固定分配局部置换。操作系统给进程A分配的页框数为4，初始为空。接下来一段时间中进程陆续访问了如下页面：1、8、1、7、8、2、7、2、1、8、3、8、2、1、3、1、7、1、3、7。若采用LRU算法置换页面，则发生缺页中断的次数是\pp 
+
+\begin{choices}
+  \item  3
+  \item  5
+  \item  6
+  \item  8
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+以下哪些页面置换算法存在Belady异常\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  最近最久未使用置换算法（LRU） 
+  \item 先进先出置换算法（FIFO） 
+  \item 时钟置换算法（CLOCK） 
+  \item 最佳页面置换算法（OPT） 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  II、III
+  \item  仅II
+  \item  I、III、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+系统按字节编址，采用请求分页存储系统，页框的分配和置换采用固定分配局部置换方式。某一时刻，进程A的页框全部空闲，在接下来的一段时间中依次访问了如下页面：1、3、2、1、1、3、5、1、3、2、1、5。若使用LRU算法选择置换页，请问进程A分配页框数为3和4时的缺页率各是多少\pp 
+
+\begin{choices}
+  \item  20\%, 33\%
+  \item  50\%, 33\%
+  \item  25\%, 66\%
+  \item  50\%, 80\%
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+ 系统按字节编号，采用请求分页存储方式管理内存，页框分配与置换使用固定分配局部置换方式。系统对数组按行存放，一个 int 型数据大小 4B，页面大小 1600B。某进程要初始化创建的二维数组，现在有以下两种初始化写法。该进程有 10 个页框可以用来存放数组数据，若采用 FIFO 置换算法，以下两种写法的缺页次数是\pp 
+\VerbatimInput[fontsize=\small]{codes/code3.2.18.txt}
+\begin{choices}
+  \item  200, 400
+  \item  400, 200
+  \item  200, 80000
+  \item  80000, 200
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+ 以下关于页面调度算法的说法中，正确的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  OPT算法将未来最长时间不使用或不再使用的页面调出内存，性能最好 
+  \item 性能良好的页面调度算法可以有效减少页面的调入调出，减少抖动现象 
+  \item LRU算法利用局部性原理设计，将过去最长时间未被使用的页面调出内存，性能好，但需要特殊硬件支持 
+  \item FIFO算法将最早调入内存的页面调出，存在Belady异常 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  I, II
+  \item  I, II, III
+  \item  全部
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+ 在一个请求分页系统中，假如一个进程的页面访问顺序为：7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1，当分配给该进程的物理块数为3时，采用FIFO和LRU页面置换算法的过程中，缺页次数分别为\pp 
+
+\begin{choices}
+  \item  15, 12
+  \item  12, 12
+  \item  15, 15
+  \item  12, 15
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+ 假设系统为某进程分配了三个物理块，考虑以下页面号引用串：5, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 5, 0, 1，若采用最佳页面置换算法，则发生\pp 次页面置换
+
+\begin{choices}
+  \item  8
+  \item  7
+  \item  6
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+ 在一个请求分页系统中，系统为某进程分配了4个物理块，考虑以下页面序列8, 1, 3, 6, 9, 8, 6, 1, 7, 0，若使用OPT页面置换算法，则访问页面9时会淘汰页面\pp 
+
+\begin{choices}
+  \item  8
+  \item  1
+  \item  3
+  \item  6
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+ 某虚拟页式存储管理系统采用LRU算法置换页面，假设内存中为某进程共分配4个物理页框，对于如下页面访问序列：1, 2, 5, 3, 8, 2, 1, 7, 2, 6, 7, 3，被置换出去的页面按序依次是\pp 
+
+\begin{choices}
+  \item  1, 5, 3, 8, 1
+  \item  1, 2, 5, 3, 8
+  \item  1, 5, 3, 8
+  \item  1, 2, 5, 3
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+ 给一个进程分配4个页框，其页表如下。在时间164产生虚页号4缺页。分别按照FIFO、LRU、CLOCK策略，被置换出的页框号是\pp 
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c}
+}
+虚页号&页框号&加载时间&引用时间&引用位 \\
+1&0&60&161&1 \\
+2&1&130&160&1 \\
+0&2&26&162&0 \\
+3&3&20&163&1
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  0、1、2
+  \item  3、2、0
+  \item  1、2、3
+  \item  3、1、2
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+ 以下关于内存映射文件的说法中错误的是\pp 
+
+\begin{choices}
+  \item  一般的I/O操作中，从磁盘调入的文件会先写入到交换缓冲区，内存映射文件可以略过此过程，I/O效率更高
+  \item  内存映射文件实现了从进程对应磁盘文件到其虚拟内存空间中某部分的映射
+  \item  内存映射文件能为不同进程提供一个高带宽的通信通道
+  \item  进程通过系统调用将文件映射到其虚拟内存空间的一部分，并将这一文件调入到物理内存
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+ 为判断一个请求分页存储管理系统的运行性能，对系统中各设备的利用率进行测试，结果如下：CPU利用率为15\%，磁盘交换区利用率为99.1\%，其他I/O设备利用率为6\%。以下措施中可以改进CPU利用率的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  使用容量更大的内存 
+  \item 减少系统多道程序度数 
+  \item 增加多道程序度数 
+  \item 增大磁盘交换区的容量 
+  \item  使用存取速度更快的磁盘交换区 
+  \item 使用处理速度更快的CPU 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  I、III
+  \item  II、III、V、VI
+  \item  I、II、III、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+以下对置换算法和抖动的描述中正确的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  使用时钟(CLOCK)置换算法可能会产生Belady现象 
+  \item 使用先进先出(FIFO)页面置换算法可能会产生Belady现象 
+  \item 如果进程的工作集都被调入到了物理内存中，则进程的缺页率可以保持一个较低水平，否则会出现抖动现象 
+  \item 如果进程的工作集都被调入到了虚拟内存中，则进程的缺页率可以保持一个较低水平，否则会出现抖动现象 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、IV
+  \item  II、III
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+抖动是指请求分页存储系统中，由于\pp 设计不当或进程分配的物理页面数太少，造成刚被淘汰的页面很快又要被调入，如此反复，使得大量的CPU时间花费在页面置换上的现象
+
+\begin{choices}
+  \item  进程调度算法
+  \item  磁盘调度算法
+  \item  作业调度算法
+  \item  页面置换算法(即页面淘汰算法)
+\end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+系统采用分页存储管理方式管理内存，页表只有一级且全部存放于内存中。已知访问一次内存需耗费300ns，访问一次快表(TLB)需耗费2ns。假设快表的命中率是80\%，快表和页表并行访问，请问在不考虑快表和考虑快表的情况下，有效访问时间(EAT)分别是多少\pp 
+
+\begin{choices}
+  \item  361.6ns,600ns
+  \item  600ns,361.6ns
+  \item  600ns,360.6ns
+  \item  360.6ns,600ns
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+进程A在$t$时刻前访问了如下页面:3、6、3、4、6、5、9，在接下来的一段时间里还将访问页面:2、5、6、4、8、9。设工作集窗口大小为4，则进程A在$t$时刻时的工作集是\pp 
+
+\begin{choices}
+  \item  6, 4, 8, 9
+  \item  3, 4, 6, 5
+  \item  2, 5, 6, 4
+  \item  4, 6, 5, 9
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+ 某计算机系统采用带快表的分页式存储管理方式。已知访问内存需要用时1μs，查询快表需要用时0.2μs，忽略快表更新等时间。若快表和内存的查询是串行的，请问在快表命中率为85\%和50\%时，系统的平均访问时间分别是\pp 
+
+\begin{choices}
+  \item  1.5μs, 1.8μs
+  \item  1.35μs, 1.7μs
+  \item  1.15μs, 1.5μs
+  \item  1.2μs, 2.0μs
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+ 某计算机系统按字节编址，采用请求分页式存储管理方式，页表由寄存器保存，访问一次内存需100μs。在系统发生缺页中断时，若不需要调出页面或调出页面未被修改不需要写回磁盘，则缺页处理需要9ms。若调出页面被修改过，需要写回磁盘，则缺页处理需要21ms。若系统中有80\%的页面被修改过，要保证有效访问时间不超过286μs，则缺页率不可以超过\pp 
+
+\begin{choices}
+  \item  3\%
+  \item  4\%
+  \item  2\%
+  \item  1\%
+\end{choices}
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+ 假设某系统中的TLB的命中率大约是75\%，并且使用了二级页表，则平均访存次数是\pp 。(访问TLB的时间忽略)
+
+\begin{choices}
+  \item  平均需要1.25次内存访问
+  \item  平均需要1.5次内存访问
+  \item  平均需要1.75次内存访问
+  \item  平均需要2次内存访问
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 34
+\begin{question}
+ 考虑一个分页式存储管理系统，其页表常驻内存，试回答以下两种情况下的有效访存时间：(1) 如果内存访问耗时200ns。(2) 如果引入快表(TLB)机制，而且假如75\%的页面表项可以从快表中找到。(假设访问快表的时间可以忽略不计)有效访问时间分别是\pp 
+
+\begin{choices}
+  \item  200ns, 150ns
+  \item  400ns, 150ns
+  \item  400ns, 250ns
+  \item  600ns, 250ns
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+ 下列有关驻留集和工作集的表述正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  驻留集是进程已装入内存的页面的集合 
+  \item 工作集是某段时间间隔内，进程运行所需要访问页面的集合 
+  \item 在正常运行的计算机中，工作集是驻留集的子集 
+\end{choices}
+\begin{choices}
+  \item  I
+  \item  I, II
+  \item  II, III
+  \item  I, II, III
+\end{choices}
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+ 有关颠簸的描述正确的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  颠簸时，CPU利用率迅速下降 
+  \item 颠簸时，应该增加进程，使CPU利用率提高 
+  \item 颠簸时，通过挂起进程，可以缓解内存 
+  \item 可变分配中的局部置换，不会发生颠簸现象 
+\end{choices}
+\begin{choices}
+  \item  I, II
+  \item  II, III
+  \item  I, III, IV
+  \item  I, III, IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+   讨论请求分页存储管理方式时，我们说系统在执行某一条进程指令时，可能会触发多次缺页中断。请说明在何种情况下，系统执行某一条指令时会发生多次缺页中断?
+
+(提示:可以从指令的存放位置和指令中所涉及操作数的存放位置等方向去思考。)
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+   计算机系统按字节编址，采用请求分页式存储管理方式管理内存，逻辑地址空间大小为 32KB，物理地址空间大小为 16KB，页面大小为 1KB。进程 A 此时的页表情况如下表所示。该进程大小为 12KB。进程 A 随后发起了一次内存访问请求，请分别对逻辑地址 16C5H、1EC6H、36E3H 分析系统的处理过程
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c}
+}
+页号 & 块号 \\
+0 & 8 \\
+1 & 5 \\
+3 & 6 \\
+5 & 10 
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+   系统按字节编址，采用请求分页存储方式管理内存。系统对数组按行优先方式存放，一个int型数据大小 4B。某进程要初始化创建一个二维数组，现在有以下两种初始化写法。该进程有两个页框可以使用，其中一个用来存放程序，另一个用来存放数组数据。请分别计算页面大小为800B和 1600B情况下.以下两种写法的缺页次数。计算结果说明了什么？
+\VerbatimInput[fontsize=\small]{codes/code3.2.39.txt}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+   某虚存大小为 32GB 的计算机，按字节编址，采用页式存储管理策略，页表项大小固定 4B。物理地址空间大小为 32MB，页框大小为 4KB。则：
+
+(1) 内存中的一页能储存多少页表项？
+
+(2) 若要实现进程对全部逻辑地址空间的映射，并将页表全部调入到内存中，需要分配多大的连续内存空间给页表？这样做合适吗？
+
+(3) 选择合适的页表结构，设计逻辑地址划分的结构，并标出每一项的位数
+\end{question}
+\vfill\vfill
+\newpage
+
+% 41
+\begin{question}
+   某请求分页管理系统的主存大小为 16KB，按字节编址，页框大小为 1KB。某进程的驻留集大小固定为 5，分别装入的主存块号是 1, 4, 5, 9, 15。注意本题中用十进制表示地址。
+
+(1) 请画出该进程的页表结构。
+
+(2) 进程访问逻辑地址 2333 和 4189 对应的物理地址分别是多少？
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+   计算机系统采用请求分页式存储管理方式，页框的分配和置换采用固定分配局部置换方式，置换算法采用 LRU 算法。对于初始页框都为空的进程 A，在此后的一段时间内依次访问了如下页面：3, 1, 5, 2, 1, 3, 4, 4, 1, 4, 5, 1，分别计算分配页框数为 3 和 4 的情况下系统的缺页次数和缺页率
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+   某虚拟存储器采用页式内存管理和局部置换策略，一个进程访问页面的页号序列为 2, 3, 5, 9, 2, 7, 5, 7, 2, 4, 9, 8, 2, 8，系统为进程预分配了 4 个页框。则采用以下置换算法过程中，产生页置换的次数和未命中的次数以及命中率分别为多少。
+
+(1) 最佳置换算法。
+
+(2) 先进先出置换算法。
+
+(3) 最近最久未使用算法
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+  计算机系统按字节从0开始编址，采用请求分页式存储管理方式管理内存，内存块采取固定分配局部置换方式管理，页号以及块号从0开始编号。进程A被分配的内存块数量为4，进程A在186时刻的内存块使用情况如下表所示。
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c c}
+}
+页号 & 块号 & 装入时间 & 最近访问时间 & 访问位 & 修改位 \\
+3 & 1 & 50 & 165 & 0 & 1 \\
+1 & 3 & 121 & 159 & 0 & 0 \\
+0 & 4 & 28 & 178 & 1 & 0 \\
+2 & 6 & 19 & 185 & 1 & 1
+\end{tblr}
+\end{center}
+(1)若在186时刻进程发出对页面5的访问请求，请分别按照FIFO、LRU、改进型CLOCK作为采用的置换算法来说明系统的处理过程，并给出处理过后的内存块使用情况(按上表的形式给出)。
+
+(2)若在186时刻后的一段时间里有如下访问页面：5、0、4、0、2、4、2、1、3、5、2。采用LRU置换算法，请说明系统产生的缺页次数
+\end{question}
+\vfill
+\newpage
+
+% 45
+\begin{question}
+  页式虚拟存储系统采用改进型CLOCK替换算法，固定分配局部置换策略。给进程P预分配了3个页框。进程P的代码段、数据段、栈空间、堆空间依次占据0、1、2、3号页面，对应外存的块号分别为34、60、61、90。在进程P调入内存开始运行后，代码段被调入内存的17号页框且已进行了修改，数据段调入内存的20号页框，栈空间分配在15号页框。
+
+(1)请将下表补充完整。
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c c}
+}
+页号 & 有效位 & 页框号 & 外存块号 & 修改位 & 引用时间 \\
+0 &  &  &  &  & 156  \\
+1 &  &  &  &  & 132 \\
+2 &  &  &  &  & 133 \\
+3 &  &  &  &  & —— 
+\end{tblr}
+\end{center}
+(2)当时间为188时，用户申请堆内存，操作系统会如何处理？页表会如何变化？(指针当前指向最早调入内存的页面)
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+   某计算机系统按字节编址，采用请求分页式存储管理方式，访问一次内存需要2μs，访问一次快表(TLB)需要时1μs。在系统发生缺页中断时，页表与TLB串行访问，如果不需要调出页面或调出页面未被修改不需要写回磁盘，那么缺页处理需要11μs。如果调出页面被修改过，需要写回磁盘，那么缺页处理需要35μs。若系统中有75\%的页面被修改过，要保证有效访问时间不超过6μs，分别计算快表命中率为50\%和90\%时，缺页率最大值约是多少？
+\end{question}
+\vfill
+\newpage
+
+% 47
+\begin{question}
+   计算机系统按字节编址，内存大小为$2^{32}$B。
+
+(1) 若系统采用分页式存储管理方式管理内存，访问一次内存需要100ns，访问一次快表(TLB)需要10ns。若系统串行访问页表和TLB，且TLB的命中率为98\%，请分别计算页表为一级和页表为二级时的有效内存访问时间。
+
+(2) 在上题的条件下(除去TLB命中率)，忽略缺页处理时间以及快表更新时间，页表为一级时要求有效内存访问时间小于120ns，请问TLB的命中率至少应当是多少？
+
+(3) 若系统采用请求分页存储管理方式，虚拟存储器大小为$2^{48}$B，页面的大小为4KB，页表项大小 8B。请问该系统的页表应当组织为几级？
+
+(4) 若系统采用段页式存储管理方式管理内存，段长最大可达$2^{32}$B,页面大小为 4KB,页表项大小为 8B请问段内页表应是多少级的？
+\end{question}
+\vfill
+\newpage
+
+% 48
+\begin{question}
+   将页表存储在主存中，需要两次访存操作才能取到数据。因此为了降低虚拟地址到物理地址的转换开销，引入了快表 TLB 的概念。TLB 会预存一部分页表的内容，若命中则可节省一次访存操作的时间。已知某分页式虚拟存储系统有如下性质：一次内存访问的时间是 100ns；一次 TLB 的访问时间是 10ns；处理一次缺页的平均时间是 1ms（同时更新 TLB 和页表）；TLB 命中率为 80\%；缺页率为 2\%；快表和页表串行访问。请回答以下问题：
+
+(1) TLB 命中时的访存时间。
+
+(2) TLB 未命中，内存中页表命中的访存时间。
+
+(3) 缺页时的访存时间。
+
+(4) 一次访存操作平均时间
+\end{question}
+\vfill
+\newpage
+
+% 49
+\begin{question}
+   当单个进程分配到的内存块少于某个数目时，该进程的页面会频繁地进行换入换出，导致缺页率急剧升高，即系统出现了抖动现象。此时将会花费大量时间用以访存等待，严重影响系统工作效率。根据以下参数判断系统状态，并将下表补充完整
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c}
+}
+序号 & CPU利用率 & 磁盘对换区利用率 & 当前系统状态 & 可以采取的措施 \\
+1 & 90\% & 5\% &  &   \\
+2 & 10\% & 3\% &  &  \\
+3 & 10\% & 98\% &  &  
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+
+% 50
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+   某请求分页管理系统，预分配给某进程的页框数为 2，采用局部置换的方式，页表当前状态下表所示。页面大小为 4KB，内存的平均存取时间是 100ns，TLB 的平均访问时间是 10ns，一次缺页中断处理的时间是 0.1s。TLB 初始为空，采用 LRU 置换算法。若依次访问虚拟地址 0835H、2450H、0ABAH、2101H，请回答以下问题：
+
+(1) 各需多少时间？(页表和 TLB 串行访问)
+
+(2) 对应的物理地址分别是多少？
+
+(3) 访问完成后 TLB 和页表内容分别是什么？   
+    }{
+    \begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c}
+}
+页号&有效位&页框号 \\
+0&1&233H \\
+1&1&02AH \\
+2&0&——
+\end{tblr}
+\end{center}
+    }
+
+\end{question}
+\vfill
+\newpage
+
+% 51
+\begin{question}[index=51]
+   某计算机的内存大小为256MB，按字节编址，采用2路组相联的映射方式。cache容量为64KB，每个数据块的大小为256B，并采用LRU替换算法。默认每次访存为cache和主存同时访问。已知访存开始前的cache第0组地址阵列如下表所示。请回答以下问题：
+
+\textfigure[text-width=0.76\textwidth ,fig-pos=right-top]{
+   (1) 请画出主存地址划分后的结构，并标出每一项的位数。
+
+(2) 若CPU要顺序访问地址为0100023H、1018058H、35080BAH和3508064H这4个主存单元。每次访问cache是否命中？四次访问结束后，cache第0组的内容是什么？
+
+(3) 已知cache的存取周期为20ns，主存的存取周期为200ns。若cache完成存取的次数为8000次，主存完成存取的次数为200次。求cache的命中率，和cache-存系统的效率。
+    }{
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c}
+}
+组内块号&Tag \\
+0&0203H \\
+1&0020H
+\end{tblr}
+\end{center}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 52
+\begin{question}
+   某计算机采用分页式虚拟存储管理方式，按字节编址，虚拟地址为32位，页大小为4KB，物理存储容量 16MB, Cache 采用 2 路组相联映射方式, 共 8 组, 主存与 Cache 之间交换的块大小为 64 字节, TLB 采用组相联映射。存储访问过程如图 3.35 所示, 系统运行到某一时刻时, 页表的部分内容、Cache 的部分内容和 TLB 的内容如图 3.35 所示, 图中物理页号和标记字段的内容均为十六进制。请回答下列问题:
+
+(1) 虚拟地址、物理地址字段的位数各是多少?
+
+(2) 使用物理地址访问 Cache 时, 地址中 X、Y 和 Z 字段的含义是什么, 各占多少位?
+
+(3) 如何判断虚拟地址 0000 38AEH 所在页面在主存中, 对应的物理地址是多少? 访问该地址时 Cache 是否命中? 说明理由。
+
+(4) 若引入一个 2 路组相联的 TLB, 该 TLB 共有 4 组, 其当前内容如图 3.35 所示, 此时处理器用虚拟地址 000A5 3CAH 进行访问, 问从何处获得物理地址? 说明理由。
+
+(5) TLB 起何作用?
+\begin{center}
+\includegraphics[width=0.8\textwidth]{pics/p3.2.52.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 53
+\begin{question}
+(2012)下列关于虚拟存储的叙述中,正确的是\pp 
+
+\begin{choices}
+  \item  虚拟存储只能基于连续分配技术
+  \item  虚拟存储只能基于非连续分配技术
+  \item  虚拟存储容量只受外存容量的限制
+  \item  虚拟存储容量只受内存容量的限制
+\end{choices}
+\end{question}
+\vfill
+
+% 54
+\begin{question}
+(2013)若用户进程访问内存时产生缺页,则下列选项中,操作系统可能执行的操作是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  处理越界错 
+  \item 置换页 
+  \item 分配内存 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅II、III
+  \item  仅I、III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+
+% 55
+\begin{question}
+(2014)下列措施中,能加快虚实地址转换的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  增大快表(TLB)容量 
+  \item 让页表常驻内存 
+  \item 增大交换区(swap) 
+\end{choices}
+\begin{choices}
+  \item  仅I
+  \item  仅II
+  \item  仅I、II
+  \item  仅II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 56
+\begin{question}
+(2015)请求分页系统中,分配策略与置换策略不能组合使用的是\pp 
+
+\begin{choices}
+  \item  可变分配,全局置换
+  \item  可变分配,局部置换
+  \item  固定分配,全局置换
+  \item  固定分配,局部置换
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 57
+\begin{question}
+(2011)在缺页处理过程中,操作系统执行的操作可能是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  修改页表 
+  \item 磁盘I/O 
+  \item 分配页框 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅II
+  \item  仅III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+
+% 58
+\begin{question}
+(2014)在页式虚拟存储管理系统中,采用某些页面置换算法,会出现Belady异常现象,即进程的缺页次数会随着分配给该进程的页框个数的增加而增加。下列算法中,可能出现Belady异常现象的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  LRU算法 
+  \item FIFO算法 
+  \item OPT算法 
+\end{choices}
+\begin{choices}
+  \item  仅II
+  \item  仅I、II
+  \item  仅I、III
+  \item  仅II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 59
+\begin{question}
+(2015)系统为某进程分配了4个页框,该进程已访问的页号序列为2,0,2,9,3,4,2,8,2,4,8,4,5。若进程要访问的下一页的页号为7,依据LRU算法,应淘汰页的页号是\pp 
+
+\begin{choices}
+  \item  2
+  \item  3
+  \item  4
+  \item  8
+\end{choices}
+\end{question}
+\vfill
+
+% 60
+\begin{question}
+(2016)某系统采用改进型CLOCK置换算法，页表项中字段A为访问位，M为修改位。A=0表示页最近没有被访问，A=1表示页最近被访问过。M=0表示页没有被修改过，M=1表示页被修改过。按(A，M)所有可能的取值，将页分为四类：(0，0)、(1，0)、(0，1)和(1，1)，则该算法淘汰页的次序为\pp 
+
+\begin{choices}
+  \item  (0，0)，(0，1)，(1，0)，(1，1)
+  \item  (0，0)，(1，0)，(0，1)，(1，1)
+  \item  (0，0)，(0，1)，(1，1)，(1，0)
+  \item  (0，0)，(1，1)，(0，1)，(1，0)
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 61
+\begin{question}
+(2019)某系统采用LRU页面置换算法和局部置换策略，若系统为进程P预分配了4个页框，进程P访问页号的序列为0,1,2,7,0,5,3,5,0,2,7,6，则进程访问上述页的过程中，产生页面换的总次数是\pp 
+
+\begin{choices}
+  \item  3
+  \item  4
+  \item  5
+  \item  6
+\end{choices}
+\end{question}
+\vfill
+
+% 62
+\begin{question}
+(2021)某请求分页存储系统的页大小为4KB，按字节编址。系统给进程P分配2个固定的页框，并采用改进型Clock置换算法，进程P页表的部分内容如下表所示。若P访问虚拟地址为02A01H的存储单元，则经地址变换后得到的物理地址是\pp 
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c}
+}
+页号 & 页框号 & 存在位 \newline 1: 存在，0: 不存在 & 访问位\newline 1: 访问，0: 未访问 & 修改位\newline 1: 修改，0: 未修改 \\
+... & ... & ... & ... & ... \\
+2 & 20H & 0 & 0 & 0 \\
+3 & 60H & 1 & 1 & 0 \\
+4 & 80H & 1 & 1 & 1 \\
+... & ... & ... & ... & ...
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  00A01H
+  \item  20A01H
+  \item  60A01H
+  \item  80A01H
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 63
+\begin{question}
+(2011)当系统发生抖动(thrashing)时，可用采取的有效措施是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  撤销部分进程 
+  \item 增加磁盘交换区的容量 
+  \item 提高用户进程的优先级 
+\end{choices}
+\begin{choices}
+  \item  仅I
+  \item  仅II
+  \item  仅III
+  \item  仅I、II
+\end{choices}
+\end{question}
+\vfill
+
+% 64
+\begin{question}
+(2016)某进程访问页面的序列如下图所示
+\begin{center}
+    \includegraphics[width=0.5\textwidth]{pics/p3.2.64.png}
+\end{center}
+若工作集的窗口大小为6，则在$t$时刻的工作集为（ ）。
+\begin{choices}
+  \item  6，0，3，2
+  \item  2，3，0，4
+  \item  0，4，3，2，9
+  \item  4，5，6，0，3，2
+\end{choices}
+\end{question}
+\vfill
+
+% 65
+\begin{question}
+(2020)下列因素中，影响请求分页系统有效（平均）访存时间的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  缺页率 
+  \item 磁盘读写时间 
+  \item 内存访问时间 
+  \item 执行缺页处理程序的CPU时间 
+\end{choices}
+\begin{choices}
+  \item  仅II、III
+  \item  仅I、IV
+  \item  仅I、III、IV
+  \item  I、II、III和IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 66
+\begin{question}
+  (2009)请求分页管理系统中，假设某进程的页表内容如下表所示。页面大小为4KB，一次内存的访问时间是100ns，一次快表(TLB)的访问时间是10ns，处理一次缺页的平均时间$10^8$ns(已含更新TLB和页表的时间)，进程的驻留集大小固定为2，采用最近最久未使用置换算法(LRU)和局部淘汰策略。假设\circlednumber{1}TLB初始为空；\circlednumber{2}地址转换时先访问TLB，若TLB未命中，再访问页表(忽略访问页表之后的TLB更新时间)；\circlednumber{3}有效位为0表示页面不在内存，产生缺页中断，缺页中断处理后，返回到产生缺页中断的指令处重新执行。设有虚地址访问序列2362H、1565H、25A5H，请问：
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c}
+}
+页号&页框(Page Frame)号&有效位(存在位) \\
+0&101H&1 \\
+1&—&0 \\
+2&254H&1
+\end{tblr}
+\end{center}
+(1) 依次访问上述三个虚地址，各需多少时间？给出计算过程。
+
+(2) 基于上述访问序列，虚地址1565H的物理地址是多少？请说明理由
+\end{question}
+\vfill
+\newpage
+
+% 67
+\begin{question}
+  (2010)(8分)设某计算机的逻辑地址空间和物理地址空间均为64KB，按字节编址。若某进程最多需要6页(Page)数据存储空间，页大小为1KB，操作系统采用固定分配局部置换策略为此进程分配4个页框(Page Frame)。在时刻260前该进程访问情况下表所示(访问位即使用位)。当该进程执行到时刻260时，要访问逻辑地址为17CAH的数据。请回答下列问题：
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p3.2.67.png}
+\end{center}
+(1)该逻辑地址对应的页号是多少？
+
+(2)若采用先进先出(FIFO)置换算法，该逻辑地址对应的物理地址是多少？请给出计算过程。
+
+(3) 若采用时钟( CLOCK )置换算法，该逻辑地址对应的物理地址是多少？请给出计算过程( 设搜索下一页的指针沿顺时针方向移动，且当前指向2号页框，示意图如上图所示)
+\end{question}
+\vfill
+\newpage
+
+% 68
+\begin{question}
+  (2011)某计算机存储器按字节编址，虚拟(逻辑)地址空间大小为 16MB,主存(物理)地址空间大小为 1MB, 页面大小为 4KB; Cache 采用直接映射方式，共8 行；主存与 Cache之间交换的块大小为 32B。系统运行到某一时刻时，页表的部分内容和 Cache 的部分内容分别如下表所示，图中页框号及标记字段的内容为十六进制形式。
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p3.2.68.png}
+\end{center}
+请回答下列问题。
+
+(1) 虚拟地址共几位, 哪几位表示虚页号? 物理地址共几位, 哪几位表示页框号(物理页号)?
+
+(2) 使用物理地址访问 Cache 时, 物理地址应划分成哪几个字段? 要求说明每个字段的位数及在物理地址中的位置。
+
+(3) 虚拟地址 001C60H 所在的页面是否在主存中? 若在主存中, 则该虚拟地址对应的物理地址是什么? 访问该地址时是否 Cache 命中? 要求说明理由。
+
+(4) 假定为该机配置一个 4 路组相联的 TLB 可共存放 8 个页表项, 若其当前内容(十六进制)如上表所示, 则此时虚拟地址 024BACH 所在的页面是否存在主存中? 要求说明理由
+\end{question}
+\vfill
+\newpage
+
+% 69
+\begin{question}
+  (2012)某请求分页系统的局部页面置换策略如下：系统从0时刻开始扫描，每隔5个时间单位扫描一轮驻留集（扫描时间忽略不计），本轮没有被访问过的页框将被系统回收，并放入到空闲页框链尾，其中内容在下一次分配之前不被清空。当发生缺页时，如果该页曾被使用过且还在空闲页链表中，则重新放回进程的驻留集中；否则，从空闲页框链表头部取出一个页框。假设不考虑其他进程的影响和系统开销。初始时进程驻留集为空。目前系统空闲页框链表中页框号依次为32、15、21、41。进程P依次访问的<虚拟页号，访问时刻>是：<1,1>、<3,2>、<0,4>、<0,6>、<1,11>、<0,13>、<2,14>。请回答下列问题。
+
+(1)访问<0,4>时，对应的页框号是什么？
+
+(2)访问<1,11>时，对应的页框号是什么？说明理由。
+
+(3)访问<2,14>时，对应的页框号是什么？说明理由。
+
+(4)该策略是否适合于时间局部性好的程序？说明理由
+\end{question}
+\vfill
+
+% 70
+\begin{question}
+  (2015)某计算机系统按字节编址，采用二级页表的分页存储管理方式，虚拟地址格式如下：
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+% colspec = {c c}
+}
+页目录号(10位) & 页号(10位) & 页内偏移量(12位)
+\end{tblr}
+\end{center}
+请回答下列问题。
+
+(1) 页和页框的大小各为多少字节？进程的虚拟地址空间大小为多少页？
+
+(2) 假定页目录项和页表项均占4个字节，则进程的页目录和页表共占多少页？要求写出计算过程。
+
+(3) 若某指令周期内访问的虚拟地址为0100 0000H 和 0111 2048H，则进行地址转换时共访问多少个二级页表？要求说明理由
+\end{question}
+\vfill
+\newpage
+
+% 71
+\begin{question}
+  (2016)某计算机采用页式虚拟存储管理方式，按字节编址，虚拟地址为32位，物理地址为24位，页大小为8 KB；TLB采用全相联映射；Cache数据区大小为64 KB，按2路组相联方式组织，主存块大小为64 B。存储访问过程如下图所示。请回答下列问题：
+
+(1) 图中字段A-G的位数各是多少？TLB标记字段B中存放的是什么信息？
+
+(2) 将块号为4099的主块装入到Cache中时，所映射的Cache组号是多少？对应的H字段内容是什么？
+
+(3) Cache缺失处理的时间开销大还是缺页处理的时间开销大？为什么？
+
+(4) 为什么Cache可以采用直写(Write Through)策略，而修改页面内容时总是采用回写(Write Back)策略？
+
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p3.2.71.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 72
+\begin{question}
+  (2017)按字节编址的计算机M采用二级分页虚拟存储管理方式，虚拟地址格式如下图所示：
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+% colspec = {c c}
+}
+页目录号(10位) &页表索引(10位) &页内偏移量(12位)
+\end{tblr}
+\end{center}
+请针对函数$f1$和函数$f1$的部分机器指令代码，回答下列问题。
+\VerbatimInput[fontsize=\small]{codes/code3.2.72.txt}
+(1) 函数 $f1$ 的机器指令代码占多少页?
+
+(2) 取第 1 条指令 (push ebp) 时, 若在进行地址变换的过程中需要访问内存中的页目录和页表, 则会分别访问它们各自的第几个表项 (编号从 0 开始)?
+
+(3) M 的 I/O 采用中断控制方式。若进程 P 在调用 f1 之前通过 scanf() 获取 $n$ 的值, 则在执行 scanf() 的过程中, 进程 P 的状态会如何变化? CPU 是否会进入内核态?
+\end{question}
+\vfill
+\newpage
+
+% 73
+\begin{question}
+  (2020)某32位系统采用基于二级页表的请求分页存储管理方式，按字节编址，页目录项和页表项长度均为4字节，虚拟地址结构如下图所示。
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+% colspec = {c c}
+}
+页目录号(10位) &页号(10位) &页内偏移量(12位)
+\end{tblr}
+\end{center}
+某C程序中数组a[1024][1024]的起始虚拟地址为1080 0000H，数组元素占4字节，该程序运行时，其进程的页目录起始物理地址为0020 1000H，请回答下列问题。
+
+(1) 数组元素a[1][2]的虚拟地址是什么？对应的页目录号和页号分别是多少？对应的页目录项的物理地址是什么？若该目录项中存放的页框号为00301H，则a[1][2]所在页对应的页表项的物理地址是什么？
+
+(2) 数组a在虚拟地址空间中所占的区域是否必须连续？在物理地址空间中所占区域是否必须连续？
+
+(3) 已知数组a按行优先方式存放，若对数组a分别按行遍历和按列遍历，则哪种遍历方式的局部性更好？
+\end{question}
+\vfill
+\newpage
+
+% 74
+\begin{question}
+  (2018)请根据下图给出的虚拟存储管理方式，回答下列问题。（计算机采用页式虚拟存储管理方式，按字节编址）
+
+(1) 某虚拟地址对应的页目录号为6，在相应的页表中对应的页号为6，页内偏移量为8，该虚拟地址的十六进制表示是什么？
+
+(2) 寄存器PDBR用于保存当前进程的页目录起始地址，该地址是物理地址还是虚拟地址？进程切换时，PDBR的内容是否会变化？说明理由。同一进程的线程切换时，PDBR的内容是否会变化？说明理由。
+
+(3) 为了支持改进型CLOCK置换方法，需要在页表项中设置哪些字段？
+
+\begin{center}
+\includegraphics[width=0.7\textwidth]{pics/p3.2.74.png}
+\end{center}
+
+\end{question}
+\vfill
+\newpage
+
+% 75
+\begin{question}
+  (2021)假设计算机M的主存地址为24位，按字节编址；采用分页存储管理方式，虚拟地址为30位，页大小为4KB；TLB采用2路组相联方式和LRU替换策略，共8组。请回答下列问题。
+
+(1) 虚拟地址中哪几位表示虚页号？哪几位表示页内地址？
+
+(2) 已知访问TLB时虚页号高位部分用作TLB标记，低位部分用作TLB组号，M的虚拟地址中哪几位是TLB标记？哪几位是TLB组号？
+
+(3) 假设TLB初始时为空，访问的虚页号依次为10、12、16、7、26、4、12和20，在此过程中，哪一个虚页号对应的TLB表项被替换？说明理由。
+
+(4) 若将M中的虚拟地址位数增加到32位，则TLB表项的位数增加几位？
+\end{question}
+\vfill
+\newpage

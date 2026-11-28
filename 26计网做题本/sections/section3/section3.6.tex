@@ -1,0 +1,252 @@
+\section{局域网}
+% 1
+\begin{question}[index=1]
+以下关于以太网的说法中，正确的是\pp 
+
+\begin{choices}
+  \item  以大网的物理拓扑是总线形结构
+  \item  以大网提供有确认的无连接服务
+  \item  以太网参考模型一般只包括物理层和数据链路层
+  \item  以太网必须使用CSMA/CD协议
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+以下关于以太网的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  以太网中使用曼彻斯特编码（或4B/5B码）的一个原因是这类编码有助于以太网卡进行时 钟同步
+  \item  当以太网中有两台设备MAC地址相同时，这两台设备均不能正常通信
+  \item  以太网中广播风暴会导致网络性能下降，其主要原因是网络中每台计算机都需要对每条广 播信息回复确认
+  \item  在一般的半双工以太网中需要使用CSMA/CD协议
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+网络适配器主要在以下哪些层次工作\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  物理层 
+  \item  数据链路层 
+  \item  网络层 
+  \item  应用层 
+\end{choices}
+\begin{choices}
+  \item  I、II、III
+  \item  II、III
+  \item  II、IV
+  \item  I、II
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+在以太网中, 如果网卡发现某个帧的目的地址不是自己的, 则\pp 
+
+\begin{choices}
+  \item  它将该帧递交给网络层，由网络层决定如何处理
+  \item  它将丢弃该帧，并向网络层发送错误消息
+  \item  它将丢弃该帧，不向网络层提供错误消息
+  \item  它将向发送主机发送一个NACK帧
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+以下关于 MAC 地址的说法中错误的是\pp 
+
+\begin{choices}
+  \item  MAC地址是动态生成的
+  \item  MAC地址一共有48比特，它们从出厂时就被固化在网卡中
+  \item  MAC地址也称作物理地址
+  \item  MAC地址也称计算机的硬件地址
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+以太网 10BASE-5 使用的媒体访问控制方法是\pp 
+
+\begin{choices}
+  \item  CSMA
+  \item  CSMA/CD
+  \item  令牌总线
+  \item  FDDI
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下列对于 100BASE-T 以太网的描述，错误的是\pp 
+
+\begin{choices}
+  \item  传输速率为 100Mb/s
+  \item  采用 IEEE802.3 标准
+  \item  传输介质为双绞线
+  \item  提供可靠传输
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+使用 CSMA/CD 协议的以太网中, 站点 \pp  进行全双工通信, \pp  进行半双工通信
+
+\begin{choices}
+  \item  可以，不可以
+  \item  可以，可以
+  \item  不可以，不可以
+  \item  不可以，可以
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+下述功能中，不由网卡而由主机实现的是\pp 
+
+\begin{choices}
+  \item  CRC 校验码生成
+  \item  数据编码
+  \item  检测帧中的位错
+  \item  帧的应答
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+以下关于以太网帧中 CRC 校验和的描述中，正确的是\pp 
+
+\begin{choices}
+  \item  能够检查错误，但不能纠正错误
+  \item  既可以检查错误，也可以纠正错误
+  \item  接收方要向发送方返回 CRC 校验是否正确的信息
+  \item  是以太网帧的头部校验和
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+无线局域网不使用 CSMA/CD 而使用 CSMA/CA 的原因是, 无线局域网\pp 
+
+\begin{choices}
+  \item  不能同时收发，无法在发送时接收信号
+  \item  不需要在发送过程中进行冲突检测
+  \item  无线信号的广播特性，使得不会出现冲突
+  \item  覆盖范围很小，不进行冲突检测不影响正确性
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+以下关于 VLAN 的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  划分 VLAN 的方式有多种，其中一种是根据交换机端口来划分
+  \item  不同 VLAN 属于不同广播域
+  \item  在同一个 VLAN 中的两台主机通信需要使用 802.1Q 帧
+  \item  VLAN 的划分和主机的物理位置无关
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+在下图所示的网络布局中，\pp 之间进行通信需要使用802.1Q帧
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p3.6.13.png}
+\end{center}
+\begin{choices}
+  \item  主机 A 和 B
+  \item  主机 C 和 D
+  \item  主机 A 和 F
+  \item  主机 E 和 F
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+在下图所示的网络布局中，有\pp 个冲突域，\pp 个广播域（不考虑两交换机之间的干线）
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p3.6.14.png}
+\end{center}
+\begin{choices}
+  \item  6, 1
+  \item  6, 3
+  \item  3, 3
+  \item  6, 6
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+以下关于802.1Q帧的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  在原始的以太网帧中加入一个4字节的标记字段，就构成了802.1Q 帧
+  \item VLAN 标记中有用户优先级字段，交换机在网络阻塞时优先发送优先级字段较小的帧
+  \item VLAN 标记中有标识符字段，称作VID，标志着一帧属于哪一个VLAN
+  \item  在设置了VLAN后，两台主机之间通信也不一定使用802.1Q 帧
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+(2012)以太网的MAC协议提供的是\pp 
+
+\begin{choices}
+  \item  无连接不可靠服务
+  \item  无连接可靠服务
+  \item  有连接不可靠服务
+  \item  有连接可靠服务
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2017)在图中所示的网络中，若主机H发送一个封装访问Internet的IP分组的IEEE 802.11数据帧F，则帧F的地址1、地址2和地址3分别是\pp
+\begin{center}
+\includegraphics[width=0.6\textwidth]{pics/p3.6.17.png}
+\end{center}
+\begin{choices}
+  \item  00-12-34-56-78-9a, 00-12-34-56-78-9b, 00-12-34-56-78-9c
+  \item  00-12-34-56-78-9b, 00-12-34-56-78-9a, 00-12-34-56-78-9c
+  \item  00-12-34-56-78-9b, 00-12-34-56-78-9c, 00-12-34-56-78-9a
+  \item  00-12-34-56-78-9a, 00-12-34-56-78-9c, 00-12-34-56-78-9b
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+(2019)100BaseT快速以太网使用的导向传输介质是\pp 
+
+\begin{choices}
+  \item  双绞线
+  \item  单模光纤
+  \item  多模光纤
+  \item  同轴电缆
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

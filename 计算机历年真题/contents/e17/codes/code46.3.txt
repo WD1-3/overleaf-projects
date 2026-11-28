@@ -1,0 +1,9 @@
+thread3
+{
+    cnum w;
+    w.a = 1;
+    w.b = 1;
+    z = add(z,w);
+    y = add(y,w);
+    ...
+}

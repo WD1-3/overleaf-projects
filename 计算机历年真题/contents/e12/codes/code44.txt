@@ -1,0 +1,4 @@
+I1: LOAD R1, [a]
+I2: LOAD R2, [b]
+I3: ADD R1, R2
+I4: STORE R2, [x]

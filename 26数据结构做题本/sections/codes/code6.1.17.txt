@@ -1,0 +1,6 @@
+k=0;
+while( k < n 且 A[k] < x) k = k + 3;
+if(k < n 且 A[k] == x) 查找成功;
+else if(k - 1 < n 且 A[k- 1] == x) 查找成功;
+else if(k - 2 < n 且 A[k- 2] ==x) 查找成功;
+else 查找失败；

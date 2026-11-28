@@ -1,0 +1,24 @@
+<html>
+<head>
+</head>
+<body>
+    <div>
+    <dl>
+        <dt style="text-align: center">
+            <img src="http://test.edu.cn/images/1.JPG" alt="Copyright 2012-2013" />
+        </dt>
+        <dd style="text-align: center">
+        你喜欢计算机网络吗，无论回答是与否，既然你已经到了 <a
+            href="http://test.edu.cn">这里</a>，那么请进入
+        </dd>
+        <dd style="text-align: center">
+        <img 
+            src="http://test.edu.cn/images/header.jpg" 
+            alt="计算机网络的世界" 
+            width="64" 
+            height="32" />
+        </dd>
+    </dl>
+    </div>
+</body>
+</html>

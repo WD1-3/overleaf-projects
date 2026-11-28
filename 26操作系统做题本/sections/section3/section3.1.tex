@@ -1,0 +1,990 @@
+\chapter{内存管理}
+
+\section{基本内存管理}
+
+% 1
+\begin{question}[index=1]
+ 在以下四条与存储管理相关的叙述中，正确的一条是\pp
+
+\begin{choices}
+  \item  虚拟内存管理方式需要有对应的硬件支持才能实现
+  \item  在虚拟存储系统中，作业的编址空间只与磁盘空间大小有关
+  \item  在多用户的分时系统中，用户平分所有的内存空间
+  \item  限制内存分配是内存保护的目的
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 下列对存储管理目的的相关叙述中，完整且正确的是\pp
+
+\begin{choices}
+  \item  增加物理内存实际容量
+  \item  方便用户和提高物理内存的利用率
+  \item  方便用户且增加物理内存实际容量
+  \item  提高物理内存的利用率
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 在多程序环境中，用户程序的相对地址与装入内存后的实际物理地址不同，把相对地址转换为物理地址，这个功能是\pp
+
+\begin{choices}
+  \item  进程调度
+  \item  设备管理
+  \item  地址重定位
+  \item  资源管理
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+ 在适合多道程序运行的分区存储管理系统中，存储保护是为了\pp
+
+\begin{choices}
+  \item  防止多道作业占用同一处理机
+  \item  防止各道作业相互干扰
+  \item  防止一道作业占用多个分区
+  \item  防止作业非法访问磁盘文件
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+ 内存管理的基本任务是提高内存的利用率，使多道程序能在不受干扰的环境中运行，这主要是通过下列哪种功能实现的\pp
+
+\begin{choices}
+  \item  内存分配
+  \item  内存扩充
+  \item  内存保护
+  \item  对换
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 采用动态重定位方式装入作业，在执行中允许\pp 将其移走
+
+\begin{choices}
+  \item  用户有条件地
+  \item  用户无条件地
+  \item  操作系统有条件地
+  \item  操作系统无条件地
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+ 系统按字节编址，采用动态分区分配方式和最佳适应算法。某一时刻内存的使用情况如下图所示（操作系统从地址0开始存放），此时有一85KB的程序需要装入内存，则该程序分配到的分区首址为\pp
+
+\begin{tblr}{hlines,vlines,rowsep = 0pt,}操作系统100K&空闲80K&占用10K&空闲90K&占用50K&空闲60K&占用20K&空闲102K\end{tblr}
+
+\begin{choices}
+  \item  100K
+  \item  190K
+  \item  330K
+  \item  410K
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+ 计算机系统采用动态分区内存管理方式，某一时刻内存中存在五个空闲区域，按地址由低至高排列为：110KB、430KB、230KB、180KB和500KB。地址分配指针指向内存地址的起始点，接下来依次有216KB、420KB、115KB和428KB共四个进程将申请使用内存。以下算法中能够成功分配的是\pp
+
+\begin{choices}
+  \item  首次适应算法
+  \item  最佳适应算法
+  \item  最坏适应算法
+  \item  邻近适应算法
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+ 计算机系统按字节编址采用可变分区分配存储管理方法，用空闲分区表管理空闲分区，分配内存采用首次适应算法，并将分区的高地址部分分配出去。内存低地址部分的200KB由操作系统占据，用户区从200K开始，大小为386KB，初始为空。接下来一段时间里内存中进行了以下操作：进程A申请80KB，进程B申请56KB，进程C申请120KB，进程A释放80KB，进程C释放120KB，进程D申请156KB，进程E申请81KB。问完成这些操作后内存中最小空闲块的大小为\pp
+
+\begin{choices}
+  \item  56KB
+  \item  13KB
+  \item  12KB
+  \item  89KB
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+ 某计算机系统按字节编址采用动态分区存储管理方式，内存分配采用最佳适应算法。内存低32MB被操作系统占据，用户区大小为55MB，初始为空。接下来一段时间里内存中进行了以下操作：进程A分配15MB，进程B分配30MB，进程A释放15MB，进程C分配8MB，进程D分配6MB。问完成上述操作后内存中最大的空闲分区大小是\pp
+
+\begin{choices}
+  \item  15MB
+  \item  7MB
+  \item  9MB
+  \item  10MB
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+ 系统采用动态分区方式管理内存，空闲分区使用空闲分区表记录，问什么情况下回收一个空闲分区，反而会使得系统的空间分区数减少1\pp
+
+\begin{choices}
+  \item  有下邻空闲区但无上邻空闲区
+  \item  有上邻空闲区也有下邻空闲区
+  \item  无上邻空闲区也无下邻空闲区
+  \item  有上邻空闲区但无下邻空闲区
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+ 在固定分区分配的方法中，每个分区的大小\pp
+
+\begin{choices}
+  \item  相同
+  \item  随作业长度变化
+  \item  可以不同但预先固定
+  \item  可以不同但根据作业长度固定
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+ 在请求页式管理中，缺页中断率与以下哪种\pp 因素有关
+
+\begin{choices}
+  \item  页表的位置
+  \item  置换算法
+  \item  外存管理算法
+  \item  进程调度算法
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+ 采用动态分区算法回收内存时，如果回收分区仅与空闲分区链插入点的前一个分区相邻接，那么需要在空闲分区表中\pp
+
+\begin{choices}
+  \item  增加一个新表项
+  \item  修改前一个分区表项的大小
+  \item  修改前一个分区表项的起始地址
+  \item  修改前一个分区表项的大小和起始地址
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+ 在动态分区存储系统中，空闲表的内容如下：
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c c }
+}
+空闲块号 & 1 & 2 & 3 & 4 \\
+块大小 & 80 & 75 & 55 & 90 \\
+块基址 & 60 & 150 & 250 & 350
+\end{tblr}
+\end{center}
+此时，进程P请求50KB内存，系统从第一个空闲块开始查找，结果把第4个空闲块分配给了进程P。请问系统采用的分区分配算法是\pp 
+\begin{choices}
+  \item  首次适应法
+  \item  最佳适应法
+  \item  最差适应法
+  \item  循环首次适应法
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+ 某系统采用固定分区分配存储管理，内存空间为430K，其中地址0到30K被系统占用，其他空间按分区大小相等的方法划为4个分区，则当有大小分别为7KB、90KB、30KB、20KB的作业进入内存时，浪费的内存为\pp
+
+\begin{choices}
+  \item  53KB
+  \item  200KB
+  \item  253KB
+  \item  280KB
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+ 以下对分页存储管理方式的描述中，正确的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  在不使用快表（TLB）的分页存储管理方式中（不考虑多级页表），CPU每次取指令都需要访问两次内存 
+  \item 分页存储管理方式不会产生外部碎片，但会产生内部碎片 
+  \item 分页存储管理方式对用户是不透明的 
+  \item 分页存储管理方式不能采用静态重定位 
+\end{choices}
+\begin{choices}
+  \item  I、II、IV
+  \item  I、IV
+  \item  仅I
+  \item  全部正确
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+ 可以采用静态重定位的内存管理方式有\pp
+
+\begin{choices}[label = \Roman*]
+  \item  固定分区 
+  \item 可变分区 
+  \item 页式 
+  \item 段式 
+\end{choices}
+\begin{choices}
+  \item  I、II、IV
+  \item  I、IV
+  \item  仅I
+  \item  全部
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+ 以下内存管理方式中，最适合采用动态链接的是\pp
+
+\begin{choices}
+  \item  单一连续分配管理方式
+  \item  分段存储管理方式
+  \item  固定分区管理方式
+  \item  分页存储管理方式
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+ 下面关于内存保护的描述不正确的是\pp
+
+\begin{choices}
+  \item  一个进程不能未被授权就访问另外一个进程的内存单元
+  \item  内存保护可以仅通过操作系统（软件）来满足，不需要处理器（硬件）的支持
+  \item  内存保护的方法有界地址保护和存储键保护
+  \item  一个进程中的程序不能跳转到另一个进程的指令地址中
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+ 不会产生内部碎片的存储管理系统是\pp
+
+\begin{choices}
+  \item  分页式存储管理
+  \item  固定分区式存储管理
+  \item  可变式存储管理
+  \item  段页式存储管理
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+ 页式存储管理方式、段式存储管理方式和段页式存储管理方式这三者的虚拟地址空间维度依次是\pp
+
+\begin{choices}
+  \item  一维、一维、二维
+  \item  一维、二维、二维
+  \item  一维、二维、一维
+  \item  二维、一维、一维
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+ 系统按字节编址，采用分页式存储管理方式管理内存。在该系统中逻辑地址空间大小 256TB，页表项大小 8B，页面大小 4KB。请问系统页表组织需要使用\pp 级页表
+
+\begin{choices}
+  \item  2
+  \item  3
+  \item  4
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+ 以下对分页存储管理方式中页面大小确定的说法中正确的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  选择较大的页面可以降低页表的大小，提高有效数据存储密度 
+  \item 选择较小的页面可以减少内部碎片，从而更充分地利用内存空间 
+  \item 选择较大的页面可以减小页表，并减少内部碎片，所以页面越大越好 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  I、II、III
+  \item  I
+  \item  II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+ 在下列内存管理方式中，会产生内部碎片的有\pp
+
+\begin{choices}[label = \Roman*]
+  \item  分段存储管理 
+  \item 动态分区存储管理 
+  \item 请求分页存储管理 
+  \item 段页式存储管理 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  I、II、III
+  \item  仅I
+  \item  III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+某具有请求调入和页面置换功能的存储器中，CPU给出逻辑地址到其被转换为物理地址的这一段过程中，不会出现以下哪一种情况\pp
+
+\begin{choices}
+  \item  缺页
+  \item  访问权限错误
+  \item  地址越界
+  \item  内存溢出
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+下列措施中，能加快虚实地址转换的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  增大快表（TLB） 
+  \item 让页表常驻内存 
+  \item 增大交换区 
+\end{choices}
+\begin{choices}
+  \item  仅 I
+  \item  仅 II
+  \item  仅 I、II
+  \item  仅 II、III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 28
+\begin{question}
+系统按字节编址，采用分页式存储管理方式管理内存，逻辑地址结构如下图所示。假设逻辑地址空间大小为$2^{26}$B，页面大小为$2^{10}$B，页表项大小为2B。问该系统的页目录表中至少需要包含多少个页表项\pp
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c }
+}
+页目录号&页号&页内偏移量
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  32
+  \item  128
+  \item  64
+  \item  256
+\end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+系统按字节编址，采用请求分页存储方式管理内存，系统的逻辑地址空间大小为$2^{48}$B，页面大小为$2^{13}$B，页表项大小为8B，则该系统页表的级数应当是\pp
+
+\begin{choices}
+  \item  5
+  \item  3
+  \item  4
+  \item  2
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+采用分段存储管理的系统，若地址用24位表示，其中8位表示段号，则允许每段的最大长度是\pp
+
+\begin{choices}
+  \item  $2^{16}$
+  \item  $2^{24}$
+  \item  $2^{28}$
+  \item  $2^{32}$
+\end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+关于分段系统与分页系统的区别，描述不正确的是\pp
+
+\begin{choices}
+  \item  页帧是信息的物理单位，段是信息的逻辑单位
+  \item  页和段的大小都是固定的
+  \item  分页对用户是透明的，分段对用户是可见的
+  \item  分段存储管理容易实现内存共享，分页存储管理较难实现内存共享
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 32
+\begin{question}
+某系统使用32位逻辑地址，页大小为4Kbytes，以及36位物理地址。那么该系统的页表大小为\pp
+
+\begin{choices}
+  \item  $2^{20}$个页表项
+  \item  $2^{24}$个页表项
+  \item  $2^{4}$个页表项
+  \item  $2^{12}$个页表项
+\end{choices}
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+ 一个进程的页表如下表所示，页的大小为 1024B。指令 MOV AX,[2586] 中地址 2586(十进制)对应的物理地址是\pp
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+% colspec = {c c }
+}
+页号 & 块号 \\
+0 & 20 \\
+1 & 30 \\
+2 & 10 \\
+3 & 80
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  2586
+  \item  10240
+  \item  10778
+  \item  31258
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+ 在分页式存储方式中，页面这一概念是\pp
+
+\begin{choices}
+  \item  对链接程序不透明，对操作系统透明
+  \item  对编译系统不透明，对操作系统透明
+  \item  对用户透明，对操作系统不透明
+  \item  对链接程序透明，对用户透明
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 35
+\begin{question}
+ 在分页式存储管理方式的计算机系统中，用于组织页面的页表的起始地址一般存放在\pp
+
+\begin{choices}
+  \item  快表(TLB)
+  \item  页表寄存器(PTR)
+  \item  物理内存
+  \item  虚拟内存
+\end{choices}
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+ 对于采用分段式存储管理方式的计算机系统来说，以下相关描述中正确的是\pp
+
+\begin{choices}
+  \item  程序分段对装入程序是可见的，程序如何分段在装入时决定
+  \item  程序分段对用户是可见的，程序如何分段在用户编程时决定
+  \item  程序分段对操作系统是可见的，程序如何分段在分配内存时决定
+  \item  程序分段对操作系统是可见的，程序如何分段在程序运行时决定
+\end{choices}
+\end{question}
+\vfill
+
+% 37
+\begin{question}
+ 在采用分段式存储管理方式的计算机系统中，从CPU给出逻辑地址到取得内存中相应的数据，这一过程中总共需要进行\pp 次内存访问
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+ 在采用段页式存储管理方式的计算机系统中，从CPU给出逻辑地址到取得内存中相应的数据，这一过程中总共需要进行\pp 次内存访问
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+ 以下对分页式存储管理方式的叙述中正确的是\pp
+
+\begin{choices}
+  \item  计算机系统中只有一张页表，页表起始地址存放在寄存器中
+  \item  计算机系统中只有一张页表，页表起始地址存放在进程PCB中
+  \item  计算机系统为每一个进程都创建一张页表，每个进程都有专属寄存器存放页表起始地址
+  \item  计算机系统为每一个进程都创建一张页表，页表起始地址存放在各自进程的PCB中，运行时被写入寄存器
+\end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+ 某虚拟存储器的逻辑地址空间大小为512页，页大小为4KB，且该存储器的物理地址空间大小为64页。则逻辑地址和物理地址分别是多少位\pp
+
+\begin{choices}
+  \item  9,18
+  \item  9,6
+  \item  21,6
+  \item  21,18
+\end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+ 某系统采用分页式存储管理方式，以下关于该系统的说法中正确的有\pp
+
+\begin{choices}[label = \Roman*]
+  \item  分页存储系统不会产生外部碎片，但是会产生内部碎片 
+  \item 若该计算机系统不使用快表(TLB)，且页表只有一级，则进程访问内存数据时，需要进行至少两次内存访问 
+  \item 分页存储管理系统可以采用静态重定位方式 
+  \item 分页存储管理系统中的页面概念对用户是透明的 
+\end{choices}
+\begin{choices}
+  \item  I、II
+  \item  II、III
+  \item  全部
+  \item  I、II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+ 计算机系统按字节编址，采取分页存储管理方式管理内存。虚拟地址64位，页面大小为4KB，页表的页表项大小为4B。据此可以计算出该系统需要将页表组织成\pp 级
+\begin{choices}
+  \item  4
+  \item  5
+  \item  6
+  \item  7
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 43
+\begin{question}
+ 在分页存储管理系统中，页表内容如下表所示（均从0开始编号）。若页面大小为4KB，则地址转换机构将逻辑地址0转换成物理地址\pp
+\begin{center}
+\begin{tblr}{
+% width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c}
+}
+页号 & 块号 & 页号 & 块号 \\
+0 & 2 & 3 & 3 \\
+1 & 1 & 4 & 7 \\
+2 & 6 &  &  
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  8192
+  \item  4096
+  \item  2048
+  \item  1024
+\end{choices}
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+ 在内存管理中，内存利用率高且保护和共享容易的是\pp 方式
+
+\begin{choices}
+  \item  分区存储管理
+  \item  分页存储管理
+  \item  分段存储管理
+  \item  段页式存储管理
+\end{choices}
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+ 下列关于分页和分段的描述，正确的是\pp
+
+\begin{choices}
+  \item  分段是信息的逻辑单位，段长由系统决定
+  \item  分段引入的主要目的是实现分散分配并提高主存利用率
+  \item  分页是信息的物理单位，页长由用户决定
+  \item  分页系统中，页面在物理内存中只能从页面大小的整数倍地址开始存放
+\end{choices}
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+ 在采用分页存储管理的系统中，地址结构长度为18位，其中11至17位表示页号，0至10位表示页内偏移量，则主存容量最大可为\pp KB，主存可分为\pp 个块。若有一作业依次被放入2、3、7号物理块，相对地址1500处有一条指令“store 1, 12500”，那么，该指令地址所在页的页号为0，指令的物理地址为\pp ，该指令数据的存储地址所在页的页号为\pp 
+
+\begin{choices}
+  \item  256, 256, 5596, 7
+  \item  256, 128, 500, 7
+  \item  256, 128, 5596, 6
+  \item  256, 128, 5500, 6
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 47
+\begin{question}
+  某计算机按字节编址，并从0开始进行编号，采用动态分区管理的方式来管理空闲区，采用空闲分区表来记录空闲区。其主存中的用户区大小为60MB（初始为空），分配时优先分配到空闲区的小地址部分。分配和释放的操作序列为：分配20MB，分配12MB，分配4MB，分配15MB，释放12MB，分配8MB，释放15MB，分配6MB。已知空闲分区表的表项为<分区始址，分区大小>，则当执行完毕后：
+
+(1) 若采用的是首次适应（First Fit）算法，请画出此时的空闲分区表？
+
+(2) 若采用的是最佳适应（Best Fit）算法，请画出此时的空闲分区表？
+\end{question}
+\vfill
+% 48
+\begin{question}
+  计算机系统按字节编址，存储器采用分页式存储管理方式，内存被划分为64B大小的内存块，进程A的大小为702B。进程页表如下表(a)所示，进程快表如下表(b)所示。请分别说明系统遇到八进制逻辑地址0205, 0645, 0723, 02311时的处理过程
+
+\begin{center}
+\text{(a)页表}
+\begin{tblr}{
+width = 0.3\textwidth,
+hlines,
+vlines,
+colspec = {c c c }
+}
+页号 & 块号 & 页号 & 块号 \\
+0 & F1 & 4 & F7 \\
+1 & F2 & 5 & F9 \\
+2 & F3 & 6 & FA \\
+3 & F6 & 7 & FB
+\end{tblr}
+\text{(b)快表}
+\begin{tblr}{
+width = 0.3\textwidth,
+hlines,
+vlines,
+colspec = {c c }
+}
+页号 & 块号 \\
+0 & F1 \\
+1 & F2 \\
+2 & F3 \\
+3 & F6
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 49
+\begin{question}
+在一个分页存储管理系统中，地址空间分页(每页1KB)，物理空间分块，设主存总容量是256KB，描述主存分配情况的位示图如图3.27所示（0表示未分配，1表示已分配）此时作业调度程序选中一个长为5.2KB的作业投入内存。试问：
+
+(1) 为该作业分配内存后（分配内存时，先分配低地址的内存空间），填写该作业的页表内容。
+
+(2) 页式存储管理有无内存碎片存在？若有，会存在哪种内存碎片？为该作业分配内存后，会产生内存碎片吗？如果产生，那么大小为多少？
+
+(3) 假设一个64MB内存容量的计算机，采用页式存储管理（页面大小为4KB），内存分配采用位示图方式管理，请问位示图将占用多大的内存？
+
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p3.1.49.png}
+\end{center}
+
+\end{question}
+\vfill
+\newpage
+
+% 50
+\begin{question}
+(2009)分区分配内存管理方式的主要保护措施是\pp 
+
+\begin{choices}
+  \item  界地址保护
+  \item  程序代码保护
+  \item  数据保护
+  \item  栈保护
+\end{choices}
+\end{question}
+\vfill
+
+% 51
+\begin{question}
+(2011)在虚拟内存管理中,地址变换机构将逻辑地址变换为物理地址,形成该逻辑地址的阶段是\pp 
+
+\begin{choices}
+  \item  编辑
+  \item  编译
+  \item  链接
+  \item  装载
+\end{choices}
+\end{question}
+\vfill
+
+% 52
+\begin{question}
+(2010)某基于动态分区存储管理的计算机,其主存容量为55MB(初始为空闲),采用最佳适配(Best Fit)算法,分配和释放的顺序为:分配15MB,分配30MB,释放15MB,分配8MB,分配6MB,此时主存中最大空闲分区的大小是\pp 
+
+\begin{choices}
+  \item  7MB
+  \item  9MB
+  \item  10MB
+  \item  15MB
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 53
+\begin{question}
+(2017)某计算机按字节编址,其动态分区内存管理采用最佳适应算法,每次分配和回收内存后都对空闲分区链重新排序。当前空闲分区信息如下表所示
+\begin{center}
+\begin{tblr}{
+% width = 0.4\textwidth,
+hlines,
+vlines,
+% colspec = {c c c c c }
+}
+分区起始地址 & 20K & 500K & 1000K & 200K \\
+分区大小 & 40KB & 80KB & 100KB & 200KB
+\end{tblr}
+\end{center}
+回收起始地址为60K、大小为140KB的分区后,系统中空闲分区的数量、空闲分区链第一个分区的起始地址和大小分别是()
+\begin{choices}
+  \item  3、20K、380KB
+  \item  3、500K、80KB
+  \item  4、20K、180KB
+  \item  4、500K、80KB
+\end{choices}
+\end{question}
+\vfill
+
+% 54
+\begin{question}
+(2019)在下列动态分区分配算法中,最容易产生内存碎片的是\pp 
+
+\begin{choices}
+  \item  首次适应算法
+  \item  最坏适应算法
+  \item  最佳适应算法
+  \item  循环首次适应算法
+\end{choices}
+\end{question}
+\vfill
+
+% 55
+\begin{question}
+(2009)一个分段存储管理系统中,地址长度为32位,其中段号占8位,则最大段长是\pp 
+
+\begin{choices}
+  \item  $2^8$字节
+  \item  $2^{16}$字节
+  \item  $2^{24}$字节
+  \item  $2^{32}$字节
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 56
+\begin{question}
+(2010)某计算机采用二级页表的分页存储管理方式，按字节编址，页大小为 $2^{10}$ 字节，页表项大小为 2 字节，逻辑地址结构如下图所示。逻辑地址空间大小为 $2^{16}$ 页，则表示逻辑地址空间的页目表中表项的个数至少是\pp 
+\begin{center}
+\begin{tblr}{
+% width = 0.4\textwidth,
+hlines,
+vlines,
+% colspec = {c c c }
+}
+页目录号&页号&页内偏移量
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  64
+  \item  128
+  \item  256
+  \item  512
+\end{choices}
+\end{question}
+\vfill
+
+% 57
+\begin{question}
+(2014)下列选项中，属于多级页表优点的是\pp 
+
+\begin{choices}
+  \item  加快地址变换速度
+  \item  减少缺页中断次数
+  \item  减少页表项所占字节数
+  \item  减少页表所占的连续内存空间
+\end{choices}
+\end{question}
+\vfill
+
+% 58
+\begin{question}
+(2016)某进程的段表内容如下表所示。当访问段号为2、段内地址为400的逻辑地址时，进行地址转换的结果是\pp 
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+}
+段号 & 段长 & 内存起始地址 & 权限 & 状态 \\
+0 & 100 & 6000 & 只读 & 在内存 \\
+1 & 200 & — & 读写 & 不在内存 \\
+2 & 300 & 4000 & 读写 & 在内存
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  段缺失异常
+  \item  得到内存地址4400
+  \item  越权异常
+  \item  越界异常
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 59
+\begin{question}
+(2019)在分段存储管理系统中，用共享段表描述所有被共享的段。若进程$P_1$和$P_2$共享段$S$，下列叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  在物理内存中仅保存一份段$S$的内容
+  \item  段$S$在$P_1$和$P_2$中应该具有相同的段号
+  \item  $P_1$和$P_2$共享段$S$在共享段表中的段表项
+  \item  $P_1$和$P_2$都不再使用段$S$时才回收段$S$所占的内存空间
+\end{choices}
+\end{question}
+\vfill
+
+% 60
+\begin{question}
+(2019)某计算机主存按字节编址，采用二级分页存储管理，地址结构如下图所示。虚拟地址20501225H对应的页目录号、页号分别是\pp 
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+}
+页目录号(10 位) & 页号(10 位) &页内偏移(12 位)
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  081H、101H
+  \item  081H、401H
+  \item  201H、101H
+  \item  201H、401H
+\end{choices}
+\end{question}
+\vfill
+
+% 61
+\begin{question}
+(2021)在采用二级页表的分页系统中，CPU页表基址寄存器中的内容是\pp 
+
+\begin{choices}
+  \item  当前进程的一级页表的起始虚拟地址
+  \item  当前进程的一级页表的起始物理地址
+  \item  当前进程的二级页表的起始虚拟地址
+  \item  当前进程的二级页表的起始物理地址
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 62
+\begin{question}
+  (2013)某计算机主存按字节编址，逻辑地址和物理地址都是32位，页表项大小为4字节。请回答下列问题：
+
+(1) 若使用一级页表的分页存储管理方式，逻辑地址结构如下：
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+}
+页号(20位)&页内偏移量(12位)
+\end{tblr}
+\end{center}
+
+(2) 若使用二级页表的分页存储管理方式，逻辑地址结构如下：
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+}
+页目录号(10位)& 页表索引(10位)&页内偏移量(12 位)
+\end{tblr}
+\end{center}
+设逻辑地址为 LA，请分别给出其对应的页目录号和页表索引的表达式。
+
+(3) 采用(1)中的分页存储管理方式，一个代码段起始逻辑地址为0000 8000H，其长度为8KB，被装载到从物理地址0090 0000H开始的连续主存空间中。页表从主存0020 0000H开始的物理地址处连续存放，如下图所示(地址大小自下向上递增)。请计算出该代码段对应的两个页表项的物理地址、这两个页表项中的页框号以及代码页面2的起始物理地址
+
+\begin{center}
+\includegraphics[width=0.5\textwidth]{pics/p3.1.62.png}
+\end{center}
+
+\end{question}
+\vfill
+\newpage
+

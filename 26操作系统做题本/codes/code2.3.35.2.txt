@@ -1,0 +1,10 @@
+void P1() // 进程 P1
+{
+    while(TRUE)
+    {
+        flag[1] = TRUE; turn = 0;
+        while(flag[0] && (turn == 0));
+        临界区;
+        flag[1] = FALSE;
+    }
+}

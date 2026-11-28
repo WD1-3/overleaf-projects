@@ -1,0 +1,6 @@
+unsigned umul(unsigned x, unsigned y) {
+    return x * y;
+}
+int imul(int x, int y) {
+    return x * y;
+}

@@ -1,0 +1,167 @@
+\section{高级语言与机器级代码之间的对应}
+
+% 1
+\begin{question}[index=1]
+以下有关编程语言和机器结构关系的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  机器语言程序就是由机器指令序列构成的程序
+  \item  汇编语言是一种与机器结构无关的编程语言
+  \item  高级语言程序和汇编语言程序都不能被机器直接执行
+  \item  汇编语言程序中每条汇编指令一定有对应的一条机器指令
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+假定编译器对 C 源程序中的变量和 MIPS 中寄存器进行了以下对应: 变量 $f$、$g$、$h$、$i$、$j$ 分别对应寄存器 $\$S0$、$\$S1$、$\$S2$、$\$S3$、$\$S4$，一条 C 语言赋值语句编译后生成如下代码序列。这条 C 语言赋值语句是\pp 
+\VerbatimInput[fontsize=\small]{codes/code4.5.2.txt}
+\begin{choices}
+  \item  $f=(i-j)-(g\&h)$
+  \item  $f=(g\&h)-(i-j)$
+  \item  $f=(i-j)-(g+h)$
+  \item  $f=(g+h)-(i-j)$
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+某小端(Little Endian)模式处理器的减法指令“sub ax, imm”的功能为(ax)$-$imm→ax, imm表示立即数,该指令对应的十六进制机器码为2DXXXX(从左到右以字节为单位由低地址到高地址),其中XXXX对应imm的机器码,如果 imm=$-$3,(ax)=7,则该指令对应的机器码和执行后OF标志位的值分别为\pp 
+
+\begin{choices}
+  \item  2DFFFD, 0
+  \item  2DFFFD, 1
+  \item  2DFDFF, 0
+  \item  2DFDFF, 1
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+嵌套或递归程序中需要把子程序返回地址放在\pp 中
+
+\begin{choices}
+  \item 寄存器
+  \item 缓存
+  \item 堆栈
+  \item 磁盘
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+子程序调用指令完整的功能是\pp 
+
+\begin{choices}
+  \item 改变堆栈指针SP的值
+  \item 改变程序计数器PC的值
+  \item 改变程序计数器PC的值和堆栈指针SP的值
+  \item 改变地址寄存器的值
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列有关栈和栈帧的叙述中错误的是\pp 
+
+\begin{choices}
+  \item 栈由若干个栈帧组成，每个栈帧对应一个过程或子程序
+  \item  CPU中通常有一个栈指针寄存器用来存放栈顶位置
+  \item 访存指令不能访问栈中信息，必须使用专门的栈操作指令
+  \item 过程返回时应修改栈指针释放对应栈帧
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  阅读以下递归计算斐波那契数的C 语言代码与对应汇编代码，回答问题。要求给出计算过程。 
+  
+C 语言代码如下：
+\VerbatimInput[fontsize=\small]{codes/code4.5.7.1.txt}
+汇编代码如下：
+\VerbatimInput[fontsize=\small]{codes/code4.5.7.2.txt}
+(1) 计算 fibonacci(4) 需要调用函数 fibonacci 多少次？执行哪条指令会递归调用 fibonacci ?
+
+(2) 根据第11行call指令, 第12行虚拟地址应是多少? 已知第11行call指令采用相对寻址方式, 该指令中的偏移量应是多少? 执行第11行call指令后哪个值被压入堆栈了? SP指针有什么变化? 新的PC值是多少?
+
+(3) fibonacci 函数的函数体占据多少字节?
+
+(4) 已知fibonacci(0)和fibonacci(1)所需栈空间大小均为12B， $n\geqslant2$ 时fibonacci(n) 所需栈空间 大为32B（不含递归子程序所需要的栈空间）。假设操作系统不允许单个进程的栈空间大 于512字节，进程其他部分已经使用了256字节的栈空间，此时可以直接计算的fibonacci(n) 的n最大为多少？
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+  阅读下面分支结构语句的C语言代码与使用跳转表实现分支结构的汇编代码,回答问题。
+\VerbatimInput[fontsize=\small]{codes/code4.5.8.txt}
+(1) 假设人参a=5,b=1,c=1,程序执行后内存dest处值为多少? 假设参a=9,b=1,c=1,程序中哪些分支被执行? 这种情况下cmp指令执行后, CF、ZF的内容是什么? 为什么编译器在第2行汇编代码将a与7进行比较?
+
+(2)上述代码中, 哪条指令是条件转移指令? 哪几条指令一定会使程序跳转执行? 这些指令对指令流水线有什么影响?
+
+(3)第8行指令xorq实现了b和15的异或运算, 如果b是double类型能否使用xorq指令实现这个操作? 为什么?
+
+(4)简要描述上述代码如何使用跳转表实现switch-case语句? 这样的实现有什么好处?
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  下列指令序列用来对两个数组进行处理，并将产生的结果存放于 \$v0 中。假定每个数组有2500 个字，数组下标为0 到2499。两个数组基地址分别存放在\$a0 和\$a1 中，数组长度分别存放在\$a2 和\$a3 中。
+\VerbatimInput[fontsize=\small]{codes/code4.5.9.txt}
+回答下面问题：
+
+(1) 该指令运行的计算机最有可能是 RISC 还是CISC? 为什么?
+
+(2) 简单说明该过程的功能。
+
+(3) 假定该指令序列运行在一个时钟频率为4GHz 的处理器上，add/add/sll指令的CPI 为1，lw 和bne 指令的CPI 为2，则最坏情况下运行所需时间是多少秒?
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  (2017)在按字节编址的计算机M上，f1的部分源程序与对应的机器级代码（包括指令的虚拟地址）如下。将f1中的int都改成float，可得到计算f(n)的另一个函数f2。
+\VerbatimInput[fontsize=\small]{codes/code4.5.10.txt}
+其中，机器级代码行包括行号、虚拟地址、机器指令和汇编指令。请回答下列问题：
+
+(1) 计算机 M 是 RISC 还是 CISC? 为什么?
+
+(2) f1 的机器指令代码共占多少字节? 要求给出计算过程。
+
+(3) 第 20 条指令 cmp 通过 i 减 n-1 实现对 i 和 n-1 的比较。执行 f1(0) 过程中, 当 i=0 时, cmp 指令执行后, 进/借位标志 CF 的内容是什么? 要求给出计算过程。
+
+(4) 第 23 条指令 shl 通过左移操作实现了 power*2 运算, 在 f2 中能否也用 shl 指令实现 power*2? 为什么?
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  (2019)已知 $f(n)=n!=n\times(n-1)\times(n-2)\times\cdots\times2\times1$，计算 $f(n)$ 的 C 语言函数 $f1$ 的源程序及其在 32 位计算机 M 上的部分机器级代码如下:
+\VerbatimInput[fontsize=\small]{codes/code4.5.11.txt}
+其中，机器级代码行包括行号、虚拟地址、机器指令和汇编指令，计算机M按字节编址，int型 数据占32位。请回答下列问题：
+
+(1) 计算 $f1(10)$ 需要调用函数 $f1$ 多少次？执行哪条指令会递归调用 $f1$?
+
+(2)上述代码中，哪条指令是条件转移指令？哪几条指令一定会使程序跳转执行？ 
+
+(3)根据第16 行call指令，第17 行指令的虚拟地址应是多少？已知第16 行call指令采用相对 寻址方式，该指令中的偏移量应是多少(给出计算过程)？已知第16 行call指令的后4 字节 为偏移量，M 采用大端还是小端方式？ 
+
+(4) $f(13)=6227020800$ ，但 $f1(13)$ 的返回值为1932053504, 为什么两者不相等？要使 $f1(13)$ 能返回正确的结果，应如何修改 $f1$ 源程序？ 
+
+(5) 第19 行imul eax, ecx 表示有符号数乘法，乘数为R[eax] 和R[ecx]，当乘法器输出的高、低 32位乘积之间满足什么条件时，溢出标志OF=1？要使CPU在发生溢出时转异常处理，编 译器应在imul 指令后加一条什么指令？
+\end{question}
+\vfill
+\newpage
+

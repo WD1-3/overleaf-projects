@@ -1,0 +1,445 @@
+\section{计算机性能指标}
+
+% 1
+\begin{question}[index=1]
+计算机中最小单位时间是\pp 
+
+\begin{choices}
+  \item  时钟周期
+  \item  指令周期
+  \item  CPU 周期
+  \item  执行周期
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列有关计算机性能指标MIPS 的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  MIPS 是指平均每秒执行的百万条指令数
+  \item  MIPS 越大说明机器性能一定越好
+  \item  用 MIPS 对不同机器进行性能比较不太客观
+  \item  MIPS 反映的是机器执行定点指令的速度
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ CPU 的 CPI 与下列哪个因素无关\pp 
+
+\begin{choices}
+  \item  时钟周期
+  \item  系统结构
+  \item  指令集
+  \item  计算机组织
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+下列关于CPU主频、CPI、MIPS、MFLOPS的说法中，错误的是\pp 
+
+\begin{choices}
+  \item  CPU 主频是指 CPU 系统执行指令的频率
+  \item  CPI 是指执行一条指令所需要的时钟周期数
+  \item  MIPS 是指每秒执行多少百万条指令
+  \item  MFLOPS 是指每秒执行多少百万次浮点运算
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+以下4种措施中，无法改善计算机性能的是\pp 
+
+\begin{choices}
+  \item 降低CPU时钟频率
+  \item 使用更快的处理器来替换原来的慢速处理器
+  \item 增加同类处理器个数，使不同的处理器同时执行程序
+  \item 优化编译生成的代码，使得程序执行的总时钟周期数减少
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+计算机A的时钟频率为800MHz，某程序在计算机A上运行需要12秒，在计算机B上运行需要8s，但在计算机B上运行该程序所需的时钟周期数为计算机A上的1.5倍，那么计算机B的时钟频率为\pp 
+
+\begin{choices}
+  \item  1.8MHz
+  \item  800MHz
+  \item  1.2GHz
+  \item  1.8GHz
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+计算机A的时钟周期为2.4ns，计算机B的时钟周期为4ns。某个程序在计算机A上运行时的CPI为4，在计算机B上运行时的CPI为2。则对于该程序来说，计算机A和计算机B之间的速度关系为\pp 
+
+\begin{choices}
+  \item  计算机A比计算机B快1.2倍
+  \item  计算机B比计算机A快1.2倍
+  \item  计算机A的速度是计算机B的1.2倍
+  \item  计算机B的速度是计算机A的1.2
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+已知一台时钟频率为 4GHz 的计算机的 CPI 为 5, 某程序 P 在该计算机上的指令条数为 $2 \times 10^{9}$ 条。若在该计算机上, 程序 P 从开始启动到执行结束所经历的时间是 10s, 则运行 P 所用 CPU 时间占整个 CPU 时间的百分比大约是\pp 
+
+\begin{choices}
+  \item  25\%
+  \item  50\%
+  \item  40\%
+  \item  20\%
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+假定编译器对高级语言的某条语句可以编译生成两种不同的指令序列，A、B 和 C 三类指令的 CPI 和两种不同序列中所含的三类指令的条数如下表所示，以下结论中正确的是\pp 
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c}
+}
+指令类型 & CPI & 序列一的指令条数 & 序列二的指令条数 \\
+A & 1 & 1 & 2 \\
+B & 2 & 1 & 1 \\
+C & 3 & 4 & 2
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  序列一的指令条数少于序列二的指令条数
+  \item  序列一的执行速度比序列二慢
+  \item  序列一的总时钟周期数比序列二少
+  \item  序列一的CPI比序列二的CPI小
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+假定编译器对高级语言的某条语句可以编译生成两种不同的指令序列，A、B 和 C 三类指令的CPI 和两种不同序列中所含的三类指令的条数如下表所示，两个指令序列都在时钟周期为2ns 的机器上运行，以下结论中正确的是\pp 
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c}
+}
+指令类型 & CPI & 序列一的指令条数 & 序列二的指令条数 \\
+A & 1 & 1 & 2 \\
+B & 2 & 1 & 1 \\
+C & 3 & 4 & 2
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  序列一的MIPS数比序列二多50，序列一的执行速度比序列二快10ns
+  \item  序列一的MIPS数比序列二多50，序列二的执行速度比序列一快10ns
+  \item  序列二的MIPS数比序列一多50，序列一的执行速度比序列二快10ns
+  \item  序列二的MIPS数比序列一多50，序列二的执行速度比序列一快10ns
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+假定某程序P 由一个2000 条指令构成的循环组成, 该循环共执行10 次, 在某系统S 中执行程 序P 花了50000 个时钟周期, 则系统S 在执行程序P 时的CPI 为\pp 
+
+\begin{choices}
+  \item  0.4
+  \item  2.5
+  \item  4
+  \item  25
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+假定执行指令 A 需要 20 个时钟周期, 该指令在程序中的出现频度为 20\%, 其他所有指令的平均 CPI 为 5, 则 CPU 执行指令 A 所用时间占整个 CPU 时间的百分比是多少? \pp 
+
+\begin{choices}
+  \item  20\%
+  \item  50\%
+  \item  80\%
+  \item  25\%
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+下列语句中，正确的是\pp 
+
+\begin{choices}
+  \item  1MB=1000B
+  \item  1MB=1000KB
+  \item  1MB=1024×1024B
+  \item  1MB=$2^{6}$B
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+计算机的字长是指\pp 
+
+\begin{choices}
+  \item  32位长的数据
+  \item  CPU数据总线的宽度
+  \item  计算机内部一次可以处理的二进制数据的位数
+  \item  CPU地址总线的宽度
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+存储字是指\pp 
+
+\begin{choices}
+  \item  存放在一个存储单元中的二进制代码组合
+  \item  存放在一个存储单元中的二进制代码位数
+  \item  存储单元的个数
+  \item  存储容量的字节个数
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+存储字长是指\pp 
+
+\begin{choices}
+  \item  存放在一个存储单元中的二进制代码组合
+  \item  存放在一个存储单元中的二进制代码位数
+  \item  存储单元的个数
+  \item  存储容量的字节个数
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  假定 M1 和 M2 是以不同方式实现同一个指令集的两种机器，M1 的时钟频率为 500MHz，M2 的 时钟频率为 400MHz。在该指令集中一共有A、B 和C 三类指令。有两种不同的编译器C1 和 C2。假设对于同一个程序而言，两个编译器生成的程序代码中指令总数相等，但是指令的组合 情况各不相同。各类指令在M1 和M2 上运行时所需的平均时钟周期数和在两类编译器生成的 程序中所占的百分比如下表所示。
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c}
+}
+指令类型 & M1的CPI & M2的CPI & C1的程序 & C2的程序 \\
+A & 1 & 3 & 20\% & 30\% \\
+B & 2 & 2 & 30\% & 30\% \\
+C & 3 & 1 & 50\% & 40\%
+\end{tblr}
+\end{center}
+请回答下列问题：
+
+(1) 如果 M1 和 M2 都使用 C1 编译器，则 M2 的生产厂商可以声称其性能是 M1 的多少倍?
+
+(2) 如果 M1 和 M2 都使用 C2 编译器，则 M1 的生产厂商可以声称其性能是 M2 的多少倍?
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+  若机器 M1 和 M2 具有相同的指令集, 其时钟频率分别为 1GHz 和 2GHz。在指令集中有 4 种不同类型的指令 A、B、C、D。下表给出了在 M1 和 M2 上每类指令的平均时钟周期数 CPI。
+
+(1) M1 和M2 的峰值MIPS 各是多少? 
+
+(2) 假定某程序P 的指令序列中，4 类指令具有完 全相同的指令条数，则程序P 在M1 和M2 上 运行时，哪台机器更快？快多少？   
+    }{
+    \begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c}
+}
+机器 & A & B & C & D \\
+M1 & 1 & 3 & 2 & 4 \\
+M2 & 2 & 2 & 4 & 4 
+\end{tblr}
+\end{center}
+    }
+
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  假定某编译器对某段高级语言程序编译生成两种不同的指令序列 S1 和 S2, 在时钟频率为 2GHz 的机器 M 上运行, 目标指令序列中用到的指令类型有 A, B、C 和 D 四类。四类指令在 M 上的 CPI 分别为 1、1、2、3, 两个指令序列 S1 和 S2 所用的各类指令条数如下表所示。
+
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+请回答下列问题:
+
+(1) S1 和S2 各有多少条指令？ 
+
+(2) S1 和S2 所含的时钟周期数各为多少？ 
+
+(3) S1 和S2 的CPI 各为多少？ 
+
+(4) S1 和S2 的执行时间各为多少？
+    }{
+    \begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c c c}
+}
+机器 & A & B & C & D \\
+S1 & 1 & 3 & 2 & 4 \\
+S2 & 2 & 2 & 4 & 4 
+\end{tblr}
+\end{center} 
+    }
+\end{question}
+\vfill\vfill\vfill
+
+% 20
+\begin{question}
+(2010)下列选项中，能缩短程序执行时间的措施是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  提高 CPU 时钟频率 
+  \item  优化数据通路结构 
+  \item  对程序进行编译优化 
+\end{choices}
+\begin{choices}
+  \item  仅I和II
+  \item  仅I和III
+  \item  仅II和III
+  \item  I、II和III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+(2011)下列选项中，描述浮点数操作速度指标的是\pp 
+
+\begin{choices}
+  \item  MIPS
+  \item  CPI
+  \item  IPC
+  \item  MFLOPS
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+(2012)假定基准程序A在某计算机上的运行时间为100s，其中90s为CPU时间，其余为IO 时间。若CPU速度提高50\%，I/O速度不变，则运行基准程序A所耗费的时间是\pp 
+
+\begin{choices}
+  \item  55s
+  \item  60s
+  \item  65s
+  \item  70s
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+(2013)某计算机主频为1.2GHz，其指令分为4类，它们在基准程序中所占比例及CPI如下表 所示。该机的MIPS数是\pp 
+\begin{center}
+\begin{tblr}{
+hlines,
+vlines,
+colspec = {c c c}
+}
+ 指令类型 & 所占比例 & CPI \\
+ A & 50\% & 2  \\
+ B & 20\% & 3 \\
+ C & 10\% & 4 \\
+ D & 20\% & 5
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  100
+  \item  200
+  \item  400
+  \item  600
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 24
+\begin{question}
+(2014)程序P在机器M上的执行时间是20秒，编译优化后，P执行的指令数减少到原来的70\%，而CPI增加到原来的1.2倍，则P在M上的执行时间是\pp 
+
+\begin{choices}
+  \item  8.4s
+  \item  11.7s
+  \item  14s
+  \item  16.8s
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+(2017)假定计算机MI和M2具有相同的指令集体系结构(ISA),主频分别为1.5GHz和1.2GHz。在M1和M2上运行某基准程序P,若平均CPI分别为2和1,则程序P在M1和M2上运行时间的比值是\pp 
+
+\begin{choices}
+  \item  0.4
+  \item  0.625
+  \item  1.6
+  \item  2.5
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+(2020)下列给出的部件中，其位数（宽度）一定与机器字长相同的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  ALU 
+  \item  指令寄存器 
+  \item  通用寄存器 
+  \item  浮点寄存器 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅I、III
+  \item  仅II、III
+  \item  仅II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+(2021)2017 年公布的全球超级计算机TOP 500 排名中，我国“神威·太湖之光”超级计算机 蝤联第一，其浮点运算速度为93.0146 PFLOPS，说明该计算机每秒钟内完成的浮点操作次数约 为\pp 
+
+\begin{choices}
+  \item  $9.3 \times 10^{13}$ 次
+  \item  $9.3 \times 10^{15}$ 次
+  \item  $9.3$ 千万亿次
+  \item  $9.3$ 亿亿次
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

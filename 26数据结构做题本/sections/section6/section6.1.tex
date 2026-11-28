@@ -1,0 +1,246 @@
+\chapter{查找}
+
+\section{顺序查找、折半查找与分块查找}
+
+% 1
+\begin{question}[index=1]
+   顺序查找法适合于存储结构为\pp 的线性表
+
+  \begin{choices}
+    \item  顺序存储结构或链式存储结构
+    \item  散列存储结构
+    \item  索引存储结构
+    \item  压缩存储结构
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设线性表的长度为$n$，则顺序查找成功的平均比较次数为\pp
+
+  \begin{choices}
+    \item  $n$
+    \item  $n/2$
+    \item  $(n+1)/2$
+    \item  $(n-1)/2$
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   查找长度为3的顺序表，若对第1个元素的查找概率为1/12，对第2个元素的概率为2/3，对第3个元素的概率为1/4，则查找任一元素的平均查找长度为\pp
+
+  \begin{choices}
+    \item 13/6
+    \item 2
+    \item 7/3
+    \item 4/3
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   假设顺序表中包含5个数据元素$(a,b,c,d,e)$，它们的查找概率分别为$\{0.3,0.35,0.2,0.1,0.05\}$，在顺序查找时，为了使查找成功的平均查找长度最小，则表中数据元素的存放顺序是\pp
+
+  \begin{choices}
+    \item $(e,d,c,b,a)$
+    \item $(b,a,c,d,e)$
+    \item $(b,a,d,c,e)$
+    \item $(a,d,e,c,b)$
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+   使用折半查找法对有序表(9,15,34,44,49,61,73,85,99,102,112)查找值为99 的元素时，查找成功的比较次数为\pp
+
+  \begin{choices}
+    \item  1
+    \item 2
+    \item 4
+    \item 6
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   当在一个有序的顺序表上查找一个数据时，既可以用折半查找法，也可以使用顺序查找法，但前者的查找速度肯定比后者的查找速度\pp
+
+  \begin{choices}
+    \item  必然快 
+    \item 必然慢 
+    \item 取决于表是递增还是递减 
+    \item 不一定
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   在顺序有序表(2,5,7,10,14,15,18,23,35,41,52)，用折半查找法查找关键字14的关键字比较次数为\pp 用折半查找法查找关键字6的关键字比较次数为\pp
+
+  \begin{choices}
+    \item  2 \item 3 \item 4 \item 5
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   对一个长度为50的有序表进行折半查找，最多比较次就能查找出结果\pp
+
+  \begin{choices}
+    \item  6 \item 7 \item 8 \item 9
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   折半查找有序表 (2, 10, 25, 35, 40, 65, 70, 75, 81, 82, 88, 100)，若查找元素 75，需要依次与表中元素  进行比较\pp
+
+  \begin{choices}
+    \item  65, 82, 75
+    \item  70, 82, 75
+    \item  65, 81, 75
+    \item  65, 81, 70, 75
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   对线性表进行二分查找时，要求线性表必须 \pp
+
+  \begin{choices}
+    \item  以顺序方式存储，且数据元素无需有序
+    \item  以顺序方式存储，且数据元素有序
+    \item  以链接方式存储，且数据元素无需有序
+    \item  以链接方式存储，且数据元素有序
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   当采用分块查找时，数据的组织方式为\pp
+
+  \begin{choices}
+    \item  数据分成若干块，每块内数据有序
+    \item  数据分成若干块，每块内数据不必有序，但块间必须有序，每块内最大（或最小）的数据组成索引块
+    \item  数据分成若干块，每块内数据有序，每块内最大（或最小）的数据组成索引块
+    \item  数据分成若干块，每块（除最后一块外）中数据个数需要相同
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   在下列查找算法中，平均查找速度最快的是\pp
+
+  \begin{choices}
+    \item  顺序查找
+    \item  折半查找
+    \item  分块查找
+    \item  二叉排序树查找
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   既希望较快地查找又便于线性表动态变化的查找算法是\pp
+
+  \begin{choices}
+    \item  顺序查找
+    \item  折半查找
+    \item  索引顺序查找
+    \item  哈希法查找
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   下列说法中，正确的是\pp
+
+  \begin{choices}
+    \item  如果数据元素保持有序，则查找时就可以采用折半查找法
+    \item  折半查找与二叉查找树的时间性能在最坏的情况下是相同的
+    \item  折半查找法的查找速度一定比顺序查找法快
+    \item  折半查找法查找一个元素平均需要 $\log_2n$ 次关键字比较
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  (2010)已知一个长度为16的顺序表$L$，其元素按关键字有序排列。若采用折半查找法查找一个$L$中不存在的元素，则关键字的比较次数最多的是\pp
+
+  \begin{choices}
+    \item  4
+    \item  5
+    \item  6
+    \item  7
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+  (2015)下列选项中不能构成折半查找中关键字比较序列的是\pp
+
+  \begin{choices}
+    \item  500, 200, 450, 180
+    \item  500, 450, 200, 180
+    \item  180, 500, 200, 450
+    \item  180, 200, 500, 450
+  \end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  (2016)在有$n(n>1000)$个元素的升序数组 A 中查找关键字$x$,查找算法的伪代码如下所示：
+\VerbatimInput[fontsize=\small]{sections/codes/code6.1.17.txt}
+
+  本算法与折半查找算法相比，有可能具有更少比较次数的情形是\pp
+
+  \begin{choices}
+    \item 当$x$不在数组中
+    \item 当$x$接近数组开头处
+    \item 当$x$接近数组结尾处
+    \item 当 $x$位于数组中间位置
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  (2017)以下二叉树中，可能成为折半查找判定树（不含外部结点）的是\pp
+  \begin{center}
+      \includegraphics[width=0.7\textwidth]{sections/pics/p6.1.18.png}
+  \end{center}
+\end{question}
+\vfill
+\newpage
+% 19
+\begin{question}
+  (2013)设包含4个数据元素的集合$S$=\{"do","for","repeat","while"\}，各元素的查找概率依次为：$p_{1}=0.35$，$p_{2}=0.15$，$p_{3}=0.15$，$p_{4}=0.35$。将S保存在一个长度为4的顺序表中，采用折半查找法，查找成功时的平均查找长度为2.2。请回答下列问题：
+
+(1) 若采用顺序存储结构保存$S$，且要求平均查找长度更短，则元素应如何排列？应使用何种查找方法？查找成功时的平均查找长度是多少？
+
+(2) 若采用链式存储结构保存$S$，且要求平均查找长度更短，则元素应如何排列？应使用何种查找方法？查找成功时的平均查找长度是多少？
+\end{question}
+\vfill
+
+\newpage

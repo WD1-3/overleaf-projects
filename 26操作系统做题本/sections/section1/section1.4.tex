@@ -1,0 +1,204 @@
+\section{虚拟机}
+
+% 1
+\begin{question}[index=1]
+  下列关于分层式结构操作系统的说法中,错误的是\pp
+
+  \begin{choices}
+    \item 各层次可以相互调用
+    \item 各层次间的依赖性低
+    \item 系统效率较低
+    \item 对于某一层的修改不会影响其他层次
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  与微内核操作系统相比,下列不属于宏内核操作系统的缺点的是\pp
+
+  \begin{choices}
+    \item 可靠性较差
+    \item 可扩展性差
+    \item 内核切换效率低下
+    \item 占用的内存空间大
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  下列说法中,对微内核操作系统的描述错误的是\pp
+
+  \begin{choices}
+    \item 基于C/S架构
+    \item 用户空间和内核空间分离
+    \item 便于扩展和移植
+    \item 功能分层设计
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  微内核是一种只提供必要服务的操作系统内核。下列服务中可以放在微内核中的是\pp
+\begin{choices}[label = \Roman*]
+  \item 内存管理
+  \item 进程通信机制
+  \item 进程调度
+  \item 文件系统服务
+  \item 中断处理
+\end{choices}
+
+  \begin{choices}
+    \item  I、II和IV
+    \item  I、III和V
+    \item  I、II、III和V
+    \item  I、II、III和IV
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  与宏内核操作系统相比,采用微内核结构的操作系统具有很多优点。下列选项中,不属于微内核的优点的是\pp
+
+  \begin{choices}
+    \item 运行效率高
+    \item 可扩展性好
+    \item 可靠性较好
+    \item 便于移植系统
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  对于计算机操作系统引导,叙述错误是\pp
+
+  \begin{choices}
+    \item  BIOS被存储在ROM中，开机后自动执行
+    \item  开机后进行硬件自检，如果硬件出现问题，启动中止
+    \item  引导程序要加载完整的操作系统，才能正确启动
+    \item  引导程序按照分区表启动操作系统
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   计算机启动后，BIOS被加载到\pp
+
+  \begin{choices}
+    \item  RAM
+    \item  CMOS
+    \item  ROM
+    \item  硬盘
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+   计算机的启动过程是\pp
+
+(1) 扫描磁盘分区表，加载分区引导记录 (PBR)
+
+(2) 硬件自检，并将结果存放到CMOS中
+
+(3) 计算机加电，加载BIOS
+
+(4) 读取主引导记录 (MBR)
+
+(5) 加载操作系统内核
+
+  \begin{choices}
+    \item  34125
+    \item  32415
+    \item  54321
+    \item  12345
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   BIOS在硬件自检后，按照启动顺序将控制权交给第一位的存储设备，读取该设备的第一个扇区是\pp
+
+  \begin{choices}
+    \item  CMOS
+    \item  MBR
+    \item  PBR
+    \item  操作系统内核
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   下列关于虚拟机的说法中，正确的是\pp
+
+  I. 第一类虚拟机管理程序屏蔽硬件细节，向上层虚拟机程序提供接口
+
+II. 虚拟机可以用硬件实现
+
+III. 计算机内的每台虚拟机的操作互不干扰
+
+  \begin{choices}
+    \item  仅I、III
+    \item  仅II、III
+    \item  仅II
+    \item  I、II和III
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+   下列关于VMware workstation虚拟机的叙述，正确的是\pp
+
+  \begin{choices}
+    \item  虚拟机中的操作系统可以执行特权指令
+    \item  虚拟机是运行在计算机中的一个应用程序
+    \item  每台计算机上只能同时运行一台虚拟机
+    \item  虚拟机中的操作系统可以管理I/O设备
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  有关虚拟机的叙述中，正确的是\pp
+
+  I. 每个虚拟机完全与其他虚拟机独立
+
+II. 虚拟机在并行运行的几个不同操作系统中能够共享相同的硬件
+
+III. 虚拟机的所有指令都能够直接在硬件上执行
+
+  \begin{choices}
+    \item  仅I、III
+    \item  仅I、II
+    \item  仅II、III
+    \item  I、II和III
+  \end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+  (2013)计算机开机后，操作系统最终被加载到\pp
+
+  \begin{choices}
+    \item  BIOS
+    \item  ROM
+    \item  EPROM
+    \item  RAM
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

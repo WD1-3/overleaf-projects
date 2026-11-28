@@ -1,0 +1,119 @@
+\section{大数定律与中心极限定理}
+
+\subsection{特征函数}
+
+% 1
+\begin{question}[index=1]
+   设离散随机变量$X$的分布列如下,试求$X$的特征函数.
+\begin{center}
+\begin{tblr}{width=0.4\textwidth,colspec={|X|X|X|X|X|},hlines,vlines}
+$X$ & 0 & 1&2 &3 \\
+$P$ & 0.4 & 0.3 & 0.2 & 0.1
+\end{tblr}
+\end{center}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   设离散随机变量$X$服从几何分布$P(X=k)=(1-p)^{k-1}p,\quad k=1,2,\cdots,$试求$X$的特征函数,并以此求$E(X)$和$\text{Var}(X)$.
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   设离散随机变量$X$服从帕斯卡分布$P(X=k)=\binom{k-1}{r-1}p^r(1-p)^{k-r},\quad k=r,r+1,\cdots.$试求$X$的特征函数.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+   求下列分布函数的特征函数,并由特征函数求其数学期望和方差.
+
+(1) $F_{1}(x)=\frac{a}{2}\int_{-\infty}^{x}\eu^{-a|t|}\mathrm{d}t\qquad(a>0)$
+
+(2) $F_{2}(x)=\frac{a}{\pi}\int_{-\infty}^{x}\frac{1}{t^{2}+a^{2}}\mathrm{d}t\qquad(a>0)$
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+   设随机变量 $X\sim* N(\mu,\sigma^{2})$，试用特征函数的方法求 $X$ 的 3 阶及 4 阶中心矩
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   试用特征函数的方法证明二项分布的可加性：若随机变量 $X\sim* b(n,p)$，$Y\sim* b(m,p)$，且 $X$ 与 $Y$ 独立，则 $X+Y\sim* b(n+m,p)$
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+   试用特征函数的方法证明泊松分布的可加性：若随机变量 $X\sim* P(\lambda_{1})$，$Y\sim* P(\lambda_{2})$，且 $X$ 与 $Y$ 独立，则 $X+Y\sim* P(\lambda_{1}+\lambda_{2})$
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   试用特征函数的方法证明伽马分布的可加性：若随机变量 $X\sim* Ga(\alpha_{1},\lambda)$，$Y\sim* Ga(\alpha_{2},\lambda)$，且 $X$ 与 $Y$ 独立，则 $X+Y\sim* Ga(\alpha_{1}+\alpha_{2},\lambda)$
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   试用特征函数的方法证明 $\chi^{2}$ 分布的可加性：若随机变量 $X\sim*\chi^{2}(n)$，$Y\sim*\chi^{2}(m)$，且 $X$ 与 $Y$ 独立，则 $X+Y\sim*\chi^{2}(n+m)$
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+   设随机变量 $X_{i}$ 独立同分布，且 $X_{i}\sim* Exp(\lambda)$，$i=1,2,\cdots,n$。试用特征函数的方法证明：$Y_{n}=\sum_{i=1}^{n}X_{i}\sim* Ga(n,\lambda)$
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+   设连续随机变量 $X$ 服从柯西分布，密度函数如下：$p(x)=\frac{1}{\pi}\cdot\frac{\lambda}{\lambda^{2}+(x-\mu)^{2}},\qquad-\infty<x<\infty$
+
+其中参数 $\lambda>0,-\infty<\mu<\infty$，常记为 $X\sim* Cau(\lambda,\mu)$。
+
+(1) 证 $X$ 的特征函数为 $\exp\left\{\i\mu t-\lambda|t|\right\}$，且利用此结果证明柯西分布的可加性。
+
+(2) 当 $\mu=0,\lambda=1$ 时，记 $Y=X$，试证 $\varphi_{X+Y}(t)=\varphi_{X}(t)\cdot\varphi_{Y}(t)$，但是 $X$ 与 $Y$ 不独立。
+
+(3) 若 $X_{1},X_{2},\cdots,X_{n}$ 相互独立，且服从同一柯西分布，试证：$\frac{1}{n}(X_{1}+X_{2}+\cdots+X_{n})$ 与 $X_{1}$ 同分布
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+   设连续随机变量 $X$ 的密度函数为 $p(x)$，试证：$p(x)$ 关于原点对称的充要条件是它的特征函数是实的偶函数
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+   设随机变量 $X_{1},X_{2},\cdots,X_{n}$ 独立同分布，且都服从 $N(\mu,\sigma^{2})$ 分布，试求 $\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_{i}$ 的分布
+\end{question}
+\vfill
+\newpage
+
+% 14
+\begin{question}
+   利用特征函数方法证明如下的泊松定理：设有一列二项分布 $\{b(k,n,p_{n})\}$，若 $\lim_{n\to\infty}np_{n}=\lambda$，则
+
+$$\lim_{n\to\infty}b(k,n,p_{n})=\frac{\lambda^{k}}{k!}\eu^{-\lambda},\quad k=0,1,2,\cdots$$
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   设随机变量 $X\sim* Ga(\alpha,\lambda)$，证明：当 $\alpha\to\infty$ 时，随机变量 $(\lambda X-\alpha)/\sqrt{\alpha}$ 按分布收敛于标准正态变量
+\end{question}
+\vfill
+\newpage

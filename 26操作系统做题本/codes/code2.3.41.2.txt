@@ -1,0 +1,4 @@
+thread2:
+mov R2,x      //（x）→R2
+inc R2        //（R2）+1→R2
+mov x,R2      //（R2）→x

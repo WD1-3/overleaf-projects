@@ -1,0 +1,10 @@
+CoBegin
+Process_A {                     Process_B {
+    while (true) {                  while (true) {
+        P(mutex);                       P(mutex);
+        访问临界区;                     访问临界区;
+        V(mutex);                       V(mutex);
+        剩余区;                         剩余区;
+    }                                }
+}                                }
+CoEnd

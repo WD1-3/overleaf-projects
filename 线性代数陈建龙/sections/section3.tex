@@ -1,0 +1,695 @@
+\section{线性方程组}
+
+\subsection{自测题}
+
+\subsubsection{填空题}
+
+% 1
+\begin{question}[index=1]
+  已知向量 $\begin{pmatrix} 1 \\ -1 \\ p \end{pmatrix}$, $\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix}$ 都是线性方程组 $\begin{cases} x_1 + x_2 - x_3 = 2, \\ 3x_1 + qx_2 + x_3 = r \end{cases}$ 的解, 则 $(p,q,r)=$\blankline
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  齐次线性方程组 $\left\{\begin{array}{ll}x_{1}+x_{2}+x_{3}=0,\\ax_{1}+bx_{2}+cx_{3}=0, \\a^{2}x_{1}+b^{2}x_{2}+c^{2}x_{3}=0\end{array}\right.$ 有非零解的充分必要条件是参数$a,b,c$满足\blankline
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  设$A$为$n$维非零行向量,则齐次线性方程组$Ax=0$的基础解系中向量的个数为\blankline
+\end{question}
+\vfill
+
+\newpage
+
+% 4
+\begin{question}
+  设$n$阶矩阵$A$的各行$n$个元素之和均为零$(n\geqslant2)$, 且$A$的伴随矩阵$A^{*}\neq O$, 则齐次线性方程组$Ax=0$的一组基础解系是\blankline
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设$A=(\alpha_{1}, \alpha_{2}, \alpha_{3})$为3阶矩阵, 若$\alpha_{1}, \alpha_{2}$线性无关, 且$\alpha_{3}=-\alpha_{1}+\alpha_{2}$, 则线性方程组$Ax=0$的通解为 \blankline
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  设$a,b,c$互不相等,线性方程组$\begin{cases}x_{1}+x_{2}=1,\\ax_{1}+bx_{2}=c,\text{是否有解?} \\ a^{2}x_{1}+b^{2}x_{2}=c^{2}\end{cases}$ \blankline
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  若线性方程组 $\left\{\begin{array}{l} \lambda x_{1}+x_{2}+x_{3}=1, \\ x_{1}+\lambda x_{2}+x_{3}=1, \text{有两个不同的解}, \text{则参数 } \lambda \text{满足条件 } \text { } \text { } \\ x_{1}+x_{2}+\lambda x_{3}=1\end{array}\right.$ \blankline
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  若线性方程组 $\left\{\begin{array}{l} b x_{1}+c x_{3}=a, \\ a x_{1}+c x_{2}=b, \text{有唯一解}, \text{则参数 }a, b, c \text { 满足条件 } \text { } \text { } \\ b x_{2}+a x_{3}=0\end{array}\right.$ \blankline
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  已知4阶矩阵$A$的秩为3, $\eta_{1}$, $\eta_{2}$, $\eta_{3}$是线性方程组$Ax=b$的解, 且$\eta _ { 1 } + \eta _ { 2 } = \begin{pmatrix} { 2 } \\{ 4 } \\{ 6 } \\{ 8 } \end{pmatrix} ,  3 \eta _ { 2 } - 2 \eta _ { 3 } = \begin{pmatrix} { 1 } \\{ 3 } \\{ 5 } \\{ 7 } \end{pmatrix} ,$则 $Ax=b$ 的通解为\blankline
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+  设$A$为$n$阶矩阵, 若对任意$n$维列向量$b$, 线性方程组$Ax=b$均有解, 则矩阵$A$的秩为\blankline
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  已知矩阵 $A=\begin{pmatrix}1&0&-1\\1&1&-1\\0&1&a^{2}-1\end{pmatrix}$, $\beta=\begin{pmatrix}0\\1\\a\end{pmatrix}$, 若方程组 $Ax=\beta$ 有无穷多解, 则 $a=$ \blankline
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  已知线性方程组$\begin{cases} ax_{1} +  x_{3} & = 1 , \\ x_{1} + ax_{2} + x_{3} &= 0 , \\ x_{1} + 2x_{2} + ax_{3} &= 0 \\ ax_{1} + bx_{2}  & = 2 \end{cases}$有解, 其中 $a, b$ 为常数, 若 $\left| \begin{array}{lll}a & 0 & 1 \\ 1 & a & 1 \\ 1 & 2 & a \end{array} \right| = 4$, 则 $\left| \begin{array}{lll}1 & a & 1 \\ 1 & 2 & a \\ a & b & 0\end{array} \right| = \text{\blankline}.$
+\end{question}
+\vfill
+\newpage
+
+\subsubsection{选择题}
+
+% 1
+\begin{question}[index=1]
+设$A$为$s \times n$矩阵, 则齐次线性方程组$Ax=0$有非零解的充分必要条件是\pp
+
+\begin{choices}
+  \item  $A$ 的行向量组线性无关; 
+  \item  $A$ 的列向量组线性无关; 
+  \item  $A$ 的行向量组线性相关; 
+  \item  $A$ 的列向量组线性相关.
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+设$A$为$n$阶矩阵$(n\geqslant2)$, 若$|A|=0$, 但$A$的伴随矩阵$A^*\neq O$, 则齐次线性方程组$Ax=0$的基础解系中的向量个数为\pp
+
+\begin{choices}
+  \item  $n$; 
+  \item  $n-1$; 
+  \item  1; 
+  \item  0.
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+设$A$为$s \times n$矩阵, 齐次线性方程组 $Ax=0$ 的基础解系中有 $t$ 个解向量, 则齐次线性方程组 $A^{\mathrm{T}}y=0$ 的基础解系中向量的个数为\pp
+
+\begin{choices}
+  \item  $s+n-t$; 
+  \item  $s+n+t$; 
+  \item  $s-n+t$; 
+  \item  $s-n-t$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+设$A,B$都是$n$阶矩阵, 且 $Ax=0, Bx=0$ 均以$\alpha_{1}, \alpha_{2}, \alpha_{3}$ 为基础解系, 则$\alpha_{1}, \alpha_{2}, \alpha_{3}$一定是\pp 的基础解系
+
+\begin{choices}
+  \item  $(A+B)x=0$;
+  \item  $(A-B)x=0$;
+  \item  $ABx=0$;
+  \item  $\begin{pmatrix} A \\ B \end{pmatrix}x=0.$
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+设$A$为4阶矩阵, 若线性方程组$Ax=0$的基础解系中只有2个向量, 则伴随矩阵$A^*$的秩是\pp
+
+\begin{choices}
+  \item  0; 
+  \item  1; 
+  \item  2; 
+  \item  3.
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+设4阶矩阵 $A=(a_{ij})$ 不可逆, $a_{12}$ 的代数余子式 $A_{12}\neq0$, $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $\alpha_{4}$ 为 $A$ 的列向量组, 则方程组 $A^{*}x=0$ 的通解为 \pp
+
+\begin{choices}
+  \item  $x = k_1 \alpha_1 + k_2 \alpha_2 + k_3 \alpha_3$, 其中 $k_1, k_2, k_3$ 为任意常数;
+  \item  $x = k_1 \alpha_1 + k_2 \alpha_2 + k_3 \alpha_4$, 其中 $k_1, k_2, k_3$ 为任意常数;
+  \item  $x = k_1 \alpha_1 + k_2 \alpha_3 + k_3 \alpha_4$, 其中 $k_1, k_2, k_3$ 为任意常数;
+  \item  $x = k_1 \alpha_2 + k_2 \alpha_3 + k_3 \alpha_4$, 其中 $k_1, k_2, k_3$ 为任意常数.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+若矩阵 $A$ 经初等列变换化成 $B$, 则 \pp
+
+\begin{choices}
+  \item  存在矩阵 $P$ 使得 $PA = B$; 
+  \item  存在矩阵 $P$ 使得 $BP = A$; 
+  \item  存在矩阵 $P$ 使得 $PB = A$; 
+  \item  方程组 $Ax = 0$ 与 $Bx = 0$ 同解.
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+设3阶矩阵$\boldsymbol{A}=(\alpha_{1},\alpha_{2},\alpha_{3})$, $\boldsymbol{B}=(\beta_{1},\beta_{2},\beta_{3})$, 若向量组$\alpha_{1},\alpha_{2},\alpha_{3}$可以由向量组$\beta_{1}$, $\beta_{2}$, $\beta_{3}$线性表示,则\pp
+
+\begin{choices}
+  \item  $Ax=0$ 的解均为 $Bx=0$ 的解;
+  \item  $A^{\mathrm{T}}x=0$ 的解均为 $B^{\mathrm{T}}x=0$ 的解;
+  \item  $Bx=0$ 的解均为 $Ax=0$ 的解;
+  \item  $B^{\mathrm{T}}x=0$ 的解均为 $A^{\mathrm{T}}x=0$ 的解.
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+已知矩阵 $Q=\begin{pmatrix}1&2&3\\2&4&t\\3&6&9\end{pmatrix}$, $P$ 为 3 阶非零矩阵, 且满足 $PQ=O$, 则 \pp
+
+\begin{choices}
+  \item  当 $t=6$ 时, $\boldsymbol{P}$ 的秩为 1;
+  \item  当 $t=6$ 时, $\boldsymbol{P}$ 的秩为 2;
+  \item  当 $t \neq 6$ 时, $\boldsymbol{P}$ 的秩为 1;
+  \item  当 $t \neq 6$ 时, $\boldsymbol{P}$ 的秩为 2.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+设$A$为$n$阶矩阵, 以下选项中错误的结论为\pp
+
+\begin{choices}
+  \item  当线性方程组 $Ax=b$ 没有解时, $|\boldsymbol{A}|=0$;
+  \item  当线性方程组 $Ax=b$ 有无穷多组解时, $|\boldsymbol{A}|=0$;
+  \item  当 $|\boldsymbol{A}|=0$ 时, 线性方程组 $Ax=b$ 没有解;
+  \item  当线性方程组 $Ax=b$ 有唯一解时, $|\boldsymbol{A}|\neq 0$.
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+已知$n$阶矩阵$A=(a_{ij})_{n\times n}$是可逆的,则下面的线性方程组\pp
+
+\[
+\begin{cases}
+a_{11}x_1 + a{12}x_2 + \cdots + a_{1n-1}x_{n-1} = a_{1n} \\
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n-1}x_{n-1} = a_{2n} \\
+\cdots \\
+a_{n1}x_1 + a_{n2}x_2 + \cdots + a_{nn-1}x_{n-1} = a_{nn}
+\end{cases}
+\]
+
+\begin{choices}
+  \item  有唯一解; 
+  \item  有无穷多解; 
+  \item  没有解; 
+  \item  仅有零解.
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+设 $A=(\alpha_{1},\alpha_{2},\cdots,\alpha_{n})$ 是 $s\times n$ 矩阵, $b$ 是 $s$ 维列向量, 则以下选项中错误的结论为\pp
+
+\begin{choices}
+  \item  线性方程组 $Ax=b$ 有解当且仅当 $b$ 可以由向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{n}$ 线性表示;
+  \item  线性方程组 $Ax=b$ 有解当且仅当向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{n}$ 与 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{n}$, $b$ 等价;
+  \item  线性方程组 $Ax=b$ 有解当且仅当矩阵方程 $AX=(A,b)$ 有解;
+  \item  线性方程组 $Ax=b$ 有解当且仅当向量组 $\alpha_{1}$, $\alpha_{2}$, $\cdots$, $\alpha_{n}$, $b$ 线性相关.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+已知线性方程组 $\begin{pmatrix} 1 & 1 & \lambda \\ 1 & \lambda & 1 \\ \lambda & 1 & 1 \end{pmatrix} \begin{pmatrix} x_{1} \\ x_{2} \\ x_{3} \end{pmatrix} = \begin{pmatrix} 1 \\ 0 \\ -1\end{pmatrix}$ 有两个不同的解, 则关于参数 $\lambda$, 以下 选项中正确的结论为 \pp
+
+\begin{choices}
+  \item  $\lambda \neq 1$ 且 $\lambda \neq -2$;
+  \item  $\lambda = 1$ 或 $\lambda = -2$;
+  \item  $\lambda = 1$;
+  \item  $\lambda = -2$.
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+设 $\gamma_{1}, \gamma_{2}$ 为非齐次线性方程组 $Ax=b$ 的两个不同的解, $\eta_{1}, \eta_{2}$ 是相应的齐次线性方程组 $Ax=0$ 的基础解系, 则 $Ax=b$ 的通解为 \pp
+
+\begin{choices}
+  \item  $k_{1}\eta_{1}+k_{2}(\gamma_{1}-\gamma_{2})+\frac{1}{2}(\gamma_{1}-\gamma_{2})$;
+  \item  $k_{1}\eta_{1}+k_{2}(\eta_{1}-\eta_{2})+\frac{1}{2}(\gamma_{1}+\gamma_{2})$;
+  \item  $k_{1}\eta_{1}+k_{2}(\eta_{1}+\eta_{2})+\frac{1}{2}(\gamma_{1}-\gamma_{2})$;
+  \item  $k_{1}\eta_{1}+k_{2}(\gamma_{1}-\gamma_{2})+\frac{1}{2}(\gamma_{1}+\gamma_{2})$.
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+设 $A=\begin{pmatrix} 1 & 1 & 1 \\ 1 & 2 & a \\ 1 & 4 & a^2 \end{pmatrix}$, $\beta=\begin{pmatrix} 1 \\ d \\ d^2 \end{pmatrix}$, 集合 $\Omega=\{1,2\}$, 则线性方程组 $Ax=\beta$ 有无穷多解的充分必要条件为 \pp
+
+\begin{choices}
+  \item  $a \notin \Omega$, $d \in \Omega$; 
+  \item  $a \notin \Omega$, $d \notin \Omega$; 
+  \item  $a \in \Omega$, $d \notin \Omega$; 
+  \item  $a \in \Omega$, $d \in \Omega$.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+设 $A=\begin{pmatrix} 1 & 1 & 1 \\ 1 & a & a^2 \\ 1 & b & b^2 \end{pmatrix}$, $\beta=\begin{pmatrix} 1 \\ 2 \\ 4\end{pmatrix}$, 则线性方程组 $Ax=\beta$ 解的情况为 \pp
+
+\begin{choices}
+  \item  无解; 
+  \item  有解; 
+  \item  有无穷多解或无解; 
+  \item  有唯一解或无解.
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+设 $A=(\alpha_{1},\alpha_{2},\alpha_{3},\alpha_{4})$ 为 4 阶正交矩阵, 若矩阵 $B=\begin{pmatrix}\alpha_{1}^{\mathrm{T}}\\\alpha_{2}^{\mathrm{T}}\\\alpha_{3}^{\mathrm{T}}\end{pmatrix}$, $\beta=\begin{pmatrix}1\\1\\1\end{pmatrix}$, $k$ 表示任意常数, 则线性方程组 $Bx=\beta$ 的通解 $x=$\pp
+
+\begin{choices}
+  \item  $\alpha_{2}+\alpha_{3}+\alpha_{4}+k\alpha_{1}$;
+  \item  $\alpha_{1}+\alpha_{3}+\alpha_{4}+k\alpha_{2}$;
+  \item  $\alpha_{1}+\alpha_{2}+\alpha_{4}+k\alpha_{3}$;
+  \item  $\alpha_{1}+\alpha_{2}+\alpha_{3}+k\alpha_{4}$.
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+设 $A$ 为 $m \times n$ 矩阵, $m < n$, $r(A) = m$, 以下选项中错误的是\pp
+
+\begin{choices}
+  \item  存在 $n$ 阶可逆矩阵 $Q$, 使得 $AQ = (E_m, O)$;
+  \item  存在 $m$ 阶可逆矩阵 $P$, 使得 $PA = (E_m, O)$;
+  \item  齐次线性方程组 $Ax = 0$ 有非零解;
+  \item  非齐次线性方程组 $Ax = b$ 有无穷多解.
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+有3张平面两两相交, 交线相互平行, 它们的方程 $a_{i1}x+a_{i2}y+a_{i3}z=d_{i}$ ($i=1,2,3$) 组成的线性方程组的系数矩阵和增广矩阵分别记为 $A$ 和 $\overline{A}$, 则 \pp
+
+\begin{choices}
+  \item  $r(A) = 2, r(\overline{A}) = 3$;
+  \item  $r(A) = 2, r(\overline{A}) = 2$;
+  \item  $r(A) = 1, r(\overline{A}) = 2$;
+  \item  $r(A) = 1, r(\overline{A}) = 1$.
+\end{choices}
+\end{question}
+\vfill
+
+
+\subsection{练习题}
+
+% 1
+\begin{question}[index=1]
+  用高斯消元法求下列线性方程组的解:
+
+\begin{mcol}
+(1) $\left\{\begin{array}{l}x_{1}+2 x_{2}+3 x_{3}-4 x_{4}=1, \\ x_{1}+3 x_{2}+5 x_{3}-5 x_{4}=2, \\ 2 x_{1}+5 x_{2}+8 x_{3}-9 x_{4}=3, \\ x_{1}+2 x_{2}+x_{3}-3 x_{4}=0;\end{array}\right.$    
+\end{mcol}
+\hfill
+\begin{mcol}
+(2) $\left\{\begin{array}{l}3 x_{1}+5 x_{2}+2 x_{3}+4 x_{4}=2, \\ 2 x_{1}+3 x_{2}+3 x_{3}+x_{4}=1, \\ x_{1}+2 x_{2}-x_{3}+3 x_{4}=1, \\ x_{1}+x_{2}+4 x_{3}-2 x_{4}=0;\end{array}\right.$    
+\end{mcol}
+\vfill
+\newpage
+
+\begin{mcol}
+(3) $\left\{\begin{array}{l}2 x_{1}+x_{2}-x_{3}+x_{4}=0, \\ 2 x_{2}+2 x_{3}+x_{4}=0, \\ 2 x_{1}+3 x_{2}+x_{3}+2 x_{4}=0, \\ 4 x_{1}+4 x_{2}+3 x_{4}=0;\end{array}\right.$    
+\end{mcol}
+\hfill
+\begin{mcol}
+(4) $\left\{\begin{array}{l}x_{1}+x_{2}-x_{3}+2 x_{4}=1, \\ 2 x_{1}+3 x_{2}+5 x_{3}-x_{4}=3, \\ 3 x_{1}+4 x_{2}+4 x_{3}+x_{4}=2, \\ 4 x_{1}+5 x_{2}+3 x_{3}+3 x_{4}=1.\end{array}\right.$    
+\end{mcol}
+\end{question}
+\vfill
+
+
+
+% 2
+\begin{question}
+
+把向量 $\beta$ 表示为向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$, $\alpha_{4}$ 的线性组合:
+
+(1) $\boldsymbol{\beta}=\begin{pmatrix}1 \\ 2 \\ -1 \\ 3\end{pmatrix}$, $\boldsymbol{\alpha}_{1}=\begin{pmatrix}1 \\ 1 \\ 1 \\ 1\end{pmatrix}$, $\boldsymbol{\alpha}_{2}=\begin{pmatrix}3 \\ 3 \\ 1 \\ 1\end{pmatrix}$, $\boldsymbol{\alpha}_{3}=\begin{pmatrix}2 \\ 1 \\ 1 \\ 0\end{pmatrix}$, $\boldsymbol{\alpha}_{4}=\begin{pmatrix}3 \\ 1 \\ 1 \\ 3\end{pmatrix}$;
+
+\vfill
+\newpage
+
+(2) $\boldsymbol{\beta}=\begin{pmatrix}1 \\ 0 \\ 0 \\ 0\end{pmatrix}$, $\boldsymbol{\alpha}_{1}=\begin{pmatrix}1 \\ 0 \\ 1 \\ 1\end{pmatrix}$, $\boldsymbol{\alpha}_{2}=\begin{pmatrix}1 \\ 3 \\ 1 \\ 2\end{pmatrix}$, $\boldsymbol{\alpha}_{3}=\begin{pmatrix}0 \\ 0 \\ 1 \\ 1\end{pmatrix}$, $\boldsymbol{\alpha}_{4}=\begin{pmatrix}-1 \\ -1 \\ 1 \\ 0\end{pmatrix}$.
+
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+求下列齐次线性方程组的基础解系, 并给出其结构式通解.
+
+\begin{mcol}
+(1) $2x_{1}+3x_{2}-x_{3}-5x_{4}=0$;    
+\end{mcol}
+\hfill
+\begin{mcol}
+(2) $\left\{\begin{array}{l}2x_{1}+x_{2}-3x_{3}+2x_{4}=0, \\ 3x_{1}+2x_{2}+x_{3}-2x_{4}=0, \\ x_{1}+x_{2}+4x_{3}-4x_{4}=0;\end{array}\right.$    
+\end{mcol}
+\vfill
+\newpage
+
+\begin{mcol}
+(3) $\left\{\begin{array}{l}x_{1}+2x_{2}+7x_{4}-4x_{5}=0, \\ x_{1}-x_{2}+3x_{3}-2x_{4}-x_{5}=0, \\ 2x_{1}+4x_{3}+2x_{4}-4x_{5}=0, \\ x_{1}+x_{2}+x_3+4x_4-3x_5=0\end{array}\right.$    
+\end{mcol}
+\hfill
+\begin{mcol}
+(4) $\left\{\begin{array}{l}x_{1}+2x_{2}-3x_{3}=0, \\ 2x_{1}+x_{2}+2x_{3}=0, \\ x_{1}-x_{2}+3x_{3}=0.\end{array}\right.$    
+\end{mcol}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+问齐次线性方程组 $\left\{\begin{array}{l}x_{1}+x_{2}+x_{3}+x_{4}=0, \\ x_{1}+\lambda x_{2}+x_{3}-x_{4}=0, \\ 2x_{1}+x_{2}+2x_{3}-\lambda x_{4}=0, \\ x_{2}-x_{3}+x_{4}=0\end{array}\right.$ 何时有非零解? 当方程组有非零解时,求基础解系.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  设$s \times n$矩阵$\boldsymbol{A}$的秩为$r < n$, 证明$\boldsymbol{Ax} = \boldsymbol{0}$的任意$n - r$个线性无关的解都是其基础解系.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  问齐次线性方程组 $\left\{\begin{array}{l}(1+a)x_{1}+x_{2}+\cdots+x_{n}=0,\\2x_{1}+(2+a)x_{2}+\cdots+2x_{n}=0,\\\cdots\cdots \\ nx_1+nx_2+\cdots +(n+a)x_n = 0\end{array}\right.$ 何时有非零解? 当方程组有非零解时, 求基础解系.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  已知 $A, B$ 分别是 $s \times n$ 和 $n \times t$ 矩阵. 证明 $r(AB) = r(B)$ 当且仅当齐次线性方程组 $ABx = 0$ 和 $Bx = 0$ 同解.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  证明与齐次线性方程组 $Ax=0$ 的一个基础解系等价的线性无关的向量组都是其基础解系.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  设 $\eta_{1}, \eta_{2}, \eta_{3}$ 为齐次线性方程组 $Ax=0$ 的一个基础解系, 证明向量组 $\eta_{1}+\eta_{2}, \eta_{2}+\eta_{3},$ $\eta_{3}+\eta_{1}$ 也是 $Ax=0$ 的一个基础解系.
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+  设 $\eta_{1}, \eta_{2}, \cdots, \eta_{t}$ 为齐次线性方程组 $Ax=0$ 的一组线性无关的解, $\xi$ 不是 $Ax=0$ 的解. 证明 $\xi, \xi+\eta_{1}, \xi+\eta_{2}, \cdots, \xi+\eta_{t}$ 线性无关.
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+  设 $A$ 为 $s \times n$ 矩阵, $A$ 的秩为 $r$, $b$ 是 $s$ 维非零列向量. 已知线性方程组 $Ax = b$ 有解. 证明 $Ax = b$ 有 $n - r + 1$ 个线性无关的解向量.
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  设 $A$ 为 $n$ 阶矩阵, $b$ 是 $n$ 维非零列向量, $\gamma_1$, $\gamma_2$ 是非齐次线性方程组 $Ax=b$ 的解, $\eta$ 是齐次线性方程组 $Ax=0$ 的解.
+
+(1) 若 $\gamma_{1} \neq \gamma_{2}$, 证明 $\gamma_{1}$, $\gamma_{2}$ 线性无关;
+
+(2) 若 $A$ 的秩为 $n-1$, 证明 $\eta$, $\gamma_{1}$, $\gamma_{2}$ 线性相关.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  判断下列非齐次线性方程组是否有解, 有解时, 求其结构式通解.
+
+\begin{mcol}
+(1) $2x_{1}+3x_{2}-2x_{3}=5$;
+\end{mcol}
+\hfill
+\begin{mcol}
+(2) $\left\{\begin{array}{l}2x_{1}+3x_{2}-2x_{3}=1, \\ x_{1}-x_{2}+3x_{3}=1, \\ 5x_{1}+3x_{2}-x_{3}=3;\end{array}\right.$    
+\end{mcol}
+\vfill
+
+\begin{mcol}
+(3) $\left\{\begin{array}{l}2x_{1}+3x_{2}-2x_{3}=1, \\ 3x_{1}+2x_{2}+x_{3}=2, \\ 5x_{1}+5x_{2}-x_{3}=1;\end{array}\right.$    
+\end{mcol}
+\hfill
+\begin{mcol}
+(4) $\left\{\begin{array}{l}3x_{1}+x_{2}+4x_{3}-3x_{4}=2, \\ 2x_{1}-3x_{2}+x_{3}-5x_{4}=1, \\ 5x_{1}+10x_{2}+2x_{3}-x_{4}=21;\end{array}\right.$ 
+\end{mcol}
+\vfill
+\newpage
+
+(5) $\left\{\begin{array}{l}x_{1}+4x_{2}-2x_{3}-x_{4}=3, \\ -x_{1}+x_{2}+2x_{3}+x_{4}=3, \\ x_{1}+9x_{2}-2x_{3}-x_{4}=9, \\ -x_{1}+6x_{2}+2x_{3}+x_{4}=9.\end{array}\right.$
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  问线性方程组 $\begin{cases}
+      \lambda x_1 + x_2 + x_3 = 1 \\
+      x_1 + \lambda x_2 + x_3 = \lambda \\
+      x_1 + x_2 + \lambda x_3 = \lambda^2
+  \end{cases}$何时有唯一解?何时有无穷多解?何时没有解?有解时求其结构式通解.
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  设向量 $\alpha_{1}=\begin{pmatrix}a \\ 2 \\ 10\end{pmatrix}, \alpha_{2}=\begin{pmatrix} -2 \\ 1 \\ 5\end{pmatrix}, \alpha_{3}=\begin{pmatrix} -1 \\ 2 \\ 4\end{pmatrix}, \beta=\begin{pmatrix} 1 \\ b \\ c\end{pmatrix}$. 问: 当参数 $a, b, c$ 满足什么条件时,
+
+(1) $\beta$ 能用 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 唯一线性表示?
+
+(2) $\beta$ 不能用 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 线性表示?
+
+(3) $\beta$ 能用 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 线性表示, 但表示法不唯一? 求这时 $\beta$ 用 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 线性表示的一般表达式.
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  设 $A=(\alpha_{1}, \alpha_{2}, \alpha_{3})$ 为 3 阶矩阵, $\alpha_{1}$, $\alpha_{2}$ 线性无关, $\alpha_{1}+\alpha_{2}-\alpha_{3}=0$, $\beta=2\alpha_{1}+\alpha_{2}+\alpha_{3}$. 求 $Ax=\beta$ 的通解.
+\end{question}
+\vfill
+\newpage
+
+% 17
+\begin{question}
+  设 $A$ 为 $s \times n$ 矩阵. 证明 $A$ 的秩等于 $s$ 的充分必要条件是对任意 $s$ 维列向量 $b$, 线性方程组 $Ax=b$ 有解.
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  设$A=\begin{pmatrix}2&2\\2&a\end{pmatrix}$,$B=\begin{pmatrix}4&b\\3&1\end{pmatrix}$,证明矩阵方程$AX=B$有解但$BY=A$无解的充分必要条件为$a\neq2$, $b=\frac{4}{3}$.
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  设两个非齐次线性方程组的通解分别为$\gamma + c _ { 1 } \eta _ { 1 } + c _ { 2 } \eta _ { 2 } ; \quad \delta + k _ { 1 } \xi _ { 1 } + k _ { 2 } \xi _ { 2 } ,$
+
+其中$\gamma=\begin{pmatrix}5\\-3\\0\\0\end{pmatrix}$，$\eta_1=\begin{pmatrix}-6\\5\\1\\0\end{pmatrix}$，$\eta_2=\begin{pmatrix}-5\\4\\0\\1\end{pmatrix}$；$\delta=\begin{pmatrix}-11\\3\\0\\0\end{pmatrix}$，$\xi_1=\begin{pmatrix}8\\-1\\1\\0\end{pmatrix}$，$\xi_2=\begin{pmatrix}10\\-2\\0\\1\end{pmatrix}$. 求这两个方程组的公共解.
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  设线性方程组 $\begin{cases}
+      x_1+x_2+x_3 = 0  \\
+      x_1 +2x_2+ax_3 = 0 \\
+      x_1+4x_2+a^2x_3 = 0
+  \end{cases}$与方程$x_1+2x_2+x_3 = a - 1$有公共解,求$a$的值及所有公共解
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+  求向量组 $\alpha_{1}=\begin{pmatrix} 1 \\ 1 \\ 2 \\ 1 \end{pmatrix}$, $\alpha_{2}=\begin{pmatrix} 2 \\ 2 \\ 4 \\ 2 \end{pmatrix}$, $\alpha_{3}=\begin{pmatrix} 1 \\ 2 \\ 3 \\ 2 \end{pmatrix}$, $\alpha_{4}=\begin{pmatrix} 0 \\ 1 \\ 1 \\ 1 \end{pmatrix}$, $\alpha_{5}=\begin{pmatrix} 1 \\ 0 \\ 1 \\ 0 \end{pmatrix}$ 的一个极大无关组,并将其余的向量表成所得的极大线性无关组的线性组合.
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+  已知向量 $\alpha_{1}=\begin{pmatrix}1 \\ 2 \\ 1\end{pmatrix}, \alpha_{2}=\begin{pmatrix} -1 \\ 1 \\ 2\end{pmatrix}, \alpha_{3}=\begin{pmatrix}1 \\ 1 \\ a\end{pmatrix}, \beta_{1}=\begin{pmatrix}1 \\ 0 \\ b\end{pmatrix}, \beta_{2}=\begin{pmatrix}0 \\ 1 \\ c\end{pmatrix}$. 若向量组 $\alpha_{1}, \alpha_{2}, \alpha_{3}$ 与向量组 $\beta_{1}, \beta_{2}$ 等价.
+
+(1) 求参数 $a$, $b$, $c$ 的值;
+
+(2) 求向量组 $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$ 的秩及其一个极大线性无关组;
+
+(3) 令矩阵 $A = (\alpha_{1}, \alpha_{2}, \alpha_{3})$, $B = (\beta_{1}, \beta_{2})$, 求满足 $BX = A$ 的矩阵 $X$.
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+  设矩阵 $A=\begin{pmatrix}1&2&1&0&-1\\2&-2&3&1&4\\3&0&4&1&3\\1&-4&3&1&5\end{pmatrix}$. 分别求 $A$ 的行向量组生成的向量空间、列向量组生成的向量空间和 $Ax=0$ 的解空间的基与维数.
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  设$A$为$s \times n$实矩阵. 证明:
+
+(1) $r(A^{\mathrm{T}} A) = r(A)$;
+
+(2) 对任意$s$维列向量$b$, 线性方程组$A^{\mathrm{T}} A x = A^{\mathrm{T}} b$ 总有解;
+
+(3) $r(A) = n$当且仅当$A^{\mathrm{T}} A$为可逆矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}[label=\arabic**]
+   求线性方程组 $\begin{cases}x_{1}+2 x_{2}-x_{3}=1, \\ x_{1}+x_{2}-2 x_{3}=1, \\ 2 x_{1}+3 x_{2}+x_{3}=1, \\ 3 x_{1}+5 x_{2} =0\end{cases}$ 的最小二乘解.
+\end{question}
+\vfill
+
+% 26
+\begin{question}[label=\arabic**]
+   设矩阵 $A=\begin{pmatrix}1&1&1-a\\1&0&a\\a+1&1&a+1\end{pmatrix}$, $\beta=\begin{pmatrix}0\\1\\2a-2\end{pmatrix}$, 且方程组 $Ax=\beta$ 无解.
+
+(1) 求 $a$ 的值;
+
+(2) 求 $Ax=\beta$ 的最小二乘解.
+\end{question}
+\vfill
+\newpage
+
+
+\subsection{补充题}
+
+
+% 1
+\begin{question}[index=1]
+  设$A$是$m \times n$矩阵，$B$是$n \times k$矩阵，证明：
+  
+  (1) $r(AB)=r(B)$的充分必要条件是$A B x=0$与$B x=0$同解；
+  
+  (2) 若$r(AB)=r(B)$，则对任意的$k \times l$矩阵$C$，有$r(A B C)=r(B C)$.
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设$A$为$3 \times 4$矩阵, $Ax = 0$ 的基础解系为$\eta = \begin{pmatrix} 2 \\ 3 \\ 1 \\ 0 \end{pmatrix}$.
+
+(1) 求 $A$ 的秩;
+
+(2) 求 $A$ 的行最简形;
+
+(3) 对任意 $\beta$, $Ax=\beta$ 是否有解?
+\end{question}
+\vfill
+\newpage
+
+% 3
+\begin{question}
+设$A$是$m \times n$矩阵, 证明$A$的行最简形是唯一的.
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+  设$A=(a_{ij})$为$n$阶矩阵, 满足$| a _ { i i } | > \sum _ { j \neq i } | a _ { i j } | ,  i = 1 , 2 , \cdots , n .$证明 $A$ 是可逆矩阵.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+  证明线性方程组 $Ax=b$ 有解的充分必要条件是线性方程组 $\begin{pmatrix}A^{\mathrm{T}} \\ b^{\mathrm{T}}\end{pmatrix}y=\begin{pmatrix}0 \\ 1\end{pmatrix}$ 无解.
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  线性方程组 $Ax=b$ 和 $Bx=c$ 均有解. 证明这两个线性方程组同解的充分必要条件是矩阵 $(A, b)$ 与 $(B, c)$ 的行向量组等价.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+  设$A$是$n$阶整数矩阵, 试证: 对任意$n$维整数列向量$\beta$, 线性方程组$Ax=\beta$都有整数解的充要条件为$|A|=\pm1$.
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  求直角坐标系中三个平面: $a_{i}x+b_{i}y+c_{i}z+d_{i}=0$ ($i=1,2,3$) 通过一直线但不重合的充分必要条件.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+  求平面上通过5个点 $M_{i}(x_{i},y_{i})$ ($i=1,2,3,4,5$) 的二次曲面的方程.
+\end{question}
+\vfill
+
+\newpage

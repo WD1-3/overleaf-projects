@@ -1,0 +1,775 @@
+\section{死锁}
+
+% 1
+\begin{question}[index=1]
+ 下列属于操作系统中死锁的表现的是\pp
+
+\begin{choices}
+  \item  一个进程被无限期地推迟运行
+  \item  进程已获得的资源不会被剥夺
+  \item  若干进程因竞争资源而无限等待其他进程释放其占有的资源
+  \item  进程数量超过了资源总数
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+ 两个进程并发执行，下列说法正确的是\pp
+
+\VerbatimInput[fontsize=\small]{codes/code2.4.2.txt}
+
+\begin{choices}
+  \item  程序能正确运行，结果唯一
+  \item  程序不能正确运行，可能发生饥饿现象
+  \item  程序不能正确运行，结果不确定
+  \item  程序不能正确运行，可能产生死锁
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+ 某系统中有4个并发进程，每个进程需要4个相同类型的资源，使得该系统必然不会产生死锁的最小资源数目是\pp
+
+\begin{choices}
+  \item  12
+  \item  13
+  \item  14
+  \item  16
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+ 某系统中有13台磁带机，被$X$个进程使用，每个进程最多请求4台，则系统中必然不会产生死锁的最大$X$的值为\pp
+
+\begin{choices}
+  \item  2
+  \item  3
+  \item  4
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+ 若系统中有5台打印机，有多个进程均需要使用2台，规定每个进程一次仅允许申请1台，则至多允许\pp 个进程参与竞争，而不会发生死锁
+
+\begin{choices}
+  \item  5
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+ 设$m$为互斥资源$A$的数量，$n$为系统中的并发进程数。当$n$个进程共享$m$个资源$A$时，每个进程对资源$A$的最大需求量为$w$，则下列情况可能会出现死锁的是\pp
+
+\begin{choices}
+  \item  $m = 3, n = 3, w = 2$
+  \item  $m = 2, n = 2, w = 1$
+  \item  $m = 4, n = 3, w = 2$
+  \item  $m = 5, n = 2, w = 3$
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下列情况可能导致死锁的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  有进程一直得不到处理机 
+  \item 进程推进速度过快 
+  \item 进程占有的资源不允许被剥夺，且出现了循环等待现象 
+  \item 进程并发执行 
+\end{choices}
+\begin{choices}
+  \item  II和III
+  \item  III和IV
+  \item  仅III
+  \item  I、II、III和IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+系统中产生死锁的可能原因是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  独占资源的分配策略不当 
+  \item 系统资源不足 
+  \item  进程陷入了死循环 
+  \item  进程的推进顺序不当 
+\end{choices}
+\begin{choices}
+  \item  I和IV
+  \item  I和III
+  \item  II、III和IV
+  \item  I、III和IV
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+下列关于资源分配图的说法中,不正确的是\pp
+
+\begin{choices}
+  \item 资源结点内的圆点表示该资源的实例
+  \item 各个进程有向边包括进程指向资源类的申请边和资源类指向进程的分配边两类
+  \item 圆圈结点表示资源类
+  \item 资源分配图是一个有向图,用于表示某时刻系统资源与进程之间的状态
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+解除死锁可以采用的方法有\pp
+
+\begin{choices}[label = \Roman*]
+  \item 撤销所有死锁进程 
+  \item 死锁进程退回到上一个检查点 
+  \item 重启系统 
+  \item 抢夺非死锁进程的资源 
+\end{choices}
+\begin{choices}
+  \item  I, II和III
+  \item  I, II和IV
+  \item  I和IV
+  \item  I, II, III和IV
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+下列方法中可以解除死锁的是\pp
+
+\begin{choices}
+  \item 资源分配图
+  \item 撤销进程
+  \item 一次性请求所有运行所需的资源
+  \item 银行家算法
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+对所有资源进行编号,并要求进程按严格增加(或减少)的顺序来请求资源,这是死锁预防的一种方式,破坏了死锁四个必要条件中的\pp
+
+\begin{choices}
+  \item 互斥条件
+  \item 占有并请求条件
+  \item 不可抢占条件
+  \item 循环等待条件
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+死锁预防是保证系统不进入死锁状态的一种静态策略,它通过破坏死锁产生的四个必要条件中的一个或多个来预防死锁,下列破坏了死锁产生的“请求和保持条件”的是\pp
+
+\begin{choices}
+  \item 银行家算法
+  \item 一次性分配策略
+  \item 剥夺资源法
+  \item 有序资源分配法
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+下列死锁的解决方法中,不属于死锁预防的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item 银行家算法 
+  \item 有序资源分配法 
+  \item 一次性分配策略 
+  \item 对资源分配图进行化简 
+\end{choices}
+\begin{choices}
+  \item  II和III
+  \item  I和IV
+  \item 仅I
+  \item  II、III和IV
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+死锁的四个必要条件中,绝大多数情况下可以被破坏的有\pp
+
+\begin{choices}[label = \Roman*]
+  \item 循环等待条件 
+  \item 互斥条件 
+  \item 请求和保持条件 
+  \item 不可剥夺条件 
+\end{choices}
+\begin{choices}
+  \item  I, III和IV
+  \item  I和IV
+  \item  III和IV
+  \item  I, II, III和IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+一个进程在获得资源后,只能在资源使用完后主动释放,这是死锁产生的必要条件之一,下列选项中,可以破坏该条件的是\pp
+
+\begin{choices}
+  \item 对资源分配图进行化简
+  \item 一次性请求所有运行所需的资源
+  \item 资源剥夺法
+  \item 有序资源分配法
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+ 以下关于进程死锁的表述，错误的是\pp
+
+\begin{choices}
+  \item  如果每个进程只能同时申请或拥有一个资源，则死锁就不会发生
+  \item  如果所有资源多个进程都可以无冲突共享访问，则死锁就不会发生
+  \item  如果所有进程的执行严格区分优先级，则死锁就不会发生
+  \item  如果进程资源请求之间不存在循环等待，则死锁就不会发生
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+ 死锁避免实现的依据是\pp
+
+\begin{choices}
+  \item  破坏死锁的必要条件之一
+  \item  撤销死锁进程
+  \item  防止系统进入不安全状态
+  \item  资源分配图
+\end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+ 关于死锁与安全状态的关系，下列说法正确的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  安全状态一定不发生死锁 
+  \item 不安全状态有可能成为死锁状态 
+  \item 不安全状态一定会变成死锁状态 
+  \item 不是所有的安全状态都是无死锁的 
+\end{choices}
+\begin{choices}
+  \item  I和II
+  \item  I和II
+  \item  II和IV
+  \item  I、II和 IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 20
+\begin{question}
+ 系统中有 10 个资源供给 3 个进程$P_{0}$、$P_{1}$和$P_{2}$使用，且它们的最大资源需求量分别是 10 个、3 个和 6 个。假定在时刻 $t$, $P_0$、$P_1$和$P_2$分别拥有4 个、1 个和 4 个资源。以下正确表述了系统的状态的是\pp
+
+\begin{choices}
+  \item  系统处于安全状态
+  \item  系统处于不是安全状态
+  \item  系统处于不确定状态
+  \item  这是一个不可能状态
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+假设具有 4 个进程的进程集合$P=P_0,P_1,P_2,P_3$,系统中有三类资源 $A$、$B$、$C$, 某时刻的进程
+\begin{center}
+\begin{tblr}{
+width = 0.5\textwidth,
+hlines,
+vlines,
+colspec = {c c c c c c c c c c},
+cell{1}{2} = {r=1, c = 3}{c},
+cell{1}{5} = {r=1, c = 3}{c},
+cell{1}{8} = {r=1, c = 3}{c},
+cell{3}{8} = {r=4, c = 1}{c},
+cell{3}{9} = {r=4, c = 1}{c},
+cell{3}{10} = {r=4, c = 1}{c},
+}
+资源 & Max & & & Allocation& & & Available & & \\
+进程 & A & B & C & A & B & C & A & B & C  \\
+$P_{0}$ & 1 & 3 & 4 & 1 & 1 & 2 & x & y & z  \\
+$P_{1}$ & 0 & 0 & 3 & 0 & 0 & 2 &  &  &  \\
+$P_{2}$ & 1 & 6 & 4 & 1 & 5 & 2 &  &  &  \\
+$P_{3}$ & 2 & 2 & 0 & 2 & 1 & 0 &  &  &   \\
+\end{tblr}
+\end{center}
+和资源状态如下表所示。请问当 $x$、$y$、$z$取下列哪些值时，系统处于安全状态\pp
+
+\begin{choices}[label = \Roman*]
+  \item 2,1,0 
+  \item 1,1,4
+  \item 1,2,1
+  \item 0,0,7
+\end{choices}
+
+\begin{choices}
+  \item  II,III
+  \item  I,II
+  \item  仅I
+  \item  I,III
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+假设系统有4个进程，A、B、C三类资源。某时刻的进程和资源状态如下表所示，下列说法中正确的是\pp
+\begin{center}
+\begin{tblr}{
+width = 0.5\textwidth,
+hlines,
+vlines,
+colspec = {c c c c c c c c c c},
+cell{1}{2} = {r=1, c = 3}{c},
+cell{1}{5} = {r=1, c = 3}{c},
+cell{1}{8} = {r=1, c = 3}{c},
+cell{3}{8} = {r=4, c = 1}{c},
+cell{3}{9} = {r=4, c = 1}{c},
+cell{3}{10} = {r=4, c = 1}{c},
+}
+资源 & Max & & & Allocation& & & Available & & \\
+进程 & A & B & C & A & B & C & A & B & C  \\
+$P_{0}$ & 3 & 2 & 7 & 2 & 1 & 5 & 1 & 0 & 1  \\
+$P_{1}$ & 3 & 0 & 1 & 1 & 0 & 1 &  &  &  \\
+$P_{2}$ & 0 & 2 & 2 & 0 & 2 & 1 &  &  &  \\
+$P_{3}$ & 4 & 3 & 0 & 1 & 2 & 0 &  &  &   \\
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  系统不安全
+  \item  该时刻，系统安全，存在安全序列< $P_0$, $P_1$, $P_2$, $P_3$ >
+  \item  该时刻，系统安全，存在安全序列< $P_2$, $P_3$, $P_0$, $P_1$ >
+  \item  该时刻，系统安全，存在安全序列< $P_2$, $P_0$, $P_1$, $P_3$ >
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+ 系统某一时刻的进程数及资源分配情况如下:
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c }
+}
+进程 & 资源最大需求 & 已分配资源 \\
+$P_{0}$ & 7,5,3 & 0,1,0 \\
+$P_{1}$ & 3,2,2 & 2,1,0 \\
+$P_{2}$ & 9,0,2 & 3,0,2 \\
+$P_{3}$ & 2,2,2 & 2,1,1 \\
+$P_{4}$ & 4,3,3 & 0,0,2
+\end{tblr}
+\end{center}
+系统剩余资源数量 = (3, 3, 2)。根据银行家算法，下列选项正确的是()。
+\begin{choices}
+  \item  系统处于不安全状态
+  \item  系统处于安全状态，可能的安全序列为 <$P_2$, $P_0$, $P_4$, $P_1$, $P_3$>
+  \item  系统处于安全状态，可能的安全序列为 <$P_1$, $P_3$, $P_0$, $P_2$, $P_4$>
+  \item  系统处于安全状态，可能的安全序列为 <$P_4$, $P_0$, $P_1$, $P_3$, $P_2$>
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+ 系统某一时刻的进程数及资源分配情况如下:
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c}
+}
+进程 & 资源最大需求 & 已分配资源 \\
+$P_{1}$ & $0, 0, 1, 3$ & $0, 0, 1, 2$ \\
+$P_{2}$ & $1, 7, 5, 0$ & $1, 0, 0, 0$ \\
+$P_{3}$ & $2, 3, 5, 6$ & $1, 3, 5, 4$ \\
+$P_{4}$ & $0, 6, 5, 2$ & $0, 6, 3, 2$ \\
+$P_{5}$ & $0, 6, 5, 6$ & $0, 0, 1, 4$
+\end{tblr}
+\end{center}
+系统剩余资源数量 = (1, 5, 2, 0)。根据银行家算法，下列选项正确的是\pp
+\begin{choices}
+  \item  系统处于不安全状态
+  \item  系统处于安全状态，可能的安全序列为 <$P_1$, $P_3$, $P_4$, $P_2$, $P_5$>
+  \item  系统处于安全状态，可能的安全序列为 <$P_4$, $P_1$, $P_3$, $P_2$, $P_5$>
+  \item  系统处于安全状态，可能的安全序列为 <$P_3$, $P_5$, $P_4$, $P_2$, $P_1$>
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+ 三个进程 A、B、C 对某类资源的需求量分别是 7 个、8 个和 3 个，且目前三个进程已分别得了 3 个、3 个和 2 个。为保证系统的安全，该系统目前剩余的资源至少是\pp
+
+\begin{choices}
+  \item  1 个
+  \item  2 个
+  \item  5 个
+  \item  10 个
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+ 在避免死锁的银行家算法中，操作系统不必记录的信息是\pp
+
+\begin{choices}
+  \item  系统目前可用资源的数量
+  \item  每个进程已经获得资源的数量
+  \item  每个进程已经释放资源的数量
+  \item  每个进程总共需要资源的数量
+\end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+设有12个同类资源可供四个进程共享，目前剩余资源数为2。现资源分配情况如下：
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c}
+}
+进程 & 已占用资源数 & 最大需求数 & 本次申请数 \\
+$P_{1}$ & 2 & 4 & 2 \\
+$P_{2}$ & 3 & 6 & 3 \\
+$P_{3}$ & 4 & 7 & 3 \\
+$P_{4}$ & 1 & 4 & 3
+\end{tblr}
+\end{center}
+为使系统不致死锁，应先满足\pp 的请求。
+\begin{choices}
+  \item  $P_1$
+  \item  $P_2$
+  \item  $P_3$
+  \item  $P_4$
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+死锁检测检查的是\pp
+
+\begin{choices}
+  \item  资源有向图
+  \item  资源无向图
+  \item  资源前驱图
+  \item  资源搜索树
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 29
+\begin{question}
+关于资源分配图，下列说法正确的有\pp
+
+\begin{choices}[label = \Roman*]
+  \item  资源分配图出现了环路，说明一定会产生死锁 
+  \item 资源分配图没有环路，说明一定不会产生死锁 
+  \item 资源分配图没有环路，也可能产生死锁 
+  \item 每个进程结点至少有一条请求边，说明一定会产生死锁 
+\end{choices}
+\begin{choices}
+  \item  I、II和IV
+  \item  II
+  \item  I、III和IV
+  \item  I和II
+\end{choices}
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+ 死锁定理可以用来 \pp
+
+\begin{choices}
+  \item  预防死锁
+  \item  避免死锁
+  \item  检测死锁
+  \item  解除死锁
+\end{choices}
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+ 下列关于死锁避免和死锁检测的说法中, 不正确的是 \pp
+
+\begin{choices}
+  \item  死锁避免会同一时间请求所有资源,而死锁检测不会
+  \item  死锁避免需要进程运行所需资源总量信息,而死锁检测不需要
+  \item  死锁避免不会给可能导致死锁的进程分配资源,而死锁检测会
+  \item  死锁避免会去评估分配资源的风险,而死锁检测不会
+\end{choices}
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+ 下列关于死锁的说法中, 不正确的是 \pp
+
+\begin{choices}
+  \item  不安全状态不一定就会死锁
+  \item  产生死锁的根本原因是系统资源分配不足和进程推进顺序非法
+  \item  资源的有序分配策略可以破坏死锁的请求和保持条件
+  \item  采用资源剥夺法可以恢复死锁,还可以通过撤销进程恢复死锁
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+(2009)某计算机系统中有8台打印机，由$K$个进程竞争使用，每个进程最多需要3台打印机。该系统可能会发生死锁的$K$的最小值是\pp
+
+\begin{choices}
+  \item  2
+  \item  3
+  \item  4
+  \item  5
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+(2011)某时刻进程的资源使用情况如下表所示
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c c c c c c c},
+cell{1}{1} = {r=2, c= 1}{c},
+cell{1}{2} = {r=1,c=3}{c},
+cell{1}{5} = {r=1,c=3}{c},
+cell{1}{8} = {r=1,c=3}{c},
+cell{3}{8} = {r=4,c=1}{c},
+cell{3}{9} = {r=4,c=1}{c},
+cell{3}{10} = {r=4,c=1}{c}
+}
+ 进程 & 已分配资源 & & & 尚需分配 & & & 可用资源 & &  \\
+  & $R_{1}$ & $R_{2}$ & $R_{3}$ & $R_{1}$ & $R_{2}$ & $R_{3}$ & $R_{1}$ & $R_{2}$ & $R_{3}$ \\
+ $P_{1}$ & 2 & 0 & 0 & 0 & 0 & 1 & 0 & 2 & 1  \\
+ $P_{2}$ & 1 & 2 & 0 & 1 & 3 & 2 &  &  &   \\
+ $P_{3}$ & 0 & 1 & 1 & 1 & 3 & 1 &  &  &   \\
+ $P_{4}$ & 0 & 0 & 1 & 2 & 0 & 0 &  &  &  
+\end{tblr}
+\end{center}
+此时的安全序列是\pp
+\begin{choices}
+  \item  $P_1$, $P_2$, $P_3$, $P_4$
+  \item  $P_1$, $P_3$, $P_2$, $P_4$
+  \item  $P_1$, $P_4$, $P_3$, $P_2$
+  \item  不存在
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+(2012)假设5个进程$P_0$、$P_1$、$P_2$、$P_3$、$P_4$共享三类资源$R_1$、$R_2$、$R_3$，这些资源总数分别为18，6，22。$T_0$时刻的资源分配情况如下表所示，此时存在的一个安全序列是\pp
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c c c c},
+cell{1}{1} = {r=2,c=1}{c},
+cell{1}{2} = {r=1,c=3}{c},
+cell{1}{5} = {r=1,c=3}{c},
+}
+进程 & 已分配资源 & & & 资源最大需求 & & \\
+  & $R_{1}$ & $R_{2}$ & $R_{3}$ & $R_{1}$ & $R_{2}$ & $R_{3}$  \\
+ $P_{0}$ & 3 & 2 & 3 & 5 & 5 & 10 \\
+ $P_{1}$ & 4 & 0 & 3 & 5 & 3 & 6 \\
+ $P_{2}$ & 4 & 0 & 5 & 4 & 0 & 11 \\
+ $P_{3}$ & 2 & 0 & 4 & 4 & 2 & 5 \\
+ $P_{4}$ & 3 & 1 & 4 & 4 & 2 & 4 
+\end{tblr}
+\end{center}
+\begin{choices}
+  \item  $P_0$, $P_2$, $P_4$, $P_1$, $P_3$
+  \item  $P_1$, $P_0$, $P_3$, $P_4$, $P_2$
+  \item  $P_2$, $P_1$, $P_0$, $P_3$, $P_4$
+  \item  $P_3$, $P_4$, $P_2$, $P_1$, $P_0$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 36
+\begin{question}
+(2013)下列关于银行家算法的叙述中，正确的是\pp
+
+\begin{choices}
+  \item  银行家算法可以预防死锁
+  \item  当系统处于安全状态时，系统中一定无死锁进程
+  \item  当系统处于不安全状态时，系统中一定会出现死锁进程
+  \item  银行家算法破坏了死锁必要条件中的“请求和保持”条件
+\end{choices}
+\end{question}
+\vfill
+
+% 37
+\begin{question}
+(2014)某系统有$n$台互斥使用的同类设备，三个并发进程分别需要3、4、5台设备，可确保系统不发生死锁的设备数$n$最小为\pp
+
+\begin{choices}
+  \item  9
+  \item  10
+  \item  11
+  \item  12
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+(2015)若系统S1采用死锁避免方法，S2采用死锁检测方法。下列叙述中，正确的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  S1会限制用户申请资源的顺序，而S2不会 
+  \item  S1需要进程运行所需资源总量信息，而S2不需要 
+  \item  S1不会给可能导致死锁的进程分配资源，而S2会 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅II、III
+  \item  仅I、III
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 39
+\begin{question}
+(2016)系统中有3个不同的临界资源$R_1$、$R_2$和$R_3$，被4个进程$P_1$、$P_2$、$P_3$及$P_4$共享。各进程对资源的需求为：$P_1$申请$R_1$和$R_2$，$P_2$申请$R_2$和$R_3$，$P_3$申请$R_1$和$R_3$，$P_4$申请$R_2$。若系统出现死锁，则处于死锁状态的进程数至少是\pp
+
+\begin{choices}
+  \item  1
+  \item  2
+  \item  3
+  \item  4
+\end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+(2018)假设系统中有4个同类资源，进程$P_1$、$P_2$和$P_3$需要的资源数分别为4、3和1，$P_1$、$P_2$和$P_3$已申请到的资源数分别为2、1和0，则执行安全性检测算法的结果是\pp
+
+\begin{choices}
+  \item  不存在安全序列，系统处于不安全状态
+  \item  存在多个安全序列，系统处于安全状态
+  \item  存在唯一安全序列$P_3$，$P_1$，$P_2$，系统处于安全状态
+  \item  存在唯一安全序列$P_3$，$P_2$，$P_1$，系统处于安全状态
+\end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+(2019)下列关于死锁的叙述中，正确的是\pp
+
+\begin{choices}[label = \Roman*]
+  \item  可以通过剥夺进程资源解除死锁 
+  \item 死锁的预防方法能确保系统不发生死锁 
+  \item 银行家算法可以判断系统是否处于死锁状态 
+  \item 当系统出现死锁时，必然有两个或两个以上的进程处于阻塞态 
+\end{choices}
+\begin{choices}
+  \item  仅II、III
+  \item  仅I、II、IV
+  \item  仅I、II、III
+  \item  仅I、III、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 42
+\begin{question}
+(2020)某系统中有A、B两类资源各6个，$t$时刻资源分配及需求情况如下表所示
+\begin{center}
+\begin{tblr}{
+width = 0.4\textwidth,
+hlines,
+vlines,
+colspec = {c c c c c}
+}
+进程 &A已分配数量 &	B已分配数量& A需求总量& B需求总量 \\
+$P_{1}$	&2&3& 4 & 4\\
+$P_{2}$	&2&	1& 3 & 1 \\
+$P_{3}$	& 1 & 2 &3 & 4
+\end{tblr}
+\end{center}
+$t$时刻安全性检测结果是\pp
+\begin{choices}
+  \item  存在安全序列$P_1$, $P_2$, $P_3$
+  \item  存在安全序列$P_2$, $P_1$, $P_3$
+  \item  存在安全序列$P_2$, $P_3$, $P_1$
+  \item  不存在安全序列
+\end{choices}
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+(2021)若系统中有$n(n\geq 2)$个进程，每个进程均需要使用某类临界资源2个，则系统不会发生死锁所需的该类资源总数至少是\pp
+
+\begin{choices}
+  \item  2
+  \item  $n$
+  \item  $n+1$
+  \item  $2n$
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

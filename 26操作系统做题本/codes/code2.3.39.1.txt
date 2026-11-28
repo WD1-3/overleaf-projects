@@ -1,0 +1,12 @@
+// 进程P1
+int x = 0;
+Thread1() {
+    int a;
+    a = 1;
+    x += 1;
+}
+Thread2() {
+    int a;
+    a = 2;
+    x += 2;
+}

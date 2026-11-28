@@ -1,0 +1,559 @@
+\newpage
+\section{一元函数微分学}
+
+\subsection{A类}
+
+
+% 1
+\begin{question}[index=1]
+  设函数$f(x)$可导, $y=f(x)\cos x$ 当自变量$x$在点$x=0$处取得增量$\Delta x=0.2$时, 相应的函数增量$\Delta y$的线性主部为$0.4$, 则$f'(0)=$\pp
+
+  \begin{choices}
+    \item 2.
+    \item 0.2.
+    \item 1.
+    \item 0.1.
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  设函数$f(x)=\begin{cases}\arctan\frac{x+1}{x-1}+a,&x>1,\\c,&x=1,\\ \arctan\frac{x+1}{x-1}+b,&x<1\end{cases}$可导, 则$f'(1)=$\pp
+
+  \begin{choices}
+    \item $-\frac{1}{2}$.
+    \item $\frac{1}{2}$.
+    \item 1.
+    \item 与$a,b$的值有关.
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+  若函数$f(x),g(x)$满足$f(x)=f(-x),g(x)=-g(-x)$, 在$(0,+\infty)$内, $f'(x)>0$, $f''(x)>0$, $g'(x)>0$, $g''(x)<0$, 则在$(-\infty,0)$内恒成立的是\pp
+
+  \begin{choices}
+    \item $f'(x) > g'(x)$
+    \item $f'(x) < g'(x)$
+    \item $f''(x) > g''(x)$
+    \item $f''(x) < g''(x)$
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 4
+\begin{question}
+  设函数$f(x)=(1-\cos x)(2-\cos x)\cdots(n-\cos x)$, 则$f''(0)=$ \pp
+
+  \begin{choices}
+    \item  $(n-1)!$.
+    \item  $n!$.
+    \item  $(n+1)!$.
+    \item  0.
+  \end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+  设 $n$ 为正整数, 则 $\frac{\cos x}{1+x^2}$ 在 $x=0$ 处的 $2n$ 阶导数等于 \pp
+
+  \begin{choices}
+    \item  $(-1)^{n-1}\sum_{k=0}^{n}\binom{2n}{2k}(2k)!$.
+    \item  $(-1)^{n}\sum_{k=0}^{n}\binom{2n}{2k}(2k)!$.
+    \item  $(-1)^{n-1}\sum_{k=0}^{2n}\binom{2n}{k}k!$.
+    \item  $(-1)^{n}\sum_{k=0}^{2n}\binom{2n}{k}k!$.
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+  若函数 $f(x)=\begin{cases} \lim_{t\to-\infty}\frac{\sin [tx(\sqrt{t^2+2e}+t)]}{x\arctan t}, & x\neq 0, \\ \frac{2e}{\pi}, & x=0, \end{cases}$, 则下列说法中, 正确的是 \pp
+
+  \begin{choices}
+    \item  $f(x)$ 在 $x=0$ 处的极限存在, 但不连续.
+    \item  $f(x)$ 在 $x=0$ 处连续, 但不可导.
+    \item  $f(x)$ 在 $x=0$ 处可导, 且 $f'(0)=0$.
+    \item $f(x)$在$x=0$处可导，且$f^\prime(0)\neq0.$
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 7
+\begin{question}
+  设函数$f(x)=\frac{1}{2x^{3}-5x^{2}+4x}$，则下列说法中，正确的是（　　）\pp
+
+  \begin{choices}
+    \item  $f(x)$恰有一个单调增加区间，两个单调减少区间。
+    \item  $f(x)$恰有一个单调增加区间，三个单调减少区间。
+    \item  $f(x)$恰有一个单调减少区间，两个单调增加区间。
+    \item  $f(x)$恰有一个单调减少区间，三个单调增加区间。
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+  设$f(x)$为$(-\infty,+\infty)$上的单调增加函数，则下列说法中，正确的是（　　）\pp
+
+  \begin{choices}
+    \item  $[f(x)]^{2}$单调增加。
+    \item  $[-f(-x)]^{3}$单调增加。
+    \item  若$f(x)$可导，则对任意$x\in(-\infty,+\infty)$，都有$f'(x)>0$。
+    \item  若$f(x)$可导，则$f(x)$存在反函数$x=f^{-1}(y)$，且$f^{-1}(y)$可导。
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  下列四个命题中，正确的是（　　）\pp
+
+  \begin{choices}
+    \item  设$x_{0}\in(a,b)$，函数$f(x)$在$(a,x_{0})$内满足$f'(x)<0$，在$(x_{0},b)$内满足$f'(x)>0$，则$f(x)$在$x=x_{0}$处取得它在$(a,b)$上的最小值。
+    \item  设函数$f(x)$在$x=x_{0}$处取得极小值，则存在$\delta>0$，使$f(x)$在$(x_{0}-\delta,x_{0})$内单调减少，在$(x_{0},x_{0}+\delta)$内单调增加。
+    \item  设$f(x)$为区间$(-a,a)$上的偶函数，则$x=0$为$f(x)$的一个极值点。
+    \item  设$f(x)$在区间$(-a,a)$内二阶可导且为奇函数，则$f''(0)=0$。
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 10
+\begin{question}
+  设函数$f(x)$在$(-\infty,+\infty)$内有定义,$x_{0}\neq0$是函数$f(x)$的极小值点,则\pp
+
+  \begin{choices}
+    \item $x_{0}$必是$f(x)$的驻点.
+    \item $-x_{0}$必是$f(-x)$的极大值点.
+    \item $-x_{0}$必是$-f(-x)$的极大值点.
+    \item $-x_{0}$必是$-f(x)$的极大值点.
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+  设函数$f(x)$和$g(x)$在$[0,1]$上的最大值分别为$a,b$,则下列关于$f(x)g(x)$在$[0,1]$上的最大值$c$的说法中,正确的是\pp
+
+  \begin{choices}
+    \item $c<ab$.
+    \item $c>ab$.
+    \item $c=ab$.
+    \item 以上都有可能.
+  \end{choices}
+\end{question}
+\vfill
+
+%12 
+\begin{question}
+
+    \textfigure[text-width=\columnwidth ,fig-pos=right-top]{
+    已知函数$f(x)$ 的图形如右图所示，则导函数$f^\prime(x)$ 的图形可能为 \pp
+    }{
+    \includegraphics[width=4cm]{pics/pic1.png}
+    }
+\begin{multifigures}[columns=4]
+    \item \includegraphics[width=0.2\textwidth]{pics/pic1A.png}
+    \item \includegraphics[width=0.2\textwidth]{pics/pic1B.png}
+    \item \includegraphics[width=0.2\textwidth]{pics/pic1C.png}
+    \item \includegraphics[width=0.2\textwidth]{pics/pic1D.png}
+\end{multifigures}
+\end{question}
+\vfill
+
+\newpage
+
+% 13
+
+\textfigure[text-width=0.7\textwidth ,fig-pos=right]{
+\begin{question}
+  设函数$f(x)$在$(-\infty,+\infty)$上连续，其导函数$f'(x)$的图形如右图所示，则下列说法中，正确的是\pp
+
+  \begin{choices}
+    \item  函数$f(x)$有1个极值点，曲线$y=f(x)$有1个拐点。
+    \item  函数$f(x)$有2个极值点，曲线$y=f(x)$有2个拐点。
+    \item  函数$f(x)$有3个极值点，曲线$y=f(x)$有2个拐点。
+    \item  函数$f(x)$有3个极值点，曲线$y=f(x)$有1个拐点。
+  \end{choices}
+\end{question}
+}{
+\includegraphics[width=4cm]{pics/pic2.png}
+}
+\vfill
+
+% 14
+\begin{question}
+  曲线 $y=(x-1)x^{\frac{4}{3}}$ 的拐点个数为\pp
+
+  \begin{choices}
+    \item 0.
+    \item 1.
+    \item 2.
+    \item 3.
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+  下列关于曲线 $y=\sqrt{1+x^{2}}e^{\tan{\frac{1}{x}}}$ 的渐近线的说法中，正确的是\pp
+
+  \begin{choices}
+    \item 该曲线没有铅直渐近线。
+    \item $x=0$ 是该曲线的铅直渐近线。
+    \item 该曲线仅有一条斜渐近线。
+    \item 该曲线有两条斜渐近线。
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 16
+\begin{question}
+  设函数 $y(x)=\lim_{t \rightarrow 0}\left[1-\frac{\ln (1-t)}{x^{2}}\right]^{\frac{x}{\sin t}}$，则下列关于曲线 $y=y(x)$ 的渐近线的说法中，正确的是\pp
+
+\begin{choices}[label = \circlednumber*]
+  \item 该曲线无渐近线.
+  \item 该曲线有铅直渐近线.
+  \item 该曲线有水平渐近线.
+  \item 该曲线有斜渐近线.
+\end{choices}
+
+  \begin{choices}
+    \item  \circlednumber{2}.
+    \item  \circlednumber{3}.
+    \item  \circlednumber{2} \circlednumber{3}.
+    \item  \circlednumber{2} \circlednumber{4}.
+  \end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+  设函数 $f(x)=\frac{x^{2}+x+a}{x+b}$, $g(x)=\frac{x+\sqrt{x^{2}+4(1-b)x+a}}{2}$，则当 $x \rightarrow +\infty$ 时，下列关于曲线 $y=f(x)$ 与 $y=g(x)$ 的渐近线的结论中，正确的是\pp
+
+  \begin{choices}
+    \item  没有公共斜渐近线.
+    \item  是否具有公共斜渐近线与 $a,b$ 的取值有关.
+    \item  有公共斜渐近线，且公共斜渐近线的方程与 $a$ 的取值有关.
+    \item  有公共斜渐近线，且公共斜渐近线的方程与 $b$ 的取值有关.
+  \end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+  设函数 $f(x)=\ln^{2}x$, $g(x)=\frac{1}{x}$, $h(x)=\cot^{2}x$，则当 $x \rightarrow 0^{+}$ 时，有\pp
+
+  \begin{choices}
+    \item  $g(x) < h(x) < f(x)$.
+    \item  $h(x) < g(x) < f(x)$.
+    \item  $f(x) < g(x) < h(x)$.
+    \item  $g(x) < f(x) < h(x)$.
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 19
+\begin{question}
+  设函数$f(x)=\begin{cases}x^{4}\sin\frac{1}{x},&x\neq0,\\0,&x=0,\end{cases}$,则使得$f^{(n)}(x)$连续的最高阶数$n$为\pp
+
+  \begin{choices}
+    \item 0.
+    \item 1.
+    \item 2.
+    \item 3.
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+  设函数$y=f(x)$由$\begin{cases}x=t|t|,\\y=|t|\sin t^{2}\end{cases}$确定,则\pp
+
+  \begin{choices}
+    \item $f(x)$连续，$f'(0)$不存在.
+    \item $f'(0)$存在，$f'(x)$在$x=0$处不连续.
+    \item $f'(x)$连续，$f''(0)$不存在.
+    \item $f''(0)$存在，$f''(x)$在$x=0$处不连续.
+  \end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+  设函数$f(x)=\begin{cases}e^{-\frac{1}{x}},&x>0,\\|\tan x|,&-\frac{\pi}{2}<x\leqslant0,\end{cases}$ 则$x=0$是$f(x)$的\pp
+
+  \begin{choices}
+    \item 可导点，极值点.
+    \item 不可导点，极值点.
+    \item 可导点，非极值点.
+    \item 不可导点，非极值点.
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+% 22
+\begin{question}
+  设函数$f(x)$二阶可导, 满足$f'(a)=0$且$\lim_{x\to a}\frac{f''(x)}{x-a}=1$, 则\pp
+
+  \begin{choices}
+    \item  $x=a$是$f(x)$的极小值点.
+    \item  $x=a$是$f(x)$的极大值点.
+    \item  $(a,f(a))$是曲线$y=f(x)$的拐点.
+    \item  $x=a$不是$f(x)$的极值点, $(a,f(a))$也不是曲线$y=f(x)$的拐点.
+  \end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+  设函数$f(x)$在$x=0$处连续, 在$x=0$的某个去心邻域内可导, 且$\lim_{x\to0}\frac{f(x)}{x}$存在, 则下列命题中, 错误的是\pp
+
+  \begin{choices}
+    \item  $f(0)=0$.
+    \item  $f'(0)$存在.
+    \item  $\lim_{x\to0}f'(x)=0$.
+    \item  在$x=0$的某个去心邻域内, 存在常数$C>0$, 使得$|f(x)|<C|x|$.
+  \end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+  已知方程$x^4-2x^2-k=0$有四个不同的实根, 则$k$的取值范围是\pp
+
+  \begin{choices}
+    \item  $(-\infty,0)$.
+    \item  $(-1,0)$.
+    \item  $(-1,1)$.
+    \item  $(1,+\infty)$.
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 25
+\begin{question}
+  设函数$f(x)=\frac{\tan x}{1-x^2}$在$x=0$处的3次泰勒多项式为$ax+bx^2+cx^3$，则\pp
+
+  \begin{choices}
+    \item  $a=1,b=0,c=-\frac{2}{3}$.
+    \item  $a=1,b=0,c=\frac{2}{3}$.
+    \item  $a=1,b=0,c=-\frac{4}{3}$.
+    \item  $a=1,b=0,c=\frac{4}{3}$.
+  \end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+  设函数$f(x)$满足$f'(x)>f(x)$，则\pp
+
+  \begin{choices}
+    \item  $ef(0)<f(1)<e^2f(-1)$.
+    \item  $e^2f(-1)<f(1)<ef(0)$.
+    \item  $ef(0)<e^2f(-1)<f(1)$.
+    \item  $e^2f(-1)<ef(0)<f(1)$.
+  \end{choices}
+\end{question}
+\vfill
+
+
+% 27
+\begin{question}
+  设正值函数$f(x)$可微, $g(x)=\arctan(2f(x)+1)$, $f'(0)=1$, $g'(0)=\frac{1}{2}$, 则$f(0)=$ \blankline.
+\end{question}
+\vfill
+
+\newpage
+
+% 28
+\begin{question}
+  设函数 $y=f(\ln \sqrt{1+x^{2}})$, 其中 $f(x)$ 可微, $f'(1)=1$, $f''(1)=0$, 则 $y''(\sqrt{e^{2}-1})=$\blankline.
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+  设函数 $y=y(x)$ 由方程 $x+y-\frac{e^{x}\sin y}{3}=0$ 确定,则 $y''(0)=$\blankline.
+\end{question}
+\vfill
+
+% 30
+\begin{question}
+  设函数$f(x)=\int_{a}^{\tau}\ln(1+\csc^{2}t)\mathrm{d}t\bigg(0<a<\frac{\pi}{2}\bigg)$,若$y=f(x)$的反函数$x=f^{-1}(y)$在$y=0$处的导数$\frac{\mathrm{d}x}{\mathrm{d}y}\bigg|_{y=0}=\frac{1}{\ln5}$,则$a=$\blankline.
+\end{question}
+\vfill
+
+\newpage
+
+% 31
+\begin{question}
+  设函数 $y=y(x)$ 由参数方程 $\left\{\begin{array}{l}x=t^{2}e^{t}, \\ y=\arctan t^{2}\end{array}\right.$ 确定,则 $\frac{\mathrm{d}^{2}y}{\mathrm{d}x^{2}}\bigg|_{t=1}=$\blankline
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+  设函数$f(x) = \ln(\sqrt{1 + \sin^2 x} + \sin x)$,则$f^{(4)}(0) = \blankline$.
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+  $\left(\frac{x^{4}+1}{x+1}\right)^{(5)}=$\blankline.
+\end{question}
+\vfill
+
+\newpage
+
+% 34
+\begin{question}
+  曲线$\left\{\begin{array}{l}x=\mathrm{e}^{-\frac{1}{t^2}}, \\ y=\arccos t\end{array}\right.$在$t=\frac{1}{2}$对应点处的法线方程为\blankline.
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+  设曲线L的参数方程为$\begin{cases}x=\ln\tan\frac{t}{2}+\cos t,\\y=\sin t,\end{cases}$其中$\frac{\pi}{2}<t<\pi$,则曲线上一点$M$处的切线与$x$轴的交点$P$与点$M$之间的距离为\blankline.
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+  设曲线$L$的极坐标方程是$r\theta=2$,则$L$在点$(r,\theta)=\left(\frac{2}{\pi},\pi\right)$处的切线的直角坐标方程是\blankline.
+\end{question}
+\vfill
+
+\newpage
+
+% 37
+\begin{question}
+  曲线 $y+xy-e^{x}+e^{y}=0$ 在点 $(0,y(0))$ 处的曲率为\blankline.
+\end{question}
+\vfill
+
+% 38
+\textfigure[text-width=0.7\textwidth ,fig-pos=right]{
+\begin{question}
+  如图所示 ,在距离海岸边点$A$ 180 m 的点$P$处有一灯塔，灯塔上的探照灯光以每秒$r$弧度( rad) 的速率匀速转动，探照光线与$PA$的所成夹角为$\theta.$ 若灯光经过岸边距离点$A$ 60 m 处的点$B$时，速率为 30 m/s,则$r=$\blankline
+\end{question}
+}{
+\includegraphics[width=4cm]{pics/pic3.png}
+}
+\vfill
+
+% 39
+\begin{question}
+  记函数$f_{n}(x)=x^{n}e^{-3x}(n>0,x>0)$的极值为$a_{n}$,则数列$\{a_{n}\}$的最小值为\blankline
+\end{question}
+\vfill
+
+\newpage
+% 40
+\begin{question}
+  曲线 $y=\frac{2x^{5}+x^{3}-1}{x^{4}+1}+\mathrm{e}^{\arctan x^{2}}$ 的斜渐近线方程为\blankline
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+  (I) $\lim _{x \rightarrow 0}\frac{(1+x) \sqrt{1+x^2} \dots \sqrt[9]{1+x^9} - 1}{(1-x) \sqrt{1-x^2}\dots \sqrt[9]{1-x^9}-1}$;
+
+\vfill
+
+( II ) $\lim _{x \rightarrow 0} \frac{\left(1+x\right) \sqrt{1+x^{2} \cdots} \sqrt[n]{1+x^{n}}-1}{\left(1-x\right) \sqrt{1-x^{2} \cdots} \sqrt[n]{1-x^{n}}-1}.$  
+\end{question}
+\vfill
+
+\newpage
+
+% 42
+\begin{question}
+  设函数 $y(x)=(1+x)^{x}(x>0)$, 记 $y=y(x)$ 的反函数为 $x=x(y)$, 求 $\left.\frac{\mathrm{d} x}{\mathrm{d} y}\right|_{y=2}, \left.\frac{\mathrm{d}^{2} x}{\mathrm{d} y^{2}}\right|_{y=2}$
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+  设函数 $y=y(x)$ 由方程组 $\begin{cases}x=e^{t-1}+t^{3}-2,\\y+y^{3}\tan\frac{\pi}{4}t=-2\end{cases}$ $(-2<t<2)$ 确定,求 $\frac{\mathrm{d}y}{\mathrm{d}x}\bigg|_{x=0}$.
+\end{question}
+\vfill
+
+% 44
+\begin{question}
+  设函数 $y(x)$ 由方程 $y-x+1=\mathrm{e}^{x-2y}$ 确定,求极限 $\lim _{x \rightarrow 0} \frac{3 y(x)-2 x}{\cos x-\cos 2 x}$.
+\end{question}
+\vfill
+
+\newpage
+
+% 45
+\begin{question}
+  设函数$f(x)$在$x=0$处可导，在$x=0$的某个去心邻域内满足等式$2 f ( x ) + f ( - x ) = 3 + \frac { \sqrt { 1 + \tan x } - \sqrt { 1 + \sin x } } { x ^{2} } ,$且$f(x)$是周期为5的周期函数，求$y=f(x)$在点(5，$f(5)$)处的切线方程. 
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+  已知函数$f(x)=\begin{cases}\sqrt{x-\sin x},&0\leqslant x<\pi,\\x\ln(-x),&x<0,\end{cases}$求$f'(x)$的极值.
+\end{question}
+\vfill
+
+% 47
+\begin{question}
+  设函数$f(x)$在$x_0$处连续且可导,在$x_0$的某个去心邻域$\dot{U}(x_0)$内二阶可导,且$f'(x_0)=0$, $\lim_{x\to x_0}f''(x)>0$.证明:$x=x_0$为$f(x)$的极小值点.
+\end{question}
+\vfill
+
+\newpage
+
+% 48
+\begin{question}
+  在底面半径为 1, 高为 2 的圆锥体中挖去一个圆柱体(圆柱体与圆锥体的底面中心重合),当被挖圆柱体的体积 $V$ 最大时, 圆柱体的底面半径和高分别为多少,并求出此最大体积.
+\end{question}
+\vfill
+
+% 49
+\begin{question}
+  在椭圆$\frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1(a>0,b>0,a\neq b)$位于第一象限的部分上求一点$P$,使得该点处的法线与两坐标轴所围成的三角形面积最大.
+\end{question}
+\vfill
+
+% 50
+\begin{question}
+  设函数$f(x)$在$[-1,1]$上连续,且当$x\neq0$时,$f(x)=\frac{e^{ax}+e^{bx}-2}{\cos x+\cos 2x-2}$,其中$a,b$为非零常数.求$f(0)$,并讨论$f(x)$在$x=0$处的可导性.
+\end{question}
+\vfill
+
+\newpage
+
+% 51
+\begin{question}
+  设$a>b>0$, 函数$f(x)$在$[0,+\infty)$上连续, 在$(0,+\infty)$内二阶可导, 且$f(0)=a-b$, $\lim _{x \rightarrow 0^{+}} f^{\prime}(x)=-a$, $f^{\prime\prime}(x) \leqslant \frac{2 a}{(x+1)^{3}}$. 证明: $f(x)$在$\left(0, \frac{a-b}{b}\right]$上存在唯一的零点.
+\end{question}
+\vfill
+
+% 52
+\begin{question}
+  设函数$f(x)=\begin{cases}x^{\ln x},&x>0,\\x^{2}e^{\frac{1}{x}},&x<0,\end{cases}$根据k的不同取值,讨论方程$f(x)=k$的实根情况.
+\end{question}
+\vfill
+
+% 53
+\begin{question}
+  证明:当$-1<x<1$时,$\mathrm{e}^{x^2}+\ln\left[(1-x^2)\left(\frac{1+x}{1-x}\right)^x\right]\geqslant 1+2x^2$.
+\end{question}
+\vfill
+
+\newpage

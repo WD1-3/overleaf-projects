@@ -1,0 +1,382 @@
+\section{C语言中的类型转换}
+
+% 1
+\begin{question}[index=1]
+有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.1.txt}
+执行上述程序后，usi 的值是\pp
+\begin{choices}
+  \item  8196
+  \item  34572
+  \item  57339
+  \item  57340
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.2.txt}
+执行上述程序后，si 的值是\pp
+\begin{choices}
+  \item  3456
+  \item  $-3456$
+  \item  62080
+  \item  $-62079$
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+假定编译器规定 int 和 short 类型的长度为 32 位和 16 位，执行下列 C 语言语句后，$x$ 和 $y$ 对应的机器数为\pp 
+\VerbatimInput[fontsize=\small]{codes/code2.4.3.txt}
+\begin{choices}
+  \item  8000H, FFFF8000H
+  \item  7FFFH, 00007FFFH
+  \item  7FFFH, FFFF7FFFH
+  \item  8000H, 00008000H
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.4.txt}
+执行上述程序后，usi 的机器数是\pp
+\begin{choices}
+  \item  007EH
+  \item  00FEH
+  \item  FF7EH
+  \item  FFFEH
+\end{choices}
+\end{question}
+\vfill
+
+% 5
+\begin{question}
+有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.5.txt}
+执行上述程序后，usi 的值是\pp
+\begin{choices}
+  \item  $-120$
+  \item  120
+  \item  135
+  \item  136
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.6.txt}
+已知4294967290=$2^{32}-6$，执行上述程序后，si的值是\pp
+\begin{choices}
+  \item  $-5$
+  \item  $-6$
+  \item  $-2147483643$
+  \item  $-2147483642$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}
+有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.7.txt}
+执行上述程序后，i 的值是\pp
+\begin{choices}
+  \item  $-32767$
+  \item  $32767$
+  \item  $-32768$
+  \item  $32768$
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+有如下 C 语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.8.txt}
+执行上述程序后，x 和 usi 的机器数分别是\pp
+\begin{choices}
+  \item  8001H,00008001H
+  \item  8001H,FFFF8001H
+  \item FFFFH,0000FFFFH
+  \item FFFFH,FFFFFFFFH
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+  C 语言 int、short 数据类型分别占用4字节和2字节, 其程序在一台32位处理机上运行, 程序中定义了三个变量 a、b 和 y, 其中 a 是 int 型, y 和 b 为 short 型。当 a=65537, b=$-11$ 时, 执行语句 y=a+b 后, y 的值为 \pp 
+
+\begin{choices}
+  \item  65526
+  \item  31062
+  \item  $-10$
+  \item  $-32756$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}
+在C语言中，long long类型变量表示的数值范围是\pp 
+
+\begin{choices}
+  \item  $-2^{63} \sim* 2^{63}$
+  \item  $-2^{63} \sim* 2^{63} - 1$
+  \item  $-2^{63} + 1 \sim* 2^{63}$
+  \item  $-2^{64} \sim* 2^{64} - 1$
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+在32位机器上, 某C语言程序中声明并初始化变量s的语句为 “unsigned short s = -5;”, 若编译器将变量s分配到一个32位寄存器R中, 则R的内容为\pp 
+
+\begin{choices}
+  \item  0x00000005
+  \item  0xFFFF0005
+  \item  0x0000FFFB
+  \item  0xFFFFFFFB
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+一个C语言程序在32位机上运行，程序中定义了三个变量a、b、c，其中a为int型，b和c为short型。当a=32785，b=$-17$时，执行赋值语句c=a+b后，c的值为\pp 
+
+\begin{choices}
+  \item  $-32768$
+  \item  0
+  \item  32767
+  \item  32768
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+下列关于C语言强制类型转换的说法中，正确的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  从 int 转换成 float 时，数据不会溢出，可能会舍入 
+  \item  从 float 转换为 int 时，数据不会溢出，不会舍入 
+  \item  从 float 转换成 double 时，数据不会溢出，会舍入 
+  \item  从 double 转换成 float 时，数据可能会溢出，不会舍入 
+\end{choices}
+\begin{choices}
+  \item  仅I
+  \item  仅I、IV
+  \item  仅I、III
+  \item  仅II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+在某 C 程序中, 先将 int 型变量 i 初始化为$-1056$, 然后对 i 进行算术右移 8 位操作。程序执行时 i 的值被保存在 16 位寄存器中, 则移位操作结束后 R 中的内容是\pp 
+
+\begin{choices}
+  \item  00FBH
+  \item  FFFBH
+  \item  1F7CH
+  \item  FF7CH
+\end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+一个C语言程序在32位机上运行，程序中定义了三个变量a、b、c，其中a为short型，b为int型，c为unsigned int型。当a=$-$64，b=32时，执行赋值语句c=a+b后，a、b、c的机器数分别\pp 
+
+\begin{choices}
+  \item  a=FF40H, b=00000020H, c=0000FFA0H
+  \item  a=FF40H, b=00000020H, c=FFFFFFA0H
+  \item  a=FFC0H, b=00000020H, c=0000FFE0H
+  \item  a=FFCOH, b=00000020H, c=FFFFFFE0H
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+假定变量i、f和d的数据类型分别为 int、float、double。已知i=16777217($2^{24}+1$)，f=2.34567e4， d=3.14e150，则下列结果为真的是\pp 
+
+\begin{choices}
+  \item  i==(int)(float)i
+  \item  f==(float)(int)f
+  \item  f==(float)(double)f
+  \item  (d+f)-d==f
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+变量 i、f、d 的数据类型分别是 int、float、double 类型。已知 i=1、f=0.8、d=0.2，则结果为“假” 的是\pp 
+
+\begin{choices}
+  \item  i==(int)(float)i
+  \item  i==(int)(float)(double)i
+  \item  f==(float)(double)f
+  \item  d==(double)(float)d
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+假定变量i、f的数据类型分别是int、float。已知i=54321，f=5.4321e3，则在一个32位机器中 执行下列表达式时，结果为“假”的是\pp 
+
+\begin{choices}
+  \item  i==(int)(float) i
+  \item  f==(float)(int) f
+  \item  i==(int)(double) i
+  \item  f==(float)(double) f
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+  假定在一个32位字长的计算机中运行如下类C程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.19.txt}
+若程序执行时将10个32位寄存器R1$\sim*$R10分别分配给变量us1、us2、s1、s2、m1、m2、n1$\sim*$n4。 请回答下列问题：
+
+(1) 执行上述程序段后，寄存器 R2、R4、R5、R6 的内容分别是什么？（用十六进制表示） 
+
+(2) 执行上述程序段后，n1、n2 的值分别是多少？（用十进制表示） 
+
+(3) 计算 m2 得到的进位标志 CF、零标志 ZF 分别是多少？ 
+
+(4) 计算机内部如何确定无符号数加/减法的进位标志 CF？有符号整数加/减法会影响 CF 吗？
+\end{question}
+\vfill\vfill
+
+% 20
+\begin{question}
+(2009)一个C语言程序在一台32位机器上运行。程序中定义了三个变量$x$、$y$、$z$，其中$x$和 $z$为int型，$y$为short型。当$x=127$、$y=-9$时，执行赋值语句$z=x+y$后，$x$、$y$、$z$的值分别 是\pp 
+
+\begin{choices}
+  \item  $x=0000007$FH, $y$=FFF9H, $z$=00000076H
+  \item  $x=0000007$FH, $y$=FFF9H, $z$=FFFF0076H
+  \item  $x=0000007$FH, $y$=FFF7H, $z$=FFFF0076H
+  \item  $x=0000007$FH, $y$=FFF7H, $z$=00000076H
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 21
+\begin{question}
+(2010)假定变量$i$、$f$和$d$的数据类型分别为int、float和double(int用补码表示，float和 double分别用IEEE 754单精度和双精度浮点数格式表示)，已知$i$=785、$f$=1.5678e3、$d$=1.5e100,若在32位机器中执行下列关系表达式，则结果为“真”的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  $i=(\mathrm{int})(\mathrm{float})\,i$ 
+  \item $f=(\mathrm{float})(\mathrm{int})\,f$ 
+  \item  $f=(\mathrm{float})(\mathrm{double})\,f$ 
+  \item $f=(d+f)-d$ 
+\end{choices}
+\begin{choices}
+  \item  仅 I 和 II
+  \item  仅 I 和 III
+  \item  仅 II 和 III
+  \item  III 和 IV
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+(2012)假定编译器规定 int 和 short 类型长度分别为 32 位和 16 位，执行下列 C 语言语句：
+\VerbatimInput[fontsize=\small]{codes/code2.4.22.txt}
+得到y的机器数为\pp
+\begin{choices}
+  \item  0000 7FFAH
+  \item  0000 FFFAH
+  \item  FFFF 7FFAH
+  \item  FFFF FFFAH
+\end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+(2016)有如下C语言程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.23.txt}
+执行上述两条语句后，usi 的值为\pp
+\begin{choices}
+  \item  $-32767$
+  \item  32767
+  \item  32768
+  \item  32769
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+(2019)考虑以下C语言代码，执行程序段后，si的值是\pp 
+\VerbatimInput[fontsize=\small]{codes/code2.4.24.txt}
+\begin{choices}
+  \item  $-1$
+  \item  $-32767$
+  \item  $-32768$
+  \item $-65535$
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 25
+\begin{question}
+  (2011)假定在一个8位字长的计算机中运行如下类C程序段:
+\VerbatimInput[fontsize=\small]{codes/code2.4.25.txt}
+若编译器将8个8位寄存器R1$\sim* $R8分别分配给变量$x$、$y$、$m$、$n$、$z1$、$z2$、$k1$和$k2$。请回答下列问题：（提示：带符号整数用补码表示）
+
+(1) 执行上述程序段后，寄存器R1、R5和R6的内容分别是什么？（用十六进制表示） 
+
+(2) 执行上述程序段后，变量$m$和$k1$的值分别是多少？（用十进制表示） 
+
+(3) 上述程序段涉及带符号整数加/减、无符号整数加/减运算，这四种运算能否利用同一个加法 器辅助电路实现？简述理由。 
+
+(4) 计算机内部如何判断带符号整数加/减运算的结果是否发生溢出？上述程序段中，哪些带符 号整数运算语句的执行结果会发生溢出？
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+  (2017)已知$f(n)=\displaystyle\sum_{i=0}^{n}2^{i}=2^{n+1}-1=\overbrace{11\cdots1}^{n+1\text{位}}$B，计算$f(n)$的C语言函数f1如下:
+\VerbatimInput[fontsize=\small]{codes/code2.4.26.txt}
+将f1中的int都改为float，可得到计算$f(n)$的另一个函数f2。假设unsigned和int型数据都占32位，float采用IEEE 754单精度标准。请回答下列问题：
+
+(1)当$n=0$时, f1会出现死循环, 为什么? 若将f1中的变量$i$和$n$都定义为int型, 则f1是否还会出现死循环? 为什么?
+
+(2) f1(23) 和 f2(23) 的返回值是否相等？机器数各是什么（用十六进制表示）？ 
+
+(3) f1(24) 和 f2(24) 的返回值分别为33 554 431 和33 554 432.0，为什么不相等？ 
+
+(4) $f(31)=2^{32}-1$，而f1(31)的返回值却为$-1$，为什么？若使f1(n)的返回值与$f(n)$相等，则 最大的n是多少？ 
+
+(5) f2(127) 的机器数为7F80 0000H，对应的值是什么？若使f2($n$)的结果不溢出，则最大的n是 多少？若使f2($n$)的结果精确（无舍入），则最大的$n$是多少？
+\end{question}
+\vfill
+
+\newpage

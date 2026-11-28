@@ -1,0 +1,631 @@
+\chapter{总线和输入/输出系统}
+
+\section{总线}
+% 1
+\begin{question}[index=1]
+下列选项中，不会在总线上传输的是\pp 
+
+\begin{choices}
+  \item  数据信息
+  \item  地址信息
+  \item  控制信息
+  \item  系统信息
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+在计算机中使用总线固然有优点，但也存在缺点，包括\pp 
+
+\begin{choices}
+  \item  不能同时传送数据信息和控制信息
+  \item  不能同时传送地址信息和数据信息
+  \item  不能同时传送地址信息和控制信息
+  \item  不能同时在总线中传送两种信息源的信息
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+挂在总线上的多个部件\pp 
+
+\begin{choices}
+  \item  可以同时向总线发送数据，且多个部件可以同时从总线接收数据
+  \item  只能分时向总线发送数据，且多个部件可以同时从总线接收数据
+  \item  可以同时向总线发送数据，但各个部件只能分时从总线接收数据
+  \item  只能分时向总线发送数据，且各个部件只能分时从总线接收数据
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}
+下列关于同步总线的叙述，错误的是\pp 
+
+\begin{choices}
+  \item  同步总线一般采用应答方式进行通信
+  \item  同步总线的公共时钟一般取决于最慢的部件
+  \item  同步总线一般用作CPU内部总线、处理器总线等
+  \item  同步总线一般用在存取速度一致的部件之间
+\end{choices}
+\end{question}
+\vfill
+
+
+% 5
+\begin{question}
+下列关于系统总线中的地址线的说法，正确的是\pp 
+
+\begin{choices}
+  \item  地址总线的位数与机器字长有关
+  \item  地址总线的位数与存储字长有关
+  \item  地址总线的功能是用于传输内存和I/O设备接口电路的地址
+  \item  地址总线的功能是用于选择外存和I/O设备接口电路的地址
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+下列信号中，可以在系统总线中的控制总线上传输的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  存储器和 I/O 设备的地址信息 
+  \item  存储器和 I/O 设备的时序信号、控制信号 
+  \item  存储器和 I/O 设备响应信号 
+  \item  存储器中存放的数据 
+\end{choices}
+\begin{choices}
+  \item  I, IV
+  \item  II, III
+  \item  I, II, III
+  \item  II, III, IV
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下面关于总线的说法哪个正确\pp 
+
+\begin{choices}
+  \item  并行总线的速度大于串行总线
+  \item  异步总线速度大于同步
+  \item  单总线速度大于双总线
+  \item  以上说法均错误
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+总线中，有些信息是单向传输的，有些信息是双向传输的，下列说法中，正确的是\pp 
+
+\begin{choices}
+  \item  数据信息是单向传输的，由内存或者外设传送至CPU
+  \item  地址信息是单向传输的，由CPU发送至内存或者外设
+  \item  控制信息是双向传输的，由CPU发送至内存或者外设，也可反向
+  \item  状态信息是双向传输的，由CPU发送至内存或者外设，也可反向
+\end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+下列关于总线的叙述中，正确的有\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  CPU 通过指令的不同周期来识别总线传输过来的信息是地址还是数据 
+  \item  间接寻址第一次访存得到的数据经过系统总线的数据总线传送到CPU 
+  \item  在单总线结构中，访问I/O设备可以不使用I/O指令 
+  \item  在异步总线中，传送操作由设备控制器控制 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  I、IV
+  \item  II、III
+  \item  II、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+以下属于单总线特点的是\pp 
+
+\begin{choices}
+  \item  可以减少CPU和各部件的连线，易于增删设备
+  \item  传送速度快，大多数计算机都采用这种连接方式
+  \item  可以匹配访存速度不一的设备，使得计算机系统效率更高
+  \item  是从多总线优化发展而来的
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+下列关于总线结构的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  在单总线结构中，CPU 使用访存指令去访问外设
+  \item  双总线结构需要增加通道等硬件设备
+  \item  三总线结构中三条总线可以同时使用，系统效率高
+  \item  在三总线结构中，可以使用DMA 方进行数据传输
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+在单机系统中采用的三总线结构是指哪三类总线? \pp 
+
+\begin{choices}
+  \item  数据总线、地址总线和控制总线
+  \item  主存总线、I/O 总线和 DMA 总线
+  \item  局部总线、系统总线和通信总线
+  \item  电缆式总线、主板式总线和背板式总线
+\end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+已知某支持突发（猝发）传输模式的同步总线的时钟频率为200MHz，宽度为32位，地址和数据线复用，每个时钟周期传输一个地址或数据，如果一次“存储器读”总线事务传输用的时间为25ns，则本次传输的有效数据位数是\pp 
+
+\begin{choices}
+  \item  32 位
+  \item  128 位
+  \item  160 位
+  \item  256 位
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+某总线在一个总线周期中并行传送8 个字节的数据，总线时钟频率是66MHz，每个总线周期等 于一个总线时钟周期，则总线的带宽为\pp 
+
+\begin{choices}
+  \item  528MB/s
+  \item  132MB/s
+  \item  264MB/s
+  \item  66MB/s
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+某总线共有64根数据和地址复用的信号线，总线时钟频率为33MHz。若总线上每个时钟周期 传送一次数据，则该总线的带宽是\pp 
+
+\begin{choices}
+  \item  2112MB/s
+  \item  264MB/s
+  \item  528MB/s
+  \item  1056MB/s
+\end{choices}
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+总线复用方式可以\pp 
+
+\begin{choices}
+  \item  更快地传递信息和数据
+  \item  同时传送多种信息，如同时传送地址和数据
+  \item  减少总线中信号线的数量
+  \item  增加总线的功能和可靠性
+\end{choices}
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+假设总线共有44根信号线，其中数据总线位数是16位，地址总线位数是8位，控制总线位数是20位，总线的工作频率为100MHz，那么总线宽度为和最大传输速率为\pp 
+
+\begin{choices}
+  \item  8bit, 200MB/s
+  \item  16bit, 250MB/s
+  \item  16bit, 200MB/s
+  \item  20bit, 250MB/s
+\end{choices}
+\end{question}
+\vfill
+
+% 18
+\begin{question}
+某计算机的总线时钟周期为40ns，系统总线能并行传输4字节数据，每个总线周期占用4个时 钟周期，则总线带宽是\pp 
+
+\begin{choices}
+  \item  100Mbps
+  \item  200Mbps
+  \item  400Mbps
+  \item  800Mbps
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 19
+\begin{question}
+影响总线带宽的因素有很多，其中不包括\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  总线宽度 
+  \item  总线频率 
+  \item  存储字长 
+  \item  数据传输方式 
+  \item  数据字长 
+\end{choices}
+\begin{choices}
+  \item  仅III
+  \item  III、V
+  \item  III、IV
+  \item  I、II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+下列关于USB、PCI 总线特性的表述中，正确的是\pp 
+
+\begin{choices}
+  \item  PCI 总线是与处理器相关的高速外围总线，系统中可以有多条
+  \item  USB 总线可通过级联方式连接多台外设，可同时传送多位数据
+  \item  PCI 总线和USB 总线都属于串行总线
+  \item  PCI 总线和USB 总线都支持即插即用
+\end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+下列各总线特性的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  USB 总线、PCI-E 总线、SATA 总线都属于串行总线
+  \item  PCI-E 总线是一种支持双向传输的局部总线
+  \item  AGP 总线属于并行总线，其传输速度比 PCI-E 总线快
+  \item  USB 总线是一种支持热插拔的高速串行总线
+\end{choices}
+\end{question}
+\vfill
+
+% 22
+\begin{question}
+下列总线中，属于串行总线的是\pp 
+
+\begin{choices}
+  \item  PCI 总线和 ISA 总线
+  \item  PCI 总线和 PCI-E 总线
+  \item  USB 总线和 ISA 总线
+  \item  USB 总线和 PCI-E 总线
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 23
+\begin{question}
+下列关于PCI 总线特性的表述中不正确的是\pp 
+
+\begin{choices}
+  \item  系统中可以有多条 PCI 总线
+  \item  能实现即插即用
+  \item  PCI 总线能够同时传送多位数据
+  \item  PCI 总线是与处理器相关的高速外围总线
+\end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+“总线忙”信号由\pp 建立
+
+\begin{choices}
+  \item  获得总线控制权的设备
+  \item  发出“总线请求”的设备
+  \item  总线控制器
+  \item  CPU
+\end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+在总线上的从设备是指\pp 
+
+\begin{choices}
+  \item  发送数据的设备
+  \item  总线操作的发起者
+  \item  接收数据的设备
+  \item  总线操作的对象
+\end{choices}
+\end{question}
+\vfill
+
+% 26
+\begin{question}
+下列关于异步定时（通信）方式的叙述，错误的是\pp 
+
+\begin{choices}
+  \item 异步通信方式只采用“握手”信号
+  \item 在异步通信方式中，一个总线传输周期的过程是先传送地址，再传送数据
+  \item 在各种异步通信方式中，全互锁方式速度最慢
+  \item 异步通信的速度比同步通信方式具有更高的传输速率
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 27
+\begin{question}
+在不同速度的设备之间传送数据，\pp 
+
+\begin{choices}
+  \item  必须采用同步控制方式
+  \item  必须采用异步控制方式
+  \item  可以选用同步方式，也可选用异步方式
+  \item  必须采用应答方式
+\end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+在下列选项中，最适合采用异步传输方式的是\pp 
+
+\begin{choices}
+  \item  I/O接口与打印机之间传输数据
+  \item  CPU 与内存之间传输数据
+  \item  CPU 和总线之间传输数据
+  \item  CPU 内部的各部件之间传输数据
+\end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+某存储器总线使用同步通信方式，处理器时钟频率为100MHz，每个总线事务以突发（猝发）方 式传输16个字（每字2B），用来支持块长为16个字的Cache行读/写。对于读操作，需要花费 1 个时钟周期接收地址、3 个时钟周期等待存储器准备数据、16 个时钟周期用于传输16 个字。 若全部访问都是读操作，那么此存储器的数据传输速率为\pp 
+
+\begin{choices}
+  \item  160Mb/s
+  \item  200Mb/s
+  \item  800Mb/s
+  \item  1280Mb/s
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}
+  假设同步总线和异步总线的宽度都是32位, 同步总线的时钟频率为20MHz, 总线传输一次数据需要一个总线时钟周期; 异步总线每次握手需要40ns。存储器准备一个数据的时间为200ns。请分别计算从该存储器中读出一个字时两种总线的数据传输率
+\end{question}
+\vfill
+
+% 31
+\begin{question}
+  假设内存和磁盘存储器之间用同步总线连接，该总线有如下特性：支持突发传送方式，每次突发传送可传输4字块或8字块数据（字长32位）。总线时钟频率为100MHz，总线宽度为32位，每个时钟周期可传送32位数据。向主存发送一个地址需要花费1个时钟周期，每个总线事务之间有2个空闲时钟周期，若访问主存时最初一个字的存取时间为100ns，随后每存取一个字的时间是10ns，磁盘的数据传输率为5MB/s，则在4字块和8字块两种传输方式下，该总线上分别最多有多少个磁盘同时进行传输？
+\end{question}
+\vfill
+\newpage
+
+% 32
+\begin{question}
+(2010)下列选项中的英文缩写均为总线标准的是\pp 
+
+\begin{choices}
+  \item  PCI、CRT、USB、EISA
+  \item  ISA、CPI、VESA、EISA
+  \item  ISA、SCSI、RAM、MIPS
+  \item  ISA、EISA、PCI、PCI-Express
+\end{choices}
+\end{question}
+\vfill
+
+% 33
+\begin{question}
+(2011)在系统总线的数据线上，不可能传输的是\pp 
+
+\begin{choices}
+  \item  指令
+  \item  操作数
+  \item  握手（应答）信号
+  \item  中断型号
+\end{choices}
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+(2012)某同步总线的时钟频率为100MHz，宽度为32位，地址/数据线复用，每传输一个地址或数据占用一个时钟周期。若该总线支持突发（猝发）传输方式，则一次“主存写”总线事务传输128位数据所需要的时间至少是\pp 
+
+\begin{choices}
+  \item  20ns
+  \item  40ns
+  \item  50ns
+  \item  80ns
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+(2012)下列关于USB总线特性的描述中，错误的是\pp 
+
+\begin{choices}
+  \item  可实现外设的即插即用和热拔插
+  \item  可通过级联方式连接多台外设
+  \item  是一种通信总线，连接不同外设
+  \item  同时可传输2位数据，数据传输率高
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 36
+\begin{question}
+(2012)下列选项中，在I/O总线的数据线上传输的信息包括\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  I/O 接口中的命令字 
+  \item  I/O 接口中的状态字 
+  \item  中断类型号 
+\end{choices}
+\begin{choices}
+  \item  仅 I、II
+  \item  仅 I、III
+  \item  仅 II、III
+  \item  I、II、III
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+(2013)下列选项中，用于设备和设备控制器（I/O接口）之间互连的接口标准是\pp 
+
+\begin{choices}
+  \item  PCI
+  \item  USB
+  \item  AGP
+  \item  PCI-Express
+\end{choices}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+(2014)某同步总线采用数据线和地址线复用方式，其中地址/数据线有32根，总线时钟频率为 66MHz，每个时钟周期传送两次数据(上升沿和下降沿各传送一次数据)，该总线的最大数据传 输率(总线带宽)是\pp 
+
+\begin{choices}
+  \item  132 MB/s
+  \item  264 MB/s
+  \item  528 MB/s
+  \item  1056 MB/s
+\end{choices}
+\end{question}
+\vfill
+
+% 39
+\begin{question}
+(2014)一次总线事务中，主设备只需给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为\pp 
+
+\begin{choices}
+  \item  并行传输
+  \item  串行传输
+  \item  突发传输
+  \item  同步传输
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 40
+\begin{question}
+(2015)下列有关总线定时的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item 异步通信方式中，全互锁协议的速度最慢
+  \item 异步通信方式中，非互锁协议的可靠性最差
+  \item 同步通信方式中，同步时钟信号可由各设备提供
+  \item 半同步通信方式中，握手信号的采样由同步时钟控制
+\end{choices}
+\end{question}
+\vfill
+
+% 41
+\begin{question}
+(2016)下列关于总线设计的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  并行总线传输比串行总线传输速度快
+  \item  采用信号线复用技术可减少信号线数量
+  \item  采用突发传输方式可提高总线数据传输率
+  \item  采用分离事务通信方式可提高总线利用率
+\end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+(2017)下列关于多总线结构的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  靠近CPU的总线速度较快
+  \item  存储器总线可支持突发传送方式
+  \item  总线之间须通过桥接器相连
+  \item  PCI-Express×16采用并行传输方式
+\end{choices}
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+(2018)下列选项中，可提高同步总线数据传输率的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  增加总线宽度 
+  \item  支持突发传输 
+  \item  提高总线工作频率 
+  \item  采用地址/数据线复用 
+\end{choices}
+\begin{choices}
+  \item  仅I、II
+  \item  仅I、II、III
+  \item  仅III、IV
+  \item  I、II、III 和IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 44
+\begin{question}
+(2019)假定一台计算机采用3 通道存储器总线，配套的内存条型号为DDR-1333，即内存条 所接插的存储器总线的工作频率为1333MHz、总线宽度为64位，则存储器总线的总带宽大约 是\pp 
+
+\begin{choices}
+  \item  10.66 GB/s
+  \item  32 GB/s
+  \item  64 GB/s
+  \item  96 GB/s
+\end{choices}
+\end{question}
+\vfill
+
+% 45
+\begin{question}
+(2020)QPI 总线是一种点对点全双工同步串行总线，总线上的设备可同时接收和发送信息，每 个方向可同时传输20位信息（16位数据+4位校验位），每个QPI数据包有80位信息，分2 个时钟周期传送，每个时钟周期传递2次，因此QPI总线带宽为：每秒传送次数×2B×2。若 QPI时钟频率为2.4GHz，则总线带宽为\pp 
+
+\begin{choices}
+  \item  4.8GB/s
+  \item  9.6GB/s
+  \item  19.2GB/s
+  \item  38.4GB/s
+\end{choices}
+\end{question}
+\vfill
+
+% 46
+\begin{question}
+(2021)下列关于总线的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  总线是在两个或多个部件之间进行数据交换的传输介质
+  \item  同步总线由时钟信号定时，时钟频率不一定等于工作频率
+  \item  异步总线由握手信号定时，一次握手过程完成一位数据交换
+  \item  突发(Burst)传送总线事务可以在总线上连续传送多个数据
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

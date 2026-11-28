@@ -1,0 +1,4 @@
+typedef struct {                   // MAX_SIZE为已定义常量
+    int SqBiTNode[MAX_SIZE];       // 保持二叉树结点值的数组
+    int ElemNum;                   // 实际占用的数组元素个数
+} SqBiTree;

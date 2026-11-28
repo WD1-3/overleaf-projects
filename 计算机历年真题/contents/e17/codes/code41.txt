@@ -1,0 +1,4 @@
+typedef struct node {
+    char data[10];
+    struct node *left, *right;
+} BTree;

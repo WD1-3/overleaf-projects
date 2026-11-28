@@ -1,0 +1,197 @@
+\section{指令执行过程}
+
+% 1
+\begin{question}[index=1]
+下列有关指令周期的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  指令周期的第一个阶段一定是取指令阶段
+  \item  乘法指令和加法指令的指令周期总是一样长
+  \item  一个指令周期由若干个机器周期或时钟周期组成
+  \item  单周期 CPU 中的指令周期就是一个时钟周期
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+若某条指令的处理时间分为取指令周期、执行周期和中断周期。获取该条指令需要3μ s，执行 该指令需要7μs，在该指令结束时，CPU处于开中断状态、且中断源的中断请求信号已到达，若 关中断、保存断点、中断服务程序入口地址送PC共需3μs，中断服务程序的执行时间为100μs。 则该指令的处理时间是\pp 
+
+\begin{choices}
+  \item  7μs
+  \item  10μs
+  \item  13μs
+  \item  113μs
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+某 CPU 指令系统共有 5 条不同指令, 执行的步骤数目分别是 4、10、6、7、8。取指令需要 3 个步骤, 每一个步骤需要消耗一个时钟周期。现在使所有指令的处理时间相等, 则指令处理周期是 \pp  个 CPU 时钟周期
+
+\begin{choices}
+  \item  7
+  \item  10
+  \item  11
+  \item  13
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+下列关于机器字长、存储字长和指令字长的说法中，正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  为了方便硬件设计，指令字长通常是机器字长的整数倍 
+  \item  为了方便硬件设计，指令字长通常等于存储字长 
+  \item  若指令字长与机器字长相等，则取指周期等于机器周期 
+  \item  若指令字长与存储字长相等，则取指周期等于机器周期 
+\end{choices}
+\begin{choices}
+  \item  只有 I
+  \item  只有 IV
+  \item  I、III
+  \item  II、IV
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}
+下列选项中，与CPU主时钟的周期相同的是\pp 
+
+\begin{choices}
+  \item  CPU 周期
+  \item  机器周期
+  \item  节拍周期
+  \item  节拍脉冲
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+指令周期是指\pp 
+
+\begin{choices}
+  \item  CPU 从主存取出一条指令的时间
+  \item  CPU 执行一条指令的时间
+  \item  CPU 从主存取出一条指令加上 CPU 执行这条指令的时间
+  \item  时钟周期时间
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+下列说法中，合理的是\pp 
+
+\begin{choices}
+  \item  执行各条指令的机器周期数相同，各机器周期的长度相同
+  \item  执行各条指令的机器周期数相同，各机器周期的长度可变
+  \item  执行各条指令的机器周期数可变，各机器周期的长度相同
+  \item  执行各条指令的机器周期数可变，各机器周期的长度可变
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+在冯·诺依曼计算机中，CPU区分从存储器中取出的是指令还是数据的方法是\pp 
+
+\begin{choices}
+  \item  指令和数据所在的存储单元地址不同
+  \item  访问指令和访问数据所处的指令执行阶段不同
+  \item  访问指令和访问数据的寻址方式不同
+  \item  指令和数据表示方式不同
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+数值数据和逻辑数据在形式上没有任何差别，计算机区别数值数据和逻辑数据的主要方法是\pp 
+
+\begin{choices}
+  \item 将数值数据和逻辑数据分开存放在不同的寄存器中
+  \item 在数据中用专门的标识位指出是数值数据还是逻辑数据
+  \item 用不同的指令操作码来区分本指令处理的是哪种数据
+  \item 用不同的时间段来区分当时处理的是哪种数据
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+下列有关CPU时钟信号的叙述中，正确的是\pp 
+
+\begin{choices}
+  \item  计算机系统中所有时钟的时钟周期都是一样的
+  \item  时钟周期总是等于最复杂的指令所需要的执行时间
+  \item  处理器总是每来一个时钟信号就开始执行一条新的指令
+  \item  每个时钟周期称为一个节拍，机器的主频就是时钟周期的倒数
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+以下关于单周期计算机描述正确的是\pp 
+
+\begin{choices}
+  \item  每条指令只需要一个时钟周期，因此效率较高
+  \item  其数据和指令都可以存放在同一个存储器中
+  \item  其时钟周期长度取决于执行时间最短的指令的时长
+  \item  其时钟周期长度取决于执行时间最长的指令的时长
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 12
+\begin{question}
+  假定某 CPU 的时钟频率是 100MHz。它有 1 条字符串传送指令，该指令每次连续传送 100 个字符。假定该指令的取指与译码需要 10 个 CPU 时钟周期。在执行阶段，每传送 1 个字符需要 6 个 CPU 时钟周期。计算:
+
+(1) 该指令的处理周期是多少?
+
+(2) 当1个外部中断发生, CPU在每条指令处理完毕才响应(检查中断)也就是在中断发生与CPU响应之间存在一段时间,或叫做延迟时间。该指令导致的最大的中断延迟是多少?
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+(2011)假定不采用 Cache 和指令预取技术，且机器处于“开中断”状态，则在下列有关指令执行的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item 每个指令周期中CPU都至少访问内存一次
+  \item 每个指令周期一定大于或等于一个CPU时钟周期
+  \item 空操作指令的指令周期中任何寄存器的内容都不会被改变
+  \item 当前程序在每条指令执行结束时都可能被外部中断打断
+\end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+(2019)某指令功能为R[r2]←R[r1]+M[R[r0]]，其两个源操作数分别采用寄存器、寄存器间接寻址方式。对于下列给定部件，该指令在取数及执行过程中需要用到的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  通用寄存器组 (GPRs) 
+  \item  算术逻辑单元 (ALU) 
+  \item  存储器 (Memory) 
+  \item  指令译码器 (ID) 
+\end{choices}
+\begin{choices}
+  \item  仅 I、II
+  \item  仅 I、II、III
+  \item  仅 II、III、IV
+  \item  仅 I、III、IV
+\end{choices}
+\end{question}
+\vfill
+
+\newpage

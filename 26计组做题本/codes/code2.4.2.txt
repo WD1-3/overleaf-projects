@@ -1,0 +1,2 @@
+unsigned short usi = 62080;
+short si = usi;

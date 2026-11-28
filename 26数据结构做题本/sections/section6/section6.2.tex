@@ -1,0 +1,616 @@
+\section{二叉搜索树、平衡二叉树}
+
+% 1
+\begin{question}[index=1]
+  下列说法中正确的是\pp
+
+  \begin{choices}
+    \item 任何一棵含$n$个结点的二叉查找树，可以通过O($n$)次旋转，转变为另一棵含$n$个结点的二叉查找树
+    \item 满足任一分支结点的值都小于其右孩子的值，大于其左孩子的值的二叉树就是二叉查找树
+    \item 假设在一颗BST中查找一个关键字$k$，查找结束于一个叶结点，设$A$集合为查找路径左侧关键字的集合；$B$是查找路径上的集合；$C$是查找路径右侧关键字的集合。则$∀a∈A,b∈B,c∈C$,满足$a \leq b \leq c$。
+    \item 一个序列仅能构成一种AVL树
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+  二叉排序树中，按遍历二叉排序树得到的序列是一个有序序列\pp
+
+  \begin{choices}
+    \item 先序
+    \item 中序
+    \item 后序
+    \item 层次
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   一棵具有$N$个结点的二叉排序树，查找某个关键字的结点时，最多进行次比较，最少进行\pp 次比较，理想状态下查找叶子结点最多需要比较\pp 次
+
+  \begin{choices}
+    \item  $\lfloor log_{2}(N+1)\rfloor$
+    \item  1
+    \item  $N$
+    \item  $\lceil \log_{2}(N+1)\rceil$
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   二叉排序树中最大的结点\pp
+
+  \begin{choices}
+    \item  没有左孩子
+    \item  没有右孩子
+    \item  既有左孩子，又有右孩子
+    \item  没有左孩子，也没有右孩子
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+   对于二叉排序树，下面的说法中正确的是\pp
+
+  \begin{choices}
+    \item  对二叉排序树进行先序遍历可得到有序序列
+    \item  用逐点插入法构造二叉排序树，若先后插入的关键字有序，二叉排序树的深度最大
+    \item  在二叉排序树中进行查找，关键字的比较次数不超过结点数的1/2
+    \item  二叉排序树是动态树表，查找失败时插入新结点，会引起树的重新分裂和组合
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   完全二叉排序树的平均查找时间复杂度为\pp
+
+  \begin{choices}
+    \item  O$(\log_2 n)$
+    \item  O$(n)$
+    \item  O(1)
+    \item  O$(n^2)$
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   若想查找63，哪个最有可能是在二叉排序树上进行的查找\pp
+
+  \begin{choices}
+    \item  2, 25, 101, 39, 80, 70, 59, 63
+    \item  39, 101, 25, 80, 70, 59, 63
+    \item  101, 70, 2, 39, 25, 59, 80, 63
+    \item  59, 2, 80, 70, 39, 25, 63
+  \end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+   在关键字随机分布的情况下，用二叉排序树方法进行查找，下列方法中与其平均查找长度数量级相当的是\pp
+
+  \begin{choices}
+    \item  顺序查找
+    \item  折半查找
+    \item  分块查找
+    \item  均不正确
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+   如果按照下列序列构造二叉排序树，选项与其他3个序列构造的结果不同\pp
+
+  \begin{choices}
+    \item  (98, 83, 90, 61, 120, 115, 130)
+    \item  (98, 120, 115, 130, 83, 61, 90)
+    \item  (98, 61, 83, 90, 120, 115, 130)
+    \item  (98, 83, 61, 90, 120, 130, 115)
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   按照序列（45, 23, 16, 33, 70, 72, 94, 58, 25, 47）构造一颗二叉排序树，在这棵树中查找47需要比较次\pp
+
+  \begin{choices}
+    \item  3
+    \item  4
+    \item  5
+    \item  6
+  \end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+     对图7.22所示的二叉排序树进行遍历(层次遍历,先序遍历,中序遍历或者后序遍历),不能生成以下哪个序列\pp
+
+  \begin{choices}
+    \item  (5,2,9,3,7,11)
+    \item  (2,3,5,7,9,11)
+    \item  (5,2,3,9,7,11)
+    \item  (3,2,5,7,9,11)
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p6.2.11.png}
+    }
+
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+   分别按照下列序列构造二叉排序树，不能得到如图7.22所示的二叉排序树的选项是\pp
+
+  \begin{choices}
+    \item  5, 7, 9, 11, 2, 3
+    \item  5, 2, 3, 9, 11, 7
+    \item  5, 2, 9, 7, 11, 3
+    \item  5, 9, 7, 11, 2, 3
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+   如11题所示的二叉排序树，查找成功时的平均查找长度为，查找失败时的平均查找长度为\pp
+
+  \begin{choices}
+    \item  3, 6
+    \item  13/6, 20/7
+    \item  7/3, 20/7
+    \item  3, 10/3
+  \end{choices}
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+   如11题所示的二叉排序树，删除关键字为5的结点后，根结点的右孩子结点为\pp
+
+  \begin{choices}
+    \item  3
+    \item  7
+    \item  9
+    \item  11
+  \end{choices}
+\end{question}
+\vfill
+
+% 15
+\begin{question}
+   对相同的$n$个整数构成的二叉排序树和小根堆，下面哪个说法是不正确的\pp
+
+  \begin{choices}
+    \item  二叉排序树高度大于等于小根堆高度
+    \item  对该二叉排序树进行中序遍历可得到从小到大的序列
+    \item  从小根堆根结点到其任何叶结点的路径上的结点值构成从小到大的序列
+    \item  对该小根堆进行按层次（level order）遍历可得到从小到大的序列
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 16
+\begin{question}
+   对二叉排序树的中序遍历过程实际上是将树的结点进行一系列堆栈操作的过程。如果分别用 $S(e)$ 和 $X(e)$ 代表 $e$ 入栈和栈顶 $e$ 出栈操作，如图7.23-(a) 所示的二叉树的中序遍历过程可以用堆栈操作序列表示：$S(1)$、$S(2)$、$X(2)$、$S(3)$、$X(3)$、$X(1)$。
+
+(1) 请写出图7.23-(b) 中二叉树的中序遍历堆栈操作序列；
+
+(2) 请说明求解以下问题的思路：根据二叉树的中序遍历堆栈操作序列，求任何一个结点 $i$ 的左子树结点总数。例如，左图中，结点1和结点2的左子树结点总数分别为2和0
+
+\begin{center}
+    \includegraphics[width=0.5\textwidth]{sections/pics/P6.2.16.png}
+\end{center}
+
+\end{question}
+\vfill\vfill\vfill\vfill
+
+% 17
+\begin{question}
+  下列二又树中，不满足平衡二叉树的定义是\pp
+  \begin{center}
+    \includegraphics[width=0.8\textwidth]{sections/pics/P6.2.17.png}
+\end{center}
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}
+   若平衡二叉树（AVL树）的结点数是21，则该树的高度至多是多少?（只有一个根结点的树高度为0）\pp
+
+  \begin{choices}
+    \item  4
+    \item  5
+    \item  6
+    \item  7
+  \end{choices}
+\end{question}
+\vfill
+
+% 19
+\begin{question}
+   在具有12个结点的平衡二叉树（AVL树）中，查找一个关键字最多需要次比较\pp
+
+  \begin{choices}
+    \item  3
+    \item  4
+    \item  5
+    \item  6
+  \end{choices}
+\end{question}
+\vfill
+
+% 20
+\begin{question}
+   在AVL树中，可能会发生两次旋转调整\pp
+
+  \begin{choices}
+    \item  添加、删除结点操作
+    \item  仅删除结点操作
+    \item  仅添加结点操作
+    \item  添加、删除结点都不
+  \end{choices}
+\end{question}
+\vfill
+
+% 21
+\begin{question}
+   将1、2、3、4、5、6顺序插入初始为空的平衡二叉树（AVL树）中，当完成这6个元素的插入后，该AVL树共有层（结点的层数）\pp
+
+  \begin{choices}
+    \item  2
+    \item  3
+    \item  4
+    \item  5
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 22
+\begin{question}
+   将关键字1,2,3，…，2016插入初始为空的平衡二叉树中，假设只有一个根结点的二叉树高度为0，那么最终二叉树的高度为\pp
+
+  \begin{choices}
+    \item  7
+    \item  8
+    \item  9
+    \item  10
+  \end{choices}
+\end{question}
+\vfill
+
+% 23
+\begin{question}
+   将数字序列{40,54,75,96,63,69,30}插入AVL树中，下列说法错误的是\pp
+
+  \begin{choices}
+    \item  该树是完全二叉树
+    \item  63为根结点
+    \item  30为叶结点
+    \item  54和69是兄弟结点
+  \end{choices}
+\end{question}
+\vfill
+
+% 24
+\begin{question}
+   对具有15个结点的平衡二叉树进行查找关键字32的操作，则依次比较的关键字可能是下面选项中的\pp
+
+  \begin{choices}
+    \item  36, 45
+    \item  34, 38, 22
+    \item  49, 11, 39, 32
+    \item  56, 30, 55, 41, 23, 32
+  \end{choices}
+\end{question}
+\vfill
+
+% 25
+\begin{question}
+   在AVL树中插入一个结点后造成了不平衡，设最低的不平衡结点为$A$，已知$A$的左孩子平衡因子为0，右孩子平衡因子为1，则应作型调整使其平衡\pp
+
+  \begin{choices}
+    \item  LL
+    \item  LR
+    \item  RL
+    \item  RR
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 26
+\begin{question}
+   一棵深度为$m$的平衡二叉树，其每个结点的平衡因子均为0，则该树的结点数是\pp
+
+  \begin{choices}
+    \item  $2^m$
+    \item  $2^m-1$
+    \item  $2^{m-1}$
+    \item  无法确定
+  \end{choices}
+\end{question}
+\vfill
+
+% 27
+\begin{question}
+   设输入序列为{20, 15, 35, 16, 17}，构造一棵平衡二叉树，当在树中插入值17时发生不平衡，则应进行的平衡旋转是\pp
+
+  \begin{choices}
+    \item  LL
+    \item  RR
+    \item  LR
+    \item  RL
+  \end{choices}
+\end{question}
+\vfill
+
+% 28
+\begin{question}
+   具有6层结点的平衡二叉树(AVL)中至少有\pp 个结点，至多有\pp 个结点
+
+  \begin{choices}
+    \item  20, 63
+    \item  18, 31
+    \item  33, 64
+    \item  33, 32
+  \end{choices}
+\end{question}
+\vfill
+
+% 29
+\begin{question}
+\textfigure[text-width=0.6\textwidth ,fig-pos=right-top]{
+     已知平衡二叉排序树（简称平衡二叉树）如右图所示，若插入关键字3后得到一棵新的平衡二叉树，则在新平衡二叉树中，关键字4所在结点的左右孩子结点保存的关键字分别是\pp
+
+  \begin{choices}
+    \item  3，6
+    \item  6，7
+    \item  3，7
+    \item  6，3
+  \end{choices}
+    }{
+    \includegraphics[width=0.4\textwidth]{sections/pics/p6.2.29.png}
+    }
+
+\end{question}
+\vfill
+\newpage
+
+% 30
+\begin{question}
+   给定两个串$a=a_0a_1\cdots a_p$和$b=b_0b_1\cdots b_q$,每个$a_i,b_j$都是 0或 l,$a$和$b$是严格按照字典序比较大小的。如果满足下列条件中的任意一条(或关系),则可以判定$a<b:$
+
+$\textcircled{1}p<q;$
+
+$\textcircled{2}\text{当}\exists0\leqslant j\leqslant\min(p,q)$,使得 $i=0,1,\cdots,j-1$,有$a_i=b_i$ 成立，且$a_j<b_j\circ$
+
+该规则等价于 C 语言的 strcmp() 的字符串比较规则。例如，10100 < 10110，10100 < 101000。
+
+现有一种树的数据结构如下图所示，该树存储了串 1011，10，011，100 和 0，当对任一关键字 $a=a_0a_1\cdots a_p$ 进行查找时，在深度 $i$ 的一个结点处，若 $a_i=0$，则走左侧；若 $a_i=1$，则走右侧。设 $S$ 是由不同串组成的集合，各个串的长度和为 $n$。回答下列问题：
+
+(1) 若该数据结构中每个结点都存储以该位置为结尾的元素串 (位串)，则此时从元素串的视角，它是否符合二叉查找树的定义？请说明具体的理由。
+
+(2) 试说明该数据结构如何查找出一个关键字的，并给出能实现查找功能的数据结构的结点定义 TreeNode()。
+
+(3) 该数据结构能否实现对集合 $S$ 的排序功能？是则给出尽可能高效的排序方法，并给出该方法对应的时间复杂度，否则给出理由
+
+\begin{center}
+    \includegraphics[width=0.3\textwidth]{sections/pics/p6.2.30.png}
+\end{center}
+
+\end{question}
+\vfill
+\newpage
+
+% 31
+\begin{question}
+   按照下列要求回答问题:
+
+(1) 在将关键字 47, 36, 31, 12, 19, 4 插入一棵初始为空的红黑树中之后，画出每个结点插入后的情况。
+
+(2) 上题得到的红黑树中，依次删除关键字 4、12、19、31、36、47，画出每次删除后的结果。
+
+(3) 红黑树相比较于二叉排序树 (BST) 和平衡二叉树 (AVL) 有什么优点?
+\end{question}
+\vfill
+
+% 32
+\begin{question}
+   设计算法 SearchInsert,在一棵非空二叉排序树(按各元素的 key值建立)上查找元素值为$e$ 的结点，若该结点存在，返回其指针；若该结点不存在，则插入一个元素值为$e$ 的新结点，并返回新结点的指针
+    
+\VerbatimInput[fontsize=\small]{sections/codes/code6.2.32.txt}
+
+\end{question}
+\vfill
+\newpage
+
+% 33
+\begin{question}
+  (2011)对于下列关键字序列，不可能构成某二叉排序树中一条查找路径的序列是()。
+
+A. 95, 22, 91, 24, 94, 71
+
+B. 92, 20, 91, 34, 88, 35
+
+C. 21, 89, 77, 29, 36, 38
+
+D. 12, 25, 71, 68, 33, 34
+\end{question}
+\vfill
+
+% 34
+\begin{question}
+  (2013)在任意一棵非空二叉排序树$T1$中，删除某结点$v$之后形成二叉排序树$T2$，再将$v$插入$T2$形成二叉排序树$T3$。下列关于$T1$与$T3$的叙述中，正确的是()。
+
+\begin{choices}[label = \Roman*]
+  \item 若$v$是$T1$的叶结点，则$T1$与$T3$不同
+  \item 若$v$是$T1$的叶结点，则$T1$与$T3$相同
+  \item 若$v$不是$T1$的叶结点，则$T1$与$T3$不同
+  \item 若$v$不是$T1$的叶结点，则$T1$与$T3$相同
+\end{choices}
+
+\begin{choices}
+  \item  仅I、III
+  \item 仅I、IV
+  \item 仅II、III
+  \item  仅II、IV
+\end{choices}
+\end{question}
+\vfill
+
+% 35
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+    (2018)已知二叉排序树如右图所示，元素之间应满足的大小关系是\pp
+
+  \begin{choices}
+    \item  $X_{1} < X_{2} < X_{5}$
+    \item  $X_{1} < X_{4} < X_{5}$
+    \item  $X_{3} < X_{5} < X_{4}$
+    \item  $X_{4} < X_{3} < X_{5}$
+  \end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/p6.2.35.png}
+    }
+
+\end{question}
+\vfill
+
+% 36
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+   (2020)下列给定的关键字输入序列中，不能输出如右图所示的二叉排序树的是\pp
+
+  \begin{choices}
+    \item  4, 5, 2, 1, 3
+    \item  4, 5, 1, 2, 3
+    \item  4, 2, 5, 3, 1
+    \item  4, 2, 1, 3, 5
+  \end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/p6.2.36.png}
+    }
+\end{question}
+\vfill
+\newpage
+
+% 37
+\begin{question}
+  (2009)下图二叉排序树中，满足平衡二叉树定义的是\pp
+  \begin{center}
+    \includegraphics[width=0.7\textwidth]{sections/pics/p6.2.37.png}
+  \end{center}
+\end{question}
+\vfill
+
+% 38
+\begin{question}
+\textfigure[text-width=0.68\textwidth ,fig-pos=right-top]{
+   (2010)右图所示平衡二叉树中，插入关键字48后得到一棵新平衡二叉树。在新平衡二叉树中，关键字37所在结点的左、右子结点中保存的关键字分别是\pp
+
+  \begin{choices}
+    \item  13,48
+    \item  24,48
+    \item  24,53
+    \item  24,90
+  \end{choices}
+    }{
+    \includegraphics[width=0.3\textwidth]{sections/pics/p6.2.38.png}
+    }
+\end{question}
+\vfill
+
+
+% 39
+\begin{question}
+  (2012)若平衡二叉树的高度为6，且所有非叶结点的平衡因子均为1，则该平衡二叉树的结点总数为\pp
+
+  \begin{choices}
+    \item  12
+    \item  20
+    \item  32
+    \item  33
+  \end{choices}
+\end{question}
+\vfill
+
+% 40
+\begin{question}
+  (2013)若将关键字1, 2, 3, 4, 5, 6, 7依次插入初始为空的平衡二叉树T中，则T中平衡因子为0的分支结点的个数是\pp
+
+  \begin{choices}
+    \item  0
+    \item  1
+    \item  2
+    \item  3
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 41
+\begin{question}
+  (2015)现有一棵无重复关键字的平衡二叉树（AVL树），对其进行中序遍历可得到一个降序序列。下列关于该平衡二叉树的叙述中，正确的是\pp
+
+  \begin{choices}
+    \item  根结点的度一定为2
+    \item  树中最小元素一定是叶结点
+    \item  最后插入的元素一定是叶结点
+    \item  树中最大元素一定无左子树
+  \end{choices}
+\end{question}
+\vfill
+
+% 42
+\begin{question}
+  (2019)在任意一棵非空平衡二叉树（AVL树）$T1$中，删除某结点$v$之后形成平衡二叉树$T2$，再将$v$插入$T2$形成平衡二叉树$T3$。下列关于$T1$与$T3$的叙述中，正确的是\pp
+\begin{choices}[label = \Roman*]
+  \item 若$v$是 $T1$ 的叶结点，则 $T1$ 与 $T3$ 可能不相同
+  \item 若$v$不是$T1$的叶结点，则$T1$与$T3$一定不相同
+  \item 若 $v$ 不是 $T1$ 的叶结点，则 $T1$ 与 $T3$ 一定相同
+\end{choices}
+  \begin{choices}
+    \item 仅I
+    \item 仅II
+    \item 仅I、II
+    \item 仅I、II
+  \end{choices}
+\end{question}
+\vfill
+
+% 43
+\begin{question}
+\textfigure[text-width=0.78\textwidth ,fig-pos=right-top]{
+   (2021)给定平衡二叉树如右图所示，插入关键字23之后，根中的关键字是\pp
+
+  \begin{choices}
+    \item  16
+    \item  20
+    \item  23
+    \item  25
+  \end{choices}
+    }{
+    \includegraphics[width=0.2\textwidth]{sections/pics/p6.2.43.png}
+    }
+\end{question}
+\vfill
+
+\newpage

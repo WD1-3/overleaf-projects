@@ -1,0 +1,331 @@
+\section{参数估计}
+\subsection{A类}
+% 1
+\begin{question}[index=1,label=A\arabic*]
+   设 $X_{1}, X_{2}, \cdots, X_{n}$ 是来自下列总体 $X$ 的简单随机样本, 求各总体分布中参数的矩估计量:
+
+(1) $X \sim* 0 - 1(p)$;
+
+(2) $X \sim* P(\lambda)$;
+
+(3) $X \sim* U(a,2)$.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=A\arabic*]
+   设 $X_{1}, X_{2}, \cdots, X_{n}$ 是来自下列总体 $X$ 的简单随机样本, 求各总体分布中参数的极大似然估计量:
+
+( 1 ) $X \sim* 0 - 1 ( p ) $;  ( 2 ) $ X \sim* E ( \lambda )$ ;  ( 3 ) $ X \sim* U ( 1 , b ) $.
+\end{question}
+\vfill
+
+\newpage
+
+% 3
+\begin{question}[label=A\arabic*]
+   设 $X_{1}, X_{2}, \cdots, X_{n}$ 是来自下列总体 $X$ 的简单随机样本, 求各总体中未知参数 $\theta$ 的矩估计量和极大似然估计量, 并对所获得的样本值, 求参数 $\theta$ 的矩估计值和极大似然估计值:
+
+(1) $f(x;\theta)=\begin{cases}2^{-\theta}\theta x^{\theta-1},&0<x<2,\\0,&\text{其他}\end{cases} \theta>0;$ 
+
+(2) $f(x;\theta)=\frac{1}{2\theta}\mathrm{e}^{-\frac{|x|}{\theta}}$, $-\infty<x<+\infty$, $\theta>0$;
+
+(3) $f(x;\theta)=\begin{cases}\frac{1}{2-\theta},&\theta\leqslant x<2,\\0,&\text{其他}\end{cases} \theta<2;$
+
+\end{question}
+\vfill
+
+% 4
+\begin{question}[label=A\arabic*]
+   设总体 $X$ 服从参数为 $p$ 的几何分布, 具有概率分布律$P \{ X = k \} = ( 1 - p ) ^{k - 1} p ,  k = 1 , 2 , \cdots , X_{1}, X_{2}, \cdots, X_{n}$ 是来自该总体的一个样本, 给定的样本观测值为 $x_{1}, x_{2}, \cdots, x_{n}$, 求参数 $p$ 的极大似然估计值.
+\end{question}
+\vfill
+\newpage
+
+% 5
+\begin{question}[label=A\arabic*]
+   设总体 $X$ 具有如下概率分布律:
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$X$ & 0 & 1 & 2 \\
+$p$ & $\theta^2$ & $2\theta(1-\theta)$ & $(1-\theta)^2$
+\end{tblr}
+\end{center}
+其中 $0 < \theta < 1$. 从上述总体中抽取样本容量为 9 的简单随机样本, 观测值: $2, 0, 2, 1, 0, 0, 1, 2, 1$, 求参数 $\theta$ 的矩估计值和极大似然估计值.
+\end{question}
+\vfill
+
+% 6
+\begin{question}[label=A\arabic*]
+   设总体 $X$ 具有如下概率分布律:
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$X$ & 0 & 1 & 2 \\
+$p$ & $\theta$ & $\lambda$ & $1-\theta-\lambda$
+\end{tblr}
+\end{center}
+其中 $0<\theta<1,0<\lambda<1,0<\theta+\lambda<1$. 从上述总体中抽取样本容量为 9 的简单随机样本, 观察值: 2, 0, 2, 1, 0, 0, 1, 2, 1, 求参数 $\theta$ 和 $\lambda$ 的矩估计值和极大似然估计值.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}[label=A\arabic*]
+   设总体 $X$ 的密度函数为$f ( x ; \theta ) = \left\{ \begin{array}{ll} { \frac { x } { \theta } \mathrm { e } ^{- \frac { x ^ { 2} } { 2 \theta } } , } & { x > 0 , } \\{ 0 , } & { \text{其他} } \end{array} \right.$$\theta>0$ 未知, 记 $\mu_{2}=E(X^{2})$, $p=P\{X>1\}$. $X_{1}, X_{2}, \cdots$, $X_{n}$ 是来自该总体的简单随机样本, 求参数 $\theta$, $\mu_{2}$ 和 $p$ 的极大似然估计量.
+\end{question}
+\vfill
+
+% 8
+\begin{question}[label=A\arabic*]
+   设总体 $X$ 的均值为 $\mu$, 方差为 $\sigma^{2}$, $X_{1}, X_{2}, \cdots, X_{10}$ 为来自总体 $X$ 的简单随机样本, 问 $a$ 取何值时, $a \sum_{i=1}^{9}(X_{i+1}-X_{i})^{2}$ 是 $\sigma^{2}$ 的无偏估计量?
+\end{question}
+\vfill
+
+% 9
+\begin{question}[label=A\arabic*]
+   设总体 $X \sim* N(\mu, \sigma^2)$, $\mu, \sigma^2$ 未知, $X_1, X_2, X_3$ 是总体 $X$ 的简单随机样本, 用
+
+\begin{align*}
+\widehat { \mu } _ { 1 } &= \frac { 1 } { 2 } X _ { 1 } + \frac { 1 } { 4 } X _ { 2 } + \frac { 1 } { 4 } X _ { 3 } ,  \\
+\widehat { \mu } _ { 2 } &= 2 X _ { 1 } - 2 X _ { 2 } + X _ { 3 } ,  \\
+\widehat { \mu } _ { 3 } &= \frac { 1 } { 3 } X _ { 1 } + \frac { 1 } { 3 } X _ { 2 } + \frac { 1 } { 3 } X _ { 3 }
+\end{align*}
+估计参数 $\mu$, 它们都是无偏估计量吗? 如果是, 哪个更有效?
+\end{question}
+\vfill
+\newpage
+
+% 10
+\begin{question}[label=A\arabic*]
+   设 $\widehat{\theta}_{1}$ 和 $\widehat{\theta}_{2}$ 都是 $\theta$ 的无偏估计量, 且 $\widehat{\theta}_{1}$ 和 $\widehat{\theta}_{2}$ 相互独立. 已知 $D(\widehat{\theta}_{1})=\sigma_{1}^{2}, D(\widehat{\theta}_{2})=\sigma_{2}^{2}$, 引入 $\theta$ 的一个新的无偏估计量 $\widehat{\theta}_{3}=\alpha \widehat{\theta}_{1}+(1-\alpha) \widehat{\theta}_{2}$, 试确定常数 $\alpha$, 使 $D(\widehat{\theta}_{3})$ 达到最小.
+\end{question}
+\vfill
+
+% 11
+\begin{question}[label=A\arabic*]
+   某机器生产的螺杆直径 $X$（单位: mm）服从正态分布 $N(\mu, 0.3^2)$.
+
+(1) 从总体中抽取样本容量为 5 的样本, 测得直径: 22.3, 21.5, 21.8, 21.4, 22.1, 试在 95\% 的置信水平下求该机器所生产的螺杆平均直径 $\mu$ 的置信区间;
+
+(2) 若要使螺杆的平均直径 $\mu$ 的置信水平为 95\% 的置信区间长度不超过 0.2, 问样本容量 $n$ 至少应取多大?
+\end{question}
+\vfill
+
+% 12
+\begin{question}[label=A\arabic*]
+   某厂生产的灯泡寿命 $X$（单位：h）服从正态分布 $N(\mu,\sigma^{2})$，$\mu,\sigma^{2}$ 未知, 从已生产的一大批灯泡中采用无放回抽样方式抽取 15 只, 测得其寿命如下:
+
+4040 2990 2964 3245 3026 3633 3387 4136 3595 3194 3714 2831 3845 3410 3004
+
+(1) 求 $\mu$ 的置信水平为 95\% 的置信区间;
+
+(2) 求 $\mu$ 的置信水平为 95\% 的单侧置信下限.
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}[label=A\arabic*]
+   某医学研究所研发了一种新药, 对 9 个试验者进行为期半年的观察, 记录服用该药前后的甘油三酯水平的变化, 数据如下 (单位: mg/dL):
+\begin{center}
+\begin{tblr}{
+width=0.5\textwidth,
+colspec = {X[3]|X|X|X|X|X|X|X|X|X},
+hlines,
+vlines,
+}
+服药前&180&139&152&167&138&160&107&156&94 \\
+服药后&100&92&118&171&132&123&84&112&105
+\end{tblr}
+\end{center}
+假设服药前后甘油三酯水平差服从正态分布,在置信水平95\%下给出服药前后甘油三酯平均水平差的区间估计.
+\end{question}
+\vfill
+
+% 14
+\begin{question}[label=A\arabic*]
+   为比较甲、乙两种肥料对产量的影响, 研究者选择了 10 块田地, 将每块田地分成大小相同的两块, 随机选择一块用甲肥料, 另一块用乙肥料, 其他条件保持相同, 得到的产量 (单位: kg) 数据如下:
+\begin{center}
+\begin{tblr}{
+width=0.6\textwidth,
+colspec = {X[3]|X|X|X|X|X|X|X|X|X|X},
+hlines,
+vlines,
+}
+甲肥料 & 109 & 98 & 97 & 100 & 104 & 102 & 94 & 99 & 103 & 108 \\
+乙肥料 & 107 & 105 & 110 & 118 & 109 & 113 & 111 & 95 & 112 & 101
+\end{tblr}
+\end{center}
+假设甲、乙两种肥料的产量差服从正态分布, 试在·95\% 的置信水平下推断甲、乙两种肥料的平均产量差值的范围.
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}[label=A\arabic*]
+   下面 16 个数字来自计算机的正态随机数生成器:
+
+8.801 3.817 8.223 6.374 9.252 7.352 13.781 7.599 13.134 4.465 6.533 7.021 9.015 7.325 7.041 9.560
+
+(1) 给出总体均值 $\mu$ 和方差 $\sigma^{2}$ 的极大似然估计值;
+
+(2) 求均值 $\mu$ 的置信水平为 95\% 的置信区间;
+
+(3) 求方差 $\sigma^{2}$ 的置信水平为 95\% 的置信区间.
+\end{question}
+\vfill
+
+% 16
+\begin{question}[label=A\arabic*]
+   已知某种电子管使用寿命 (单位: h) 服从正态分布 $N(\mu, \sigma^{2})$, $\mu, \sigma^{2}$ 未知, 从一批电子管中随机抽取 16 只, 检测结果得样本标准差为 300 h. 在置信水平 95\% 下求:
+
+(1) $\sigma$ 的置信区间;
+
+(2) $\sigma$ 的单侧置信上限.
+\end{question}
+\vfill
+
+% 17
+\begin{question}[label=A\arabic*]
+   为了解某市两所高校学生的消费情况, 在两所高校各随机调查 100 人, 调查结果: 甲校学生月平均消费 803 元, 标准差 75 元; 乙校学生月平均消费 938 元, 标准差 102 元. 假设甲校学生月平均消费额 (单位: 元) $X \sim* N(\mu_{1}, \sigma^{2})$, 乙校学生月平均消费额 (单位: 元) $Y \sim* N(\mu_{2}, \sigma^{2})$, $\mu_{1}, \mu_{2}, \sigma^{2}$ 未知, 两样本相互独立, 求两校学生月平均消费额差值 $\mu_{1} - \mu_{2}$ 的置信水平为 95\% 的置信区间和单侧置信下限.
+\end{question}
+\vfill
+\newpage
+
+% 18
+\begin{question}[label=A\arabic*]
+   某厂的一台瓶装灌装机, 每瓶的净重 $X$ 服从正态分布 $N(\mu_{1}, \sigma_{1}^{2})$, 从中随机抽出 16 瓶, 称得其净重的平均值为 456.64 g, 标准差为 12.8 g; 现引进了一台新灌装机, 其每瓶的净重 $Y$ 服从正态分布 $N(\mu_{2}, \sigma_{2}^{2})$, 从中随机抽出 12 瓶, 称得其净重的平均值为 451.34 g, 标准差为 11.3 g.
+
+(1) 假设 $\sigma_{1} = 13, \sigma_{2} = 12$, 求 $\mu_{1} - \mu_{2}$ 的置信水平为 95\% 的置信区间;
+
+(2) 假设 $\sigma_{1} = \sigma_{2}$ 未知, 求 $\mu_{1} - \mu_{2}$ 的置信水平为 95\% 的置信区间;
+
+(3) 求 $\frac{\sigma_{1}^{2}}{\sigma_{2}^{2}}$ 的置信水平为 95\% 的置信区间.
+\end{question}
+\vfill
+
+% 19
+\begin{question}[label=A\arabic*]
+某超市负责人需要比较郊区 A 和郊区 B 居民的平均收入以确定合适的分店地址. 假设两郊区居民的收入均服从正态分布, 对两郊区居民分别进行抽样调查, 各抽取 64 户家庭, 计算得郊区 A 居民的人均年收入为 3.276 万元, 标准差为 0.203 万元; 郊区 B 居民的人均年收入为 3.736 万元, 标准差为 0.421 万元. 假设两个正态总体的方差不相等, 求两郊区居民人均年收入平均差值的置信水平为 95\% 的近似置信区间.
+\end{question}
+\vfill
+\newpage
+
+\subsection{B类}
+% 1
+\begin{question}[index=1,label=B\arabic*]
+   设总体 $X$ 的密度函数为$f ( x ; \theta ) = \left\{ \begin{array}{ll} { { \displaystyle { \frac { 6 x ( \theta - x ) } { \theta ^{3} } } , } } & { { 0 < x < \theta , } } \\{ { 0 , } } & { { \text{其他}}} \end{array} \right.$其中 $\theta>0$ 未知, $X_{1}, X_{2}, \cdots, X_{n}$ 是来自总体 $X$ 的简单随机样本, 求 $\theta$ 的矩估计量 $\widehat{\theta}$, 并计算 $E(\widehat{\theta})$ 和 $\operatorname{Var}(\widehat{\theta})$.
+\end{question}
+\vfill
+
+% 2
+\begin{question}[label=B\arabic*]
+   设湖中有 $N$ 条鱼 ($N$ 未知), 现钓出 $r$ 条, 做上记号后放回湖中, 一段时间后, 再钓出 $S$ 条 ($S \geqslant r$), 结果发现其中 $t$ 条有记号, 试用极大似然法估计湖中鱼的数量 $N$.
+\end{question}
+\vfill
+
+% 3
+\begin{question}[label=B\arabic*]
+   设总体 $X$ 具有如下概率分布律:
+\begin{center}
+\begin{tblr}{
+width=0.6\textwidth,
+colspec = {X|X|X|X},
+hlines,
+vlines,
+}
+$X$ & $a_1$ & $a_2$ & $a_3$ \\
+$p$ & $\theta$ & $\frac{1-\theta}{2}$ & $\frac{1-\theta}{2}$
+\end{tblr}
+\end{center}
+从总体 $X$ 中取得样本容量为 $n$ 的样本 $X_{1}, X_{2}, \cdots, X_{n}$, 记其中取 $a_{1}, a_{2}, a_{3}$ 的个数分别为 $n_{1}, n_{2}, n_{3}$, 其中 $n_{1} + n_{2} + n_{3} = n$, 求参数 $\theta$ 的矩估计量和极大似然估计量.
+\end{question}
+\vfill
+\newpage
+
+% 4
+\begin{question}[label=B\arabic*]
+   设总体 $X \sim* N(\mu, \sigma^2)$, $\mu, \sigma^2$ 未知, 抽取三个独立样本 $(X_1, X_2)$, $(Y_1, Y_2, Y_3)$, $(Z_1, Z_2, Z_3, Z_4)$, $S_1^2, S_2^2, S_3^2$ 分别是对应的样本方差. 设 $T = aS_1^2 + bS_2^2 + cS_3^2$, 其中 $a, b, c$ 是在区间 $[0, 1]$ 上取值的实数.
+
+(1) 写出 $T$ 是 $\sigma^{2}$ 的无偏估计量的充要条件;
+
+(2) 问 $a, b, c$ 取何值时, $T$ 为最有效估计量?
+\end{question}
+\vfill
+
+% 5
+\begin{question}[label=B\arabic*]
+   设总体 $X$ 的密度函数为$f ( x ; \theta ) = \left\{ \begin{array}{ll} { \frac { 2 x } { \theta ^{2} } , } & { 0 < x < \theta , } \\{ 0 , } & { \text{其他} } \end{array} \right.$
+$\theta>0$ 未知, $X_{1}, X_{2}, \cdots, X_{n}(n \geqslant 4)$ 是来自总体 $X$ 的简单随机样本.
+
+(1) 求 $\theta$ 的矩估计量 $\widehat{\theta}_{1}$ 和极大似然估计量 $\widehat{\theta}_{2}$;
+
+(2) 在均方误差准则下, 判断哪个估计量更优;
+
+(3) 判断两个估计量是否为 $\theta$ 的相合估计量.
+\end{question}
+\vfill
+
+% 6
+\begin{question}[label=B\arabic*]
+   设总体 $X$ 的密度函数为$f ( x ; \theta ) = \left\{ \begin{array}{ll} { \frac { 1 } { \theta } \mathrm { e } ^{- \frac { x} { \theta } } , } & { x > 0 , } \\{ 0 , } & { \text{其他} , } \end{array} \right.$
+$\theta>0$ 未知, $X_{1}, X_{2}, \cdots, X_{n}$ 是来自总体 $X$ 的简单随机样本.
+
+(1) 证明: 样本均值是 $\theta$ 的矩估计量, 也是极大似然估计量;
+
+(2) 在形如 $c \sum_{i=1}^{n} X_{i}$ 的估计中求 $c$, 使其在均方误差准则下最优;
+
+(3) 判断由 (2) 得到的估计量是否为 $\theta$ 的相合估计量.
+\end{question}
+\vfill
+\newpage
+
+% 7
+\begin{question}[label=B\arabic*]
+   设总体 $X$ 的密度函数为$f ( x ; \theta , \lambda ) = \left\{ \begin{array}{ll} { \frac { \lambda x ^{\lambda - 1} } { \theta ^{\lambda} } , } & { 0 < x < \theta , } \\{ 0 , } & { \text{其他} , } \end{array} \right.$
+其中 $\theta>0, \lambda>0, X_{1}, X_{2}, \cdots, X_{n}$ 是来自总体 $X$ 的简单随机样本.
+
+(1) $\lambda=3, \theta$ 为未知参数, 求 $\theta$ 的矩估计量, 并判断其是否为 $\theta$ 的无偏估计, 说明理由;
+
+(2) $\theta=3, \lambda$ 为未知参数, 求 $\lambda$ 的极大似然估计量, 并判断其是否为 $\lambda$ 的相合估计, 说明理由.
+\end{question}
+\vfill
+
+% 8
+\begin{question}[label=B\arabic*]
+   设总体 $X$ 的密度函数为$f ( x ; \theta ) = \left\{ \begin{array}{ll} { \mathrm { e } ^{- ( x - \theta )} , } & { x \geqslant \theta , } \\{ 0 , } & { \text{其他} } \end{array} \right.$$\theta>0$ 未知, $X_{1}, X_{2}, \cdots, X_{n}$ 是来自总体 $X$ 的简单随机样本.
+
+(1) 求 $\theta$ 的极大似然估计量 $\widehat{\theta}$;
+
+(2) 求 $\widehat{\theta}-\theta$ 的密度函数;
+
+(3) 判断 $\widehat{\theta}-\theta$ 是否可以取为关于 $\theta$ 的区间估计问题的枢轴量;
+
+(4) 求 $\theta$ 的置信水平为 $1-\alpha$ 的单侧置信下限.
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}[label=B\arabic*]
+   假设某一批日光灯的寿命服从正态分布 $N(\mu,1\ 358)$, 从该总体中随机抽出 36 个个体, 计算得到置信水平为 $1-\alpha$ 的置信区间的长度为 5. 若保持置信水平不变, 要使得区间长度变为 2, 问样本容量应该为多少?
+\end{question}
+\vfill
+
+% 10
+\begin{question}[label=B\arabic*]
+   某餐厅为了解顾客对餐厅新开发的菜品的满意程度, 随机调查来餐厅就餐的顾客 80 人, 结果发现有 55 人满意, 求满意比例 $p$ 的置信水平为 95\% 的置信区间.
+\end{question}
+\vfill
+
+\newpage

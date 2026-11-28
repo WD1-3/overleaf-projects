@@ -1,0 +1,177 @@
+\section{字符串模式匹配}
+
+% 1
+\begin{question}[index=1]
+   下面关于串的叙述中, 不正确的是\pp
+
+  \begin{choices}
+    \item  串的长度是指串中所含字符的个数
+    \item  空串是由空格构成的串
+    \item  模式匹配是串的一种重要运算
+    \item  串既可以采用顺序存储, 也可以采用链式存储
+  \end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+   若串 S="database", 其子串数目(重复字符串算不同的)为\pp
+
+  \begin{choices}
+    \item  37
+    \item  36
+    \item  35
+    \item  34
+  \end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+   设有两个串 $p$ 和 $q$, 求 $q$ 在 $p$ 中首次出现的位置的运算称作\pp
+\begin{choices}
+  \item 连接
+  \item 求串长
+  \item 模式匹配
+  \item  求子串
+\end{choices}
+  \begin{choices}
+  \end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+   下列叙述中说法错误的是\pp
+
+  \begin{choices}
+    \item  串的两种最基本的存储方式是顺序存储和链式存储
+    \item  两个串相等的充分必要条件是两个串长度相等且对应位置的字符相等
+    \item  空格串与空串是相同的
+    \item  串是一种特殊的线性表，其特殊性体现在数据元素是一个字符
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+
+% 5
+\begin{question}
+   已知字符串 S 为 "aabaacaadaafa"，模式串 P 为 "aada"。采用 KMP 算法结合 nextval 数组进行匹配，匹配成功时共进行次比较\pp
+
+  \begin{choices}
+    \item  11
+    \item  12
+    \item  13
+    \item  14
+  \end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+   已知串 S = "aaab"，其 next 数组值为\pp
+
+  \begin{choices}
+    \item  0123
+    \item  1123
+    \item  1231
+    \item  1211
+  \end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+   串 "ababaaababaa" 的 next 数组为\pp
+
+  \begin{choices}
+    \item  012345678999
+    \item  012121111212
+    \item  011234223456
+    \item  012301232234
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 8
+\begin{question}
+   已知串 S = "aabaaab"，其 next 数组值为\pp
+
+  \begin{choices}
+    \item  0121233
+    \item  0123122
+    \item  0123233
+    \item  0121213
+  \end{choices}
+\end{question}
+\vfill
+
+% 9
+\begin{question}
+   模式串"abaabcac"的 nextval数组值是\pp
+
+  \begin{choices}
+    \item  01122312
+    \item  01021302
+    \item  00011201
+    \item  01011201
+  \end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+   已知字符串"pqppqpqp"，它的 nextval数组值是\pp
+
+  \begin{choices}
+    \item  01021040
+    \item  01021243
+    \item  01122240
+    \item  01122343
+  \end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 11
+\begin{question}
+   字符串"ababaabab"的 nextval数组为\pp
+
+  \begin{choices}
+    \item  (0, 1, 0, 1, 0, 4, 1, 0, 1)
+    \item  (0, 1, 0, 1, 0, 2, 1, 0, 1)
+    \item  (0, 1, 0, 1, 0, 0, 0, 1, 1)
+    \item  (0, 1, 0, 1, 0, 1, 0, 1, 1)
+  \end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+  (2015)已知字符串$s$为“abaabaabacacaabaabcc”，模式串$t$为“abaabc”。采用KMP算法进行匹配，第一次出现“失配”($s[i]\neq t[j]$)时，$i=j=5$，则下次开始匹配时，$i$和$j$的值是\pp
+
+  \begin{choices}
+    \item  $i=1, j=0$
+    \item  $i=5, j=0$
+    \item  $i=5, j=2$
+    \item  $i=6, j=2$
+  \end{choices}
+\end{question}
+\vfill
+
+% 13
+\begin{question}
+  (2019)设主串T="abaabaabcabaabc"，模式串S="abaabc"，采用KMP算法进行模式匹配，到匹配成功为止，在匹配过程中进行的单个字符间的比较次数是\pp
+
+  \begin{choices}
+    \item  9
+    \item  10
+    \item  12
+    \item  15
+  \end{choices}
+\end{question}
+\vfill
+
+\newpage

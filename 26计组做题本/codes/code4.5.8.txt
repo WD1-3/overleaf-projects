@@ -1,0 +1,28 @@
+C语言代码：                              汇编代码及参数说明：
+void switcher (long a, long b,          a in %rdi, b in %rsi, c in %rdx,
+long c, long *dest) {                   dest in %rcx
+    long val;                           switcher:
+    switch(a) {                             cmpq $7, %rdi
+        case 5:                             ja .L2
+            c = b & 15;                     jmp *.L4(, %rdi, 8)
+            /* fall through */              .section .rodata
+        case 0:                         .L7:xorq$15, %rsi
+            val = c + 112;                  movq %rsi, %rdx
+            break;                      .L3:leaq 112(%rdx), %rdi
+            case 2:                         jmp .L6
+        case 7:                         .L5:leaq (%rdi, %rsi), %rdi
+            val = (c + b) << 2;             salq $2, %rdi
+            break;                          jmp .L6
+        case 4:                         .L2:movq %rsi, %rdi
+            val = a;                    .L6:movq %rdi, (%rcx)
+            break;                          ret
+        default:                        跳转表：
+            val = b;                    .L4:
+    }                                       .quad .L3
+    *dest = val;                            .quad .L2
+}                                           .quad .L5
+                                            .quad .L2
+                                            .quad .L6
+                                            .quad .L7
+                                            .quad .L2
+                                            .quad .L5

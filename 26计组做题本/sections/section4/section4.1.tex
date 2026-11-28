@@ -1,0 +1,225 @@
+\chapter{指令系统}
+
+\section{指令格式}
+
+% 1
+\begin{question}[index=1]
+关于指令格式，下列说法错误的是\pp 
+
+\begin{choices}
+  \item 一条指令通常是由操作码和地址码构成，其中地址码有时可省略
+  \item 为了充分利用存储器空间，指令的长度通常是字节的整数倍
+  \item 一地址指令是固定长度的指令
+  \item 单字长指令可加快取指令的速度
+\end{choices}
+\end{question}
+\vfill
+
+% 2
+\begin{question}
+下列三种类型的指令（R表示寄存器，S表示主存），执行速度最快的是（一）
+
+\begin{choices}
+  \item  RR 型
+  \item  RS 型
+  \item  SS 型
+  \item 不确定
+\end{choices}
+\end{question}
+\vfill
+
+% 3
+\begin{question}
+下列关于指令字长、机器字长和存储字长的说法正确的是\pp 
+
+\begin{choices}[label = \Roman*]
+  \item  机器字长一定和指令字长相等 
+  \item  机器字长一定和存储字长相等 
+  \item  指令字长和机器字长没有必然的联系 
+  \item  指令字长反映了计算机的运算精度，即字长越长，寻址范围越大，精度越高 
+\end{choices}
+\begin{choices}
+  \item  I、III
+  \item  III
+  \item  III、IV
+  \item  没有正确选项
+\end{choices}
+\end{question}
+\vfill
+
+% 4
+\begin{question}
+程序控制类指令的功能是\pp 
+
+\begin{choices}
+  \item  进行主存和CPU之间的数据传送
+  \item  进行CPU和设备之间的数据传送
+  \item  改变程序执行的顺序
+  \item  使PC自动+1
+\end{choices}
+\end{question}
+\vfill
+
+\newpage
+
+% 5
+\begin{question}
+双操作数的零地址运算指令在指令格式中不给出操作数，它的操作数来自\pp 
+
+\begin{choices}
+  \item  立即数和栈顶
+  \item  暂存器
+  \item  暂存器和通用寄存器
+  \item  栈顶和次栈顶
+\end{choices}
+\end{question}
+\vfill
+
+% 6
+\begin{question}
+一个计算机系统采用32位单字长指令，地址码为12位，如果定义了249条二地址指令，那么一地址指令最多有\pp 条
+
+\begin{choices}
+  \item  16K
+  \item  32K
+  \item  28K
+  \item  24K
+\end{choices}
+\end{question}
+\vfill
+
+% 7
+\begin{question}
+运算型指令的寻址和转移型指令的寻址不同点是\pp 
+
+\begin{choices}
+  \item  前者是定长指令格式，后者是变长指令格式
+  \item  前者是长指令，后者是短指令
+  \item  前者是短指令，后者是长指令
+  \item  前者取操作数，后者决定程序转移地址
+\end{choices}
+\end{question}
+\vfill
+
+% 8
+\begin{question}
+下列有关标志寄存器的叙述中，错误的是\pp 
+
+\begin{choices}
+  \item  主要用于反映处理器的状态和 ALU 运算结果的某些特征
+  \item  不需要对标志寄存器进行编号
+  \item  可通过指令直接访问标志寄存器并修改其值
+  \item  条件转移指令需要根据标志寄存器的值确定PC的值
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 9
+\begin{question}
+在指令格式中，采用扩展操作码设计的目的是\pp 
+
+\begin{choices}
+  \item  减少指令长度
+  \item  增加指令长度
+  \item  保持指令长度不变而增加操作指令的数量
+  \item  保持指令长度不变而增加寻址空间
+\end{choices}
+\end{question}
+\vfill
+
+% 10
+\begin{question}
+指令操作码采用变长编码，两地址指令有12条，使用频度80\%；一地址指令有10条，使用频度20\%，则一地址指令的操作码最短应为\pp 位
+
+\begin{choices}
+  \item  3
+  \item  4
+  \item  5
+  \item  6
+\end{choices}
+\end{question}
+\vfill
+
+% 11
+\begin{question}
+指令的长度为16位，每个地址码5位，现采用操作码扩展技术，若二地址指令为60条、零地 地址指令为256条，则一地址最多有\pp 
+
+\begin{choices}
+  \item  120 条
+  \item  128 条
+  \item  64 条
+  \item  512 条
+\end{choices}
+\end{question}
+\vfill
+
+% 12
+\begin{question}
+设某机器的指令字长为16位，每个地址码段长为4位，用扩展操作码方法设计指令格式。若该 指令系统中已定义了12条三地址指令，62条二地址指令，30条一地址指令，则该指令系统最 多可以有\pp 条零地址指令
+
+\begin{choices}
+  \item  2
+  \item  16
+  \item  32
+  \item  64
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
+% 13
+\begin{question}
+  请回答以下问题:
+
+(1) 设计一套指令系统需要注意哪些点?
+
+(2) 指令字中有哪些字段? 为什么需要这些字段? 如何确定这些字段的位数?
+\end{question}
+\vfill
+
+% 14
+\begin{question}
+  请回答以下问题:
+
+(1) 一台计算机中的所有指令的长度都是相同的吗?
+
+(2) 每一条指令中必须有操作码字段吗?
+
+(3) 每一条指令中必须有地址码字段吗? 指令中必须明确给出下一条指令的地址吗?
+\end{question}
+\vfill
+\newpage
+
+% 15
+\begin{question}
+  某机器的指令字长为32位，其中操作数的地址码为12位，有二地址、一地址和零地址这三种指令格式。请回答以下的问题：
+
+(1) 假设该指令系统采用定长操作码, 有二地址 $M$ 种, 零地址 $N$ 种, 则一地址指令最多有多少种?
+
+(2) 如果采用扩展操作码技术, 有二地址 $M$ 种, 零地址 $N$ 种, 则一地址指令最多有多少种?
+
+(3) 如果采用扩展操作码技术, 二地址指令最多有多少种?
+\end{question}
+\vfill
+
+% 16
+\begin{question}
+  某计算机的指令字长为16位，操作数的地址码为4位，若采用扩展操作码技术，请设计一套含有15条三地址指令，15条二地址指令，14条一地址指令和32条零地址指令的指令系统
+\end{question}
+\vfill
+
+% 17
+\begin{question}
+(2017)某计算机按字节编址，指令字长固定且只有两种指令格式，其中三地址指令29条，二 地址指令107条，每个地址字段为6位，则指令字长至少应该是\pp 
+
+\begin{choices}
+  \item  24位
+  \item  26位
+  \item  28位
+  \item  32位
+\end{choices}
+\end{question}
+\vfill
+\newpage
+
