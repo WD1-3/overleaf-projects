@@ -1375,7 +1375,7 @@
       "action": "把AB的每列视为A列的线性组合",
       "saving": "免计算拼接矩阵秩",
       "answer": "A",
-      "solution": "col(AB)⊆col(A)，故col[A,AB]=col(A)。B项不普遍成立：取B=diag(1,0,0)，A交换前两坐标，则[B,AB]秩2；B项的和式也可取A=B=E否定，D同理。"
+      "solution": "col(AB)⊆col(A)，故col[A,AB]=col(A)。C项不普遍成立：取B=diag(1,0,0)，A交换前两坐标，则[B,AB]秩2>r(B)=1；B、D两项取A=B=E即可否定。"
     },
     {
       "source_path": "25数学模拟卷/contents/liyongle/six/juan1/main.tex",
