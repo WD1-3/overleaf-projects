@@ -1976,18 +1976,13 @@
       "source_path": "24数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex",
       "question_number": 14,
       "original_status": "H",
+      "disposition": "unresolved",
+      "primary_method": null,
       "secondary_methods": [],
       "source_checked": true,
-      "verification": "independent_derivation",
       "reviewed": true,
-      "disposition": "supplement",
-      "primary_method": "S11",
-      "model_key": "变上限积分的积分域换序消去未知原函数",
-      "action": "用y(0)=0写y为积分，再交换三角域顺序",
-      "saving": "免求arctan((x−1)²)的复杂原函数",
-      "answer": "π/8−ln2/4",
-      "solution": "按arctan的自变量为(x−1)²读题，∫₀¹y(x)dx=∫₀¹(1−t)arctan((t−1)²)dt；令w=(1−t)²，得1/2∫₀¹arctan w dw=π/8−ln2/4。正式题面必须补齐括号。",
-      "note": "原式arctan(x−1)^2按常见的自变量平方读法核算；因括号写法不够明确，正式改编须明确写arctan((x−1)^2)，原式不作无歧义题面直接复用。未核对官方答案。"
+      "verification": "independent_derivation",
+      "note": "原式arctan(x−1)^2的括号不明确；按arctan((x−1)^2)解释，利用∫₀¹y(x)dx=∫₀¹(1−t)arctan((t−1)²)dt，再换元w=(1−t)²，得到π/8−ln2/4；按反正切函数值平方读法则不同。待核实题意，不计入入选频次。可在后续有明确改编授权及标注时考虑换序模型。"
     },
     {
       "source_path": "24数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex",
