@@ -1,0 +1,2227 @@
+{
+  "schema_version": 1,
+  "repository": "WD1-3/overleaf-projects",
+  "upstream": "xiaochuan-tex/overleaf-projects",
+  "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
+  "baseline_completed": [
+    {
+      "batch": "001",
+      "year": 2027,
+      "papers": 8,
+      "questions_screened": 128,
+      "report": "选填题快速解法研究/批次分析/001-2027张宇8套卷.md"
+    }
+  ],
+  "allocation": {
+    "papers": 211,
+    "batches": 27,
+    "workers": 10,
+    "max_papers_per_batch": 8
+  },
+  "workers": [
+    {
+      "id": "W01",
+      "batches": [
+        "002",
+        "012",
+        "022"
+      ],
+      "papers": 24
+    },
+    {
+      "id": "W02",
+      "batches": [
+        "003",
+        "013",
+        "023"
+      ],
+      "papers": 22
+    },
+    {
+      "id": "W03",
+      "batches": [
+        "004",
+        "014",
+        "024"
+      ],
+      "papers": 24
+    },
+    {
+      "id": "W04",
+      "batches": [
+        "005",
+        "015",
+        "025"
+      ],
+      "papers": 24
+    },
+    {
+      "id": "W05",
+      "batches": [
+        "006",
+        "016",
+        "026"
+      ],
+      "papers": 24
+    },
+    {
+      "id": "W06",
+      "batches": [
+        "007",
+        "017",
+        "027"
+      ],
+      "papers": 24
+    },
+    {
+      "id": "W07",
+      "batches": [
+        "008",
+        "018",
+        "028"
+      ],
+      "papers": 22
+    },
+    {
+      "id": "W08",
+      "batches": [
+        "009",
+        "019"
+      ],
+      "papers": 16
+    },
+    {
+      "id": "W09",
+      "batches": [
+        "010",
+        "020"
+      ],
+      "papers": 16
+    },
+    {
+      "id": "W10",
+      "batches": [
+        "011",
+        "021"
+      ],
+      "papers": 15
+    }
+  ],
+  "batches": [
+    {
+      "id": "002",
+      "worker": "W01",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/chaoyue/juan1/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/chaoyue/juan2/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/chaoyue/juan3/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/chaoyue/juan4/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/chaoyue/juan5/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan5/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 6,
+          "path": "26数学模拟卷/contents/chaoyue/juan6/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan6/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 7,
+          "path": "26数学模拟卷/contents/chaoyue/juan7/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan7/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 8,
+          "path": "26数学模拟卷/contents/chaoyue/juan8/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan8/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/002/"
+    },
+    {
+      "id": "003",
+      "worker": "W02",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 9,
+          "path": "26数学模拟卷/contents/chaoyue/juan9/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan9/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "chaoyue",
+          "label": "合工大超越",
+          "volume": 10,
+          "path": "26数学模拟卷/contents/chaoyue/juan10/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/chaoyue/juan10/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "gongchuang",
+          "label": "合工大共创",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/gongchuang/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/gongchuang/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "gongchuang",
+          "label": "合工大共创",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/gongchuang/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/gongchuang/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "gongchuang",
+          "label": "合工大共创",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/gongchuang/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/gongchuang/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "gongchuang",
+          "label": "合工大共创",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/gongchuang/juan4/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/gongchuang/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "gongchuang",
+          "label": "合工大共创",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/gongchuang/juan5/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/gongchuang/juan5/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "jiangxiaoqian/four",
+          "label": "姜晓千4套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/jiangxiaoqian/four/juan1/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/jiangxiaoqian/four/juan1/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/003/"
+    },
+    {
+      "id": "004",
+      "worker": "W03",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "jiangxiaoqian/four",
+          "label": "姜晓千4套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/jiangxiaoqian/four/juan2/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/jiangxiaoqian/four/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "jiangxiaoqian/four",
+          "label": "姜晓千4套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/jiangxiaoqian/four/juan3/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/jiangxiaoqian/four/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "jiangxiaoqian/four",
+          "label": "姜晓千4套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/jiangxiaoqian/four/juan4/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/jiangxiaoqian/four/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/lilei/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/lilei/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/lilei/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/lilei/juan4/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/lilei/juan5/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan5/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/004/"
+    },
+    {
+      "id": "005",
+      "worker": "W04",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 6,
+          "path": "26数学模拟卷/contents/lilei/juan6/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan6/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 7,
+          "path": "26数学模拟卷/contents/lilei/juan7/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan7/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilei",
+          "label": "李擂8套",
+          "volume": 8,
+          "path": "26数学模拟卷/contents/lilei/juan8/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilei/juan8/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liliang",
+          "label": "李良5套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/liliang/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liliang/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liliang",
+          "label": "李良5套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/liliang/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liliang/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liliang",
+          "label": "李良5套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/liliang/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liliang/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liliang",
+          "label": "李良5套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/liliang/juan4/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liliang/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liliang",
+          "label": "李良5套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/liliang/juan5/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liliang/juan5/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/005/"
+    },
+    {
+      "id": "006",
+      "worker": "W05",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/lilin/four/juan1/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/four/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/lilin/four/juan2/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/four/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/lilin/four/juan3/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/four/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/lilin/four/juan4/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/four/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/lilin/six/juan1/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/six/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/lilin/six/juan2/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/six/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/lilin/six/juan3/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/six/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/lilin/six/juan4/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/six/juan4/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/006/"
+    },
+    {
+      "id": "007",
+      "worker": "W06",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/lilin/six/juan5/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/six/juan5/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 6,
+          "path": "26数学模拟卷/contents/lilin/six/juan6/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/lilin/six/juan6/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/liyanfang/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyanfang/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/liyanfang/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyanfang/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/liyanfang/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyanfang/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/liyongle/guoxianjijiu/juan3/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/guoxianjijiu/juan3/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/007/"
+    },
+    {
+      "id": "008",
+      "worker": "W07",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/liyongle/mingxiaochongchi/juan2/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/mingxiaochongchi/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/liyongle/mingxiaochongchi/juan3/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/mingxiaochongchi/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/liyongle/six/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/six/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/liyongle/six/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/six/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/liyongle/six/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/six/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/liyongle/six/juan4/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/six/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/liyongle/six/juan5/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/six/juan5/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/008/"
+    },
+    {
+      "id": "009",
+      "worker": "W08",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 6,
+          "path": "26数学模拟卷/contents/liyongle/six/juan6/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/liyongle/six/juan6/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan1/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan2/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan3/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan4/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan5/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan5/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 6,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 7,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan7/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan7/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/009/"
+    },
+    {
+      "id": "010",
+      "worker": "W09",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 8,
+          "path": "26数学模拟卷/contents/tangjiafeng/eight/juan8/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/eight/juan8/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/three",
+          "label": "汤家凤3套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/tangjiafeng/three/juan1/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/three/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/three",
+          "label": "汤家凤3套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/tangjiafeng/three/juan2/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/three/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "tangjiafeng/three",
+          "label": "汤家凤3套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/tangjiafeng/three/juan3/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/tangjiafeng/three/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/yubingsen/juan1/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/yubingsen/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/yubingsen/juan2/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/yubingsen/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/yubingsen/juan3/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/yubingsen/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/yubingsen/juan4/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/yubingsen/juan4/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/010/"
+    },
+    {
+      "id": "011",
+      "worker": "W10",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/yubingsen/juan5/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/yubingsen/juan5/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangtiande",
+          "label": "张天德5套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/zhangtiande/juan1/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangtiande/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangtiande",
+          "label": "张天德5套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/zhangtiande/juan2/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangtiande/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangtiande",
+          "label": "张天德5套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/zhangtiande/juan3/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangtiande/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangtiande",
+          "label": "张天德5套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/zhangtiande/juan4/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangtiande/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangtiande",
+          "label": "张天德5套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/zhangtiande/juan5/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangtiande/juan5/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan1/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan2/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan2/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/011/"
+    },
+    {
+      "id": "012",
+      "worker": "W01",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan3/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan4/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 5,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan5/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan5/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 6,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan6/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan6/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 7,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan7/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan7/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 8,
+          "path": "26数学模拟卷/contents/zhangyu/eight/juan8/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/eight/juan8/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/zhangyu/four/juan1/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/four/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/zhangyu/four/juan2/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/four/juan2/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/012/"
+    },
+    {
+      "id": "013",
+      "worker": "W02",
+      "year": 2026,
+      "papers": [
+        {
+          "year": 2026,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/zhangyu/four/juan3/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/four/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/zhangyu/four/juan4/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhangyu/four/juan4/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhouyangxin",
+          "label": "zhouyangxin",
+          "volume": 1,
+          "path": "26数学模拟卷/contents/zhouyangxin/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhouyangxin/juan1/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhouyangxin",
+          "label": "zhouyangxin",
+          "volume": 2,
+          "path": "26数学模拟卷/contents/zhouyangxin/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhouyangxin/juan2/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhouyangxin",
+          "label": "zhouyangxin",
+          "volume": 3,
+          "path": "26数学模拟卷/contents/zhouyangxin/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhouyangxin/juan3/main.tex"
+        },
+        {
+          "year": 2026,
+          "series": "zhouyangxin",
+          "label": "zhouyangxin",
+          "volume": 4,
+          "path": "26数学模拟卷/contents/zhouyangxin/juan4/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/26数学模拟卷/contents/zhouyangxin/juan4/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/013/"
+    },
+    {
+      "id": "014",
+      "worker": "W03",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan1/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan2/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan3/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan4/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan4/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 5,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan5/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan5/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 6,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan6/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan6/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 7,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan7/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan7/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 8,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan8/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan8/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/014/"
+    },
+    {
+      "id": "015",
+      "worker": "W04",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 9,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan9/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan9/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "chaoyue5p5",
+          "label": "超越5+5",
+          "volume": 10,
+          "path": "25数学模拟卷/contents/chaoyue5p5/juan10/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/chaoyue5p5/juan10/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/lilin/four/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/four/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/lilin/four/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/four/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/lilin/four/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/four/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/lilin/four/juan4/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/four/juan4/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/lilin/six/juan1/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/six/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/lilin/six/juan2/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/six/juan2/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/015/"
+    },
+    {
+      "id": "016",
+      "worker": "W05",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/lilin/six/juan3/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/six/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/lilin/six/juan4/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/six/juan4/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 5,
+          "path": "25数学模拟卷/contents/lilin/six/juan5/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/six/juan5/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 6,
+          "path": "25数学模拟卷/contents/lilin/six/juan6/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/lilin/six/juan6/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/liyanfang/juan1/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyanfang/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/liyanfang/juan2/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyanfang/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/liyanfang/juan3/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyanfang/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/016/"
+    },
+    {
+      "id": "017",
+      "worker": "W06",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/liyongle/guoxianjijiu/juan3/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/guoxianjijiu/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/liyongle/mingxiaochongchi/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/mingxiaochongchi/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/liyongle/mingxiaochongchi/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/mingxiaochongchi/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/liyongle/six/juan1/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/six/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/liyongle/six/juan2/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/six/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/liyongle/six/juan3/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/six/juan3/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/017/"
+    },
+    {
+      "id": "018",
+      "worker": "W07",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/liyongle/six/juan4/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/six/juan4/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 5,
+          "path": "25数学模拟卷/contents/liyongle/six/juan5/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/six/juan5/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "liyongle/six",
+          "label": "李永乐6套",
+          "volume": 6,
+          "path": "25数学模拟卷/contents/liyongle/six/juan6/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/liyongle/six/juan6/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan4/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan4/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 5,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan5/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan5/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/018/"
+    },
+    {
+      "id": "019",
+      "worker": "W08",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 6,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 7,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan7/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan7/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/eight",
+          "label": "汤家凤8套",
+          "volume": 8,
+          "path": "25数学模拟卷/contents/tangjiafeng/eight/juan8/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/eight/juan8/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/three",
+          "label": "汤家凤3套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/tangjiafeng/three/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/three/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/three",
+          "label": "汤家凤3套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/tangjiafeng/three/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/three/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "tangjiafeng/three",
+          "label": "汤家凤3套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/tangjiafeng/three/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/tangjiafeng/three/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/yubingsen/juan1/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/yubingsen/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/yubingsen/juan2/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/yubingsen/juan2/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/019/"
+    },
+    {
+      "id": "020",
+      "worker": "W09",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/yubingsen/juan3/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/yubingsen/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/yubingsen/juan4/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/yubingsen/juan4/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "yubingsen",
+          "label": "余丙森5套",
+          "volume": 5,
+          "path": "25数学模拟卷/contents/yubingsen/juan5/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/yubingsen/juan5/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan4/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan4/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 5,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan5/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan5/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/020/"
+    },
+    {
+      "id": "021",
+      "worker": "W10",
+      "year": 2025,
+      "papers": [
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 6,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan6/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan6/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 7,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan7/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan7/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 8,
+          "path": "25数学模拟卷/contents/zhangyu/eight/juan8/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhangyu/eight/juan8/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhouyangxin/four",
+          "label": "周洋鑫4套",
+          "volume": 1,
+          "path": "25数学模拟卷/contents/zhouyangxin/four/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhouyangxin/four/juan1/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhouyangxin/four",
+          "label": "周洋鑫4套",
+          "volume": 2,
+          "path": "25数学模拟卷/contents/zhouyangxin/four/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhouyangxin/four/juan2/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhouyangxin/four",
+          "label": "周洋鑫4套",
+          "volume": 3,
+          "path": "25数学模拟卷/contents/zhouyangxin/four/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhouyangxin/four/juan3/main.tex"
+        },
+        {
+          "year": 2025,
+          "series": "zhouyangxin/four",
+          "label": "周洋鑫4套",
+          "volume": 4,
+          "path": "25数学模拟卷/contents/zhouyangxin/four/juan4/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/25数学模拟卷/contents/zhouyangxin/four/juan4/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/021/"
+    },
+    {
+      "id": "022",
+      "worker": "W01",
+      "year": 2024,
+      "papers": [
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan1/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan2/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan3/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 4,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan4/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan4/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 5,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan5/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan5/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 6,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan6/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan6/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 7,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan7/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan7/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 8,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan8/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan8/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/022/"
+    },
+    {
+      "id": "023",
+      "worker": "W02",
+      "year": 2024,
+      "papers": [
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 9,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan9/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan9/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "24hegongdachaoyuejuan",
+          "label": "合工大超越",
+          "volume": 10,
+          "path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan10/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/24hegongdachaoyuejuan/juan10/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "hegongdagongchuangjuan",
+          "label": "合工大共创",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/hegongdagongchuangjuan/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/hegongdagongchuangjuan/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "hegongdagongchuangjuan",
+          "label": "合工大共创",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/hegongdagongchuangjuan/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/hegongdagongchuangjuan/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "hegongdagongchuangjuan",
+          "label": "合工大共创",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/hegongdagongchuangjuan/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/hegongdagongchuangjuan/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "hegongdagongchuangjuan",
+          "label": "合工大共创",
+          "volume": 4,
+          "path": "24数学模拟卷/contents/hegongdagongchuangjuan/juan4/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/hegongdagongchuangjuan/juan4/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "hegongdagongchuangjuan",
+          "label": "合工大共创",
+          "volume": 5,
+          "path": "24数学模拟卷/contents/hegongdagongchuangjuan/juan5/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/hegongdagongchuangjuan/juan5/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/lilin/four/juan1/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/four/juan1/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/023/"
+    },
+    {
+      "id": "024",
+      "worker": "W03",
+      "year": 2024,
+      "papers": [
+        {
+          "year": 2024,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/four/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/four/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/four",
+          "label": "李林4套",
+          "volume": 4,
+          "path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/four/juan4/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/six/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/six/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/six/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 4,
+          "path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/six/juan4/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 5,
+          "path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/six/juan5/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/024/"
+    },
+    {
+      "id": "025",
+      "worker": "W04",
+      "year": 2024,
+      "papers": [
+        {
+          "year": 2024,
+          "series": "lilin/six",
+          "label": "李林6套",
+          "volume": 6,
+          "path": "24数学模拟卷/contents/lilin/six/juan6/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/lilin/six/juan6/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/liyanfang/juan1/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyanfang/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/liyanfang/juan2/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyanfang/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyanfang",
+          "label": "李艳芳3套",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/liyanfang/juan3/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyanfang/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyongle/guoxianjijiu",
+          "label": "李永乐过线急救",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/liyongle/guoxianjijiu/juan3/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyongle/guoxianjijiu/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/025/"
+    },
+    {
+      "id": "026",
+      "worker": "W05",
+      "year": 2024,
+      "papers": [
+        {
+          "year": 2024,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/liyongle/mingxiaochongchi/juan2/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyongle/mingxiaochongchi/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "liyongle/mingxiaochongchi",
+          "label": "李永乐名校冲刺",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/liyongle/mingxiaochongchi/juan3/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/liyongle/mingxiaochongchi/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 4,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan4/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan4/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 5,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan5/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan5/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 6,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan6/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan6/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/026/"
+    },
+    {
+      "id": "027",
+      "worker": "W06",
+      "year": 2024,
+      "papers": [
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 7,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan7/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan7/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "tangjiafeng",
+          "label": "汤家凤8套",
+          "volume": 8,
+          "path": "24数学模拟卷/contents/tangjiafeng/juan8/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/tangjiafeng/juan8/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 4,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan4/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan4/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 5,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan5/main.tex",
+          "paper_index": 7,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan5/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 6,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan6/main.tex",
+          "paper_index": 8,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan6/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/027/"
+    },
+    {
+      "id": "028",
+      "worker": "W07",
+      "year": 2024,
+      "papers": [
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 7,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan7/main.tex",
+          "paper_index": 1,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan7/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/eight",
+          "label": "张宇8套",
+          "volume": 8,
+          "path": "24数学模拟卷/contents/zhangyu/eight/juan8/main.tex",
+          "paper_index": 2,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/eight/juan8/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 1,
+          "path": "24数学模拟卷/contents/zhangyu/four/juan1/main.tex",
+          "paper_index": 3,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/four/juan1/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 2,
+          "path": "24数学模拟卷/contents/zhangyu/four/juan2/main.tex",
+          "paper_index": 4,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/four/juan2/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 3,
+          "path": "24数学模拟卷/contents/zhangyu/four/juan3/main.tex",
+          "paper_index": 5,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/four/juan3/main.tex"
+        },
+        {
+          "year": 2024,
+          "series": "zhangyu/four",
+          "label": "张宇4套",
+          "volume": 4,
+          "path": "24数学模拟卷/contents/zhangyu/four/juan4/main.tex",
+          "paper_index": 6,
+          "source_url": "https://github.com/xiaochuan-tex/overleaf-projects/blob/33952c95cfc5cd725ddfddd06c62acb89fde4978/24数学模拟卷/contents/zhangyu/four/juan4/main.tex"
+        }
+      ],
+      "output_dir": "选填题快速解法研究/并行批次/028/"
+    }
+  ]
+}
