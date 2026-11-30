@@ -861,8 +861,8 @@
       "answer": "C",
       "status": "H",
       "primary_technique": "L05",
-      "reason": "E+ααᵀ正定；其余由秩一更新行列式 1±βᵀα 或1-",
-      "boundary": "|α||²，可取独立 α,β 使为0。|线性无关不等于内积非零或不为±1。"
+      "reason": "E+ααᵀ正定；其余由秩一更新行列式 1±βᵀα 或1-||α||²，可取独立 α,β 使相应行列式为0。",
+      "boundary": "线性无关不等于内积非零或不为±1。"
     },
     {
       "source_path": "26数学模拟卷/contents/gongchuang/juan4/main.tex",
