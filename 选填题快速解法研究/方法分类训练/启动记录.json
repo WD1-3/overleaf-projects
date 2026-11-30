@@ -56,8 +56,30 @@
   "schedule": "沿用每小时调度；下一次触发时间是配置时间，不保证实际完成时间。",
   "immediate_run": {
     "worker_id": "W01",
-    "execution": "当前会话执行首批002；实际完成以抽取结果和提交为准。"
+    "batch_id": "002",
+    "status": "complete",
+    "papers": 8,
+    "questions": 128,
+    "execution": "在启动会话内实际执行；结果已完成，协调检查仍保持extract。"
   },
   "dispatch_commit": "0d2c1fb37b795bf849b9426b6223263df52c6b68",
-  "created_new_automations": 0
+  "created_new_automations": 0,
+  "startup_completed_batches": [
+    "001",
+    "002"
+  ],
+  "startup_papers": 16,
+  "startup_questions": 256,
+  "startup_disposition_counts": {
+    "routine": 61,
+    "core": 165,
+    "unresolved": 10,
+    "supplement": 20
+  },
+  "coordinator_check": {
+    "ready_to_consolidate": false,
+    "stage_kept": "extract",
+    "remaining_batches": 26,
+    "structural_errors": 0
+  }
 }
