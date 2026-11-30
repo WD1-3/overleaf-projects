@@ -215,11 +215,17 @@
       "source_path": "26数学模拟卷/contents/lilin/six/juan5/main.tex",
       "question_number": 14,
       "original_status": "H",
-      "disposition": "unresolved",
       "secondary_methods": [],
-      "note": "按非退化隐函数条件，D=x∂x+y∂y，0=(Fu/y+Fv/x)(xy+Dz-z)，得Dz=z-xy；题目仅说可微和由方程确定，未明示系数非零，暂保留待核。",
       "source_checked": true,
-      "verification": "unresolved"
+      "disposition": "core",
+      "primary_method": "S10",
+      "model_key": "隐函数两实参共同缩放不变",
+      "action": "将实参写成(z+xy)/y及(z+xy)/x，沿(x,y)同比缩放使实参保持不变",
+      "saving": "无需分别求两个偏导，也无需消去F偏导",
+      "answer": "z-xy",
+      "solution": "按原题z由方程局部唯一确定的通常含义，令s邻近1，z_s=s(z+xy)-s²xy；在(sx,sy,z_s)处两实参与原来完全相同，故z(sx,sy)=z_s。对s在1求导得xzx+yzy=z-xy。",
+      "note": "若方程不局部确定z，则不成立；本解利用题干‘由方程确定’而非擅设F偏导非零。",
+      "verification": "independent_derivation"
     },
     {
       "source_path": "26数学模拟卷/contents/lilin/six/juan5/main.tex",
@@ -547,9 +553,14 @@
       "original_status": "R",
       "secondary_methods": [],
       "source_checked": true,
-      "disposition": "routine",
-      "note": "常规交换积分次序，按y正负分段求反函数边界；C。",
-      "verification": "source_review"
+      "disposition": "core",
+      "primary_method": "S04",
+      "model_key": "换序选项先核原积分区域的变量范围",
+      "action": "先检查x≤0及各y分段中反函数实数定义域",
+      "saving": "不必完整重画所有候选区域",
+      "answer": "C",
+      "solution": "原x∈[-π/2,0]。A、B在负y段出现√y无实数意义，D在正y段取x≥0。仅C可行；核对负y段x∈[-π/2,arcsin y]，正y段x∈[-arccos√y,0]。",
+      "verification": "independent_derivation"
     },
     {
       "source_path": "26数学模拟卷/contents/liyanfang/juan1/main.tex",
@@ -1082,9 +1093,9 @@
       "original_status": "H",
       "secondary_methods": [],
       "source_checked": true,
-      "disposition": "routine",
-      "note": "按通关且至多一关第二次的联合事件分四种互斥情况直接乘加，41/288；若理解为已通关条件概率则不同，原选项按联合口径。",
-      "verification": "source_review"
+      "disposition": "unresolved",
+      "note": "联合事件‘通关且至多一关需要两次’为41/288（B）；若解释成已通关条件下至多一关需两次，应除通关概率(5/6)(2/3)(7/16)=35/144，得41/70。选项只匹配联合事件；题意可能有歧义且为常规乘加，暂不纳入。",
+      "verification": "unresolved"
     },
     {
       "source_path": "26数学模拟卷/contents/liyanfang/juan3/main.tex",
@@ -1110,7 +1121,7 @@
       "source_checked": true,
       "disposition": "core",
       "primary_method": "S10",
-      "model_key": "样本残差和为零推出等协方差",
+      "model_key": "样本残差总和为零与交换性",
       "action": "利用可交换性与残差总和为零",
       "saving": "免逐对展开协方差",
       "answer": "C",
@@ -1310,15 +1321,9 @@
       "original_status": "H",
       "secondary_methods": [],
       "source_checked": true,
-      "disposition": "core",
-      "primary_method": "S04",
-      "model_key": "固定不定二阶块判合同参数符号",
-      "action": "重排变量把二次型拆为固定块与一维项",
-      "saving": "免计算特征值",
-      "answer": "A",
-      "solution": "f的(x1,x3)块det=-6，g的(y1,y2)块det=-3，各一正一负；剩余a,b必须同号非零。",
-      "note": "",
-      "verification": "independent_derivation"
+      "disposition": "unresolved",
+      "note": "两固定二阶块行列式分别-6、-3，各有一正一负，合同要求a,b同号非零，即ab>0。但原单选A为ab>0、B为ab≥0，两者均必真；若问最强结论才选A，暂不计频次。",
+      "verification": "unresolved"
     },
     {
       "source_path": "26数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex",
@@ -1506,9 +1511,14 @@
       "original_status": "R",
       "secondary_methods": [],
       "source_checked": true,
-      "disposition": "routine",
-      "note": "正项积分上界2/(3n^(3/2))即收敛，基本比较判别，A。",
-      "verification": "source_review"
+      "disposition": "core",
+      "primary_method": "S08",
+      "model_key": "带未知正参数的积分通项直接上界",
+      "action": "不算含k的积分，利用分母≥1给出可求和上界",
+      "saving": "跳过含参数原函数与精确渐近",
+      "answer": "A",
+      "solution": "k>0，0≤a_n≤∫₀^(1/n)√x dx=2/(3n^(3/2))，右侧级数收敛，故原级数绝对收敛，与k无关。",
+      "verification": "independent_derivation"
     },
     {
       "source_path": "26数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex",
