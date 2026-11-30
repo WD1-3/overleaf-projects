@@ -1,0 +1,1687 @@
+{
+  "schema_version": 1,
+  "batch_id": "024",
+  "worker_id": "W03",
+  "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
+  "source_paths": [
+    "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+    "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+    "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+    "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+    "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+    "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+    "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+    "24数学模拟卷/contents/lilin/six/juan5/main.tex"
+  ],
+  "status": "complete",
+  "paper_count": 8,
+  "question_count": 128,
+  "counts": {
+    "H": 100,
+    "R": 19,
+    "Q": 9
+  },
+  "primary_technique_counts": {
+    "M01": 6,
+    "M03": 10,
+    "L04": 5,
+    "L01": 7,
+    "P02": 8,
+    "P01": 13,
+    "M10": 6,
+    "M09": 3,
+    "M02": 6,
+    "M11": 6,
+    "L03": 5,
+    "L05": 5,
+    "M06": 3,
+    "L02": 5,
+    "M04": 1,
+    "M08": 2,
+    "M07": 2,
+    "M05": 5,
+    "L06": 1,
+    "P03": 1
+  },
+  "source_validation": [
+    {
+      "path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "sections": [
+        {
+          "name": "选择题",
+          "count": 10
+        },
+        {
+          "name": "填空题",
+          "count": 6
+        },
+        {
+          "name": "解答题",
+          "count": 6
+        }
+      ]
+    }
+  ],
+  "official_answer_verified": false,
+  "scope_note": "8套固定源码均逐卷读取，选填含数学一高数、线代、概率范围，共10选择+6填空/卷。未核对官方答案；Q保留未解决或题面争议，complete表示逐题筛查完毕。",
+  "rows": [
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M01",
+      "reason": "F'(x0)=0且F''=f''>0，严格凸故切点为全局最小。",
+      "boundary": "切线与严格凸性须成立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "平移圆心后I1为单位半球体积2π/3，I3=2π∫₀¹r²dr=2π/3，I2=π−I3=π/3。",
+      "boundary": "同一圆域和径向密度。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "极坐标2πa∫₀²r/(r²+b)dr=πa ln(1+4/b)。",
+      "boundary": "面积微元含r。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "顺时针格林后I1=−∫(x+y)/4=−π，I2=−∫(x−y)/4=0，I3=∫(x+y)/4=π。",
+      "boundary": "一次矩用圆心，方向取负。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L04",
+      "reason": "在给定基下A为对角全1的上/下混合三角（按α₂→α₃→α₁重排），A逆亦对角全1，迹3。",
+      "boundary": "基线性无关；不可直接把任意矩阵逆对角取倒数。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "L04",
+      "reason": "范数平方作差得4αᵀβ=0，两个非零正交特征向量构成基。",
+      "boundary": "实向量；不保证可逆或正定。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L01",
+      "reason": "满列秩及满行秩迫使s=n，A,B均可逆。D块矩阵下方E消元后上方为零块；其余三者Schur补可逆。",
+      "boundary": "先核对尺寸；A、B项由首式推出x=0再由下式推出y=0，C项由下式推出y=0再由上式推出x=0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "条件等价P(B|A)=P(B|A补)=p，故独立。0.7=0.4+0.6p得p=0.5，交概率0.2，所求0.8。",
+      "boundary": "两个条件事件概率非零。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "Z=X−Y~N(0,2)，E绝对值=2/√π，E平方=2。",
+      "boundary": "同均值与零相关联合正态。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "正态样本均值与无偏样本方差独立，乘积期望μσ²。",
+      "boundary": "非正态一般不独立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "(-1)^n(2n)!",
+      "status": "H",
+      "primary_technique": "M10",
+      "reason": "原函数在0附近等于π/4+arctan x，幂级数奇次系数(−1)^n/(2n+1)。",
+      "boundary": "反正切加法仅局部选支。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "8",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "弧长微元√(r²+r'²)=2|cos(θ/2)|，积分0到2π得8。",
+      "boundary": "绝对值不能丢。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "√6",
+      "status": "H",
+      "primary_technique": "M09",
+      "reason": "加权柯西：(x−2y+3z)²≤(1+2+3)(x²+2y²+3z²)，最小6，等号可取。",
+      "boundary": "正权重，等号向量满足约束。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "−πR³",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "平面条件平方得xy+yz+zx=−R²/2；大圆周长2πR。",
+      "boundary": "平面过球心。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "k(4,5,2)ᵀ",
+      "status": "H",
+      "primary_technique": "L04",
+      "reason": "相同坐标c要求(α基矩阵−β基矩阵)c=0，解c=k(5,1,−2)，代α基得k(4,5,2)。",
+      "boundary": "结果是向量而非坐标列。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan2/main.tex",
+      "paper_index": 1,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "a≤12时|1/2−a/12|，a>12时1/2",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "EX=a/2，DX=a²/12，所求为两点间区间与(0,a)交长除a。",
+      "boundary": "不能默认DX在支持内，a>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M01",
+      "reason": "有限极限强制a=−√π/2；余为−∫√x^∞e^(−t²)dt/e^(−x)，洛必达得−1/(2√x)→0。",
+      "boundary": "分母趋零且尾积分收敛。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "平均值G(s)=∫₀¹f(st)dt严格递减，G(x)>G(b)，乘bx即A；B反向，C,D受常数平移影响。",
+      "boundary": "s>0且f严格递减。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "M02",
+      "reason": "消元z²+z=6，点附近z=2，故交线为水平圆；切向(1,−1,0)，法平面x−y=0。",
+      "boundary": "只取经过目标点的分支。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M11",
+      "reason": "t=x−1，零点同阶t^(1−p)要求p<2，无穷远同阶t^(−p)要求p>1。",
+      "boundary": "两端分别判断；D只是较弱必要条件，按精确范围选A。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L01",
+      "reason": "合同于对称矩阵必须对称，排除A；B迹−4、C迹2不等于0；D的二维块谱为0,−1。",
+      "boundary": "实对称同谱可正交相似且合同。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "L03",
+      "reason": "三个不同图像点的行向量末坐标1，不可能全成比例，秩≥2；共线时2，否则3。",
+      "boundary": "不同点条件必需。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L05",
+      "reason": "2(xy+yz+zx)=(x+y+z)²−(x²+y²+z²)，谱2,−1,−1，齐次不定满秩为圆锥。",
+      "boundary": "右端为0，非退化不定型。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "DY=σ²/4，D(X−Y)=DX推出Cov=σ²/8，除σ·σ/2得1/4。",
+      "boundary": "σ>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "两组互不重叠的样本差各除√2σ为独立标准正态，平方和χ²(2)。",
+      "boundary": "重叠样本差未必独立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "固定n、σ，长度2σ z_(1−α/2)/√n随置信度增大而增大。",
+      "boundary": "固定样本量和已知方差。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "b/a",
+      "status": "H",
+      "primary_technique": "M06",
+      "reason": "积分因子得y=e^(−ax)[C+∫₀ˣe^(at)f(t)dt]；积分与e^(ax)之比洛必达趋b/a。",
+      "boundary": "a>0,b>0保证分子发散；稳定齐次项消失。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "1+π/2+Σ[n≥1]2((−1)^n−1)cos(nx)/(πn²)",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "偶延拓，常数项平均1+π/2；分部积分求a_n=2((−1)^n−1)/(πn²)。",
+      "boundary": "按余弦级数规范归一化。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "1/2",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "围域−1到0，面积∫₋₁⁰(x+1)(1−e^(nx))dx；第二项≤∫₋₁⁰e^(nx)dx≤1/n。",
+      "boundary": "先确定符号和有界区间。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "2n!",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "固定x求n次y偏导得x·n!/(x−y)^(n+1)，代(2,1)。",
+      "boundary": "避开x=y。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "10",
+      "status": "H",
+      "primary_technique": "L02",
+      "reason": "A⁻¹+B⁻¹=A⁻¹(A+B)B⁻¹；后三列翻倍，首列相加，det(A+B)=8(4+1)=40，除4。",
+      "boundary": "不要求A,B交换；均可逆。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "paper_index": 2,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "(n+1)/n³",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "E均值为0且与S独立，E均值²=1/n，ES²=1，故交叉项0。",
+      "boundary": "n>1；S为样本标准差。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "M04",
+      "reason": "x=tu,y=tv，区域0≤u≤v≤1，sin²(t²uv)~t⁴u²v²，面积t²，非零常数乘t⁶。",
+      "boundary": "固定有界域上一致主阶。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "M01",
+      "reason": "f~√(x²+y²)故连续；沿x轴差商左右趋±1，偏导不存在，必不可微。",
+      "boundary": "f(0,0)=0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M02",
+      "reason": "方向v=(a,b,c)若同时使2a−c=0、πb−√2c=0，则两个复合变量均不变；B满足。",
+      "boundary": "切面存在；无需计算f'。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "待核图",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "源题依赖l₁,l₂,l₃具体弧段；偶对称与正性可比较对应弧积分，但未取得图像不能匹配选项。",
+      "boundary": "需核图figures/lilinfour.juan4.p4.png。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "L03",
+      "reason": "A11非零给rank A=3且后三列独立；A*A=0，rank A*=1，后三列正好张成其三维核。",
+      "boundary": "四阶且det A=0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L01",
+      "reason": "沿第二列分块，特征值包括1；余二维块迹3、行列式2，谱1,2，逆迹1+1+1/2=5/2。",
+      "boundary": "可逆且可按谱求迹，不依赖k。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "惯性指数(2,1)在可逆合同下不变。",
+      "boundary": "实对称。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "Y=1/(1+X)，泊松求和把(k+1)k!换为(k+1)!，EY=e^(−λ)(e^λ−1)/λ，λ=1/2。",
+      "boundary": "λ>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "代直线得2Yx²+Xx+2Y=0，判别式要求X≥4Y；单位正方形三角区域面积1/8，再由均匀CDF得1/8。",
+      "boundary": "Y>0、独立均匀；相切边界概率0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "D（非全1样本）",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "矩估计1/均值；似然p^n(1−p)^(ΣXi−n)，内点同为1/均值。全1时p=1不在开参数域，无MLE。",
+      "boundary": "原题无排除全1样本，D仅为通常口径。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "ln2",
+      "status": "H",
+      "primary_technique": "M10",
+      "reason": "分部积分选尾函数1/(1+e^x)，原被积函数=−x·该函数导数，边界0，余∫₀∞1/(1+e^x)dx=ln2。",
+      "boundary": "无穷远边界x/(1+e^x)→0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "2/3",
+      "status": "H",
+      "primary_technique": "M10",
+      "reason": "令s=x²+y²+z²，Δln s=6/s−4s/s²=2/s，点上s=3。",
+      "boundary": "三维且s>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "(e+e⁻¹)/2",
+      "status": "H",
+      "primary_technique": "M08",
+      "reason": "e^x与e^(−x)相加消奇次项，取x=1。",
+      "boundary": "指数级数绝对收敛。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "−7/2",
+      "status": "H",
+      "primary_technique": "M07",
+      "reason": "被积式=d[(x²+y²)/2+x]，端点(2,0)到(0,1)，势差1/2−4。",
+      "boundary": "全微分，无需参数积分。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "[[1,−1/2,0],[0,1/2,−1/3],[0,0,1/3]]（按β₃修正）",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "α₁=β₁，α₂=(β₂−β₁)/2，α₃=(β₃−β₂)/3；以此为列。",
+      "boundary": "题面把第二组基写为β₁,β₂,β₂，按后文β₃理解才成立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "paper_index": 3,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "2σ⁴/(n₁+n₂−2)",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "两独立样本中心平方和除σ²各为χ²(nᵢ−1)，相加自由度ν，D(σ²χ²ν/ν)=2σ⁴/ν。",
+      "boundary": "需两样本相互独立，按通常独立抽样口径。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "给定差商有有限极限推出f(x)→b；指数增量=e^b(f−b)(1+o(1))。",
+      "boundary": "f−b为0处用连续延拓的商。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M01",
+      "reason": "指数化得f(1+x)+e^(x²)=1+2x²+o(x²)，故f(1+x)=x²+o(x²)，连续给f(1)=0，驻点且严格极小。",
+      "boundary": "不对等价无穷小直接求导。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "M11",
+      "reason": "(u_n−u_(n+1))/√u_n≤2(√u_n−√u_(n+1))，望远镜有界；其余可取趋正数列或几何列反驳。",
+      "boundary": "正且单调；不需u_n→0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M05",
+      "reason": "积分微元为极角微分，顺时针绕原点一次得−2π。",
+      "boundary": "曲线不经过原点，不可直接对含奇点的内部用格林。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "待核实",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "按原文y=(a+1)x，z=(b+a(a+1))x，代第一式得a+b²+ab(a+1)=0，非所列选项。",
+      "boundary": "疑似平面方程录入错误；以原文为准。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "L05",
+      "reason": "二维块[[0,1],[1,0]]谱±1，另有正特征值2，惯性(2,1)。",
+      "boundary": "合同保惯性不保特征值大小。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "L01",
+      "reason": "借单位块消元得r₁=n+r(AB)，r₂=n+r(A)，r₃=n；直接用r(AB)≤r(A)。",
+      "boundary": "无需A,B可逆。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "容斥3p−3p²=9/16得p=1/4或3/4；A内的AB与AC互斥，2p²≤p，排除3/4。",
+      "boundary": "两两独立不等于相互独立，三重交为空。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "X−Y~N(0,1)，其绝对值均值√(2/π)，代正态尾概率。",
+      "boundary": "联合正态且协方差0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "中心平方和自由度2n−1非2n；D可合成Σ[(X_(2i−1)+X_(2i))/√2]²。",
+      "boundary": "C中自由度正需n≥2。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "3/8+ln2/4",
+      "status": "H",
+      "primary_technique": "M10",
+      "reason": "u=(2x−1)/(x+1)，u(1)=1/2,u'=3/4,u''=−3/4；f''(u)=1/(3u)，链式求得。",
+      "boundary": "u>0，须保留二阶链式两项。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "2",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "驻点方程x²=ay,y²=ax，实解(0,0),(a,a)；后者Hessian负定，值a³=8。",
+      "boundary": "a>0；原点非极大。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "π/3−7/9",
+      "status": "H",
+      "primary_technique": "M05",
+      "reason": "令t=arctan x，化∫₀^{π/2}t cos³t dt；分部积分原函数sin t−sin³t/3，得π/3−1+2/9。",
+      "boundary": "换元限和边界项。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "x−y=0",
+      "status": "H",
+      "primary_technique": "M02",
+      "reason": "代z=x²+y²得z(z−2)=0，目标点附近z=2，圆切向(1,−1,0)，法平面x−y=0。",
+      "boundary": "局部选支。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "(√2/2,√2,−√2/2)ᵀ",
+      "status": "H",
+      "primary_technique": "L04",
+      "reason": "三基向量直接检验标准正交，坐标为与各基向量点积。",
+      "boundary": "仅标准正交基可直接点积。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "paper_index": 4,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "ΣXi/(nN)（内点）",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "似然p^S(1−p)^(nN−S)，0<S<nN时最优S/(nN)；两端样本开区间无最大值。",
+      "boundary": "N>0，原题未排除端点样本。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "M02",
+      "reason": "最大方向为梯度方向，∇f(1,1)=(a+2b,2a+b)=(0,6)，解a=4,b=−2。",
+      "boundary": "方向为单位向量，最大值非零。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "M05",
+      "reason": "线上y=π−x，sin²y=sin²x，dy=−dx，逐点抵消。",
+      "boundary": "沿指定直线。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "M11",
+      "reason": "在x=−1绝对值项为|2^na_n|/(n+1)。取2^na_n=(−1)^n/n则绝对收敛；取(−1)^n/ln(n+2)则不绝对收敛且变换后正项发散。",
+      "boundary": "条件收敛只给通项趋0，不保证除n后绝对收敛。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M02",
+      "reason": "法向量(−f'r⁻¹x₀,−f'r⁻¹y₀,1)，取参数r/f'使横坐标同时为0；竖分量非零故不垂直。",
+      "boundary": "r及f'非零。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L02",
+      "reason": "C=A[ e₁,e₃,e₂−2e₁ ]，P为此系数矩阵的逆，列为e₁,2e₁+e₃,e₂。",
+      "boundary": "列变换右乘，逆变换顺序反转。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "L01",
+      "reason": "三个奇异条件分别给互异特征值0,−1,1/2，三阶故各出现一次，每个矩阵恰一个零特征值。",
+      "boundary": "互异根数量已占满维数。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "L05",
+      "reason": "B二维块迹0、det−5，谱±√5，另一个−1，惯性与C相同；A不对称不能与对称B合同。",
+      "boundary": "合同和相似分别检查。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "F(0)=0使A在负无穷趋1，B恒0；C不保证右连续或单调；D在x>1两个项相减且均单调贡献非负，端点0,1正确。",
+      "boundary": "F连续且支持非负。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "Cov(X,Y)=−6，Cov(X,Z)=9/3−6/2=0；Cov(Y,Z)=−2+8=6。",
+      "boundary": "联合正态下不相关即独立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "均匀分布均值0方差1/3，标准化后CLT阈值√3。",
+      "boundary": "独立同分布。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "√3/2+2π/3",
+      "status": "H",
+      "primary_technique": "M05",
+      "reason": "先令v=xu，4y=∫₀^{2x}√(12−v²)dv，实定义域0≤x≤√3，y'=√(3−x²)，弧长∫₀^√3√(4−x²)dx。",
+      "boundary": "含参积分换元须注意x=0连续延拓。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "4/e",
+      "status": "H",
+      "primary_technique": "M05",
+      "reason": "相邻积分区间直接拼为∫₁∞e^(−√x)dx，令t=√x得2∫₁∞te^(−t)dt=4/e。",
+      "boundary": "非负或积分收敛后拼接。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "2π",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "到z轴距离恒1，密度1；转动惯量即侧面积2π×1×1。",
+      "boundary": "仅指定柱面，无端盖。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "π",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "平面给2y+2z=0，单位大圆上x是一个正交坐标，平均x²=1/2，周长2π。",
+      "boundary": "平面过球心且含x轴。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "1",
+      "status": "H",
+      "primary_technique": "L02",
+      "reason": "若奇异，rank A*=rank A仅可能A=0（3阶伴随秩为0或1与原秩不符），矛盾。可逆后取行列式得det A=−1，det A*=1。",
+      "boundary": "非零三阶；不能未证明可逆就消去。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "paper_index": 5,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "1",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "E(XY)=E[X E(Y|X)]=E[X·1/X]=1。",
+      "boundary": "指数参数按速率，X>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "x=0为竖渐近线；x→−∞时y→0，x→∞时y−x→0，共三条。",
+      "boundary": "正负无穷分别查。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M06",
+      "reason": "积分因子w=e^(−∫₀ˣp)使(wf)'>0，故f(x)>0；再由f'>pf>0得严格递增。",
+      "boundary": "p>0且f(0)≥0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "A、D均成立",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "一阶齐次方程解空间一维，不同解之差非零，D为通解；A也遍历同一空间。",
+      "boundary": "题问通解单选但至少两个选项成立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "M11",
+      "reason": "原级数代t=x²并乘x，t∈[0,4]均收敛，故x∈[−2,2]。",
+      "boundary": "两个端点对应同一个t=4。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "L03",
+      "reason": "若B可逆则rank BA=rank A，矛盾；det B=−3−3a=0，得a=−1。",
+      "boundary": "用必要条件即可唯一选项。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "L06",
+      "reason": "第3行=3第1行+2第2行，右端同关系得a=−2；前两式给x₂=2,x₁−x₃=−5，通解如C。",
+      "boundary": "先检验相容性；核方向(1,0,1)。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L05",
+      "reason": "平移(x,y,z)沿(1,1,1)不改变式子；二次型半正定秩2，横截面为椭圆（实为圆），故柱面。",
+      "boundary": "右端正且零方向一维。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "S₁²/σ²~χ²(n)，方差2nσ⁴；S₂²自由度n−1。",
+      "boundary": "正态样本。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "A（按交错参数记法）",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "令W=Y−X，条件分布恒N(0,1)故W独立于X；Y=X+W，均值(0,0)、方差(1,2)、ρ=1/√2。",
+      "boundary": "选项N(0,1;0,2;ρ)与同仓常用均值在前记法冲突，需核原卷参数顺序。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "E[n均值²]=σ²，ES²=σ²，故E S_k²=2σ²/k，k=2。",
+      "boundary": "不需要正态性；无偏样本方差要求n>1。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "1",
+      "status": "H",
+      "primary_technique": "M02",
+      "reason": "F_y(0)=1，F_x(0)=0故y'=0；F_xx(0)=1给y''=−1，曲率半径(1+y'²)^(3/2)/|y''|=1。",
+      "boundary": "隐式分支非退化。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "0",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "黎曼和化∫₀¹ln[(2+t)(1+t)/((2−t)(3−t))]dt；t→1−t时分子分母交换，积分0。",
+      "boundary": "区间关于1/2对称且对数参数正。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "1/(3√3)",
+      "status": "H",
+      "primary_technique": "M09",
+      "reason": "平行法向量(yz,xz,xy)∥(x,y,z)，xyz>0故各非零，乘对应坐标得x²=y²=z²=1/3。",
+      "boundary": "不能除以可能为零的坐标；a>0排除。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "π",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "单位球外法向量即位置向量，lx+my+nz=1；∫上半球 z dS为向xy面投影面积π。",
+      "boundary": "上半球且外向。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "1",
+      "status": "H",
+      "primary_technique": "L02",
+      "reason": "det A=1/6，A*=det A·A⁻¹，所求对角余子式之和为迹=(1+2+3)/6。",
+      "boundary": "A可逆。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "paper_index": 6,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "1/4",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "T=2√(n/m)·[Z/√(χ²_m/m)]，独立性成立，标准t比例必须1。",
+      "boundary": "n,m正且样本独立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "M01",
+      "reason": "乘1+bx，比较e^x(1+bx)−1−ax的一、二阶系数：1+b−a=0，1/2+b=0，三阶系数−1/12非零。",
+      "boundary": "分母在0附近非零，确认三阶不消失。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "g'=e^(−x)(1−x)，峰值1/e，负半轴严格增至0，正半轴先增后减趋0。",
+      "boundary": "要求两个不同有限实根。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M03",
+      "reason": "t→π/2−t给I₂=I₃；令u=sin t,v=cos t，两点配对后cos u+cos v−sin u−sin v=2cos((u−v)/2)[cos((u+v)/2)−sin((u+v)/2)]>0，因为(u+v)/2≤1/√2<π/4。",
+      "boundary": "不能误用逐点cos(sin t)>sin(sin t)。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M06",
+      "reason": "原方程等价(y'/(3x²+2))'=0；积分得y=C(x³+2x)+D，等价条件给D=0,C=1/2。",
+      "boundary": "3x²+2恒正。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M09",
+      "reason": "行列式为三次Vandermonde多项式，三个不同根−1,1,2；罗尔给两个区间各一根，导数二次限制总数2。",
+      "boundary": "首项系数非零，根互异。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L03",
+      "reason": "α₁,α₂,α₃为独立行向量转置；β∈ker A与它们正交且非零，四向量独立。",
+      "boundary": "满行秩、β非零。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "L04",
+      "reason": "A、B均特征值1二重且非单位阵，均为同一二阶Jordan型；B、C由交换基向量的正交置换合同。",
+      "boundary": "非对称矩阵合同不可套惯性定理。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "F(n,n)的倒数同分布，P(X>1/a)=P(X<a)=0.95。",
+      "boundary": "a>0由题设推出，连续分布无原子。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "Cov(X+Y,X−Y)=DX−DY。",
+      "boundary": "二阶矩存在；不相关不需正态。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "P01",
+      "reason": "E|Xi−μ|=σ√(2/π)，无偏要求kn√(2/π)=1。",
+      "boundary": "μ已知，σ>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "1−ln2",
+      "status": "H",
+      "primary_technique": "M10",
+      "reason": "被积函数恰为[x ln(1+1/x)]'，原函数在∞趋1，x=1为ln2。",
+      "boundary": "不要拆成两个各自发散积分。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "x",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "Euler特征式(m−1)²=0，通解x(C₁+C₂ln x)，初值给1,0。",
+      "boundary": "x>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "1（若sin后缺x）",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "按sin x解释，全微分要求P_y=Q_x得k=−1；在(π/4,0)梯度(−√2/2,√2/2)，模1。",
+      "boundary": "源码sin无自变量，需核原卷。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "0",
+      "status": "H",
+      "primary_technique": "M08",
+      "reason": "将积分[-π,0]平移π，偶频率cos(2nx)保持，f反号，两段抵消。",
+      "boundary": "反周期关系须在可比较的半区间成立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "8",
+      "status": "H",
+      "primary_technique": "L02",
+      "reason": "B=A(E+E₁₂)，A*=A⁻¹；和=(2E−E₁₂)A⁻¹，三角行列式8。",
+      "boundary": "det A=1，乘法顺序不可交换。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "paper_index": 7,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "Σ(Xi+Yi)/(2n)",
+      "status": "H",
+      "primary_technique": "P03",
+      "reason": "似然∝θ^(−2n)exp(−S/θ)，对数导数=(S−2nθ)/θ²，唯一最大θ=S/(2n)。",
+      "boundary": "样本在支持内，S>0。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 1,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "M01",
+      "reason": "由比值趋1得e^f−1~−x²/2，连续性给f(0)=0，再得f(x)~−x²/2，二次Taylor系数为0,0,−1/2。",
+      "boundary": "不直接对等价式求导；二阶导存在。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 2,
+      "question_type": "choice",
+      "answer": "无满足条件的函数（形式B）",
+      "status": "Q",
+      "primary_technique": null,
+      "reason": "差商推出f'=f−1，初值给f=1+e^x；代回原式要求α(y)=e^x(e^y−1−y)，依赖x，不能是仅y的函数。",
+      "boundary": "原文全体x,y条件矛盾；若仅局部差商意图则B。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 3,
+      "question_type": "choice",
+      "answer": "A（最强必要条件）",
+      "status": "H",
+      "primary_technique": "M11",
+      "reason": "在通常m,n正整数下，x>0导数含−m x^(n−m−1)cos(x^(−m))，沿cos=1序列若指数负则无界，故n≥m+1。",
+      "boundary": "边界导数存在另验；B为较弱必要条件，按最强范围A。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 4,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "M11",
+      "reason": "根式差有理化同阶1/(2√n)，绝对收敛要求p>1/2；指数积分要求p²−1<0。",
+      "boundary": "两个临界值均发散。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 5,
+      "question_type": "choice",
+      "answer": "A",
+      "status": "H",
+      "primary_technique": "L01",
+      "reason": "从A,B各选非零最大阶子式，合成块下三角子式det为乘积非零，故rank D≥rank A+rank B。",
+      "boundary": "C块可能额外增秩，等号不总成立。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 6,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "L03",
+      "reason": "k₁,k₃非零可互相解出α₁、α₃为另一向量及α₂的线性组合，两组张成空间相同。",
+      "boundary": "不要求k₂非零。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 7,
+      "question_type": "choice",
+      "answer": "D",
+      "status": "H",
+      "primary_technique": "L05",
+      "reason": "三个线性形式中第三=第一−第二，前两独立；平方和非负、秩2，惯性(2,0)。",
+      "boundary": "实数域且平方系数正。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 8,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "P(A|A∪B)=0.6/(1−0.4·0.5)=0.75。",
+      "boundary": "甲命中包含两人同时命中。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 9,
+      "question_type": "choice",
+      "answer": "B",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "Cov(Xi,均值)=1/n，D均值=1/n，故DYi=1−1/n；ET=ΣEYi²=n−1。",
+      "boundary": "不需要正态；样本独立同分布。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 10,
+      "question_type": "choice",
+      "answer": "C",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "H₀下√n(均值−μ₀)~N(0,1)，右尾概率1−Φ(1.96)。",
+      "boundary": "单侧拒绝域。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 11,
+      "question_type": "fill",
+      "answer": "y=x+1",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "题设本身即斜渐近线的定义：曲线与该直线纵差趋0。",
+      "boundary": "x→+∞。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 12,
+      "question_type": "fill",
+      "answer": "−2",
+      "status": "H",
+      "primary_technique": "M10",
+      "reason": "f=(1−ln x)/x²，x²f'=(2ln x−3)/x；积分得[(ln x)²−3ln x]₁ᵉ=−2。",
+      "boundary": "原函数须先求导。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 13,
+      "question_type": "fill",
+      "answer": "5",
+      "status": "H",
+      "primary_technique": "M07",
+      "reason": "前两项y dx+x dy=d(xy)，贡献4；直线参数(1+t,2t,t)，余系数x−y+z=1，积分1。",
+      "boundary": "剩余项依赖路径，不能把全式当全微分。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 14,
+      "question_type": "fill",
+      "answer": "0",
+      "status": "R",
+      "primary_technique": null,
+      "reason": "div rot恒为0，由混合偏导交换。",
+      "boundary": "向量场二阶连续可微。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 15,
+      "question_type": "fill",
+      "answer": "2048",
+      "status": "H",
+      "primary_technique": "L01",
+      "reason": "det A=−2，A*行列式4；交换两个三列块，符号−1，块下三角det=−4·(−2)^3=32；6阶整体乘−2使det乘64。",
+      "boundary": "区分外部标量与块内行列式，交换符号(−1)^9。"
+    },
+    {
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "paper_index": 8,
+      "question_number": 16,
+      "question_type": "fill",
+      "answer": "14",
+      "status": "H",
+      "primary_technique": "P02",
+      "reason": "联合正态零相关得独立，Var(XY)=DX DY+DX(EY)²+DY(EX)²=8+2+4。",
+      "boundary": "独立且二阶矩存在。"
+    }
+  ],
+  "issues": [
+    {
+      "paper_index": 3,
+      "question_number": 4,
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "issue": "源题依赖l₁,l₂,l₃具体弧段；偶对称与正性可比较对应弧积分，但未取得图像不能匹配选项。",
+      "boundary": "需核图figures/lilinfour.juan4.p4.png。"
+    },
+    {
+      "paper_index": 3,
+      "question_number": 10,
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "issue": "矩估计1/均值；似然p^n(1−p)^(ΣXi−n)，内点同为1/均值。全1时p=1不在开参数域，无MLE。",
+      "boundary": "原题无排除全1样本，D仅为通常口径。"
+    },
+    {
+      "paper_index": 3,
+      "question_number": 15,
+      "source_path": "24数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "issue": "α₁=β₁，α₂=(β₂−β₁)/2，α₃=(β₃−β₂)/3；以此为列。",
+      "boundary": "题面把第二组基写为β₁,β₂,β₂，按后文β₃理解才成立。"
+    },
+    {
+      "paper_index": 4,
+      "question_number": 5,
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "issue": "按原文y=(a+1)x，z=(b+a(a+1))x，代第一式得a+b²+ab(a+1)=0，非所列选项。",
+      "boundary": "疑似平面方程录入错误；以原文为准。"
+    },
+    {
+      "paper_index": 4,
+      "question_number": 16,
+      "source_path": "24数学模拟卷/contents/lilin/six/juan1/main.tex",
+      "issue": "似然p^S(1−p)^(nN−S)，0<S<nN时最优S/(nN)；两端样本开区间无最大值。",
+      "boundary": "N>0，原题未排除端点样本。"
+    },
+    {
+      "paper_index": 6,
+      "question_number": 3,
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "issue": "一阶齐次方程解空间一维，不同解之差非零，D为通解；A也遍历同一空间。",
+      "boundary": "题问通解单选但至少两个选项成立。"
+    },
+    {
+      "paper_index": 6,
+      "question_number": 9,
+      "source_path": "24数学模拟卷/contents/lilin/six/juan3/main.tex",
+      "issue": "令W=Y−X，条件分布恒N(0,1)故W独立于X；Y=X+W，均值(0,0)、方差(1,2)、ρ=1/√2。",
+      "boundary": "选项N(0,1;0,2;ρ)与同仓常用均值在前记法冲突，需核原卷参数顺序。"
+    },
+    {
+      "paper_index": 7,
+      "question_number": 13,
+      "source_path": "24数学模拟卷/contents/lilin/six/juan4/main.tex",
+      "issue": "按sin x解释，全微分要求P_y=Q_x得k=−1；在(π/4,0)梯度(−√2/2,√2/2)，模1。",
+      "boundary": "源码sin无自变量，需核原卷。"
+    },
+    {
+      "paper_index": 8,
+      "question_number": 2,
+      "source_path": "24数学模拟卷/contents/lilin/six/juan5/main.tex",
+      "issue": "差商推出f'=f−1，初值给f=1+e^x；代回原式要求α(y)=e^x(e^y−1−y)，依赖x，不能是仅y的函数。",
+      "boundary": "原文全体x,y条件矛盾；若仅局部差商意图则B。"
+    }
+  ],
+  "new_technique_candidates": [
+    {
+      "label": "三角函数双点配对比较",
+      "parent": "M03",
+      "signal": "区间0到π/2且出现sin t、cos t复合函数比较",
+      "method": "先用余角对称配对，再用和差化积及u+v≤√2比较",
+      "boundary": "必须对实际复合变量核验和差范围，不能直接逐点比较",
+      "representative": "024:7-3"
+    },
+    {
+      "label": "单调正项根式差望远镜控制",
+      "parent": "M11",
+      "signal": "(u_n−u_(n+1))/√u_n且正单调",
+      "method": "有理化为根式差乘1+√(u_(n+1)/u_n)≤2",
+      "boundary": "正单调保证系数有界及差非负",
+      "representative": "024:4-3"
+    },
+    {
+      "label": "行列式Vandermonde根数与罗尔",
+      "parent": "L07",
+      "signal": "一行含1,x,x²,…其余固定互异节点",
+      "method": "以相同行提取根，次数上界结合罗尔确定驻点",
+      "boundary": "确认多项式首项系数非零、根互异",
+      "representative": "024:7-5"
+    }
+  ]
+}
