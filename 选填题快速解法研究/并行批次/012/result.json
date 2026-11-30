@@ -112,8 +112,8 @@
       "answer": "B",
       "status": "H",
       "primary_technique": "M09",
-      "reason": "沿 y=x 时 e^(-1/x²)=o(",
-      "boundary": "x"
+      "reason": "令 ε=e^(-1/x²)。沿 y=x，ε=o(abs(x))，故两因子均与 x 等价，f(x,x)~x²>0；沿 y=2ε，f(x,2ε)=−ε²<0，且该曲线趋于原点。因此一元限制有严格极小值，二元函数无极小值。",
+      "boundary": "沿直线为极小不能推出二元极小；必须检查趋近原点的非线性路径。"
     },
     {
       "source_path": "26数学模拟卷/contents/zhangyu/eight/juan3/main.tex",
