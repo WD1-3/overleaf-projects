@@ -1,0 +1,21 @@
+\topic{一}{系统性质与逆系统}{自编模板示例}
+\begin{problem}{1}{因果与稳定的逆系统}{示例}
+给定 $H(z)=1-2z^{-1}$，求其因果逆系统与稳定逆系统的冲激响应。
+\end{problem}
+\begin{solution}
+\[
+H_E(z)=\frac{1}{1-2z^{-1}}.
+\]
+\[
+\begin{array}{c|c}
+\text{ROC}&h_E[n]\\\hline
+|z|>2&2^nu[n]\\
+|z|<2&-2^nu[-n-1]
+\end{array}
+\]
+故因果逆系统不稳定，稳定逆系统非因果。
+\begin{remarkbox}{注}求逆系统时，代数倒数只给出有理式，还必须给出收敛域。\end{remarkbox}
+\end{solution}
+\begin{methodbox}{方法归纳}
+先取倒数确定逆系统的极点，再根据因果性确定 ROC；稳定性要求单位圆位于 ROC 内。
+\end{methodbox}
