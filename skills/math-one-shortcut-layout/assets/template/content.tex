@@ -1,0 +1,55 @@
+% Demonstration only: illustrative original examples; no frequency claims.
+\TrainingPart{overview}{方法总览（版式样张）}
+\noindent{\small\color{muted}以下为排版测试用原创例题，频次待全库统计。}
+\par\smallskip
+\begin{tabularx}{\linewidth}{@{}lXrr@{}}
+\toprule
+编号 & 方法 & 确认次数 & 样张练习 \\
+\midrule
+S01 & 特殊值与特殊情形 & 待统计 & 3 \\
+\bottomrule
+\end{tabularx}
+\par\medskip
+\MethodHeader{S01}{特殊值与特殊情形}{确认频次：待统计}
+\begin{methodbox}{何时用、怎么用}
+当题目问某结论是否必然成立时，选满足前提的简单参数、函数或矩阵检验。优先让复杂项消失或让两个结论产生不同结果。
+\end{methodbox}
+\begin{trainingproblem}{S01-E}{代表例题}{原创示例}
+设 $A,B$ 为同阶实方阵，$AB$ 与 $BA$ 必然相似吗？
+\end{trainingproblem}
+\begin{solution}
+取
+\[
+ A=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+ B=\begin{pmatrix}0&1\\0&0\end{pmatrix}.
+\]
+于是 $AB=B\ne O$，$BA=O$，二者秩不同，故不一定相似。
+\begin{remarkbox}{注} 一个符合前提的反例足以否定全称命题，但单个特例成立不能证明全称命题。\end{remarkbox}
+\end{solution}
+\TrainingPart{practice}{分类强化训练}
+\TrainingGroup{S01}{特殊值与特殊情形}
+\begin{trainingproblem}{S01-01}{}{原创变式}
+设 $f$ 在 $\mathbb R$ 上可导，判断 $|f(x)|$ 在 $x=0$ 是否一定可导。
+\end{trainingproblem}
+\begin{trainingproblem}{S01-02}{}{原创变式}
+设 $A,B$ 为可逆实对称矩阵。若 $A^2=B^2$，能否推出 $A$ 与 $B$ 相似？
+\end{trainingproblem}
+\begin{trainingproblem}{S01-03}{}{原创变式}
+已知 $X,Y$ 分别服从 $U(0,1)$，但未给出独立性。判断 $P(X+Y<1/2)$ 是否一定等于 $1/8$。
+\end{trainingproblem}
+\TrainingPart{answers}{答案与简析}
+\TrainingGroup{S01}{特殊值与特殊情形}
+\begin{traininganswer}{S01-01}{不一定}
+取 $f(x)=x$，则 $|f(x)|=|x|$。其在 $0$ 处的左右导数不同。
+\end{traininganswer}
+\begin{traininganswer}{S01-02}{不能}
+取 $A=E,B=-E$。虽然 $A^2=B^2=E$，但特征值分别全为 $1$ 和 $-1$，不能相似。
+\end{traininganswer}
+\begin{traininganswer}{S01-03}{不一定}
+取 $Y=X$，满足两个边缘分布条件，则
+\[
+ P(X+Y<1/2)=P(X<1/4)=\frac14\ne\frac18.
+\]
+\end{traininganswer}
+\TrainingPart{sources}{来源索引}
+\noindent S01-E、S01-01 至 S01-03 均为版式演示的原创例题，不计入模拟卷频次。正式稿使用实际核定的题目清单与来源。

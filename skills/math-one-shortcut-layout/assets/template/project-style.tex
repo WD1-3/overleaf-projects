@@ -1,0 +1,30 @@
+% Project overlay: inherit all base typography, colors, and box geometry.
+% Do not change the base ElegantNote class, lecture-style or leftbar theme.
+\usepackage{tabularx,longtable}
+\titleformat*{\section}{\normalfont\songti\mdseries\Large\color{ink}}
+\titleformat*{\subsection}{\normalfont\songti\mdseries\large\color{ink}}
+\titleformat*{\subsubsection}{\normalfont\songti\mdseries\normalsize\color{ink}}
+\newcounter{trainingpart}
+\newcommand{\TrainingPart}[2]{%
+  \ifnum\value{trainingpart}>0\clearpage\fi\stepcounter{trainingpart}%
+  \phantomsection\pdfbookmark[0]{#2}{trainpart-#1}\markboth{#2}{}%
+  \sectionband{\large #2}\par\vspace{2pt}}
+\newcommand{\MethodHeader}[3]{%
+  \par\Needspace{8\baselineskip}\phantomsection\pdfbookmark[1]{#1\space #2}{method-#1}%
+  \sectionband{\large\numberpill{#1}\enspace #2}%
+  \noindent{\small\color{muted}#3}\par\nobreak\vspace{2pt}}
+\newcommand{\TrainingGroup}[2]{%
+  \par\Needspace{8\baselineskip}\medskip\noindent%
+  {\large\songti\mdseries\color{methodink}#1\enspace #2}\par\nobreak\smallskip}
+\newenvironment{trainingproblem}[3]{%
+  \par\Needspace{6\baselineskip}\phantomsection\pdfbookmark[2]{#1}{trainq-#1}%
+  \begin{tcolorbox}[lecture problem]\setlength{\parindent}{0pt}%
+  \noindent\numberpill{#1}\ifstrempty{#2}{}{\enspace #2}\par\nobreak\vspace{1pt}%
+  \def\TrainingSource{#3}\ignorespaces%
+}{\par\nobreak\smallskip\ifx\TrainingSource\empty\else%
+  \noindent{\footnotesize\color{muted}\TrainingSource}\par\fi\end{tcolorbox}\par}
+\newenvironment{traininganswer}[2]{%
+  \par\Needspace{5\baselineskip}\phantomsection\pdfbookmark[2]{#1 解}{traina-#1}%
+  \begin{solutionbox}\setlength{\parindent}{0pt}%
+  \noindent\numberpill{#1}\enspace{\color{methodink}答案}\enspace #2\par\nobreak\smallskip\ignorespaces%
+}{\end{solutionbox}\par}
