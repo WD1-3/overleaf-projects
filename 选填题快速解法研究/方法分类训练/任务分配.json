@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
+  "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
+  "coordinator": "W01",
+  "baseline": {
+    "batch_id": "001",
+    "owner": "current_session",
+    "questions": 128
+  },
+  "workers": [
+    {
+      "worker_id": "W01",
+      "batches": [
+        "002",
+        "012",
+        "022"
+      ],
+      "papers": 24,
+      "questions": 384,
+      "write_paths": [
+        "抽取结果/002.json",
+        "抽取结果/012.json",
+        "抽取结果/022.json"
+      ]
+    },
+    {
+      "worker_id": "W02",
+      "batches": [
+        "003",
+        "013",
+        "023"
+      ],
+      "papers": 22,
+      "questions": 352,
+      "write_paths": [
+        "抽取结果/003.json",
+        "抽取结果/013.json",
+        "抽取结果/023.json"
+      ]
+    },
+    {
+      "worker_id": "W03",
+      "batches": [
+        "004",
+        "014",
+        "024"
+      ],
+      "papers": 24,
+      "questions": 384,
+      "write_paths": [
+        "抽取结果/004.json",
+        "抽取结果/014.json",
+        "抽取结果/024.json"
+      ]
+    },
+    {
+      "worker_id": "W04",
+      "batches": [
+        "005",
+        "015",
+        "025"
+      ],
+      "papers": 24,
+      "questions": 384,
+      "write_paths": [
+        "抽取结果/005.json",
+        "抽取结果/015.json",
+        "抽取结果/025.json"
+      ]
+    },
+    {
+      "worker_id": "W05",
+      "batches": [
+        "006",
+        "016",
+        "026"
+      ],
+      "papers": 24,
+      "questions": 384,
+      "write_paths": [
+        "抽取结果/006.json",
+        "抽取结果/016.json",
+        "抽取结果/026.json"
+      ]
+    },
+    {
+      "worker_id": "W06",
+      "batches": [
+        "007",
+        "017",
+        "027"
+      ],
+      "papers": 24,
+      "questions": 384,
+      "write_paths": [
+        "抽取结果/007.json",
+        "抽取结果/017.json",
+        "抽取结果/027.json"
+      ]
+    },
+    {
+      "worker_id": "W07",
+      "batches": [
+        "008",
+        "018",
+        "028"
+      ],
+      "papers": 22,
+      "questions": 352,
+      "write_paths": [
+        "抽取结果/008.json",
+        "抽取结果/018.json",
+        "抽取结果/028.json"
+      ]
+    },
+    {
+      "worker_id": "W08",
+      "batches": [
+        "009",
+        "019"
+      ],
+      "papers": 16,
+      "questions": 256,
+      "write_paths": [
+        "抽取结果/009.json",
+        "抽取结果/019.json"
+      ]
+    },
+    {
+      "worker_id": "W09",
+      "batches": [
+        "010",
+        "020"
+      ],
+      "papers": 16,
+      "questions": 256,
+      "write_paths": [
+        "抽取结果/010.json",
+        "抽取结果/020.json"
+      ]
+    },
+    {
+      "worker_id": "W10",
+      "batches": [
+        "011",
+        "021"
+      ],
+      "papers": 15,
+      "questions": 240,
+      "write_paths": [
+        "抽取结果/011.json",
+        "抽取结果/021.json"
+      ]
+    }
+  ]
+}

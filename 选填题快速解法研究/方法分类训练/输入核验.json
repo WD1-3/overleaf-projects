@@ -1,0 +1,80 @@
+{
+  "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
+  "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
+  "paper_count": 219,
+  "question_count": 3504,
+  "original_status_counts": {
+    "R": 554,
+    "H": 2760,
+    "Q": 190
+  },
+  "batch_counts": {
+    "001": 128,
+    "002": 128,
+    "003": 128,
+    "004": 128,
+    "005": 128,
+    "006": 128,
+    "007": 128,
+    "008": 128,
+    "009": 128,
+    "010": 128,
+    "011": 128,
+    "012": 128,
+    "013": 96,
+    "014": 128,
+    "015": 128,
+    "016": 128,
+    "017": 128,
+    "018": 128,
+    "019": 128,
+    "020": 128,
+    "021": 112,
+    "022": 128,
+    "023": 128,
+    "024": 128,
+    "025": 128,
+    "026": 128,
+    "027": 128,
+    "028": 96
+  },
+  "structural_errors": [],
+  "reread_flags": [
+    {
+      "batch_id": "015",
+      "source_path": "25数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "question_number": 8,
+      "kind": "short_text",
+      "note": "原分析依据或提醒过短，可能被截断，须回读原题。"
+    },
+    {
+      "batch_id": "015",
+      "source_path": "25数学模拟卷/contents/lilin/four/juan3/main.tex",
+      "question_number": 9,
+      "kind": "short_text",
+      "note": "原分析依据或提醒过短，可能被截断，须回读原题。"
+    },
+    {
+      "batch_id": "015",
+      "source_path": "25数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "question_number": 2,
+      "kind": "short_text",
+      "note": "原分析依据或提醒过短，可能被截断，须回读原题。"
+    },
+    {
+      "batch_id": "015",
+      "source_path": "25数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "question_number": 8,
+      "kind": "short_text",
+      "note": "原分析依据或提醒过短，可能被截断，须回读原题。"
+    },
+    {
+      "batch_id": "015",
+      "source_path": "25数学模拟卷/contents/lilin/six/juan2/main.tex",
+      "question_number": 2,
+      "kind": "short_text",
+      "note": "原分析依据或提醒过短，可能被截断，须回读原题。"
+    }
+  ],
+  "scope": "只核对输入范围、唯一键和计数；未在此步骤逐题重算或对照官方答案。"
+}

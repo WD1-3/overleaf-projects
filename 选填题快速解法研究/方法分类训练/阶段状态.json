@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "stage": "extract",
+  "coordinator": "W01",
+  "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
+  "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
+  "baseline_owner": "current_session",
+  "completed": false,
+  "note": "开始第一轮抽取。候选目录尚未定稿；只有当前阶段的数据通过检查才能推进。"
+}
