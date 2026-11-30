@@ -1,0 +1,46 @@
+{
+  "pages": 8,
+  "pdf_sha256": "aa0fc1cb990cca4b0ec8106c36340947da4869da74a2f6c5241ac615816fb715",
+  "all_pages_visually_inspected": true,
+  "visually_observed_clipping_or_overlap": false,
+  "missing_glyph_warnings": false,
+  "overfull_warnings": false,
+  "font_notes": "Computer Modern size substitutions only; no missing glyph warnings.",
+  "exercise_pages": [
+    2,
+    3,
+    4
+  ],
+  "answer_pages": [
+    5,
+    6,
+    7
+  ],
+  "sources_pages": [
+    8
+  ],
+  "source_link_count": 13,
+  "checked_source_ids": [
+    "R00",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12"
+  ],
+  "source_markdown_sha256": "7acc514b449d6141c6faffca99b76735cf84e19383149593081f7106926be22a",
+  "root_visual_spot_check": [
+    1,
+    2,
+    5,
+    8
+  ],
+  "filename": "特殊值与特殊情形-首组试练.pdf"
+}

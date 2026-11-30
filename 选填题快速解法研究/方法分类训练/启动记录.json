@@ -1,0 +1,63 @@
+{
+  "launched_at": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "workflows": [
+    {
+      "worker_id": "W01",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T21:59:43+08:00"
+    },
+    {
+      "worker_id": "W02",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:00:53+08:00"
+    },
+    {
+      "worker_id": "W03",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:01:56+08:00"
+    },
+    {
+      "worker_id": "W04",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:02:59+08:00"
+    },
+    {
+      "worker_id": "W05",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:04:10+08:00"
+    },
+    {
+      "worker_id": "W06",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:05:14+08:00"
+    },
+    {
+      "worker_id": "W07",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:06:18+08:00"
+    },
+    {
+      "worker_id": "W08",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:07:28+08:00"
+    },
+    {
+      "worker_id": "W09",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:08:32+08:00"
+    },
+    {
+      "worker_id": "W10",
+      "enabled": true,
+      "next_scheduled_run": "2026-11-30T22:09:36+08:00"
+    }
+  ],
+  "schedule": "沿用每小时调度；下一次触发时间是配置时间，不保证实际完成时间。",
+  "immediate_run": {
+    "worker_id": "W01",
+    "execution": "当前会话执行首批002；实际完成以抽取结果和提交为准。"
+  },
+  "dispatch_commit": "0d2c1fb37b795bf849b9426b6223263df52c6b68",
+  "created_new_automations": 0
+}

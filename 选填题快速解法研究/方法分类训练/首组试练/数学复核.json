@@ -1,0 +1,369 @@
+{
+  "reviewer": "/root/method_scope",
+  "status": "pass",
+  "summary": "已复读最新正文：1例题与16练习的答案、条件和断言逻辑全部通过。μ=0措辞已修正，第5题共同中心已明确，来源代码已统一为R00—R12；无待修事项。",
+  "reviewed_files": {
+    "特殊值与特殊情形.md": "7acc514b449d6141c6faffca99b76735cf84e19383149593081f7106926be22a",
+    "题目清单.json": "9899985f1291e0d493ae4d2b46dc6889b4ed0fd82925b8b71f2a4d59ab06b16b"
+  },
+  "actual_verification_scope": {
+    "worked_examples_checked": 1,
+    "exercises_checked": 16,
+    "original_source_questions_read": 13,
+    "source_blobs_checked_against_fixed_git_commit": 13,
+    "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
+    "review_method": "逐题独立数学推导，核对反例前提、量词、蕴含方向、选项真假和计数一致性；读取13个原题并比较Git blob。",
+    "official_answer_book_checked": false,
+    "full_corpus_frequency_checked": false,
+    "rendered_layout_checked": false,
+    "whole_pdf_or_latex_compilation_checked": false,
+    "latest_revision_rechecked": "全文重读并核对3项编辑；数学内容及既有答案未发生其他改变。"
+  },
+  "counts_checked": {
+    "worked_examples": 1,
+    "exercises": 16,
+    "source_adaptations": 12,
+    "original_variants": 4,
+    "matches_manifest": true
+  },
+  "items": [
+    {
+      "id": "EX00",
+      "exercise_number": "示例",
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "候选①；EX=μ+σφ(μ/σ)/Φ(μ/σ)",
+      "verification": "归一化常数正确；μ=0时X为半正态且期望正；换元后积分φ与tφ得到一般式，数学完整。",
+      "training_quality": "通过；特例排错与一般式核验分开，避免以特例证明普遍结论。",
+      "required_changes": [],
+      "editorial_recheck": "标题及结尾均已明确写取μ=0，不再把截断后的X误称为零均值。"
+    },
+    {
+      "id": "SV01",
+      "exercise_number": 1,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "a∈[1,+∞)",
+      "verification": "x=0 给出必要条件；a+ln(a)-1 严格递增；ln(1+x)+1≤1+x≤exp(x)≤a exp(x)+ln(a) 验证充分性。",
+      "training_quality": "通过；试值与充分性核验衔接完整。",
+      "required_changes": []
+    },
+    {
+      "id": "SV02",
+      "exercise_number": 2,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "总存在",
+      "verification": "F(0)+F(1)=1/2，故1/4处于两端值之间；F连续，可用介值定理。",
+      "training_quality": "通过；端点取值消除所有内部参数。",
+      "required_changes": []
+    },
+    {
+      "id": "SV03",
+      "exercise_number": 3,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "仅④",
+      "verification": "f=x使①②不可导，f=1使③不可导；cos|f|=cos f，④由复合求导成立。",
+      "training_quality": "通过；两个简单对象有效区分断言，并验证真命题。",
+      "required_changes": []
+    },
+    {
+      "id": "SV04",
+      "exercise_number": 4,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "仅第3条",
+      "verification": "阶跃函数提供可积但无原函数反例；常数1否定周期性；奇函数从0积分为偶函数，减常数仍偶；f=1、a=1否定第4条。",
+      "training_quality": "通过；全称断言与任意下限的量词处理正确。",
+      "required_changes": []
+    },
+    {
+      "id": "SV05",
+      "exercise_number": 5,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "仅②",
+      "verification": "两个系数序列为1和-1时都半径1，和为零级数半径无穷；|x|<1内两者绝对收敛保证和级数半径至少1。",
+      "training_quality": "通过；反例否定等号，绝对收敛验证下界。",
+      "required_changes": [],
+      "recheck": "第5题现已明确两个幂级数共同以x=0为中心；原有答案与证明保持正确。"
+    },
+    {
+      "id": "SV06",
+      "exercise_number": 6,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "不存在",
+      "verification": "f=x(1-x)满足两个端点均为0，但积分为1/6，任何a,b均无法成立。",
+      "training_quality": "通过；选择对象同时消去待定系数。",
+      "required_changes": []
+    },
+    {
+      "id": "SV07",
+      "exercise_number": 7,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "前三条能推出，第四条不能",
+      "verification": "前两条取B=I；第三条逐一取标准基；二阶非零反对称矩阵J使所有二次型为0，并可嵌入n≥2。",
+      "training_quality": "通过；任意矩阵、任意向量的量词均用对了。",
+      "required_changes": []
+    },
+    {
+      "id": "SV08",
+      "exercise_number": 8,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "前两条正确，第3条错误",
+      "verification": "A、B都可逆，行列空间皆为R^n；实对称可逆保证平方正定且P=A^{-1}B确有P^T A²P=B²；A=I,B=2I否定正交合同。",
+      "training_quality": "通过；反例符合可逆、实对称及初等列变换条件。",
+      "required_changes": []
+    },
+    {
+      "id": "SV09",
+      "exercise_number": 9,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "P是Q的必要不充分条件",
+      "verification": "Q给出C=AX，经可逆分块列变换得P；A=0,B=C=I时分块阵秩n而Q不成立。",
+      "training_quality": "通过；充分必要方向正确，正向证明与反例均完整。",
+      "required_changes": []
+    },
+    {
+      "id": "SV10",
+      "exercise_number": 10,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "②",
+      "verification": "A=diag(1,0),B=E12给AB=B非零而BA=0，秩不同不相似；特征多项式恒等式保证谱与代数重数相同。",
+      "training_quality": "通过；不是仅凭特例证明一般同谱。",
+      "required_changes": []
+    },
+    {
+      "id": "SV11",
+      "exercise_number": 11,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "A+B一定，AB不一定",
+      "verification": "和实对称；A=diag(1,-1)、B为交换矩阵都可逆实对称，而AB特征值±i，无法实对角化。",
+      "training_quality": "通过；域与反例前提一致。",
+      "required_changes": []
+    },
+    {
+      "id": "SV12",
+      "exercise_number": 12,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "不能",
+      "verification": "非零二阶幂零阵N满足N²=0；全零特征值的可对角化矩阵只能为零，故N不可对角化。",
+      "training_quality": "通过；平方性质不能反推原矩阵。",
+      "required_changes": []
+    },
+    {
+      "id": "SV13",
+      "exercise_number": 13,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "不能",
+      "verification": "I与-I都可逆实对称，平方皆I，但谱分别为1与-1。",
+      "training_quality": "通过；特例简洁且满足全部条件。",
+      "required_changes": []
+    },
+    {
+      "id": "SV14",
+      "exercise_number": 14,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "不一定",
+      "verification": "B=C=Ω、P(A)=1/8时右侧=(1/64)^(1/3)=1/4，大于左侧1/8。",
+      "training_quality": "通过；必然事件把三个事件关系降为一个概率数值。",
+      "required_changes": []
+    },
+    {
+      "id": "SV15",
+      "exercise_number": 15,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "两两独立，不相互独立",
+      "verification": "X,Y四点等概率使(X,Z)、(Y,Z)均为四点等概率；三者全1的概率1/4，不等于边缘概率乘积1/8。",
+      "training_quality": "通过；此题属于已给模型的识别与熟悉，适合作为反例模型储备；不据改编形式自动增加原题特值法频次。",
+      "required_changes": []
+    },
+    {
+      "id": "SV16",
+      "exercise_number": 16,
+      "status": "pass",
+      "mathematics": "pass",
+      "answer": "不一定，反例概率1/4",
+      "verification": "令X均匀、Y=X，边缘条件均满足；X+Y<1/2等价X<1/4，概率1/4。",
+      "training_quality": "通过；题目没有要求独立或联合密度，所构造联合关系合法。",
+      "required_changes": []
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "R00",
+      "question_number": 9,
+      "read_original_question": true,
+      "source_path": "27数学模拟卷/contents/zhangyu/eight/juan6/main.tex",
+      "local_blob": "7205034b3a1af5d0e412dc7571ad129830402b3b",
+      "pinned_blob": "7205034b3a1af5d0e412dc7571ad129830402b3b",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R01",
+      "question_number": 12,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/lilin/six/juan6/main.tex",
+      "local_blob": "51a9e8194fc177bf43b73c38b65d07f5eeaf8746",
+      "pinned_blob": "51a9e8194fc177bf43b73c38b65d07f5eeaf8746",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R02",
+      "question_number": 4,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/liyongle/six/juan4/main.tex",
+      "local_blob": "c55980e109809f19de01828dcdefb1ae86f7ca4a",
+      "pinned_blob": "c55980e109809f19de01828dcdefb1ae86f7ca4a",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R03",
+      "question_number": 1,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/chaoyue/juan6/main.tex",
+      "local_blob": "2121460e0b429b81119b4a7d5e990b6021ed2620",
+      "pinned_blob": "2121460e0b429b81119b4a7d5e990b6021ed2620",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R04",
+      "question_number": 1,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/tangjiafeng/eight/juan4/main.tex",
+      "local_blob": "3580510b0c9ea54f96e367effc23d5b0ce9206ea",
+      "pinned_blob": "3580510b0c9ea54f96e367effc23d5b0ce9206ea",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R05",
+      "question_number": 4,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/jiangxiaoqian/four/juan1/main.tex",
+      "local_blob": "05fcc299bc7155cae04ee6585e3501fc09678383",
+      "pinned_blob": "05fcc299bc7155cae04ee6585e3501fc09678383",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R06",
+      "question_number": 5,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/zhangyu/eight/juan7/main.tex",
+      "local_blob": "982cfe6b67f4801af2546776702c6d4132abc005",
+      "pinned_blob": "982cfe6b67f4801af2546776702c6d4132abc005",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R07",
+      "question_number": 5,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/liliang/juan4/main.tex",
+      "local_blob": "e2b31d81aa292acfb22ccd95cd0e992fbce95c9b",
+      "pinned_blob": "e2b31d81aa292acfb22ccd95cd0e992fbce95c9b",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R08",
+      "question_number": 5,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/jiangxiaoqian/four/juan1/main.tex",
+      "local_blob": "05fcc299bc7155cae04ee6585e3501fc09678383",
+      "pinned_blob": "05fcc299bc7155cae04ee6585e3501fc09678383",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R09",
+      "question_number": 5,
+      "read_original_question": true,
+      "source_path": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan6/main.tex",
+      "local_blob": "b9d87209c951c9ecba582a3e41f69f19ba237e8f",
+      "pinned_blob": "b9d87209c951c9ecba582a3e41f69f19ba237e8f",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R10",
+      "question_number": 6,
+      "read_original_question": true,
+      "source_path": "25数学模拟卷/contents/lilin/four/juan4/main.tex",
+      "local_blob": "76918e5bc720108901517959a59e6d4843488d31",
+      "pinned_blob": "76918e5bc720108901517959a59e6d4843488d31",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R11",
+      "question_number": 8,
+      "read_original_question": true,
+      "source_path": "26数学模拟卷/contents/lilei/juan4/main.tex",
+      "local_blob": "21185562b7f688cfdbeef7a0b6eaf24bd0fb79df",
+      "pinned_blob": "21185562b7f688cfdbeef7a0b6eaf24bd0fb79df",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    },
+    {
+      "source_id": "R12",
+      "question_number": 9,
+      "read_original_question": true,
+      "source_path": "25数学模拟卷/contents/zhangyu/eight/juan5/main.tex",
+      "local_blob": "e720286099c84d0a3bb2215f955c18f08134a6e1",
+      "pinned_blob": "e720286099c84d0a3bb2215f955c18f08134a6e1",
+      "matches_pinned_commit": true,
+      "matches_manifest": true
+    }
+  ],
+  "nonblocking_notes": [
+    {
+      "id": "SV15",
+      "note": "模型已在题干给出，主要训练经典反例的熟悉程度，宜保留为模型练习；后续频次依据原题真正的解题动作另审。"
+    },
+    {
+      "scope": "全组",
+      "note": "当前题组不宣称高频排序，且明确改编与原创来源；未发现需要新增边界讨论或扩展难题的事项。"
+    }
+  ],
+  "resolved_items": [
+    {
+      "id": "EX00",
+      "change": "示例标题及结尾均明确取μ=0。",
+      "status": "verified"
+    },
+    {
+      "id": "SV05",
+      "change": "题干明确共同中心x=0。",
+      "status": "verified"
+    },
+    {
+      "id": "source_identifiers",
+      "change": "正文及清单所有来源码统一为R00—R12，对应路径及题号保持一致。",
+      "status": "verified"
+    }
+  ],
+  "manifest_material_sha256": "8ae1da974c7a5332acb27b9e165d6f7bfc05591b3a085b7c95480e264b382fd6",
+  "metadata_update_note": "reviewed_files为本次实际读取版本的完整SHA256；作者后续仅更新status、math_review、peer_reviewed或添加复核摘要时，数学材料不变，但完整JSON散列将改变。manifest_material_sha256额外绑定原题来源、题项、答案与训练动作，排除上述状态字段。",
+  "original_reviewed_files": {
+    "特殊值与特殊情形.md": "7acc514b449d6141c6faffca99b76735cf84e19383149593081f7106926be22a",
+    "题目清单.json": "e4898e82fd882bb5ece37231d1857a5bf870af108442b2142dc7596e872fe3c8"
+  },
+  "metadata_finalization": "主线程只更新status与peer_review摘要；来源、题项、答案和数学正文保持复核时内容。"
+}
