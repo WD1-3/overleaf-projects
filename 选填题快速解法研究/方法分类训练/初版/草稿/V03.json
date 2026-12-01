@@ -3,12 +3,12 @@
   "method_id": "V03",
   "title": "逆向代入与选项排除",
   "author": "W03",
-  "status": "draft",
+  "status": "ready",
   "official_answer_verified": false,
   "intro": {
-    "when": "正向计算很长，但候选答案容易代回原方程、偏导关系、矩阵恒等式或初始条件。",
-    "how": "先找最能区分选项的必要关系，代入候选验证；若剩余不止一个，再补下一项条件。",
-    "caution": "验证一个必要条件仅能筛选，不能当作充分证明；选项唯一性及求解对象的全部条件须明确。"
+    "when": "正向求原函数、微分方程解、矩阵或参数的过程较长，但选项可直接代回题设；或填空题中的候选整数、参数能凭单调性证明唯一。",
+    "how": "先找选项真正不同的部分；① 原函数验导数及拼接条件；② 微分方程验初值，再验方程；③ 矩阵验一行、一列、特征关系或谱乘积；④ 概率模型验归一性及原事件；⑤ 参数填空先证明唯一性或临界单调性，再代值。优先检验最便宜且能排除最多选项的条件，最后补足必要的确认。",
+    "caution": "单选只有在确知恰有一项正确、其余均被必要条件严格排除时才能锁定答案；单一特例通过不证明一般结论。填空必须证明候选确实满足且唯一（最小整数还需验证前一整数不满足）。"
   },
   "example": {
     "id": "V03-E",
@@ -48,7 +48,187 @@
       "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
       "source_checked": true,
       "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-02",
+      "stem": "三阶实对称矩阵 $A$ 满足 $|A+E|=|A-2E|=-4,\\ |A-E|=0$，其中 $E$ 为单位矩阵。二次型 $x^{\\mathrm T}Ax$ 经正交变换 $x=Qy$ 后的标准形为哪一项？",
+      "choices": [
+        "$-y_1^2+2y_2^2+y_3^2$",
+        "$5y_1^2+2y_2^2+y_3^2$",
+        "$y_1^2+y_2^2-2y_3^2$",
+        "$y_1^2+y_2^2+2y_3^2$"
+      ],
+      "answer": "C",
+      "solution": "标准形系数就是特征值。先代入 $\\prod_{i=1}^3(\\lambda_i+1)=-4$：A、B、C、D 分别为 $0,36,-4,12$，仅 C 保留。再验 C 的 $\\prod(\\lambda_i-2)=-4,\\ \\prod(\\lambda_i-1)=0$。无需展开一般特征多项式。",
+      "model_key": "候选标准形系数代入谱乘积",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/chaoyue/juan5/main.tex#5",
+      "source_label": "2026 超越卷第5卷第5题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-03",
+      "stem": "向量组 I 为 $(1,1,2)^{\\mathrm T},(2,3,3)^{\\mathrm T}$，向量组 II 为 $(2,3,5)^{\\mathrm T},(-1,0,1)^{\\mathrm T}$。同时可由两组线性表示的向量 $\\gamma$ 的全体是哪项？其中 $k$ 为任意实数。",
+      "choices": [
+        "$k(2,1,3)^{\\mathrm T}$",
+        "$k(-2,1,3)^{\\mathrm T}$",
+        "$k(5,6,9)^{\\mathrm T}$",
+        "$k(-5,6,9)^{\\mathrm T}$"
+      ],
+      "answer": "C",
+      "solution": "两组各自张成平面，取法向量 $n_1=(-3,1,1)^{\\mathrm T}$ 与 $n_2=(3,-7,3)^{\\mathrm T}$。先算 $n_1$ 与四个方向的内积，依次为 $-2,10,0,30$，仅 C 保留；$n_2^{\\mathrm T}(5,6,9)^{\\mathrm T}=15-42+27=0$。两法向量不共线，交空间一维，故 C 给出全体。省去两次线性表示求系数。",
+      "model_key": "候选交空间方向点积检验",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/lilin/six/juan3/main.tex#5",
+      "source_label": "2026 李林6套第3卷第5题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-04",
+      "stem": "设 $a>0$，且 $\\displaystyle\\int_1^{+\\infty}\\frac{dx}{x(a+x^3)}=\\frac{\\ln2}{3}$，求 $a$。",
+      "choices": [],
+      "answer": "$1$",
+      "solution": "左端积分对 $a>0$ 严格递减（被积函数逐点严格递减且积分收敛）。试 $a=1$，令 $u=x^3$，得 $\\frac13\\int_1^\\infty\\frac{du}{u(1+u)}=\\frac{\\ln2}{3}$。存在性由代回给出，唯一性由严格单调性保证。无需推导一般含参积分表达式。",
+      "model_key": "含参积分先证单调再试值",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/lilin/six/juan3/main.tex#12",
+      "source_label": "2026 李林6套第3卷第12题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-05",
+      "stem": "设 $f$ 在 $x>0$ 上严格单调，$f$ 与其反函数均可导，下式积分有定义且恒成立：$\\displaystyle\\int_2^{f(x)}f^{-1}(t)\\,dt=\\frac{x^{3/2}}3-9$。求 $f(x)$。",
+      "choices": [
+        "$\\sqrt{x}+1$",
+        "$\\sqrt{x}-1$",
+        "$2\\sqrt{x}-1$",
+        "$2\\sqrt{x}+1$"
+      ],
+      "answer": "B",
+      "solution": "对等式求导得到 $xf'(x)=\\sqrt{x}/2$，所以 C、D 不满足。对 A，$f^{-1}(t)=(t-1)^2$，代回积分得 $(x^{3/2}-1)/3$，常数不符；对 B，$f^{-1}(t)=(t+1)^2$，代回得 $(x^{3/2}-27)/3$，恰为右端。先验导数，再验积分常数。",
+      "model_key": "反函数积分方程验导数及常数",
+      "source_kind": "adapted",
+      "source_key": "26数学模拟卷/contents/liyongle/guoxianjijiu/juan3/main.tex#2",
+      "source_label": "2026 李永乐过线急救第3卷第2题",
+      "source_note": "明确原题根式候选所隐含的正自变量域、严格单调及积分有定义；数学等式及四项不变。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-06",
+      "stem": "设 $L$ 为平面上任意光滑闭曲线，$f$ 二阶可导，$f(0)=2,\\ f'(0)=-1$，且 $\\displaystyle\\oint_L[2f(x)-e^{2x}+e^{-2x}]e^{2y}\\,dx+f'(x)e^{2y}\\,dy=0$。求 $f(x)$。",
+      "choices": [
+        "$(1-x/2)(e^{-2x}+e^{2x})$",
+        "$(1+x/2)(e^{-2x}+e^{2x})$",
+        "$(1-x)(e^{-2x}+e^{2x})$",
+        "$(1+x)(e^{-2x}+e^{2x})$"
+      ],
+      "answer": "A",
+      "solution": "四项在零点均取 2，但零点导数分别为 $-1,1,-2,2$，仅 A 满足。对 A 直接求导得 $f''-4f=-2e^{2x}+2e^{-2x}$，即积分中 $Q_x=P_y$；候选光滑且平面单连通，故任意闭路积分为零。无需先从闭路条件求二阶非齐次方程通解。",
+      "model_key": "闭路积分候选先验初值再验旋度",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/tangjiafeng/eight/juan1/main.tex#4",
+      "source_label": "2026 汤家凤8套第1卷第4题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-07",
+      "stem": "连续型随机变量 $X$ 的密度与分布函数为 $f,F$。设 $Y=X^2+1$。以下四项均规定 $f_Y(y)=0$（$y\\le1$）、$F_Y(y)=0$（$y<1$）。对 $y>1$ 记 $u=\\sqrt{y-1}$，问其密度与分布函数在其余范围的正确表达（分布函数在 $y=1$ 按 $u=0$ 代入）。",
+      "choices": [
+        "$f_Y(y)=\\frac{f(u)+f(-u)}{2u},\\quad F_Y(y)=\\frac{F(u)+F(-u)}2$",
+        "$f_Y(y)=\\frac{f(u)+f(-u)}{2u},\\quad F_Y(y)=\\frac{F(u)-F(-u)}2$",
+        "$f_Y(y)=\\frac{f(u)}u,\\quad F_Y(y)=F(u)-F(-u)$",
+        "$f_Y(y)=\\frac{f(u)+f(-u)}{2u},\\quad F_Y(y)=F(u)-F(-u)$"
+      ],
+      "answer": "D",
+      "solution": "先检验分布函数在 $+\\infty$ 必趋于 1，A、B 都趋于 $1/2$，排除。对任意一般密度，事件 $Y\\le y$ 等价于 $-u\\le X\\le u$，故 $F_Y=F(u)-F(-u)$；对 $y>1$ 求导（几乎处处）得 $[f(u)+f(-u)]/(2u)$。C 只有当密度具偶对称等额外条件时才成立，题设未保证。D 正确。",
+      "model_key": "分布候选先验归一性再检验变换分支",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex#8",
+      "source_label": "2026 汤家凤8套第6卷第8题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-08",
+      "stem": "三阶矩阵 $A$ 有一组线性无关的向量 $p_1,p_2,p_3$，满足 $Ap_1=2p_1,\\ Ap_2=2p_2,\\ Ap_3=6p_3$。若 $P^{-1}AP=\\operatorname{diag}(2,2,6)$，$P$ 不可以是哪一项？",
+      "choices": [
+        "$(p_1,2p_2,3p_3)$",
+        "$(p_1-p_2,p_2,p_3)$",
+        "$(p_1-p_2,p_1+p_2,p_3)$",
+        "$(p_1,p_2+p_3,p_3)$"
+      ],
+      "answer": "D",
+      "solution": "把相似关系改写为 $AP=P\\operatorname{diag}(2,2,6)$。第一、二列必须属于特征值 2 的特征空间，第三列属于特征值 6 的特征空间。D 的第二列满足 $A(p_2+p_3)=2p_2+6p_3\\ne2(p_2+p_3)$，立即排除；A、B、C 的前两列均为 $p_1,p_2$ 的独立组合，第三列非零且独立，因此确能对角化。不必求 $P^{-1}$。",
+      "model_key": "对角化候选按列检验特征关系",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/yubingsen/juan4/main.tex#7",
+      "source_label": "2026 余丙森5套第4卷第7题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-09",
+      "stem": "微分方程 $(3x^2+2)y''=6xy'$ 的解 $y(x)$ 在 $x\\to0$ 时与 $e^x-1$ 等价。下列哪个是 $y(x)$？",
+      "choices": [
+        "$-\\frac12x^3+x$",
+        "$\\frac12x^3+x$",
+        "$x^3+2x$",
+        "$x^3+x$"
+      ],
+      "answer": "B",
+      "solution": "由 $y(x)\\sim x$ 排除 C。其余均为 $y=x+cx^3$，代入方程得到 $12cx+18cx^3=6x+18cx^3$，故 $c=1/2$。B 满足方程与等价条件。省去积分求通解。",
+      "model_key": "等价无穷小筛初值再代方程",
+      "source_kind": "source_rephrased",
+      "source_key": "24数学模拟卷/contents/lilin/six/juan4/main.tex#4",
+      "source_label": "2024 李林6套第4卷第4题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-10",
+      "stem": "盒中有白、红、黑、绿四个球，各一个。每次等可能随机抽一个球，放回后独立再抽。若至少抽到一次白球的概率须严格大于 $1/2$，最少抽多少次？",
+      "choices": [],
+      "answer": "3",
+      "solution": "抽 $n$ 次至少一次白球的概率为 $1-(3/4)^n$，严格递增。检验相邻整数：$n=2$ 时 $(3/4)^2=9/16>1/2$，不满足；$n=3$ 时 $(3/4)^3=27/64<1/2$，满足。由单调性确定最小值，不必计算对数或取整。",
+      "model_key": "最小整数由相邻临界候选逆验",
+      "source_kind": "adapted",
+      "source_key": "26数学模拟卷/contents/zhouyangxin/juan1/main.tex#16",
+      "source_label": "2026 周洋鑫4套第1卷第16题",
+      "source_note": "明确原题随机有放回抽取的等可能独立假设，概率阈值与所求不变。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V03-11",
+      "stem": "参数方程 $x=e^t+t$，$y=f(x)=\\begin{cases}t,&t\\ge0,\\\\ \\frac{2t}{(e^t+1)(t^2+1)},&t<0\\end{cases}$ 确定函数 $f$。以下均以 $x=e^t+t$ 为横坐标，哪个纵坐标函数 $Y(t)$ 确定 $f$ 的一个原函数？",
+      "choices": [
+        "$Y(t)=\\begin{cases}(t-1)e^t+t^2/2,&t\\ge0,\\\\\\ln(1+t^2),&t<0\\end{cases}$",
+        "$Y(t)=\\begin{cases}(t-1)e^t+t^2/2+1,&t\\ge0,\\\\\\ln(1+t^2),&t<0\\end{cases}$",
+        "$Y(t)=\\begin{cases}(t+1)e^t+t^2/2,&t\\ge0,\\\\\\ln(1+t^2),&t<0\\end{cases}$",
+        "$Y(t)=\\begin{cases}(t+1)e^t+t^2/2-1,&t\\ge0,\\\\\\ln(1+t^2),&t<0\\end{cases}$"
+      ],
+      "answer": "B",
+      "solution": "$x'(t)=e^t+1>0$，原函数必须满足 $Y'=f(x(t))x'(t)$。在 $t>0$ 要求 $Y'=t(e^t+1)$，C、D 不符；A、B 在 $t<0$ 均有 $Y'=2t/(1+t^2)$。再验 $t=0$ 连续性，A 右值为 $-1$、左极限为 0；B 两侧值均为 0，两侧导数均趋于 0，所以 B 在连接点也可导且满足原函数条件。不必分段积分求常数。",
+      "model_key": "参数原函数候选先验导数再验拼接",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/lilei/juan5/main.tex#3",
+      "source_label": "2026 李雷第5卷第3题",
+      "source_note": "自写题意，保留数学条件与选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
     }
   ],
-  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+  "under_target_reason": ""
 }
