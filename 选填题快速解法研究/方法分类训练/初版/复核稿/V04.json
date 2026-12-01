@@ -32,7 +32,7 @@
   "exercises": [
     {
       "id": "V04-01",
-      "stem": "设 $A=\\begin{pmatrix}1&0&1\\\\5&4&9\\\\2&4&6\\end{pmatrix}$。以下关于 $A$ 或 $A^T$ 零空间的结论哪项正确？",
+      "stem": "设 $A=\\begin{pmatrix}1&0&1\\\\5&4&9\\\\2&4&6\\end{pmatrix}$，记 $\\ker M=\\{x:Mx=0\\}$ 为矩阵 $M$ 的零空间。以下关于 $A$ 或 $A^T$ 零空间的结论哪项正确？",
       "choices": [
         "$\\ker A=\\{k(1,1,-1)^T:k\\in\\mathbb R\\}$",
         "$\\dim\\ker A=2$",
@@ -97,7 +97,7 @@
         "$AB$ 与 $A$ 的行向量组等价"
       ],
       "answer": "B",
-      "solution": "$AB$ 的每一行都是 $B$ 的行的线性组合；$A$ 满列秩，存在左逆 $L$ 使 $LA=I_n$，故 $B=L(AB)$，反向包含也成立。A可用 $A=\\operatorname{diag}(1,2)$、$B=(1,1)^T$ 否定；同一反例否定C，D甚至可能行向量维数不同（也可令同阶 $B=0$ 否定）。不用具体计算乘积的行空间。",
+      "solution": "$AB$ 的每一行都是 $B$ 的行的线性组合；$A$ 满列秩，存在左逆 $L$ 使 $LA=I_n$，故 $B=L(AB)$，反向包含也成立。取 $A=\\operatorname{diag}(1,2)$、$B=(1,1)^T$，则 $AB=(1,2)^T$，与 $B$ 的列空间不同，排除A；且 $r(AB)=1<r(A)=2$，排除C。另取 $A=I_2,B=O_{2\\times2}$，两者行空间不同，排除D。无需计算一般乘积的行空间。",
       "model_key": "满列秩左逆锁定行空间",
       "source_kind": "source_rephrased",
       "source_key": "25数学模拟卷/contents/lilin/six/juan1/main.tex#6",
@@ -168,7 +168,7 @@
       "stem": "设 $k$ 为常数，函数 $f(x,y)$ 的全微分为 $\\mathrm df=(2xy^3+ke^y\\sin x)\\mathrm dx+(3x^2y^2+e^y\\cos x)\\mathrm dy$。求 $f$ 在点 $(\\pi/4,0)$ 处的方向导数最大值。",
       "choices": [],
       "answer": "$1$",
-      "solution": "设两系数为 $P,Q$。因它们光滑且为全微分的系数，$P_y=Q_x$，即 $6xy^2+ke^y\\sin x=6xy^2-e^y\\sin x$，得 $k=-1$。故 $\\nabla f(\\pi/4,0)=(-\\sqrt2/2,\\sqrt2/2)$，最大方向导数等于梯度模长1。无需先积分求 $f$。",
+      "solution": "设两系数为 $P,Q$。因它们光滑且为全微分的系数，$P_y=Q_x$，即 $6xy^2+ke^y\\sin x=6xy^2-e^y\\sin x$ 恒成立，得 $k=-1$。故 $\\nabla f(\\pi/4,0)=(-\\sqrt2/2,\\sqrt2/2)$，最大方向导数等于梯度模长1。无需先积分求 $f$。",
       "model_key": "全微分混合偏导相等定参数",
       "source_kind": "source_rephrased",
       "source_key": "25数学模拟卷/contents/lilin/four/juan3/main.tex#11",
@@ -238,33 +238,8 @@
   "under_target_reason": "",
   "reviewer": "W05",
   "draft_blob_sha": "f55f63ab86b93c416cdc4846c56317dd08c5abfd",
-  "review_status": "partial",
-  "checked_ids": [],
-  "prechecked_ids": [
-    "V04-E",
-    "V04-01",
-    "V04-02"
-  ],
-  "changes": [],
-  "review_note": "本次run_now交由启动会话执行。已按固定版本原题复算以下题目；checked_ids限此前其他任务独立编写的题，prechecked_ids为启动会话早期起草的题的复算，仅作预检，不冒充另一任务独立复核。其余题尚未完成独立复核；后续指定复核者继续核查未在checked_ids中的所有题、修订项和选题重复。未核官方答案。",
-  "review_checks": [
-    {
-      "id": "V04-E",
-      "check": "谱为0、2、3，正交对角化后单位球最大值3。",
-      "kind": "precheck"
-    },
-    {
-      "id": "V04-01",
-      "check": "第三列为前两列之和，前两列独立，核维数1且转置核维数1，A唯一。",
-      "kind": "precheck"
-    },
-    {
-      "id": "V04-02",
-      "check": "存在非零 B-C 等价于非零核；第一列加第三列得(0,a-1,0)，展开 det A=4(a-1)(a-7)，故a=1充分非必要。",
-      "kind": "precheck"
-    }
-  ],
-  "pending_ids": [
+  "review_status": "pass",
+  "checked_ids": [
     "V04-E",
     "V04-01",
     "V04-02",
@@ -277,5 +252,84 @@
     "V04-09",
     "V04-10",
     "V04-11"
-  ]
+  ],
+  "prechecked_ids": [],
+  "changes": [
+    {
+      "id": "V04-01",
+      "change": "补回原卷零空间的定义，以便不熟悉 ker 记号的读者独立读题；选项及答案不变。"
+    },
+    {
+      "id": "V04-04",
+      "change": "将A、C、D反例的列空间与秩差异明确写出；D使用同阶矩阵，避免维度不一致的干扰。答案不变。"
+    },
+    {
+      "id": "V04-08",
+      "change": "明确混合偏导恒等式对自变量成立，避免误将某一点的等式用于确定参数。答案不变。"
+    }
+  ],
+  "review_note": "W05本次独立逐题回读固定原卷33952c95cfc5cd725ddfddd06c62acb89fde4978，重算示例1道及练习11道（含此前3道启动会话预检题），核对题干必要条件、选项及唯一性、填空确定性、来源、训练价值；10个单选及另1个单选示例、1个填空均通过。3处表述补强，答案不变；3道改编保留明确来源说明。模块内12个来源键互异，并与核验快照b4e7e130c06fc85f46f1ef1b6ec38471c39b9f1a其余9个复核稿的已选来源键无交集；未做全库或跨模块语义近重复的穷尽检查。未核对官方答案、未实测提速、未编译PDF。",
+  "review_checks": [
+    {
+      "id": "V04-E",
+      "check": "原卷条件及四项一致。行和2给出非零谱值2，实对称矩阵秩2给出恰一个0，迹5给出第三谱值3；Rayleigh商上界3且对应单位特征向量达到，D唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-01",
+      "check": "原卷矩阵、四项一致。前两列首两行的二阶子式为4，第三列为前两列和，故秩2；核为一维且由(1,1,-1)生成；转置核也一维，C中两向量独立，B/C/D均不成立。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-02",
+      "check": "原卷矩阵、条件、四项一致。存在非零差矩阵等价于有非零核向量（用该向量作差矩阵的一列）。将第三列加至第一列后沿第一列展开，余子式给出4(a-1)(a-7)；恰a=1或7时成立，B唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-03",
+      "check": "原卷条件、四项一致。两二维子空间之和至多三维，交维至少1；取坐标平面span(e1,e2)与span(e2,e3)，二者不同，正交补分别为e3、e1所张成直线，交仅零，A/B/C均被否定。D唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-04",
+      "check": "原卷尺寸、满列秩、四项一致。左逆给出B=L(AB)，与AB各行属于B行空间结合得两行空间相等。具体反例A=diag(1,2),B=(1,1)^T排除A和C；A=I2,B=0排除D，B唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-05",
+      "check": "原卷矩阵、合同条件、四项一致。合同保持对称性故b=3，det B=-5与det A=2a-4同号，故a<2；反向由两矩阵各有一正一负的惯性成立，a=0与3/2分别否定C、D，A与必要条件冲突。B唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-06",
+      "check": "原卷实矩阵及非零、反对称、实向量条件与四项一致。x^TAx=0，而AX=±X均迫使±||x||²=0；二者均仅零解，所以C唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-07",
+      "check": "原卷方程、区间、四项一致。根积1，根和-a；a>0时实根全负或共轭根实部负，负重根的x指数项有界；a=0时纯虚根无重根；a<0时存在增长模态。恰a≥0，C唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-08",
+      "check": "原卷微分系数、点与填空要求一致。交叉求导之差为(k+1)e^y sin x，恒零强制k=-1；此时可由x²y³+e^y cos x验证确为全微分。指定点梯度两分量为-√2/2、√2/2，最大值1且沿梯度单位方向达到。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-09",
+      "check": "原卷四选项一致，明确sgn(0)=0属合理改编。A不右连续；B(-1)=-1/(e-1)<0；C递减；D导数e^(-x)/(1+e^(-x))²>0、连续且端点极限0与1。D唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-10",
+      "check": "原卷A项Lambda按题设修正为A，集合记号规范化，改编已标注。P(B\\A)=1强制P(A)=0与P(B)=1，四个独立性等式成立；A反例用两次公平抛币及同面事件，B反例8等可能点并集7/8而A=B不独立，C反例空事件与同一非退化事件。D唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V04-11",
+      "check": "原卷函数偏导措辞含糊，改为一元C¹函数及对任意f的方向平行，属已标明合理改编。G=z-x-f(y-z)的梯度首分量-1保证正则；方向(1,1,1)恒正交。取f=0时其余三方向的内积分别-2、2、1，故均非恒成立。B唯一。",
+      "kind": "independent_review"
+    }
+  ],
+  "pending_ids": []
 }
