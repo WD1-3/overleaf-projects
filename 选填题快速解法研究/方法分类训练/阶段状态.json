@@ -6,7 +6,7 @@
   "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
   "baseline_owner": "current_session",
   "completed": false,
-  "note": "初版正文及完整固定LaTeX工程和ZIP已发布。只保留W01执行最终PDF编译，不再启动任何数学研究或复核轮次。当前容器不能从GitHub传输工程，PDF尚未实际编译。",
+  "note": "初版正文、数学核验记录、固定LaTeX工程与完整ZIP已交付。2026-12-01最终独立编译尝试因容器无法取得工程文件而结束；未执行双次XeLaTeX或逐页视觉验收，不发布PDF，不再自动重试或重启研究。",
   "workflow": "v1_three_rounds",
   "plan": "初版/执行计划.md",
   "assignment": "初版/分工.json",
@@ -27,5 +27,27 @@
     "direct_review_modules": 1
   },
   "final_source_zip": "初版/math-one-shortcut-v1-latex.zip",
-  "final_source_zip_blob": "bddf23b78f372206cf8fa5c874c078d04e67d4d7"
+  "final_source_zip_blob": "bddf23b78f372206cf8fa5c874c078d04e67d4d7",
+  "final_compile": {
+    "status": "blocked_final",
+    "date": "2026-12-01",
+    "input_commit": "9f7b95979ca0874008b2d74a7d9a6df8c59de99d",
+    "source_zip_blob": "bddf23b78f372206cf8fa5c874c078d04e67d4d7",
+    "source_zip_bytes": 160863,
+    "compiler_available": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+    "github_connector_zip_fetched": true,
+    "source_materialized_in_compiler": false,
+    "attempts": [
+      "GitHub连接器按固定提交读取ZIP，返回的blob SHA与已登记值一致，读取ZIP目录确认9个工程文件。",
+      "容器 git ls-remote：Could not resolve host: github.com（128）。",
+      "容器 curl：Could not resolve host: raw.githubusercontent.com（6）。",
+      "独立下载工具未能下载该URL，要求先由网页工具查看；仓库文件仅经已授权GitHub连接器取得，未建立连接器到编译容器的完整文件传输。"
+    ],
+    "build_py_executed": false,
+    "xelatex_project_runs": 0,
+    "visual_review": false,
+    "pdf_created": false,
+    "auto_retry": false,
+    "report": "初版/README.md"
+  }
 }
