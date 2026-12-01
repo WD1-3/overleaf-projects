@@ -1,0 +1,61 @@
+name: Compile Math One Shortcut V1
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/math-one-shortcut-v1.yaml'
+      - '选填题快速解法研究/方法分类训练/初版/LaTeX/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: math-one-shortcut-v1-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install XeLaTeX and fixed template dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-lang-chinese texlive-fonts-extra texlive-latex-extra texlive-bibtex-extra texlive-science poppler-utils
+          python -m pip install pymupdf pillow
+          xelatex --version
+      - name: Prepare and verify the original skill templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          project='选填题快速解法研究/方法分类训练/初版/LaTeX/'
+          mkdir -p "$RUNNER_TEMP/math-one-v1" "$RUNNER_TEMP/math-one-output"
+          python skills/math-one-shortcut-layout/scripts/prepare.py --repo "$GITHUB_WORKSPACE" --workdir "$RUNNER_TEMP/math-one-v1"
+          cp "$project/content.tex" "$RUNNER_TEMP/math-one-v1/content.tex"
+          for file in main.tex elegantnote-local.cls lecture-style.tex leftbar-theme.tex project-style.tex build.py clean_figure.py; do
+            cmp "$project/$file" "$RUNNER_TEMP/math-one-v1/$file"
+          done
+      - name: Build twice using the original Skill
+        shell: bash
+        run: |
+          set -euo pipefail
+          python "$RUNNER_TEMP/math-one-v1/build.py" "$RUNNER_TEMP/math-one-v1" --output "$RUNNER_TEMP/math-one-output/math-one-shortcut-v1.pdf" --repeat 2 --report "$RUNNER_TEMP/math-one-output/build-report.json"
+      - name: Render pages for visual inspection
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/math-one-output/pages"
+          pdftoppm -png -r 120 "$RUNNER_TEMP/math-one-output/math-one-shortcut-v1.pdf" "$RUNNER_TEMP/math-one-output/pages/page"
+      - name: Upload actual build output and review pages
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: math-one-shortcut-v1-build
+          path: ${{ runner.temp }}/math-one-output/
+          if-no-files-found: warn
+          retention-days: 14
