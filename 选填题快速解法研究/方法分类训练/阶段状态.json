@@ -1,14 +1,29 @@
 {
   "schema_version": 1,
-  "stage": "v1_build_review",
+  "stage": "content_ready",
   "coordinator": "W01",
   "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
   "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
   "baseline_owner": "current_session",
   "completed": false,
-  "note": "原3504题抽取完成；用户要求优先初版。十任务可各自开始编写和交叉复核，不再以全量重分类、旧脚本或W01全库归并为门槛。初版以实际通过模块发布。",
+  "note": "用户要求本轮直接交付。正文数学复核及结构核验完成，固定源码已发布；仅剩实际PDF编译与视觉验收。禁止重复研究、复核或增题。",
   "workflow": "v1_three_rounds",
   "plan": "初版/执行计划.md",
   "assignment": "初版/分工.json",
-  "input_snapshot": "45ec0426e5476f47c2b389c6f62a3d2820065f87"
+  "input_snapshot": "45ec0426e5476f47c2b389c6f62a3d2820065f87",
+  "content_ready": true,
+  "pdf_verified": false,
+  "final_content": "初版/终稿内容.json",
+  "final_markdown": "初版/初版.md",
+  "final_latex": "初版/LaTeX/main.tex",
+  "final_input_ref": "8fb42cb8602607a70e8143857c44ca8c39ce4bf7",
+  "final_counts": {
+    "modules": 10,
+    "examples": 10,
+    "exercises": 112,
+    "source": 120,
+    "original": 2,
+    "assigned_review_modules": 9,
+    "direct_review_modules": 1
+  }
 }

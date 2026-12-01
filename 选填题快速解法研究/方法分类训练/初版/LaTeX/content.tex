@@ -1,0 +1,1446 @@
+% Generated from final mathematically checked JSON; no silent content edits.
+\TrainingPart{overview}{方法总览}
+本册为初版正式正文，共10个方法、10道代表例题、112道分类练习。9个专题通过指定交叉复核，1个专题由交付会话完成数学复算；全部保留题均有推导。原始主标签计数仅作选题背景，不表示全部可用频率；未核对官方答案，未实测提速。
+\par\smallskip
+\begin{tabularx}{\linewidth}{@{}lXlr@{}}
+\toprule
+编号 & 方法 & 原始主标签计数 & 练习数 \\
+\midrule
+V01 & 特殊值与反例 & S01=8；S03=137 & 16 \\
+V02 & 极限与边界检验 & S02=9 & 8 \\
+V03 & 逆向代入与选项排除 & S05=45 & 11 \\
+V04 & 必要条件与不变量 & S04=416 & 11 \\
+V05 & 对称性与配对 & S06=239 & 12 \\
+V06 & 单调、图像与估计放缩 & S07=87；S08=123 & 10 \\
+V07 & 主阶与定向展开 & S09=296 & 11 \\
+V08 & 整体配凑与消元 & S10=622 & 11 \\
+V09 & 换元、换序与降维 & S11=228 & 11 \\
+V10 & 等价模型识别 & S12=506 & 11 \\
+\bottomrule
+\end{tabularx}
+\par
+\MethodHeader{V01}{特殊值与反例}{原始主标签：S01=8；S03=137}
+\begin{methodbox}{何时用、怎么用}
+候选式带任意参数、任意函数、矩阵或随机变量；或需要否定普遍成立的结论。\par
+优先挑零点、端点、常函数、一次函数、单位阵、低阶矩阵、独立/完全相关的简单概率模型，让复杂项消失或让选项出现不同结果。\par
+必须满足全部题设。一个反例可否定全称命题；单个特例成立不能证明一般命题，单选排除依赖唯一性，填空需验证充分性。
+\end{methodbox}
+\begin{trainingproblem}{V01-E}{}{2027 张宇8套第1卷第6题（题意重述）}
+三阶非零矩阵 $A$ 满足 $A^*+2A=0$，其中 $A^*$ 为伴随矩阵，$E$ 为三阶单位矩阵。求 $A^{10}$。
+\par\noindent A. $-4^5E$
+\par\noindent B. $\operatorname{diag}(-4^5,-4^5,4^5)$
+\par\noindent C. $\operatorname{diag}(-4^5,4^5,4^5)$
+\par\noindent D. $4^5E$
+\end{trainingproblem}
+\begin{solution}
+答案：D\par
+先试 $A=-2E$。三阶时 $A^*=4E$，恰好满足前提，且 $A^{10}=4^5E$。单选唯一正确的约定下，其余三项均被这一合法特例否定。若作一般性确认：若 $A$ 奇异，非零秩只能为1或2，其伴随秩分别为0或1，与 $A^*=-2A$ 矛盾；故可逆。取行列式得到 $(\det A)^2=-8\det A$，所以 $\det A=-8$。再用 $AA^*=(\det A)E$ 得 $A^2=4E$。
+\end{solution}
+\MethodHeader{V02}{极限与边界检验}{原始主标签：S02=9}
+\begin{methodbox}{何时用、怎么用}
+题目涉及全域有界、值域、参数端点、无穷远的解、分布函数的合法性或最优常数；答案常受一处极端行为约束。\par
+先找能区分候选的合法端点：（1） 两端看增长阶和趋向，锁定参数范围或删去发散项；（2） 令参数逼近端点，直接消去不需要的未知系数；（3） 用归一性、右连续性、收敛边界等必要条件快速排除；（4） 求最佳常数时先用边界求必要下界，再证明全域成立。\par
+端点不在定义域时取合法单侧极限，不直接代入。单选在确定恰有一项正确且严格排除其余项后可锁定；一个特例成立不能证明一般成立。填空、全域范围或最值必须补足充分性及必要时的取等或逼近证明。
+\end{methodbox}
+\begin{trainingproblem}{V02-E}{}{2025 超越5+5第1卷第1题（题意重述）}
+求实数 $\alpha$ 的范围，使 $x^{-\alpha}\int_0^x|\sin t|\,dt$ 在 $(0,+\infty)$ 有界。
+\par\noindent A. $[0,2]$
+\par\noindent B. $[1,2]$
+\par\noindent C. $(1,3]$
+\par\noindent D. $[1,3]$
+\end{trainingproblem}
+\begin{solution}
+答案：B\par
+只看两端：$x\to0^+$ 时积分 $\sim x^2/2$，要求 $\alpha\le2$。写 $x=k\pi+r$，$0\le r<\pi$，积分为 $2k+O(1)\sim2x/\pi$，无穷远要求 $\alpha\ge1$。两端条件满足时中间紧区间连续，故 $1\le\alpha\le2$。
+\end{solution}
+\MethodHeader{V03}{逆向代入与选项排除}{原始主标签：S05=45}
+\begin{methodbox}{何时用、怎么用}
+正向求原函数、微分方程解、矩阵或参数的过程较长，但选项可直接代回题设；或填空题中的候选整数、参数能凭单调性证明唯一。\par
+先找选项真正不同的部分；（1） 原函数验导数及拼接条件；（2） 微分方程验初值，再验方程；（3） 矩阵验一行、一列、特征关系或谱乘积；（4） 概率模型验归一性及原事件；（5） 参数填空先证明唯一性或临界单调性，再代值。优先检验最便宜且能排除最多选项的条件，最后补足必要的确认。\par
+单选只有在确知恰有一项正确、其余均被必要条件严格排除时才能锁定答案；单一特例通过不证明一般结论。填空必须证明候选确实满足且唯一（最小整数还需验证前一整数不满足）。
+\end{methodbox}
+\begin{trainingproblem}{V03-E}{}{2025 超越5+5第1卷第2题（题意重述）}
+已知 $\frac{ax}{y^3}\,dx+\frac{y^2-3x^2}{y^4}\,dy$ 在 $y>0$ 时的积分与路径无关。下列哪项是其原函数？
+\par\noindent A. $y^2+x^3/y^3-1/y$
+\par\noindent B. $x^2+x^3/y^3-1/y$
+\par\noindent C. $x^2/y^3-1/y$
+\par\noindent D. $x^2/y+x^3/y^3-1/y$
+\end{trainingproblem}
+\begin{solution}
+答案：C\par
+由 $P_y=Q_x$ 得 $a=2$。只验各选项对 $x$ 的偏导，C 为 $2x/y^3$，其他均不符。补验 C 对 $y$ 的偏导为 $1/y^2-3x^2/y^4$，故 C 确为原函数。不必正向积分再确定任意函数。
+\end{solution}
+\MethodHeader{V04}{必要条件与不变量}{原始主标签：S04=416}
+\begin{methodbox}{何时用、怎么用}
+选项在秩、核、谱、维数、参数范围或概率可行性上有差别；题设给出的信息可能已足以限制答案，不必先求整个矩阵、函数或分布。\par
+先问待求对象必须满足什么：线代优先看秩、零空间维数、迹、行列式和谱；微分方程看特征根实部；全微分看混合偏导；概率看值域、单调性和退化事件。必要条件冲突就排除，条件足够时直接锁定答案。\par
+必要条件不自动成为充分条件。单选中，合法特例可以否定全称选项，但某个特例成立不能证明一般命题；仅当其余选项已排除且题目保证唯一答案时才能据此选择。填空须有确定性推导；涉及端点、重根或等号时单独检查。
+\end{methodbox}
+\begin{trainingproblem}{V04-E}{}{2027 张宇8套第4卷第6题（题意重述）}
+三阶实对称矩阵 $A$ 的各行和均为2，$\operatorname{tr}A=5$，$r(A)=2$。求 $x^TAx$ 在 $x^Tx=1$ 下的最大值。
+\par\noindent A. $1/5$
+\par\noindent B. $1/2$
+\par\noindent C. $2$
+\par\noindent D. $3$
+\end{trainingproblem}
+\begin{solution}
+答案：D\par
+行和给出 $A(1,1,1)^T=2(1,1,1)^T$。实对称且秩2，故另有一个零特征值。用迹补全剩余特征值 $5-2-0=3$。单位球面二次型最大值为最大特征值3。无需展开特征多项式。
+\end{solution}
+\MethodHeader{V05}{对称性与配对}{原始主标签：S06=239}
+\begin{methodbox}{何时用、怎么用}
+看到对称区间、对称区域、同分布变量、倒序连乘或中心矩时，先找能保持积分域、求和指标或联合分布不变的反射或交换。\par
+一维：令 $x\mapsto a+b-x$，原式与变换后相加，消奇项或把一次权重换成中点。多维：交换坐标、反射坐标或平移到中心，再把对称项平均。概率：交换同分布且联合律对称的变量，或中心化后消掉奇次矩。连乘则倒序对齐因子。\par
+对称的不只是图形或边缘分布，还须检查权重、测度及联合律；有向曲线和曲面积分须处理方向。相反事件各占一半还要求平局概率为零。单选特例只能排除不成立的全称选项，不能据一次成立证明一般命题；填空须严格确定数值。
+\end{methodbox}
+\begin{trainingproblem}{V05-E}{}{2027 张宇8套第1卷第3题（题意重述）}
+曲线 $L:(x-\tfrac12)^2+(y-\tfrac12)^2=\tfrac12$ 取逆时针方向。令 $I=\oint_L4y\,dx+(x+y)^2\,dy$，$J=\oint_L4x\,dx+(x+y)^2\,dy$，$K=\oint_L4xy\,dx+(x+y)^2\,dy$，比较三者。
+\par\noindent A. $I<K<J$
+\par\noindent B. $J<K<I$
+\par\noindent C. $I<J<K$
+\par\noindent D. $K<I<J$
+\end{trainingproblem}
+\begin{solution}
+答案：A\par
+Green公式后，三个面积被积函数依次为 $2(x+y)-4$、$2(x+y)$、$2(x+y)-4x$。圆盘关于中心 $(1/2,1/2)$ 对称，一次函数的积分等于中心值乘面积 $\pi/2$。于是 $I=-\pi,J=\pi,K=0$。
+\end{solution}
+\MethodHeader{V06}{单调、图像与估计放缩}{原始主标签：S07=87；S08=123}
+\begin{methodbox}{何时用、怎么用}
+题目只要求大小关系、根数、参数范围、敛散性或某个阈值，不一定需要精确求出函数、积分或根。\par
+先看选项到底要求什么信息：（1） 导数不等式配成乘积或商的导数；等长区间比较增量。（2） 把参数孤立成水平线，检查单调区间、端点和相切；也可先用界排除大区间。（3） 积分同域比较密度，幂和开根抓最大项，未知数量找内外界。（4） 概率或最值的界若要求精确答案，还要找可取等的构造。\par
+上界或下界须足以区分选项；合法特例只能排除全称命题，不能证明一般成立。单选可在严格排除其余三项后锁定；填空须确定性推导。拐点需要凹凸性实际改变，相切或二阶导数为零不够。
+\end{methodbox}
+\begin{trainingproblem}{V06-E}{}{2024 合工大超越第1卷第3题（题意重述）}
+设 $I_1=\int_0^1\frac{\sin x}{\sqrt{1-x^2}}\,dx$，$I_2=\int_0^1\frac{\cos x}{\sqrt{1-x^2}}\,dx$。哪项正确？
+\par\noindent A. $I_1$ 发散，$I_2$ 收敛且小于1
+\par\noindent B. $I_1$ 收敛且小于1，$I_2$ 发散
+\par\noindent C. 两者均收敛且均小于1
+\par\noindent D. 两者均收敛，$I_1<1<I_2$
+\end{trainingproblem}
+\begin{solution}
+答案：D\par
+可积权重 $1/\sqrt{1-x^2}$ 控制二者，均收敛。$\sin x<x$（$0<x\le1$）给 $I_1<\int_0^1x/\sqrt{1-x^2}\,dx=1$。$\cos x\ge1-x^2/2$，令 $x=\sin t$，得 $I_2\ge\int_0^{\pi/2}(1-\sin^2t/2)\,dt=3\pi/8>1$。不需求任何非初等原函数。
+\end{solution}
+\MethodHeader{V07}{主阶与定向展开}{原始主标签：S09=296}
+\begin{methodbox}{何时用、怎么用}
+只需判定极限、局部性质、级数敛散或指定系数，而直接展开、求原函数或求高阶导数会产生大量无关项时。\par
+先看目标：（1） 由分母或指定幂次锁定所需阶数；和差先查低阶项是否抵消。（2） 复合式先找内层主阶，周期式先去整周期，积分先取被积函数首个有效项。（3） 参数级数先消去不可求和的主项，再查剩余项。（4） 高阶导数、行列式系数只追踪有贡献的项；多元局部问题用统一的距离 r 控制余项。\par
+等价无穷小不能在相消的加减式中随意替换；余项必须小于目标阶，不能直接对一般 Peano 余项逐项求导。局部主部为零不能判定符号；有限路径检验不能证明多元极限。单选只有在严格排除其余选项后才可借唯一性锁定，特例成立不证明全称结论；填空须给确定性推导。
+\end{methodbox}
+\begin{trainingproblem}{V07-E}{}{2025 超越5+5第9卷第1题（题意重述）}
+令 $f(x)=\int_0^xe^{t^2}\,dt$。对 $x\ne0$，$\xi$ 在0与 $x$ 之间且 $f(\xi)=[f(x)+f(0)]/2$。求 $\lim_{x\to0}\xi/x$。
+\par\noindent A. $0$
+\par\noindent B. $1/3$
+\par\noindent C. $1/2$
+\par\noindent D. $1$
+\end{trainingproblem}
+\begin{solution}
+答案：C\par
+不求 $\xi$。因 $f(0)=0,f(t)/t\to1$，且 $\xi\to0$，有 \[\frac{\xi}{x}=\frac{f(\xi)}{f(x)}\frac{f(x)/x}{f(\xi)/\xi}\longrightarrow\frac12.\]
+\end{solution}
+\MethodHeader{V08}{整体配凑与消元}{原始主标签：S10=622}
+\begin{methodbox}{何时用、怎么用}
+待求量是几个量的组合、指定点导数、矩阵关系、整体积分或期望，而单独求中间对象很繁琐时。\par
+先盯住目标：（1） 平方、乘积、差式能配成已知恒等式，就整体变形；（2） 指定点先代条件，消去零项再求导；（3） 矩阵关系先配因子、按乘法顺序消元，或直接在已知基底计算；（4） 积分自引用先设一个常数，闭曲线先删全微分；（5） 概率矩用和差、线性性或残差和消掉未知项。\par
+矩阵不能随意交换或约去未证可逆的因子；平方和为零需实数非负性；单选以合法推导或排除其余选项为准，特例成立不能证明全称命题；填空须确定性推导。
+\end{methodbox}
+\begin{trainingproblem}{V08-E}{}{2027 张宇8套第4卷第7题（题意重述）}
+设 $A,B$ 为 $n$ 阶方阵且 $AB=A+B$。判断：（1） $(A-E)^{-1}=B-E$；（2） $AB=BA$；（3） $r(A)=r(B)$；（4） 两矩阵的特征向量集合相同。正确结论有几个？
+\par\noindent A. 4
+\par\noindent B. 3
+\par\noindent C. 2
+\par\noindent D. 1
+\end{trainingproblem}
+\begin{solution}
+答案：A（4个）\par
+直接配成 $(A-E)(B-E)=E$，两因子互逆，故（1）（2）成立。又 $A=(A-E)B$，得同秩。由 $B=(A-E)^{-1}A$，若 $Av=\lambda v$，则 $\lambda\ne1$ 且 $Bv=\lambda/(\lambda-1)v$，反向同理。四项均真。
+\end{solution}
+\MethodHeader{V09}{换元、换序与降维}{原始主标签：S11=228}
+\begin{methodbox}{何时用、怎么用}
+遇到内层难积、被积式只依赖变量组合、多个积分区间不一致，或只需要高维对象在某条路径或某组坐标中的信息时，先判断能否换变量或降维。\par
+先确定难点是积分次序、坐标选择还是多余变量。换序先画区域或列不等式；换坐标优先选被积式中的组合量并计算Jacobian；只求路径值、矩或矩阵的坐标关系时直接消去未使用的自由度。比较积分时可统一到同一区间比较权重。\par
+变换后必须检查定义域、Jacobian绝对值、有向积分方向及换序条件。单选可用合法特例排除不恒成立的选项，但特例成立不能证明一般公式；填空须确定性推导。仅改符号而不减少计算的普通换元不单列。
+\end{methodbox}
+\begin{trainingproblem}{V09-E}{}{2025 李永乐6套第4卷第4题（题意重述）}
+计算 $\int_0^1dx\int_0^{\sqrt x}e^{-y^2/2}\,dy$。
+\par\noindent A. $e^{1/2}$
+\par\noindent B. $e^{-1/2}$
+\par\noindent C. $e^2$
+\par\noindent D. $e^{-2}$
+\end{trainingproblem}
+\begin{solution}
+答案：B\par
+内层无初等原函数。换序为 $0\le y\le1,\ y^2\le x\le1$，故 \[\int_0^1(1-y^2)e^{-y^2/2}\,dy=[ye^{-y^2/2}]_0^1=e^{-1/2}.\]
+\end{solution}
+\MethodHeader{V10}{等价模型识别}{原始主标签：S12=506}
+\begin{methodbox}{何时用、怎么用}
+当矩阵、积分、随机变量或最值的外形陌生，而内部结构恰好对应一个熟悉对象时，先识别对象再计算。重点看外积与正交列、已知基上的作用、平方误差、计数、分布函数混合、密度核与标准统计量。\par
+先圈出待求量；把原式改写为等价模型（例如正交投影、受限谱极值、示性变量之和、混合分布或标准正态核）；核对模型的条件；直接读性质或只计算模型所需的少量参数。能确定答案就停止，不必还原原矩阵、完整密度或完整方程组。 平方误差模型的共享练习见 V01-01：同一道题的特殊值排除与中心化配方两种解法均保留，不重复编排。\par
+只凭相似外形不能套结论。注意单位长度、正交性、联合正态而非仅边缘正态、独立性、矩存在、正方差及自由度。单选中合法特例只能排除被它否定的全称选项，剩唯一项时才依单选约定作答；特例成立不是一般证明，填空必须由确定性等价推导给出。
+\end{methodbox}
+\begin{trainingproblem}{V10-E}{}{2027 张宇8套第2卷第5题（题意重述）}
+设实矩阵 $A$ 为 $3\times2$，$A^TA=E$，$\alpha\ne0$ 为三维列向量，$\beta=AA^T\alpha$。判断：（1） $A$ 的列正交；（2） $Ax=\beta$ 无解；（3） $A^T\alpha=A^T\beta$；（4） $\beta$ 与 $\alpha-\beta$ 正交。
+\par\noindent A. （1）（3）
+\par\noindent B. （2）（4）
+\par\noindent C. （1）（2）（3）
+\par\noindent D. （1）（3）（4）
+\end{trainingproblem}
+\begin{solution}
+答案：D\par
+令 $P=AA^T$，则 $P^2=P=P^T$，是列空间的正交投影。（1）由 $A^TA=E$ 得；（2）错，取 $x=A^T\alpha$ 即可；（3）由 $A^TAA^T=A^T$；（4）由 $P(I-P)=0$。
+\end{solution}
+\TrainingPart{practice}{分类强化训练}
+\TrainingGroup{V01}{特殊值与反例}
+\begin{trainingproblem}{V01-01}{}{2027 张宇8套第1卷第9题（改编）}
+设 $X,Y$ 具有有限二阶矩且 $DX,DY>0$，记相关系数 $\rho=\rho_{XY}$，函数 $G(a,b)=E[(Y-a-bX)^2]$。以下哪个公式对所有符合条件的 $X,Y$ 都给出 $G$ 在驻点处的值？
+\par\noindent A. $(1-\rho^2)DY$
+\par\noindent B. $(1+\rho^2)DY$
+\par\noindent C. $(1-\rho^2)\operatorname{Cov}(X,Y)$
+\par\noindent D. $(1+\rho^2)\operatorname{Cov}(X,Y)$
+\end{trainingproblem}
+\begin{trainingproblem}{V01-02}{}{2027 张宇8套第6卷第9题（改编）}
+设 $\sigma>0$，$\mu\in\mathbb R$，$\varphi,\Phi$ 分别为标准正态的密度和分布函数。随机变量 $X$ 在 $x\ge0$ 时的密度为 $\varphi((x-\mu)/\sigma)/(C\sigma)$，在 $x<0$ 时为零，$C>0$。以下哪项给出对任意合法 $\mu,\sigma$ 都成立的 $C,EX$ 通式？
+\par\noindent A. $\Phi(\mu/\sigma),\ \mu+\sigma\varphi(\mu/\sigma)/\Phi(\mu/\sigma)$
+\par\noindent B. $\Phi(\mu/\sigma),\ \mu+\sigma\mu\varphi(\mu/\sigma)/\Phi(\mu/\sigma)$
+\par\noindent C. $\Phi(\mu/\sigma)+\mu,\ \sigma\varphi(\mu/\sigma)/\Phi(\mu/\sigma)$
+\par\noindent D. $\Phi(\mu/\sigma)+\mu,\ \sigma\mu\varphi(\mu/\sigma)/\Phi(\mu/\sigma)$
+\end{trainingproblem}
+\begin{trainingproblem}{V01-03}{}{2026 李林6套第6卷第12题（改编）}
+求所有 $a>0$，使
+
+\[\ln(1+x)-ae^x+1\le\ln a\]
+
+对每个 $x>-1$ 都成立。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-04}{}{2026 李永乐6套第4卷第4题（改编）}
+设 $t_1,\ldots,t_n\in[0,1]$，其中 $n\ge1$，并令
+
+\[F(x)=\frac{\sum_{k=1}^{n}k|x-t_k|}{n(n+1)}.\]
+
+是否总能在 $[0,1]$ 找到 $\xi$，使 $F(\xi)=1/4$？
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-05}{}{2026 合工大超越第6卷第1题（改编）}
+设 $f$ 在 $\mathbb R$ 上可导。以下四个函数中，哪些在 $x=0$ 一定可导？
+
+\[\text{(1) }|f(x)|;\qquad
+\text{(2) }f(|x|);\qquad
+\text{(3) }f(x)|x|;\qquad
+\text{(4) }\cos|f(x)|.\]
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-06}{}{2026 汤家凤8套第4卷第1题（改编）}
+分别判断下列说法。各式中的 $a$ 是任意固定实数；（2）中的 $T>0$，（2）（3）（4）中的函数均定义在 $\mathbb R$ 上。
+
+（1） 在闭区间 $[a,b]$（$a<b$）上可积的函数一定在该区间内有原函数。
+（2） 连续的 $T$ 周期函数 $f$ 的变上限积分 $\int_a^x f(t)\,dt$ 一定也是 $T$ 周期函数。
+（3） 若 $f$ 连续且为奇函数，则 $\int_a^x f(t)\,dt$ 一定为偶函数。
+（4） 若 $f$ 连续且为偶函数，则 $\int_a^x f(t)\,dt$ 一定为奇函数。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-07}{}{2026 姜晓千4套第1卷第4题（改编）}
+两个以 $x=0$ 为中心的幂级数，收敛半径均为 $1$。将它们逐项相加，所得幂级数的收敛半径：
+
+\[\text{(1) 一定等于 }1;\qquad
+\text{(2) 一定不小于 }1.\]
+
+哪些说法正确？
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-08}{}{原创}
+是否存在与 $f$ 无关的常数 $a,b$，使每个 $[0,1]$ 上的连续函数都满足
+
+\[\int_0^1 f(x)\,dx=af(0)+bf(1)\ ?\]
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-09}{}{2026 张宇8套第7卷第5题（改编）}
+设 $A$ 为 $n\ge2$ 阶矩阵。分别判断以下四个条件能否推出 $A=0$：
+
+（1） 对每个 $n$ 阶矩阵 $B$，均有 $AB=0$。
+（2） 对每个 $n$ 阶矩阵 $B$，均有 $B^{\mathsf T}AB=0$。
+（3） 对每个 $n$ 维向量 $x$，均有 $Ax=0$。
+（4） 对每个 $n$ 维向量 $x$，均有 $x^{\mathsf T}Ax=0$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-10}{}{2026 李良5套第4卷第5题（改编）}
+设实可逆矩阵 $A$ 经过初等列变换得到 $B$。判断下列结论：
+
+（1） $A,B$ 的行向量组等价，列向量组也等价。
+（2） 若 $A,B$ 都实对称，则 $A^2,B^2$ 一定合同。
+（3） 若 $A,B$ 都实对称，则 $A^2,B^2$ 一定正交合同。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-11}{}{2026 姜晓千4套第1卷第5题（改编）}
+设 $A,B,C$ 为同阶方阵。记
+
+\[P:\quad r\begin{pmatrix}A&C\\0&B\end{pmatrix}=r(A)+r(B),\]
+
+\[Q:\quad C\text{ 的每一列都属于 }A\text{ 的列空间}.\]
+
+条件 $P$ 是条件 $Q$ 的充分条件、必要条件，还是充要条件？
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-12}{}{2024 合工大超越第6卷第5题（改编）}
+对同阶实方阵（阶数至少为2） $A,B$，以下哪一结论成立？
+
+\[\text{(1) }AB,BA\text{ 总相似};\qquad
+\text{(2) 二者特征值相同，但不一定相似}.\]
+
+“特征值相同”包括代数重数。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-13}{}{2025 李林4套第4卷第6题（改编）}
+设 $A,B$ 都是同阶可逆实对称矩阵，阶数至少为2。$A+B$ 与 $AB$ 是否都一定能在实数域相似对角化？
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-14}{}{2026 李擂8套第4卷第8题（改编）}
+任意三个事件是否都满足
+
+\[P(A)\ge\sqrt[3]{P(A\cap B)P(A\cap C)P(B\cap C)}\ ?\]
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-15}{}{2025 张宇8套第5卷第9题（改编）}
+设 $X,Y$ 独立，且各以 $1/2$ 的概率取 $-1,1$，令 $Z=XY$。判断：
+
+\[\text{(1) }X,Y,Z\text{ 两两独立};\qquad
+\text{(2) }X,Y,Z\text{ 相互独立}.\]
+
+这个模型能否用来检验“两两独立必推出相互独立”的说法？
+
+\end{trainingproblem}
+\begin{trainingproblem}{V01-16}{}{原创}
+已知 $X,Y$ 各自服从 $U(0,1)$，题目没有给出独立性。是否必有
+
+\[P(X+Y<1/2)=1/8\ ?\]
+
+\end{trainingproblem}
+
+\TrainingGroup{V02}{极限与边界检验}
+\begin{trainingproblem}{V02-01}{}{2024 张宇8套第5卷第10题（改编）}
+总体 $X$ 服从从1开始计数的几何分布，参数 $0<p<1$。$\overline X$ 为容量 $n$ 的简单随机样本均值。设 $a,b$ 为常数。若 $a\overline X+b\overline X^2$ 为 $1/p^2$ 的无偏估计量（对所有 $p$），求 $a+b$。
+\par\noindent A. $-1$
+\par\noindent B. $0$
+\par\noindent C. $1$
+\par\noindent D. $2$
+\end{trainingproblem}
+\begin{trainingproblem}{V02-02}{}{2026 余丙森第3卷第13题（题意重述）}
+求微分方程 $y'''+y''+y'-3y=0$ 满足 $\lim_{x\to-\infty}e^{-x}y=1$ 的特解。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V02-03}{}{2026 超越第1卷第1题（题意重述）}
+函数 $y=(1+e^x)^{1/x}$（$x\ne0$）的值域是什么？
+\par\noindent A. $(1,+\infty)$
+\par\noindent B. $(0,+\infty)$
+\par\noindent C. $(0,1)\cup(e,+\infty)$
+\par\noindent D. $(0,1)\cup(1,+\infty)$
+\end{trainingproblem}
+\begin{trainingproblem}{V02-04}{}{2024 合工大超越第3卷第1题（题意重述）}
+定义 $f(x)=x\lfloor 2/x\rfloor$（$x\ne0$），其中 $\lfloor t\rfloor$ 为不超过 $t$ 的最大整数。其函数图像共有几条渐近线？
+\par\noindent A. 1条
+\par\noindent B. 2条
+\par\noindent C. 3条
+\par\noindent D. 4条
+\end{trainingproblem}
+\begin{trainingproblem}{V02-05}{}{2026 汤家凤3套第2卷第11题（改编）}
+使不等式 $(1+x)^{1/x+\lambda}\ge e$ 对所有 $0<x<1$ 成立的最小实数 $\lambda$ 是多少？
+
+\end{trainingproblem}
+\begin{trainingproblem}{V02-06}{}{2025 张宇8套第1卷第4题（题意重述）}
+设正项数列 $\{a_n\}$ 单调增加。下列哪一条件能够保证 $\{a_n\}$ 收敛？
+\par\noindent A. $(1+a_n)^{1/a_n}\to1$
+\par\noindent B. $(1+1/a_n)^{a_n}\to e$
+\par\noindent C. $a_n\ln a_n\to0$
+\par\noindent D. $\ln a_n/a_n\to0$
+\end{trainingproblem}
+\begin{trainingproblem}{V02-07}{}{2024 合工大共创第2卷第14题（题意重述）}
+已知幂级数 $\sum_{n=0}^{\infty}a_nx^n$ 在 $x=-1$ 处条件收敛。求级数 $\sum_{n=0}^{\infty}\frac{a_n}{(1+n^2)2^n}(x-1)^n$ 的收敛域。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V02-08}{}{2024 合工大超越第4卷第16题（题意重述）}
+总体 $X$ 取0和1的概率分别为 $1-p,p$，$p\in[1/3,2/3]$。仅观察一个样本值 $x_1\in\{0,1\}$，求 $p$ 的最大似然估计值，用 $x_1$ 表示。
+
+\end{trainingproblem}
+
+\TrainingGroup{V03}{逆向代入与选项排除}
+\begin{trainingproblem}{V03-01}{}{2024 汤家凤第2卷第5题（题意重述）}
+三阶矩阵 $A$ 先交换第1、3行，再把第2列的2倍加到第3列，得到 $\begin{pmatrix}-1&2&1\\0&-2&1\\0&0&1\end{pmatrix}$。求伴随矩阵 $A^*$。
+\par\noindent A. $\begin{pmatrix}-4&2&2\\-5&0&1\\-2&0&0\end{pmatrix}$
+\par\noindent B. $\begin{pmatrix}-4&2&2\\-5&1&0\\-2&0&0\end{pmatrix}$
+\par\noindent C. $\begin{pmatrix}-2&0&0\\-5&1&0\\-4&2&2\end{pmatrix}$
+\par\noindent D. $\begin{pmatrix}-4&0&2\\0&1&0\\-2&0&0\end{pmatrix}$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-02}{}{2026 超越卷第5卷第5题（题意重述）}
+三阶实对称矩阵 $A$ 满足 $|A+E|=|A-2E|=-4,\ |A-E|=0$，其中 $E$ 为单位矩阵。二次型 $x^{\mathrm T}Ax$ 经正交变换 $x=Qy$ 后的标准形为哪一项？
+\par\noindent A. $-y_1^2+2y_2^2+y_3^2$
+\par\noindent B. $5y_1^2+2y_2^2+y_3^2$
+\par\noindent C. $y_1^2+y_2^2-2y_3^2$
+\par\noindent D. $y_1^2+y_2^2+2y_3^2$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-03}{}{2026 李林6套第3卷第5题（题意重述）}
+向量组 I 为 $(1,1,2)^{\mathrm T},(2,3,3)^{\mathrm T}$，向量组 II 为 $(2,3,5)^{\mathrm T},(-1,0,1)^{\mathrm T}$。同时可由两组线性表示的向量 $\gamma$ 的全体是哪项？其中 $k$ 为任意实数。
+\par\noindent A. $k(2,1,3)^{\mathrm T}$
+\par\noindent B. $k(-2,1,3)^{\mathrm T}$
+\par\noindent C. $k(5,6,9)^{\mathrm T}$
+\par\noindent D. $k(-5,6,9)^{\mathrm T}$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-04}{}{2026 李林6套第3卷第12题（题意重述）}
+设 $a>0$，且 $\displaystyle\int_1^{+\infty}\frac{dx}{x(a+x^3)}=\frac{\ln2}{3}$，求 $a$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V03-05}{}{2026 李永乐过线急救第3卷第2题（改编）}
+设 $f$ 在 $x>0$ 上严格单调，$f$ 与其反函数均可导，下式积分有定义且恒成立：$\displaystyle\int_2^{f(x)}f^{-1}(t)\,dt=\frac{x^{3/2}}3-9$。求 $f(x)$。
+\par\noindent A. $\sqrt{x}+1$
+\par\noindent B. $\sqrt{x}-1$
+\par\noindent C. $2\sqrt{x}-1$
+\par\noindent D. $2\sqrt{x}+1$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-06}{}{2026 汤家凤8套第1卷第4题（题意重述）}
+设 $L$ 为平面上任意光滑闭曲线，$f$ 二阶可导，$f(0)=2,\ f'(0)=-1$，且 $\displaystyle\oint_L[2f(x)-e^{2x}+e^{-2x}]e^{2y}\,dx+f'(x)e^{2y}\,dy=0$。求 $f(x)$。
+\par\noindent A. $(1-x/2)(e^{-2x}+e^{2x})$
+\par\noindent B. $(1+x/2)(e^{-2x}+e^{2x})$
+\par\noindent C. $(1-x)(e^{-2x}+e^{2x})$
+\par\noindent D. $(1+x)(e^{-2x}+e^{2x})$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-07}{}{2026 汤家凤8套第6卷第8题（题意重述）}
+连续型随机变量 $X$ 的密度与分布函数为 $f,F$。设 $Y=X^2+1$。以下四项均规定 $f_Y(y)=0$（$y\le1$）、$F_Y(y)=0$（$y<1$）。记 $u=\sqrt{y-1}$（$y\ge1$）。下列各项中，哪一项对任意这样的 $X$ 均成立？密度公式用于 $y>1$，分布函数公式用于 $y\ge1$。
+\par\noindent A. $f_Y(y)=\frac{f(u)+f(-u)}{2u},\quad F_Y(y)=\frac{F(u)+F(-u)}2$
+\par\noindent B. $f_Y(y)=\frac{f(u)+f(-u)}{2u},\quad F_Y(y)=\frac{F(u)-F(-u)}2$
+\par\noindent C. $f_Y(y)=\frac{f(u)}u,\quad F_Y(y)=F(u)-F(-u)$
+\par\noindent D. $f_Y(y)=\frac{f(u)+f(-u)}{2u},\quad F_Y(y)=F(u)-F(-u)$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-08}{}{2026 余丙森5套第4卷第7题（题意重述）}
+三阶矩阵 $A$ 有一组线性无关的向量 $p_1,p_2,p_3$，满足 $Ap_1=2p_1,\ Ap_2=2p_2,\ Ap_3=6p_3$。若 $P^{-1}AP=\operatorname{diag}(2,2,6)$，$P$ 不可以是哪一项？
+\par\noindent A. $(p_1,2p_2,3p_3)$
+\par\noindent B. $(p_1-p_2,p_2,p_3)$
+\par\noindent C. $(p_1-p_2,p_1+p_2,p_3)$
+\par\noindent D. $(p_1,p_2+p_3,p_3)$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-09}{}{2024 李林6套第4卷第4题（题意重述）}
+微分方程 $(3x^2+2)y''=6xy'$ 的解 $y(x)$ 在 $x\to0$ 时与 $e^x-1$ 等价。下列哪个是 $y(x)$？
+\par\noindent A. $-\frac12x^3+x$
+\par\noindent B. $\frac12x^3+x$
+\par\noindent C. $x^3+2x$
+\par\noindent D. $x^3+x$
+\end{trainingproblem}
+\begin{trainingproblem}{V03-10}{}{2026 周洋鑫4套第1卷第16题（改编）}
+盒中有白、红、黑、绿四个球，各一个。每次等可能随机抽一个球，放回后独立再抽。若至少抽到一次白球的概率须严格大于 $1/2$，最少抽多少次？
+
+\end{trainingproblem}
+\begin{trainingproblem}{V03-11}{}{2026 李擂8套第5卷第3题（题意重述）}
+参数方程 $x=e^t+t$，$y=f(x)=\begin{cases}t,&t\ge0,\\ \frac{2t}{(e^t+1)(t^2+1)},&t<0\end{cases}$ 确定函数 $f$。以下均以 $x=e^t+t$ 为横坐标，哪个纵坐标函数 $Y(t)$ 确定 $f$ 的一个原函数？
+\par\noindent A. $Y(t)=\begin{cases}(t-1)e^t+t^2/2,&t\ge0,\\\ln(1+t^2),&t<0\end{cases}$
+\par\noindent B. $Y(t)=\begin{cases}(t-1)e^t+t^2/2+1,&t\ge0,\\\ln(1+t^2),&t<0\end{cases}$
+\par\noindent C. $Y(t)=\begin{cases}(t+1)e^t+t^2/2,&t\ge0,\\\ln(1+t^2),&t<0\end{cases}$
+\par\noindent D. $Y(t)=\begin{cases}(t+1)e^t+t^2/2-1,&t\ge0,\\\ln(1+t^2),&t<0\end{cases}$
+\end{trainingproblem}
+
+\TrainingGroup{V04}{必要条件与不变量}
+\begin{trainingproblem}{V04-01}{}{2027 张宇8套第1卷第5题（题意重述）}
+设 $A=\begin{pmatrix}1&0&1\\5&4&9\\2&4&6\end{pmatrix}$，记 $\ker M=\{x:Mx=0\}$ 为矩阵 $M$ 的零空间。以下关于 $A$ 或 $A^T$ 零空间的结论哪项正确？
+\par\noindent A. $\ker A=\{k(1,1,-1)^T:k\in\mathbb R\}$
+\par\noindent B. $\dim\ker A=2$
+\par\noindent C. $\ker A^T=\{k(1,1,-1)^T+l(-1,1,0)^T:k,l\in\mathbb R\}$
+\par\noindent D. $\dim\ker A^T=2$
+\end{trainingproblem}
+\begin{trainingproblem}{V04-02}{}{2027 张宇8套第6卷第7题（题意重述）}
+设 $A=\begin{pmatrix}2&a-6&-2\\a+3&1&-4\\4&2&-4\end{pmatrix}$。$a=1$ 是存在不同的三阶方阵 $B,C$ 使 $AB=AC$ 的什么条件？
+\par\noindent A. 充分必要
+\par\noindent B. 充分非必要
+\par\noindent C. 必要非充分
+\par\noindent D. 既非充分又非必要
+\end{trainingproblem}
+\begin{trainingproblem}{V04-03}{}{2025 超越5+5第9卷第6题（题意重述）}
+设 $\alpha_1,\alpha_2$ 和 $\beta_1,\beta_2$ 都是线性无关的三维列向量组。下列必然成立的是哪项？
+\par\noindent A. 两组向量等价
+\par\noindent B. 方程组 $\begin{pmatrix}\alpha_1^T\\\alpha_2^T\end{pmatrix}x=0$ 与 $\begin{pmatrix}\beta_1^T\\\beta_2^T\end{pmatrix}x=0$ 同解
+\par\noindent C. 上述两个齐次方程组必有非零公共解
+\par\noindent D. 存在非零向量同时可由两组向量线性表示
+\end{trainingproblem}
+\begin{trainingproblem}{V04-04}{}{2025 李林6套第1卷第6题（题意重述）}
+设 $A,B$ 分别是 $m\times n$、$n\times s$ 矩阵，且 $r(A)=n$。下列必然成立的是哪项？
+\par\noindent A. $AB$ 与 $B$ 的列向量组等价
+\par\noindent B. $AB$ 与 $B$ 的行向量组等价
+\par\noindent C. $AB$ 与 $A$ 的列向量组等价
+\par\noindent D. $AB$ 与 $A$ 的行向量组等价
+\end{trainingproblem}
+\begin{trainingproblem}{V04-05}{}{2025 李林6套第2卷第7题（题意重述）}
+实矩阵 $A=\begin{pmatrix}2&2\\2&a\end{pmatrix}$ 与 $B=\begin{pmatrix}4&b\\3&1\end{pmatrix}$ 合同，以下必然成立的是哪项？
+\par\noindent A. $a>2,\ b=3$
+\par\noindent B. $a<2,\ b=3$
+\par\noindent C. $a>1,\ b=3$
+\par\noindent D. $a<1,\ b=3$
+\end{trainingproblem}
+\begin{trainingproblem}{V04-06}{}{2025 李林6套第1卷第7题（题意重述）}
+设 $n$ 阶非零实矩阵 $A$ 满足 $A^T+A=0$，$X$ 为 $n$ 维实列向量。下列结论正确的是哪项？
+\par\noindent A. $AX=X$ 有无穷多解
+\par\noindent B. $AX=-X$ 有无穷多解
+\par\noindent C. $AX=X$ 只有零解
+\par\noindent D. $AX=-X$ 无解
+\end{trainingproblem}
+\begin{trainingproblem}{V04-07}{}{2025 李林4套第2卷第3题（题意重述）}
+若微分方程 $y''+ay'+y=0$ 的每个解在 $[0,+\infty)$ 上均有界，求实参数 $a$ 的取值范围。
+\par\noindent A. $(-\infty,0)$
+\par\noindent B. $(-\infty,4]$
+\par\noindent C. $[0,+\infty)$
+\par\noindent D. $(0,+\infty)$
+\end{trainingproblem}
+\begin{trainingproblem}{V04-08}{}{2025 李林4套第3卷第11题（题意重述）}
+设 $k$ 为常数，函数 $f(x,y)$ 的全微分为 $\mathrm df=(2xy^3+ke^y\sin x)\mathrm dx+(3x^2y^2+e^y\cos x)\mathrm dy$。求 $f$ 在点 $(\pi/4,0)$ 处的方向导数最大值。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V04-09}{}{2025 超越5+5第10卷第8题（改编）}
+下列函数中，哪一个可以是随机变量的分布函数？约定 $\operatorname{sgn}(0)=0$。
+\par\noindent A. $F(x)=(1+\operatorname{sgn}(x))/2$
+\par\noindent B. $F(x)=x/(x+e^{-x})$
+\par\noindent C. $F(x)=1/(1+e^x)$
+\par\noindent D. $F(x)=1/(1+e^{-x})$
+\end{trainingproblem}
+\begin{trainingproblem}{V04-10}{}{2024 李永乐过线急救第1卷第8题（改编）}
+设 $A,B,C$ 为三个随机事件。以下哪一项是它们相互独立的充分条件？
+\par\noindent A. $A,B,C$ 两两独立
+\par\noindent B. $P(A\cup B\cup C)=1-P(\overline A)P(\overline B)P(\overline C)$
+\par\noindent C. $P(A\cap B\cap C)=P(A)P(B)P(C)$
+\par\noindent D. $P(B\setminus A)=1$
+\end{trainingproblem}
+\begin{trainingproblem}{V04-11}{}{2025 李林4套第4卷第3题（改编）}
+设 $f$ 为一元连续可导函数，曲面由 $z=x+f(y-z)$ 给出。无论 $f$ 如何选取，下列哪条直线的方向均平行于该曲面每一点处的切平面？
+\par\noindent A. $x=y=-z$
+\par\noindent B. $x=y=z$
+\par\noindent C. $x/(-1)=y/2=z/1$
+\par\noindent D. $x/1=y/1=z/2$
+\end{trainingproblem}
+
+\TrainingGroup{V05}{对称性与配对}
+\begin{trainingproblem}{V05-01}{}{2025 汤家凤8套第6卷第13题（题意重述）}
+计算 $\int_0^\pi\frac{x}{1+2\cos^2x}\,dx$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V05-02}{}{2025 李永乐过线急救第2卷第4题（题意重述）}
+设 $\Omega=\{(x,y,z):x^2+y^2+z^2\le4\}$，$\Omega_1=\Omega\cap\{z\ge0\}$。以下四个等式中正确的有几个？（1） $\iiint_\Omega(x+y+z)\,dV=2\iiint_{\Omega_1}(x+y+z)\,dV$；（2） $\iiint_\Omega(x+y+z)^2\,dV=2\iiint_{\Omega_1}(x+y+z)^2\,dV$；（3） $\iiint_\Omega xyz\,dV=2\iiint_{\Omega_1}xyz\,dV$；（4） $\iiint_\Omega(x^2+y^2+z^2)\,dV=128\pi/3$。
+\par\noindent A. 1
+\par\noindent B. 2
+\par\noindent C. 3
+\par\noindent D. 4
+\end{trainingproblem}
+\begin{trainingproblem}{V05-03}{}{2027 张宇8套第2卷第2题（题意重述）}
+令 $M=\int_{-\pi/2}^{\pi/2}(\frac{\sin^3x\cos^4x}{1+x^2}+1)\,dx$，$N=\int_{-\pi/2}^{\pi/2}(\ln\frac{4+x}{4-x}+\cos^3x)\,dx$，$P=\int_{-\pi/2}^{\pi/2}(e^{x^2}\sin x-2)\,dx$。比较三者。
+\par\noindent A. $M<N<P$
+\par\noindent B. $M<P<N$
+\par\noindent C. $P<N<M$
+\par\noindent D. $N<P<M$
+\end{trainingproblem}
+\begin{trainingproblem}{V05-04}{}{2026 李良第4卷第2题（题意重述）}
+设 $a$ 为实数，$I=\int_a^{a+\pi}\ln(3+\cos2x)\cos2x\,dx$。关于 $I$ 的值，正确的是哪一项？
+\par\noindent A. 与 $a$ 无关的负常数
+\par\noindent B. 与 $a$ 无关的正常数
+\par\noindent C. 恒为零
+\par\noindent D. 不是常数
+\end{trainingproblem}
+\begin{trainingproblem}{V05-05}{}{2026 超越卷第5卷第11题（题意重述）}
+求 $\lim_{t\to0^+}\frac{\int_0^t dx\int_x^t(e^{x^2+y^2}-e^{x^2}-e^{y^2}+1)\,dy}{t^6}$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V05-06}{}{2026 李林6套第4卷第11题（题意重述）}
+设 $a_n=\left(\frac{n+2}{3n-2}\cdot\frac{n+4}{3n-4}\cdots\frac{n+2n}{3n-2n}\right)^{1/n}$，求 $\lim_{n\to\infty}a_n$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V05-07}{}{2026 李林4套第2卷第3题（改编）}
+球面 $\Sigma:x^2+y^2+z^2=R^2$（$R>0$）取外侧。下列哪一项中的两个积分都为零？
+\par\noindent A. $\iint_\Sigma x^2\,dS,\ \iint_\Sigma x^2\,dy\,dz$
+\par\noindent B. $\iint_\Sigma x\,dS,\ \iint_\Sigma x\,dy\,dz$
+\par\noindent C. $\iint_\Sigma xy\,dS,\ \iint_\Sigma y\,dz\,dx$
+\par\noindent D. $\iint_\Sigma x\,dS,\ \iint_\Sigma x^2\,dy\,dz$
+\end{trainingproblem}
+\begin{trainingproblem}{V05-08}{}{2026 共创卷第4卷第4题（题意重述）}
+求 $I=\oint_C\frac{(2x^2+y)\,dx+(y^2-x)\,dy}{x^2+y^2}$，其中 $C:x^2/2+y^2/4=1$，取逆时针方向。
+\par\noindent A. $\pi$
+\par\noindent B. $-\pi$
+\par\noindent C. $2\pi$
+\par\noindent D. $-2\pi$
+\end{trainingproblem}
+\begin{trainingproblem}{V05-09}{}{2027 张宇8套第5卷第8题（题意重述）}
+设 $X_1,X_2,\ldots$ 为独立同分布的连续型随机变量，密度为 $f(x)$，分布函数 $F(x)$ 严格单调。求 $\lim_{n\to\infty}P\{\frac1n\sum_{i=1}^nF(X_i)\le1/2\}$。
+\par\noindent A. $1/3$
+\par\noindent B. $1/2$
+\par\noindent C. $2/3$
+\par\noindent D. $1$
+\end{trainingproblem}
+\begin{trainingproblem}{V05-10}{}{2025 李林6套第3卷第8题（题意重述）}
+随机变量 $X,Y$ 均服从 $N(0,\sigma^2)$，其中 $\sigma>0$。已知 $P(X\le1,Y\le-1)=1/4$，求 $P(X>1,Y>-1)$。
+\par\noindent A. $1$
+\par\noindent B. $1/4$
+\par\noindent C. $1/2$
+\par\noindent D. $3/4$
+\end{trainingproblem}
+\begin{trainingproblem}{V05-11}{}{2024 汤家凤第3卷第9题（题意重述）}
+设 $X\sim N(1,1)$，$Y\sim N(-1,4)$，且 $X,Y$ 相互独立。求 $P(XY-1\le Y-X)$。
+\par\noindent A. $1/4$
+\par\noindent B. $1/3$
+\par\noindent C. $1/2$
+\par\noindent D. $1$
+\end{trainingproblem}
+\begin{trainingproblem}{V05-12}{}{2026 李擂第3卷第9题（改编）}
+设 $X_1,\ldots,X_n$ 是来自总体 $N(1,1)$ 的简单随机样本，$T=\frac1n\sum_{i=1}^nX_i^2$。对任意 $\varepsilon>0$，直接使用切比雪夫不等式 $P(|T-ET|\ge\varepsilon)\le DT/\varepsilon^2$ 得到 $P(|T-2|\ge\varepsilon)$ 的方差型上界为哪一项？
+\par\noindent A. $\frac6{n\varepsilon^2}$
+\par\noindent B. $\frac5{n\varepsilon^2}$
+\par\noindent C. $\frac4{n\varepsilon^2}$
+\par\noindent D. $\frac3{n\varepsilon^2}$
+\end{trainingproblem}
+
+\TrainingGroup{V06}{单调、图像与估计放缩}
+\begin{trainingproblem}{V06-01}{}{2026 张宇4套第3卷第4题（题意重述）}
+在 $x>0$ 上有 $f'(x)>0,f''(x)<0$。对任意正整数 $n$，令 $I_1=[f(n+1)-f(n)]/2$，$I_2=f(n)-f(n-\tfrac12)$，$I_3=f(n+\tfrac12)-f(n)$，比较大小。
+\par\noindent A. $I_1>I_2>I_3$
+\par\noindent B. $I_1>I_3>I_2$
+\par\noindent C. $I_2>I_1>I_3$
+\par\noindent D. $I_2>I_3>I_1$
+\end{trainingproblem}
+\begin{trainingproblem}{V06-02}{}{2027 张宇8套第7卷第12题（题意重述）}
+若曲线 $y=e^x+ax^3$ 至少存在一个拐点，求 $a$ 的范围。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V06-03}{}{2026 李林6套第6卷第1题（题意重述）}
+设可导函数 $f(x)>0$，且对区间 $(a,b)$ 上的每个 $x$ 均有 $f(x)<xf'(x)$，其中 $0<a<b$。当 $a<x<b$ 时，下列关系正确的是哪项？
+\par\noindent A. $bf(a)>af(b)$
+\par\noindent B. $abf(x)>x^2f(b)$
+\par\noindent C. $af(a)<xf(x)$
+\par\noindent D. $abf(x)<x^2f(a)$
+\end{trainingproblem}
+\begin{trainingproblem}{V06-04}{}{2026 李艳芳3套第2卷第8题（题意重述）}
+事件 $A,B,C$ 满足 $P(A)=2/3$、$P(B)=3/4$、$P(C)=4/5$、$P(A\cup B\cup C)=1$。求三事件同时发生的概率能达到的最小值。
+\par\noindent A. $1/5$
+\par\noindent B. $13/60$
+\par\noindent C. $7/30$
+\par\noindent D. $1/4$
+\end{trainingproblem}
+\begin{trainingproblem}{V06-05}{}{2026 李艳芳3套第3卷第11题（题意重述）}
+求 $\displaystyle\lim_{n\to\infty}\int_0^2\sqrt[n]{x^{n/2}+x^{2n}}\,dx$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V06-06}{}{2026 李永乐过线急救第2卷第2题（题意重述）}
+方程 $\displaystyle\int_0^x\sqrt{1+t^6}\,dt-\int_0^{\cos x}e^{-t^2}\,dt=0$ 在 $(0,+\infty)$ 内有多少个实根？
+\par\noindent A. 0
+\par\noindent B. 1
+\par\noindent C. 2
+\par\noindent D. 3
+\end{trainingproblem}
+\begin{trainingproblem}{V06-07}{}{2025 李永乐6套第2卷第4题（题意重述）}
+记 $u_n$ 为圆域 $x^2+y^2\le n^2$ 内横纵坐标均为整数的点数。判断级数 $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{\sqrt{u_n}}$ 的敛散性。
+\par\noindent A. 绝对收敛
+\par\noindent B. 条件收敛
+\par\noindent C. 发散
+\par\noindent D. 敛散性不确定
+\end{trainingproblem}
+\begin{trainingproblem}{V06-08}{}{2024 张宇8套第1卷第4题（题意重述）}
+下列哪条平面正向边界曲线 $L$ 使 $\displaystyle\oint_L(2y^3-3y)\,dx-x^3\,dy$ 最大？
+\par\noindent A. $3x^2+y^2=1$
+\par\noindent B. $2x^2+y^2=1$
+\par\noindent C. $x^2+3y^2=1$
+\par\noindent D. $x^2+2y^2=1$
+\end{trainingproblem}
+\begin{trainingproblem}{V06-09}{}{2027 张宇8套第8卷第3题（题意重述）}
+设 $\alpha>0$，正项级数 $\sum_{n=1}^\infty a_n$ 收敛，判断 $\displaystyle\sum_{n=1}^\infty(-1)^n\frac{\sqrt{a_{n+2}}}{\sqrt{n^2+1+\cos\alpha}}$ 的敛散性。
+\par\noindent A. 发散
+\par\noindent B. 条件收敛
+\par\noindent C. 绝对收敛
+\par\noindent D. 敛散性与 $\alpha$ 有关
+\end{trainingproblem}
+\begin{trainingproblem}{V06-10}{}{2027 张宇8套第2卷第4题（题意重述）}
+曲面 $\Sigma_1:z=(x^3+y^3)/3$、$\Sigma_2:z=(x^2-y^2)/2$、$\Sigma_3:z=x^2y^2/2$ 被柱面 $x^2+y^2=1$ 截得的内部部分面积分别为 $S_1,S_2,S_3$。比较三者。
+\par\noindent A. $S_1>S_2>S_3$
+\par\noindent B. $S_2>S_1>S_3$
+\par\noindent C. $S_3>S_1>S_2$
+\par\noindent D. $S_3>S_2>S_1$
+\end{trainingproblem}
+
+\TrainingGroup{V07}{主阶与定向展开}
+\begin{trainingproblem}{V07-01}{}{2026 李永乐名校冲刺第1卷第11题（题意重述）}
+求 $\lim_{n\to\infty}[1+\sin(\pi\sqrt{4n^2+2})]^n$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V07-02}{}{2024 李永乐名校冲刺第1卷第5题（题意重述）}
+求行列式 $\begin{vmatrix}1&x&2x&2x\\2&x&1&-1\\-3x&2&3&1\\-2&x&x&x^2\end{vmatrix}$ 中 $x^4$ 的系数。
+\par\noindent A. $0$
+\par\noindent B. $-3$
+\par\noindent C. $-6$
+\par\noindent D. $-9$
+\end{trainingproblem}
+\begin{trainingproblem}{V07-03}{}{2026 李永乐名校冲刺第1卷第13题（题意重述）}
+已知级数 $\sum_{n=1}^{\infty}[\ln n+a\ln(n+1)+b\ln(n+2)]$ 收敛，求 $a$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V07-04}{}{2026 李永乐名校冲刺第3卷第1题（题意重述）}
+设 $f$ 连续，且 $\lim_{x\to0}[\ln(1+x)+f(x)]/(1-\cos x)=1$。令 $F(x)=\int_0^{x^2}f(t)\,dt$，下列哪项正确？
+\par\noindent A. $F''(0)$ 不存在
+\par\noindent B. $F''(0)$ 存在且非零
+\par\noindent C. $F$ 在 $x=0$ 处取极大值
+\par\noindent D. $F$ 在 $x=0$ 处取极小值
+\end{trainingproblem}
+\begin{trainingproblem}{V07-05}{}{2026 李永乐6套第5卷第3题（题意重述）}
+若 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)-f(0,0)-x^3-2y^3}{1-\cos\sqrt{x^2+y^2}}=2$，则下列哪项不正确？
+\par\noindent A. $f$ 在原点连续
+\par\noindent B. $f_x(0,0)=f_y(0,0)=0$
+\par\noindent C. $f$ 在原点可微
+\par\noindent D. $f$ 在原点取极大值
+\end{trainingproblem}
+\begin{trainingproblem}{V07-06}{}{2025 李永乐6套第4卷第11题（题意重述）}
+求 $\lim_{x\to0}\frac{(1-x+x^2/2)e^x-\sqrt{1+x^3}}{x^3}$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V07-07}{}{2025 李永乐6套第5卷第14题（题意重述）}
+设 $S(x)=\sum_{n=0}^{\infty}\frac{(-1)^n}{2^n(2n+1)!}x^{2n+1}$，求 $\lim_{x\to0}\frac{\int_0^x S(t)\,dt-x^2/2}{x^3(\sqrt[3]{1+x}-e^x)}$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V07-08}{}{2026 李永乐名校冲刺第3卷第12题（题意重述）}
+设 $f(x)=(1+x)/\sqrt{1-x}$，求 $f^{(10)}(0)$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V07-09}{}{2025 汤家凤8套第4卷第12题（题意重述）}
+设 $f(x,y)$ 连续可偏导，并满足 $\lim_{(x,y)\to(1,0)}\frac{f(x,y)-2x+y-3}{(x-1)^2+y^2}=-1$。求 $\lim_{h\to0}\frac{f(e^{2h},h)-f(1,-h)}{h}$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V07-10}{}{2024 张宇4套第2卷第14题（题意重述）}
+级数 $\sum_{n=1}^{\infty}\frac{e^{-nx}}{(1+1/n)^{n^2}}$ 的收敛域为 $(a,+\infty)$，求 $a$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V07-11}{}{2024 张宇4套第2卷第2题（题意重述）}
+连续函数 $f$ 在 $x\to0$ 时满足 $f(x)=1+x-\cos\sqrt[3]{x}+o(x)$。下列哪项正确？
+\par\noindent A. $f'(0)=1$
+\par\noindent B. $f'(0)=1/3$
+\par\noindent C. $f'(0)$ 不存在
+\par\noindent D. $f'(0)$ 是否存在与 $o(x)$ 有关
+\end{trainingproblem}
+
+\TrainingGroup{V08}{整体配凑与消元}
+\begin{trainingproblem}{V08-01}{}{2025 李永乐过线急救第2卷第2题（题意重述）}
+实函数 $y=y(x)$ 由 $2y^3-2y^2+2xy-x^2=1$ 在 $x=1$ 附近确定，求 $y''(1)$。
+\par\noindent A. $1/2$
+\par\noindent B. $-1/2$
+\par\noindent C. $2$
+\par\noindent D. $-2$
+\end{trainingproblem}
+\begin{trainingproblem}{V08-02}{}{2025 李永乐6套第4卷第3题（改编）}
+判断二元函数 $f(x,y)=4-ye^{\cos x}-y^2$ 在 $\mathbb R^2$ 上的极大值点与极小值点情况。
+\par\noindent A. 均无
+\par\noindent B. 各恰有一个
+\par\noindent C. 无穷多个极小值点且无极大值点
+\par\noindent D. 无穷多个极大值点且无极小值点
+\end{trainingproblem}
+\begin{trainingproblem}{V08-03}{}{2026 李永乐6套第6卷第6题（题意重述）}
+设 $A,B$ 是 $m\times n$ 实矩阵，且 $A^{\mathrm T}B+B^{\mathrm T}A=O$，$\alpha$ 为 $n$ 维列向量。问“$(A+B)\alpha=0$”是“$A\alpha=0$ 且 $B\alpha=0$”的什么条件？
+\par\noindent A. 充分但不必要
+\par\noindent B. 必要但不充分
+\par\noindent C. 充分必要
+\par\noindent D. 既不充分也不必要
+\end{trainingproblem}
+\begin{trainingproblem}{V08-04}{}{2026 李永乐6套第6卷第15题（题意重述）}
+设 $A$ 为三阶矩阵，$\alpha_1,\alpha_2,\alpha_3$ 为三个三维线性无关列向量（不要求是 $A$ 的列向量）。已知 $A(\alpha_1+\alpha_2+\alpha_3)=5(\alpha_1+\alpha_2+\alpha_3)$，$A\alpha_1=\alpha_1+3\alpha_2+2\alpha_3$，$A\alpha_2=2\alpha_1+\alpha_2+\alpha_3$。求 $|2A^*|$，其中 $A^*$ 为 $A$ 的伴随矩阵。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V08-05}{}{2026 汤家凤8套第1卷第2题（改编）}
+连续函数 $f$ 以 $T>0$ 为周期。若 $F(x)=\int_a^x f(t)\,dt+bx$ 也以 $T$ 为周期，求 $b$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V08-06}{}{2026 汤家凤8套第1卷第9题（题意重述）}
+随机变量 $X,Y$ 相互独立，均服从 $N(1,1)$，求 $E(\min\{X,Y\})$。
+\par\noindent A. $1+\frac1{\sqrt\pi}$
+\par\noindent B. $1-\frac1{\sqrt\pi}$
+\par\noindent C. $1-\frac2{\sqrt\pi}$
+\par\noindent D. $1+\frac2{\sqrt\pi}$
+\end{trainingproblem}
+\begin{trainingproblem}{V08-07}{}{2026 汤家凤8套第5卷第10题（题意重述）}
+总体 $X\sim N(1,4)$，$X_1,\ldots,X_4$ 为简单随机样本，$\overline X=\frac14\sum_{i=1}^4 X_i$，令 $Y_i=X_i-\overline X$。求 $\operatorname{Cov}(2Y_1-Y_2,Y_3+Y_4)$。
+\par\noindent A. $-2$
+\par\noindent B. $-1$
+\par\noindent C. $2$
+\par\noindent D. $1$
+\end{trainingproblem}
+\begin{trainingproblem}{V08-08}{}{2026 汤家凤8套第5卷第14题（题意重述）}
+闭曲线 $L$ 由 $x^2+y^2=1$ 与 $x+2y-z+1=0$ 的交线给出，从 $z$ 轴正向观察为逆时针。求 $\oint_L(2y\,dx-x\,dy+dz)$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V08-09}{}{2025 汤家凤3套第3卷第2题（题意重述）}
+设 $\omega=f(u,v)$ 具有二阶连续偏导数，$u=x-cy,\ v=x+cy$，其中 $c\ne0$ 为常数。下列哪个表达式恒等于 $\omega_{xx}-c^{-2}\omega_{yy}$？
+\par\noindent A. $4f_{uu}$
+\par\noindent B. $4f_{uv}$
+\par\noindent C. $4f_{vv}$
+\par\noindent D. $2(f_{uu}+f_{vv})$
+\end{trainingproblem}
+\begin{trainingproblem}{V08-10}{}{2025 汤家凤3套第3卷第12题（题意重述）}
+函数 $f$ 满足 $f(x)=x^2\arcsin x-\int_0^\pi f(\sin t)\,dt$（$-1\le x\le1$）。求 $\int_0^\pi f(\sin t)\,dt$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V08-11}{}{2025 汤家凤3套第1卷第15题（题意重述）}
+设 $A=\begin{pmatrix}1&0&1\\-1&1&2\\1&0&3\end{pmatrix}$，矩阵 $B$ 满足 $A^*B=B+A^{-1}$，其中 $A^*$ 为 $A$ 的伴随矩阵，$E$ 为单位矩阵。求 $(B^{-1}+E)^{-1}$。
+
+\end{trainingproblem}
+
+\TrainingGroup{V09}{换元、换序与降维}
+\begin{trainingproblem}{V09-01}{}{2025 超越5+5第1卷第4题（题意重述）}
+记 $M=\int_0^1e^x\,dx$，$N=\int_0^{\pi/2}e^{\sin x}\,dx$，$P=\int_0^{\pi/4}e^{\tan x}\,dx$，比较三者。
+\par\noindent A. $P<M<N$
+\par\noindent B. $P<N<M$
+\par\noindent C. $M<P<N$
+\par\noindent D. $N<P<M$
+\end{trainingproblem}
+\begin{trainingproblem}{V09-02}{}{2025 汤家凤8套第6卷第14题（题意重述）}
+空间曲线 $L$ 为 $x^2+y^2=2x$ 与 $2x-y-z=1$ 的交线，从 $z$ 轴正向看为逆时针。计算 $\oint_Ly^2\,dx+(z+1)\,dy+x\,dz$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V09-03}{}{2026 汤家凤8套第8卷第5题（题意重述）}
+三维向量 $\alpha_1,\alpha_2$ 线性无关，非零向量 $\alpha_3$ 与二者均正交。令 $A=(\alpha_1-\alpha_2,\alpha_2+\alpha_3,\alpha_1+3\alpha_3)$，$B=(\alpha_1+a\alpha_2,\alpha_1+2\alpha_3,\alpha_2+\alpha_3)$。若 $\det B=2\det A$，求 $a$。
+\par\noindent A. $6$
+\par\noindent B. $-6$
+\par\noindent C. $0$
+\par\noindent D. $4$
+\end{trainingproblem}
+\begin{trainingproblem}{V09-04}{}{2026 汤家凤3套第2卷第3题（题意重述）}
+函数 $f(x,y)$ 的一阶偏导连续，并满足 $f_x+f_y=xy$。设 $h(x)=e^{-2x}f(x,x)$ 且 $h(0)=2$，求 $h(x)$。
+\par\noindent A. $(x^2/2+2)e^{-2x}$
+\par\noindent B. $(x+2)e^{-2x}$
+\par\noindent C. $(x^3/3+2)e^{-2x}$
+\par\noindent D. $(x^3/3+x+2)e^{-2x}$
+\end{trainingproblem}
+\begin{trainingproblem}{V09-05}{}{2026 余丙森第1卷第14题（题意重述）}
+对 $x>0$ 定义 $S(x)=\sum_{n=1}^{\infty}ne^{-nx}$，求 $\int_{\ln 2}^{+\infty}S(x)\,dx$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V09-06}{}{2026 余丙森第2卷第14题（改编）}
+设 $f$ 在 $[0,1]$ 上连续，$u(x,y)=\int_0^1 f(t)|xy-t|\,dt$，其中 $0<x<1,0<y<1$。求 $u_{xx}(x,y)$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V09-07}{}{2025 张宇8套第4卷第14题（题意重述）}
+求曲面 $z=e^{x^2-y^2}+2x^2$ 与 $z=e^{x^2-y^2}-y^2+1$ 所围封闭区域的体积。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V09-08}{}{2027 张宇8套第8卷第4题（改编）}
+设 $a>0$，$D=\{(x,y):x\ge0,y\ge0,x+y\le a\}$，$I=\iint_D f(x+y)\,dx\,dy$。下列哪一式对任意在 $[0,a]$ 上连续的函数 $f$ 恒成立？
+\par\noindent A. $\int_0^a x f(x)\,dx$
+\par\noindent B. $\int_a^0 x f(x)\,dx$
+\par\noindent C. $\int_0^a(a-x)f(x)\,dx$
+\par\noindent D. $\int_a^0(a-x)f(x)\,dx$
+\end{trainingproblem}
+\begin{trainingproblem}{V09-09}{}{2026 共创第3卷第9题（题意重述）}
+随机变量 $X\sim N(0,1)$。求 $\int_0^\infty xP(X>x)\,dx$。
+\par\noindent A. $1/2$
+\par\noindent B. $1/4$
+\par\noindent C. $1/3$
+\par\noindent D. $1$
+\end{trainingproblem}
+\begin{trainingproblem}{V09-10}{}{2026 李雷第3卷第16题（题意重述）}
+随机变量 $X$ 的密度为 $e^{-x}$（$x\ge0$），其他处为0。令 $Y=X-\lfloor X\rfloor$，其中 $\lfloor x\rfloor$ 为不超过 $x$ 的最大整数。求 $E(Y)$。
+
+\end{trainingproblem}
+\begin{trainingproblem}{V09-11}{}{2026 超越第2卷第14题（题意重述）}
+计算 $\int_0^1dy\int_0^{\sqrt y}x^2y\,dx+\int_1^{\sqrt2}dy\int_0^{\sqrt{2-y^2}}x^2y\,dx$。
+
+\end{trainingproblem}
+
+\TrainingGroup{V10}{等价模型识别}
+\begin{trainingproblem}{V10-01}{}{2027 张宇8套第4卷第8题（题意重述）}
+相互独立的 $X_k$ 均服从 $U(0,1)$。求 $(\prod_{k=1}^nX_k)^{1/n}$ 的依概率极限。
+\par\noindent A. $e^{-1/2}$
+\par\noindent B. $e^{-1}$
+\par\noindent C. $e^{1/2}$
+\par\noindent D. $e$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-02}{}{2027 张宇8套第2卷第10题（题意重述）}
+设 $X,Y$ 独立且同服从参数 $\lambda>0$ 的指数分布，$F$ 为 $X$ 的分布函数。哪一个随机变量与 $F(X)$ 同分布？
+\par\noindent A. $\frac{2X}{X+Y}$
+\par\noindent B. $\frac XY$
+\par\noindent C. $\frac{X+Y}{2X}$
+\par\noindent D. $\frac Y{X+Y}$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-03}{}{2026 张天德5套第1卷第5题（题意重述）}
+设 $\xi$ 为 $n$ 维非零实列向量，$A=I-\xi\xi^T$。下列五项中正确的有几项？（1） $A$ 实对称；（2） $A^2=I$ 当且仅当 $\xi^T\xi=2$；（3） $A$ 正交当且仅当 $\xi^T\xi=2$；（4） $A^2=A$ 当且仅当 $\xi^T\xi=1$；（5） $A$ 正定当且仅当 $0<\xi^T\xi<1$。
+\par\noindent A. 2
+\par\noindent B. 3
+\par\noindent C. 4
+\par\noindent D. 5
+\end{trainingproblem}
+\begin{trainingproblem}{V10-04}{}{2026 张天德5套第2卷第5题（题意重述）}
+三阶矩阵 $A$ 与三维列向量 $x$ 满足 $x,Ax,A^2x$ 线性无关，且 $A^3x+2A^2x-3Ax=0$。求 $|A+I|$。
+\par\noindent A. $-1$
+\par\noindent B. $-2$
+\par\noindent C. $-3$
+\par\noindent D. $-4$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-05}{}{2026 张宇8套第2卷第2题（题意重述）}
+可微函数 $f(x,y)$ 在 $(0,0)$ 处的最小方向导数为 $a$，其中 $a\ne0,-1$。实数 $b,c$ 满足 $b^2+c^2$ 为固定正常数。求 $\nabla f(0,0)$ 与 $(b,c)$ 的内积最大值。
+\par\noindent A. $a\sqrt{b^2+c^2}$
+\par\noindent B. $-a\sqrt{b^2+c^2}$
+\par\noindent C. $\sqrt{|a|(b^2+c^2)}$
+\par\noindent D. $-\sqrt{|a|(b^2+c^2)}$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-06}{}{2027 张宇8套第2卷第7题（题意重述）}
+设 $A$ 为三阶实对称矩阵，特征值 $\lambda_1>\lambda_2>\lambda_3$ 对应非零特征向量 $\xi_1,\xi_2,\xi_3$。若三维实列向量 $x$ 满足 $x^Tx=1$、$x^T\xi_1=0$，求 $x^TAx$ 的最大值。
+\par\noindent A. $\lambda_1$
+\par\noindent B. $\lambda_2$
+\par\noindent C. $\lambda_1+\lambda_2$
+\par\noindent D. $\lambda_2+\lambda_3$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-07}{}{2026 张天德5套第1卷第9题（题意重述）}
+随机变量 $X_1$ 的分布函数、概率密度分别为 $F_1,f_1$，且 $E(X_1)=1$。若 $X$ 的分布函数为 $F(x)=0.4F_1(x)+0.6F_1(2x+1)$，求 $E(X)$。
+\par\noindent A. 0.6
+\par\noindent B. 0.5
+\par\noindent C. 0.4
+\par\noindent D. 1
+\end{trainingproblem}
+\begin{trainingproblem}{V10-08}{}{2026 张天德5套第2卷第9题（题意重述）}
+二维随机变量 $(X,Y)$ 服从正态分布，均值均为 $0$，方差分别为 $1,4$，相关系数为 $1/2$。若 $Z=aX+Y$ 与 $Y$ 独立，求 $a$。
+\par\noindent A. 2
+\par\noindent B. $-2$
+\par\noindent C. 4
+\par\noindent D. $-4$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-09}{}{2026 张宇8套第2卷第8题（题意重述）}
+10个球中有3个红球、7个白球，不放回随机抽取3个球。记抽到的白球数为 $X$，求 $E(X)$。
+\par\noindent A. $\frac7{10}$
+\par\noindent B. $\frac{21}{10}$
+\par\noindent C. $\frac75$
+\par\noindent D. $\frac{21}5$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-10}{}{2026 合工大超越第5卷第8题（题意重述）}
+设随机变量 $X$ 的密度为 $f(x)=a e^{x(2-x)/2}$，$-\infty<x<+\infty$。求 $E(X^2e^X)$。
+\par\noindent A. $5e^{1/2}$
+\par\noindent B. $3e^{1/2}$
+\par\noindent C. $5e^{3/2}$
+\par\noindent D. $3e^{3/2}$
+\end{trainingproblem}
+\begin{trainingproblem}{V10-12}{}{2026 张天德5套第2卷第16题（改编）}
+$X_1,\ldots,X_5$ 是来自 $N(0,\sigma^2)$（$\sigma>0$）的简单随机样本。若 $a>0$ 且 $\frac{a(X_1+X_2)}{\sqrt{X_3^2+X_4^2+X_5^2}}$ 服从自由度为3的标准 $t$ 分布，求 $a$。
+
+\end{trainingproblem}
+\TrainingPart{answers}{答案与简析}
+\TrainingGroup{V01}{特殊值与反例}
+\begin{traininganswer}{V01-01}{A}
+先取独立的 $X,Y$，且方差均为正。此时驻点为 $a=EY,b=0$，值为 $DY>0$，而 C、D 都是0。再取 $Y=X$，$\rho=1$，$a=0,b=1$ 时误差为零，B 却为 $2DX$，故只剩 A。一般式核验：令 $c=\operatorname{Cov}(X,Y)$，配方得 \[G=(EY-a-bEX)^2+DX(b-c/DX)^2+DY-c^2/DX.\] 因 $DX>0$，两平方项同时为零时得到唯一驻点（也是最小点），其值为 $DY(1-\rho^2)$。
+\end{traininganswer}
+\begin{traininganswer}{V01-02}{A}
+归一化直接得 $C=\Phi(\mu/\sigma)$，C、D 在 $\mu\ne0$ 时均违反归一化。取 $\mu=0$，此时为半正态分布，$EX>0$，B 却给零，故选 A。核验一般式：令 $a=\mu/\sigma$，由 $\varphi'(t)=-t\varphi(t)$，得 \[EX=\frac{\int_{-a}^{\infty}(\mu+\sigma t)\varphi(t)\,dt}{\Phi(a)}=\mu+\frac{\sigma\varphi(a)}{\Phi(a)}.\]
+\end{traininganswer}
+\begin{traininganswer}{V01-03}{$a\in[1,+\infty)$}
+先取 $x=0$，得 $1-a\le\ln a$。因 $a+\ln a-1$ 严格递增且在 $a=1$ 为零，故 $a\ge1$。
+
+再核验：当 $a\ge1$ 时，对每个 $x>-1$，
+
+\[\ln(1+x)+1\le x+1\le e^x\le ae^x+\ln a.\]
+
+试零点找出参数范围，最后的估计确认整个范围可用。
+\end{traininganswer}
+\begin{traininganswer}{V01-04}{总能找到}
+只算两个端点的和：
+
+\[F(0)+F(1)=\frac{\sum_{k=1}^{n}k[t_k+(1-t_k)]}{n(n+1)}=\frac12.\]
+
+因此 $1/4$ 位于 $F(0),F(1)$ 之间，由连续性即可。无需按 $t_k$ 分段展开绝对值。
+\end{traininganswer}
+\begin{traininganswer}{V01-05}{仅（4）}
+取 $f(x)=x$，（1）（2）都变为 $|x|$；取 $f\equiv1$，（3）变为 $|x|$，均在零点不可导。（4）利用恒等式 $\cos|f|=\cos f$，由复合求导可知可导。
+
+两个简单函数完成排错，再验证保留下来的恒等式。
+\end{traininganswer}
+\begin{traininganswer}{V01-06}{仅第3条正确}
+第1条取在区间内部一点发生跳跃的阶跃函数反驳：它黎曼可积，却不可能是该区间内部某个函数的导数，因为导数具有介值性。
+
+第2条取 $f\equiv1$，积分为 $x-a$，不具有正周期。第4条同取 $f\equiv1$，再取 $a=1$，所得 $x-1$ 不是奇函数。
+
+第3条中，连续奇函数满足 $G(-x)=G(x)$，其中 $G(x)=\int_0^x f(t)\,dt$；$\int_a^x f=G(x)-G(a)$，减去常数仍是偶函数。
+\end{traininganswer}
+\begin{traininganswer}{V01-07}{仅（2）}
+取 $a_n=1,b_n=-1$，两个原级数的半径均为 $1$，相加却成为零级数，半径为 $+\infty$，否定（1）。对任何 $|x|<1$，两个原级数都绝对收敛，其和也绝对收敛，故（2）成立。
+\end{traininganswer}
+\begin{traininganswer}{V01-08}{不存在}
+取 $f(x)=x(1-x)$。两个端点值都为零，但
+
+\[\int_0^1x(1-x)\,dx=\frac16\ne0.\]
+
+这个函数直接让待定系数 $a,b$ 从等式中消失，不必先解系数。
+\end{traininganswer}
+\begin{traininganswer}{V01-09}{前三个可以，第四个不可以}
+前两条取 $B=I$；第三条依次取标准基向量 $e_i$，得到 $A$ 的每一列都为零。
+
+第四条取
+
+\[J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}\ne0.\]
+
+对任意 $x\in\mathbb R^2$，都有 $x^{\mathsf T}Jx=0$。高阶时将它嵌入一个对角块，其余块取零。这里的二次型只能看见矩阵的对称部分。
+\end{traininganswer}
+\begin{traininganswer}{V01-10}{前两条正确，第3条错误}
+$A,B$ 都可逆，所以行、列向量组都张成整个 $\mathbb R^n$。实对称且可逆时，$A^2,B^2$ 都正定，故合同；也可直接取 $P=A^{-1}B$，验证 $P^{\mathsf T}A^2P=B^2$。
+
+第3条取 $A=I,B=2I$。此时 $A^2=I,B^2=4I$，而任意正交矩阵都满足 $Q^{\mathsf T}IQ=I$，不可能得到 $4I$。
+\end{traininganswer}
+\begin{traininganswer}{V01-11}{$P$ 是 $Q$ 的必要不充分条件}
+若 $Q$ 成立，可写 $C=AX$，用可逆列变换清除右上块，得到 $P$。
+
+反向取 $A=0,B=C=I$。分块矩阵的秩为 $n=r(A)+r(B)$，所以 $P$ 成立；$C$ 的非零列显然不在零矩阵的列空间内，所以 $Q$ 不成立。
+\end{traininganswer}
+\begin{traininganswer}{V01-12}{（2）成立}
+取
+
+\[A=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad B=\begin{pmatrix}0&1\\0&0\end{pmatrix}.\]
+
+则 $AB=B\ne0$，而 $BA=0$，二者秩不同，不能相似。若指定阶数大于2，把两矩阵分别嵌入对角块，其余为零。
+
+一般情况下，当 $A$ 可逆时，$A^{-1}(AB)A=BA$，二者特征多项式相同。任意 $A$ 可用可逆的 $A+tI$（$t$ 取趋零且避开有限个奇异值的实数）逼近，行列式的连续性给出 $\det(\lambda I-AB)=\det(\lambda I-BA)$，故包括代数重数的特征值相同。
+\end{traininganswer}
+\begin{traininganswer}{V01-13}{$A+B$ 一定可以，$AB$ 不一定}
+和仍是实对称矩阵。对乘积，取
+
+\[A=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\qquad B=\begin{pmatrix}0&1\\1&0\end{pmatrix}.\]
+
+二者都可逆且对称，但 $AB=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ 的特征值为 $\pm i$，不能在实数域相似对角化。若阶数大于2，将二者分别与同阶单位阵作对角直和，仍有这一对非实特征值。
+\end{traininganswer}
+\begin{traininganswer}{V01-14}{不一定}
+取 $B=C=\Omega$，再取 $P(A)=1/8$。左侧为 $1/8$，右侧为
+
+\[\sqrt[3]{(1/8)(1/8)\cdot1}=\frac14,\]
+
+不等式不成立。让两个事件成为必然事件后，三个事件的不等式就只剩一个数的比较。
+\end{traininganswer}
+\begin{traininganswer}{V01-15}{两两独立，但不相互独立}
+$(X,Y)$ 的四个可能取值等概率。$(X,Z)$ 和 $(Y,Z)$ 也都恰有四个等概率的 $\pm1$ 组合，因而两两独立。但
+
+\[P(X=Y=Z=1)=\frac14\ne\frac18
+=P(X=1)P(Y=1)P(Z=1).\]
+
+这就是否定“两两独立必推出相互独立”的一个完整模型。
+\end{traininganswer}
+\begin{traininganswer}{V01-16}{不一定}
+取 $X\sim U(0,1)$，并令 $Y=X$。二者仍分别服从 $U(0,1)$，但
+
+\[P(X+Y<1/2)=P(X<1/4)=\frac14\ne\frac18.\]
+
+边缘分布给定后，联合关系还可能不同。此题选一个满足边缘条件的简单联合模型就足够判错。
+\end{traininganswer}
+
+\TrainingGroup{V02}{极限与边界检验}
+\begin{traininganswer}{V02-01}{C}
+由几何分布的矩与样本独立性，$E\overline X=1/p,\ E\overline X^2=1/p^2+(1-p)/(np^2)$。无偏条件对所有 $0<p<1$ 成立，令 $p\to1^-$，两项期望及目标均趋于 1，故 $a+b=1$。如需确认存在性，把 $a=1/(n+1),b=n/(n+1)$ 代回，乘 $p^2$ 后得 $p/(n+1)+(n+1-p)/(n+1)=1$。无需正向求出两系数。
+\end{traininganswer}
+\begin{traininganswer}{V02-02}{$y=e^x$}
+特征多项式 $(r-1)(r^2+2r+3)$，通解 $y=C_1e^x+e^{-x}(C_2\cos\sqrt2 x+C_3\sin\sqrt2 x)$。乘 $e^{-x}$ 后，第二组振荡项若非零，沿固定相位序列趋负无穷时幅度无界，不能有有限极限。故 $C_2=C_3=0,C_1=1$。
+\end{traininganswer}
+\begin{traininganswer}{V02-03}{C}
+取对数。$x<0$ 时 $\ln y=\ln(1+e^x)/x<0$，在 $x\to-\infty,0^-$ 时分别趋 $0,-\infty$。$x>0$ 时 $\ln y=1+\ln(1+e^{-x})/x>1$，在 $x\to0^+,+\infty$ 时分别趋 $+\infty,1$。两支连续，介值定理保证取遍各自区间；不必求导或反解。
+\end{traininganswer}
+\begin{traininganswer}{V02-04}{B}
+先看无穷远：$x>2$ 时 $0<2/x<1$，故 $f(x)=0$；$x<-2$ 时 $-1<2/x<0$，故 $f(x)=-x$。两端分别给出渐近线 $y=0,y=-x$，且每端的渐近直线唯一。再验唯一可能的有限聚点 $x=0$：由 $0\le 2/x-\lfloor2/x\rfloor<1$ 得 $|f(x)-2|\le |x|$，故两侧均趋于2；其他有限点附近 $2/x$ 及 $f(x)$ 均有界。不存在垂直渐近线，共2条。不必逐个分析无穷多个跳跃点。
+\end{traininganswer}
+\begin{traininganswer}{V02-05}{$\frac12$}
+取对数得 $\lambda\ge g(x)=1/\ln(1+x)-1/x$。由 $\ln(1+x)=x-x^2/2+O(x^3)$，知 $g(x)\to1/2$（$x\to0^+$），故 $\lambda\ge1/2$ 必要。再令 $h(x)=\ln(1+x)-2x/(2+x)$，有 $h(0)=0$，$h'(x)=x^2/[(1+x)(2+x)^2]\ge0$，故 $\ln(1+x)\ge2x/(2+x)$，即 $g(x)\le1/2$。两步确定最小值；不必直接求 $g$ 的极值。
+\end{traininganswer}
+\begin{traininganswer}{V02-06}{C}
+单调增加的正项数列若不收敛，必有 $a_n\to+\infty$。此时 $a_n\ln a_n\to+\infty$，与 C 矛盾，所以 C 保证有界并收敛。A、B、D 在 $a_n=n$ 时全部成立，却有 $a_n\to+\infty$；均不能保证收敛。
+\end{traininganswer}
+\begin{traininganswer}{V02-07}{$[-1,3]$}
+原级数在 $-1$ 条件收敛，故收敛半径恰为1（小于1则发散，大于1则绝对收敛）。由于 $(1+n^2)^{1/n}\to1$，根值公式给新半径2，中心为1。原级数收敛还给出 $a_n\to0$，故 $|a_n|\le M$。新端点 $x=-1,3$ 的通项绝对值均为 $|a_n|/(1+n^2)\le M/(1+n^2)$，两端绝对收敛。
+\end{traininganswer}
+\begin{traininganswer}{V02-08}{$\widehat p=(1+x_1)/3$}
+似然为 $L(p)=p^{x_1}(1-p)^{1-x_1}$。当 $x_1=0$ 时，$L=1-p$ 严格递减，在左端 $1/3$ 取最大值；当 $x_1=1$ 时，$L=p$ 严格递增，在右端 $2/3$ 取最大值。合写即所求。无需令对数似然导数为0；无约束估计值0或1均不合法。
+\end{traininganswer}
+
+\TrainingGroup{V03}{逆向代入与选项排除}
+\begin{traininganswer}{V03-01}{B}
+撤销列变换再撤销行交换得 $A=\begin{pmatrix}0&0&1\\0&-2&5\\-1&2&-3\end{pmatrix}$，$\det A=-2$。若候选为 $M=A^*$，则 $AM=-2E$。第一行要求 $M$ 第三行为 $(-2,0,0)$，排除 C；第二行验 $-2M_2+5M_3=(0,-2,0)$，只剩 B。第三行再验成立。
+\end{traininganswer}
+\begin{traininganswer}{V03-02}{C}
+标准形系数就是特征值。先代入 $\prod_{i=1}^3(\lambda_i+1)=-4$：A、B、C、D 分别为 $0,36,-4,12$，仅 C 保留。再验 C 的 $\prod(\lambda_i-2)=-4,\ \prod(\lambda_i-1)=0$。无需展开一般特征多项式。
+\end{traininganswer}
+\begin{traininganswer}{V03-03}{C}
+两组各自张成平面，取法向量 $n_1=(-3,1,1)^{\mathrm T}$ 与 $n_2=(3,-7,3)^{\mathrm T}$。先算 $n_1$ 与四个方向的内积，依次为 $-2,10,0,30$，仅 C 保留；$n_2^{\mathrm T}(5,6,9)^{\mathrm T}=15-42+27=0$。两法向量不共线，交空间一维，故 C 给出全体。省去两次线性表示求系数。
+\end{traininganswer}
+\begin{traininganswer}{V03-04}{$1$}
+左端积分对 $a>0$ 严格递减（被积函数逐点严格递减且积分收敛）。试 $a=1$，令 $u=x^3$，得 $\frac13\int_1^\infty\frac{du}{u(1+u)}=\frac{\ln2}{3}$。存在性由代回给出，唯一性由严格单调性保证。无需推导一般含参积分表达式。
+\end{traininganswer}
+\begin{traininganswer}{V03-05}{B}
+对等式求导得到 $xf'(x)=\sqrt{x}/2$，所以 C、D 不满足。对 A，$f^{-1}(t)=(t-1)^2$，代回积分得 $(x^{3/2}-1)/3$，常数不符；对 B，$f^{-1}(t)=(t+1)^2$，代回得 $(x^{3/2}-27)/3$，恰为右端。先验导数，再验积分常数。
+\end{traininganswer}
+\begin{traininganswer}{V03-06}{A}
+四项在零点均取 2，但零点导数分别为 $-1,1,-2,2$，仅 A 满足。对 A 直接求导得 $f''-4f=-2e^{2x}+2e^{-2x}$，即积分中 $Q_x=P_y$；候选光滑且平面单连通，故任意闭路积分为零。无需先从闭路条件求二阶非齐次方程通解。
+\end{traininganswer}
+\begin{traininganswer}{V03-07}{D}
+先检验分布函数在 $+\infty$ 必趋于 1，A、B 都趋于 $1/2$，排除。对 $y\ge1$，事件 $Y\le y$ 等价于 $-u\le X\le u$，故 $F_Y(y)=F(u)-F(-u)$，在 $y=1$ 也为 0。对 $y>1$ 求导（几乎处处），得 $[f(u)+f(-u)]/(2u)$。C 并非一般公式：例如 $X$ 在 $(0,1)$ 上均匀分布，$0<u<1$ 时正确密度为 $1/(2u)$，而 C 为 $1/u$。故选 D。
+\end{traininganswer}
+\begin{traininganswer}{V03-08}{D}
+把相似关系改写为 $AP=P\operatorname{diag}(2,2,6)$。第一、二列必须属于特征值 2 的特征空间，第三列属于特征值 6 的特征空间。D 的第二列满足 $A(p_2+p_3)=2p_2+6p_3\ne2(p_2+p_3)$，立即排除；A、B、C 的前两列均为 $p_1,p_2$ 的独立组合，第三列非零且独立，因此确能对角化。不必求 $P^{-1}$。
+\end{traininganswer}
+\begin{traininganswer}{V03-09}{B}
+由 $y(x)\sim x$ 排除 C。其余均为 $y=x+cx^3$，代入方程得到 $12cx+18cx^3=6x+18cx^3$，故 $c=1/2$。B 满足方程与等价条件。省去积分求通解。
+\end{traininganswer}
+\begin{traininganswer}{V03-10}{3}
+抽 $n$ 次至少一次白球的概率为 $1-(3/4)^n$，严格递增。检验相邻整数：$n=2$ 时 $(3/4)^2=9/16>1/2$，不满足；$n=3$ 时 $(3/4)^3=27/64<1/2$，满足。由单调性确定最小值，不必计算对数或取整。
+\end{traininganswer}
+\begin{traininganswer}{V03-11}{B}
+$x'(t)=e^t+1>0$，原函数必须满足 $Y'=f(x(t))x'(t)$。在 $t>0$ 要求 $Y'=t(e^t+1)$，C、D 不符；A、B 在 $t<0$ 均有 $Y'=2t/(1+t^2)$。再验 $t=0$ 连续性，A 右值为 $-1$、左极限为 0；B 两侧值均为 0，两侧导数均趋于 0，所以 B 在连接点也可导且满足原函数条件。不必分段积分求常数。
+\end{traininganswer}
+
+\TrainingGroup{V04}{必要条件与不变量}
+\begin{traininganswer}{V04-01}{A}
+第三列等于前两列之和，故 $(1,1,-1)^T\in\ker A$；前两列独立，秩为2，零空间维数1，已知向量恰好张成全核。转置秩仍为2，C、D的二维核不可能。
+\end{traininganswer}
+\begin{traininganswer}{V04-02}{B}
+$AB=AC$ 且 $B\ne C$ 等价于 $\ker A$ 非零：若有非零核向量，就可作为 $B-C$ 的一列。因此只查 $A$ 是否奇异。第一列加第三列得到 $(0,a-1,0)^T$，沿该列展开，$\det A=4(a-1)(a-7)$。$a=1$ 或7均可，故充分非必要。
+\end{traininganswer}
+\begin{traininganswer}{V04-03}{D}
+记两组张成的空间为 $U,V$，均为二维。$\dim(U\cap V)=4-\dim(U+V)\ge 1$，D成立。取 $U=\operatorname{span}(e_1,e_2)$、$V=\operatorname{span}(e_2,e_3)$，二者不等，正交补分别为 $\operatorname{span}(e_3)$ 和 $\operatorname{span}(e_1)$，没有非零公共向量，排除A、B、C。无需构造一般方程组。
+\end{traininganswer}
+\begin{traininganswer}{V04-04}{B}
+$AB$ 的每一行都是 $B$ 的行的线性组合；$A$ 满列秩，存在左逆 $L$ 使 $LA=I_n$，故 $B=L(AB)$，反向包含也成立。取 $A=\operatorname{diag}(1,2)$、$B=(1,1)^T$，则 $AB=(1,2)^T$，与 $B$ 的列空间不同，排除A；且 $r(AB)=1<r(A)=2$，排除C。另取 $A=I_2,B=O_{2\times2}$，两者行空间不同，排除D。无需计算一般乘积的行空间。
+\end{traininganswer}
+\begin{traininganswer}{V04-05}{B}
+由 $B=P^TAP$ 知 $B$ 对称，故 $b=3$。又 $\det B=-5=(\det P)^2\det A$，所以 $\det A=2a-4<0$，即 $a<2$。反过来任意 $a<2$ 时，两实对称矩阵均一正一负，惯性相同，确实合同；取 $a=0$ 排除C，$a=3/2$ 排除D。无需找合同变换矩阵。
+\end{traininganswer}
+\begin{traininganswer}{V04-06}{C}
+实标量满足 $X^TAX=(X^TAX)^T=X^TA^TX=-X^TAX$，故恒为零。若 $AX=\pm X$，则 $0=\pm X^TX$，只能 $X=0$。两个方程均恰有零解，选C。无需计算 $A\pm I$ 的行列式。
+\end{traininganswer}
+\begin{traininganswer}{V04-07}{C}
+特征根满足 $r_1+r_2=-a,\ r_1r_2=1$。若 $a<0$，实根为正或共轭复根实部为正，存在无界实解。若 $a>0$，两根实部均负，重根 $-1$ 时 $xe^{-x}$ 也有界；若 $a=0$，根为 $\pm i$，正弦余弦均有界。因此 $a\ge0$。无需写出各参数下的具体通解。
+\end{traininganswer}
+\begin{traininganswer}{V04-08}{$1$}
+设两系数为 $P,Q$。因它们光滑且为全微分的系数，$P_y=Q_x$，即 $6xy^2+ke^y\sin x=6xy^2-e^y\sin x$ 恒成立，得 $k=-1$。故 $\nabla f(\pi/4,0)=(-\sqrt2/2,\sqrt2/2)$，最大方向导数等于梯度模长1。无需先积分求 $f$。
+\end{traininganswer}
+\begin{traininganswer}{V04-09}{D}
+A在0处的值为 $1/2$，右极限为1，不右连续；B在 $x=-1$ 处为负；C严格递减。D连续递增，左右无穷远极限分别为0、1，符合分布函数的充要条件。只查性质，不必反求密度。
+\end{traininganswer}
+\begin{traininganswer}{V04-10}{D}
+D迫使 $P(B)=1,P(A)=0$，故所有包含 $A$ 的交集概率均为0，而 $P(B\cap C)=P(C)$，相互独立的四个等式全满足。A反例：两次独立公平抛币的两次正面事件及同面事件，两两独立但三重交集概率 $1/4\ne1/8$。B反例：8个等可能点，取 $A=B=\{1,2,3,4\},C=\{1,5,6,7\}$，并集概率 $7/8$，右边也为 $7/8$，但 $A,B$ 不独立。C取 $C=\varnothing$、$A=B$ 且 $0<P(A)<1$ 即可否定。
+\end{traininganswer}
+\begin{traininganswer}{V04-11}{B}
+令 $G=z-x-f(y-z)$，法向量 $\nabla G=(-1,-f',1+f')$ 恒非零，与 $(1,1,1)$ 内积恒为0。其余方向对应内积分别为 $-2-2f'$、$2-f'$、$1+f'$，均不恒为0（取 $f=0$ 即排除）。不必把 $z$ 解成显函数，也不必求切平面方程。
+\end{traininganswer}
+
+\TrainingGroup{V05}{对称性与配对}
+\begin{traininganswer}{V05-01}{$\frac{\pi^2}{2\sqrt3}$}
+记 $w(x)=1/(1+2\cos^2x)$，有 $w(\pi-x)=w(x)$。原积分 $I=\int_0^\pi(\pi-x)w(x)\,dx$，相加得 $I=\frac\pi2\int_0^\pi w(x)\,dx$。在 $[0,\pi/2)$ 上设 $t=\tan x$，后者为 $2\int_0^\infty dt/(3+t^2)=\pi/\sqrt3$。
+\end{traininganswer}
+\begin{traininganswer}{V05-02}{B（（2）（3））}
+（1）全域奇项为零，半球的 $z$ 积分为正，错。（2）交叉项因 $x$ 或 $y$ 奇对称消失，剩余平方项关于 $z$ 偶对称，正确。（3）两域均因 $x$ 奇对称为零，正确。（4）球坐标为 $4\pi\int_0^2r^4dr=128\pi/5$，错。
+\end{traininganswer}
+\begin{traininganswer}{V05-03}{C}
+对称区间上，三式中的分式、对数和 $e^{x^2}\sin x$ 都是奇函数，积分为零。剩下 $M=\pi$，$N=2\int_0^{\pi/2}\cos^3x\,dx=4/3$，$P=-2\pi$。不用计算三个复杂原函数。
+\end{traininganswer}
+\begin{traininganswer}{V05-04}{B}
+被积函数周期为 $\pi$，故 $I$ 与 $a$ 无关，取 $a=0$。记 $c=\cos2x$，平移半周期 $\pi/2$ 后 $c$ 变为 $-c$，两式相加得 $2I=\int_0^\pi c\ln\frac{3+c}{3-c}\,dx$。对数与 $c$ 同号，乘积非负且不恒为零，故 $I>0$。
+\end{traininganswer}
+\begin{traininganswer}{V05-05}{$\frac1{18}$}
+被积函数为 $(e^{x^2}-1)(e^{y^2}-1)$，交换 $x,y$ 不变。三角域与其交换后的三角域组成正方形，故分子为 $\frac12[\int_0^t(e^{u^2}-1)\,du]^2$。由 $e^{u^2}-1=u^2+O(u^4)$ 得单积分为 $t^3/3+O(t^5)$，极限为 $1/18$。
+\end{traininganswer}
+\begin{traininganswer}{V05-06}{$1$}
+分母 $3n-2k=n+2(n-k)$。把分母按倒序排列，乘积成为 $\frac{\prod_{k=1}^n(n+2k)}{\prod_{j=0}^{n-1}(n+2j)}=\frac{3n}{n}=3$。故 $a_n=3^{1/n}\to1$，无需取对数转黎曼和。
+\end{traininganswer}
+\begin{traininganswer}{V05-07}{D}
+外法向分量为 $x/R,y/R,z/R$，所以 $dy\,dz=(x/R)dS$、$dz\,dx=(y/R)dS$。A第一项 $\int_\Sigma x^2dS>0$；B第二项是 $R^{-1}\iint_\Sigma x^2dS>0$；C第二项是 $R^{-1}\iint_\Sigma y^2dS>0$。D两项化为 $x$ 和 $x^3/R$ 的面积积分，均关于 $x$ 奇对称，故为零。
+\end{traininganswer}
+\begin{traininganswer}{V05-08}{D}
+中心反演 $(x,y)\mapsto(-x,-y)$ 保持曲线方向，$dx,dy$ 同时变号，因此 $(2x^2dx+y^2dy)/(x^2+y^2)$ 的闭路积分等于其相反数，为零。剩余项为 $-(x\,dy-y\,dx)/(x^2+y^2)=-d\theta$（$\theta$ 为沿曲线连续选取的极角），逆时针绕原点一周变化 $2\pi$，故 $I=-2\pi$。 若不使用极角记号，可令 $x=\sqrt2\cos t,y=2\sin t$，剩余积分为 $-4\sqrt2\int_0^{\pi/2}\frac{dt}{1+\sin^2t}=-4\sqrt2\int_0^\infty\frac{du}{1+2u^2}=-2\pi$。
+\end{traininganswer}
+\begin{traininganswer}{V05-09}{B}
+令 $U_i=F(X_i)$，则 $U_i$ 独立且均匀分布于 $(0,1)$（由连续严格单调的分布函数变换得到）。整组 $U_i\mapsto1-U_i$ 后联合律不变，故 $\overline U$ 与 $1-\overline U$ 同分布。均值连续，$P(\overline U=1/2)=0$，从而每个 $n$ 的所求概率都为 $1/2$。无需中心极限定理。
+\end{traininganswer}
+\begin{traininganswer}{V05-10}{B}
+令 $A=\{X\le1\}$，$B=\{Y\le-1\}$。两者边缘分布相同且关于零对称、无原子，故 $P(A)+P(B)=1$。由容斥 $P(A^cB^c)=1-P(A)-P(B)+P(AB)=1/4$。不需要独立，也不需要联合分布对称。
+\end{traininganswer}
+\begin{traininganswer}{V05-11}{C}
+不等式等价于 $(X-1)(Y+1)\le0$。两个中心化变量独立、连续、分别关于零对称，正负概率各为 $1/2$；乘积为零的概率为零，异号概率为 $2\times(1/2)^2=1/2$。避免二维密度积分。
+\end{traininganswer}
+\begin{traininganswer}{V05-12}{A}
+写 $X=1+Z$，$Z\sim N(0,1)$。有 $EX^2=2$，而 $X^2=1+2Z+Z^2$。因 $EZ^3=EZ=0$，$\operatorname{Cov}(Z,Z^2)=0$，故 $D(X^2)=4DZ+D(Z^2)=4+(3-1)=6$（标准正态四阶矩为3）。独立样本给出 $DT=6/n$，代入即得。无需展开非中心正态四次方。
+\end{traininganswer}
+
+\TrainingGroup{V06}{单调、图像与估计放缩}
+\begin{traininganswer}{V06-01}{D}
+将三个相邻半单位区间的增量记为 $J_1,J_2,J_3$（从 $n-1/2$ 起）。因 $f'$ 严格递减，$J_1>J_2>J_3$。而 $I_2=J_1,I_3=J_2,I_1=(J_2+J_3)/2$，结论即得。
+\end{traininganswer}
+\begin{traininganswer}{V06-02}{$(-\infty,-e/6)\cup(0,\infty)$}
+$y''=e^x+6ax$。$a>0$ 时在负半轴严格增加，且 $y''(-\infty)=-\infty,\ y''(0)=1$，存在变号根。$a=0$ 时恒正。$a<0$ 时 $x\le0$ 有 $y''>0$；在正半轴，$y''=x(h(x)+6a)$，其中 $h(x)=e^x/x$。由 $h'(x)=e^x(x-1)/x^2$ 知其最小值 $e$ 在 $x=1$ 取到，两端趋无穷。$h(x)=-6a$ 有变号交点当且仅当 $-6a>e$；等号仅相切、无凹凸性改变。
+\end{traininganswer}
+\begin{traininganswer}{V06-03}{C}
+由 $(xf(x))'=f(x)+xf'(x)>0$，得 $af(a)<xf(x)$，C成立。又 $(f(x)/x)'=(xf'(x)-f(x))/x^2>0$，故 $f(a)/a<f(x)/x<f(b)/b$。于是 $bf(a)<af(b)$，$abf(x)<axf(b)<x^2f(b)$，$abf(x)>bxf(a)>x^2f(a)$，依次排除A、B、D。
+\end{traininganswer}
+\begin{traininganswer}{V06-04}{B}
+取补集，$P(ABC)=1-P(A^c\cup B^c\cup C^c)\ge1-(1/3+1/4+1/5)=13/60$。在 $[0,1]$ 均匀概率空间中，取三个互不相交、长度分别为 $1/3,1/4,1/5$ 的区间作为补事件，则原事件并集为全空间，且等号成立。
+\end{traininganswer}
+\begin{traininganswer}{V06-05}{$3$}
+令 $M(x)=\max(\sqrt{x},x^2)$，则 $M(x)\le\sqrt[n]{x^{n/2}+x^{2n}}\le2^{1/n}M(x)$。交点是 $x=0,1$，故 $\int_0^2M(x)\,dx=\int_0^1\sqrt{x}\,dx+\int_1^2x^2\,dx=3$。两边积分后夹逼即得。
+\end{traininganswer}
+\begin{traininganswer}{V06-06}{B}
+记左边为 $h(x)$。若 $x\ge1$，第一积分 $\ge x$，第二积分 $\le\int_0^1 e^{-t^2}\,dt<1$，因此 $h(x)>0$。在 $(0,1)$ 上，$h'(x)=\sqrt{1+x^6}+\sin x\,e^{-\cos^2x}>0$，且 $h(0)<0<h(1)$，故恰一根。不必求积分原函数。
+\end{traininganswer}
+\begin{traininganswer}{V06-07}{B}
+圆内外分别放置边长 $2\lfloor n/\sqrt2\rfloor$ 和 $2n$ 的轴对齐正方形，得 $(2\lfloor n/\sqrt2\rfloor+1)^2\le u_n\le(2n+1)^2$。又圆域随 $n$ 扩大，故 $1/\sqrt{u_n}$ 单调不增且趋于0，交错级数收敛。绝对项 $\ge1/(2n+1)$，其和发散，故条件收敛。
+\end{traininganswer}
+\begin{traininganswer}{V06-08}{D}
+Green 公式把积分化为 $\iint_D3(1-x^2-2y^2)\,dx\,dy$，其中 $D$ 是 $L$ 围成的区域。密度在 $D_*=\{x^2+2y^2\le1\}$ 内非负、外非正。任何候选区域漏掉正密度部分或加入负密度部分，积分都会降低；其他三个椭圆与 $D_*$ 的差异含非零面积，故唯一选D。
+\end{traininganswer}
+\begin{traininganswer}{V06-09}{C}
+因 $1+\cos\alpha\ge0$，绝对项不超过 $\sqrt{a_{n+2}}/n$。对任意 $N$，Cauchy–Schwarz 给出 $\sum_{n=1}^N\sqrt{a_{n+2}}/n\le(\sum_{n=1}^\infty a_{n+2})^{1/2}(\sum_{n=1}^\infty n^{-2})^{1/2}<\infty$，故绝对收敛。
+\end{traininganswer}
+\begin{traininganswer}{V06-10}{B}
+三个面积因子为 $\sqrt{1+x^4+y^4}$、$\sqrt{1+x^2+y^2}$、$\sqrt{1+x^2y^2(x^2+y^2)}$，积分域相同。令 $u=x^2,v=y^2$，则 $u,v\ge0,u+v\le1$，且 $uv(u+v)\le uv\le(u^2+v^2)/2\le u^2+v^2\le u+v$。两组严格不等均在正面积子域成立，积分后 $S_2>S_1>S_3$。
+\end{traininganswer}
+
+\TrainingGroup{V07}{主阶与定向展开}
+\begin{traininganswer}{V07-01}{$e^{\pi/2}$}
+先减去整周期 $2\pi n$：$\delta_n=\pi(\sqrt{4n^2+2}-2n)=2\pi/(\sqrt{4n^2+2}+2n)\sim\pi/(2n)$。充分大的 $n$ 有 $1+\sin\delta_n>0$，且 $n\ln(1+\sin\delta_n)\sim n\delta_n\to\pi/2$，故原极限为 $e^{\pi/2}$。
+\end{traininganswer}
+\begin{traininganswer}{V07-02}{D}
+按行列式排列定义，只追踪总次数为4的项。若末行取第4列的 $x^2$，前三行在前3列中唯一贡献二次项的排列是 $(2,3,1)$（逆序数2），乘积 $x\cdot1\cdot(-3x)=-3x^2$，连同末行给 $-3x^4$。若末行不取第4列，每行都必须取一次因子；第3行只能取第1列，第2行只能取第2列，第4行只能取第3列，故唯一排列 $(4,2,1,3)$（逆序数4），乘积为 $-6x^4$。总系数 $-9$，无需展开其余项。
+\end{traininganswer}
+\begin{traininganswer}{V07-03}{$-2$}
+将通项写成 $(1+a+b)\ln n+a\ln(1+1/n)+b\ln(1+2/n)$。通项趋零要求 $1+a+b=0$。余下通项为 $(a+2b)/n+O(n^{-2})$；若 $a+2b\ne0$，与同号调和项同阶，级数发散。故 $a+2b=0$，解得 $a=-2,b=1$。此时余项绝对可和，确实收敛。
+\end{traininganswer}
+\begin{traininganswer}{V07-04}{C}
+由条件 $f(t)=-\ln(1+t)+(1-\cos t)(1+o(1))=-t+O(t^2)$。积分得 $F(x)=-x^4/2+O(x^6)$，故两侧均小于 $F(0)=0$。又由变上限积分求导 $F'(x)=2xf(x^2)$，$F'(0)=0$，$F''(0)=\lim_{x\to0}2f(x^2)=0$。仅 C 成立。
+\end{traininganswer}
+\begin{traininganswer}{V07-05}{D}
+令 $r=\sqrt{x^2+y^2}$。由 $1-\cos r\sim r^2/2$ 和 $|x^3+2y^3|\le3r^3$ 得 $f(x,y)-f(0,0)=r^2+o(r^2)$。增量趋零，且为 $o(r)$，所以连续、可微，两个偏导均为零；充分靠近原点时非零增量为正，因此是严格极小值。D 错。
+\end{traininganswer}
+\begin{traininganswer}{V07-06}{$-1/3$}
+不逐项乘开：$1-x+x^2/2=e^{-x}+x^3/6+O(x^4)$，乘 $e^x$ 得 $1+x^3/6+O(x^4)$。另一方面 $\sqrt{1+x^3}=1+x^3/2+O(x^6)$。相减除以 $x^3$ 得 $1/6-1/2=-1/3$。
+\end{traininganswer}
+\begin{traininganswer}{V07-07}{$1/32$}
+已知分子二次项被减掉，只取级数前两项：$S(t)=t-t^3/12+O(t^5)$。积分后分子为 $-x^4/48+O(x^6)$。分母括号为 $-2x/3+O(x^2)$，故极限为 $(-1/48)/(-2/3)=1/32$。幂级数收敛半径无穷大，局部余项可一致控制。
+\end{traininganswer}
+\begin{traininganswer}{V07-08}{$10!\left(\frac{\binom{20}{10}}{4^{10}}+\frac{\binom{18}{9}}{4^9}\right)$}
+只提取 $x^{10}$ 的系数，不反复求导。由 $(1-x)^{-1/2}=\sum_{k\ge0}\binom{2k}{k}x^k/4^k$（$|x|<1$），乘 $1+x$ 后目标系数只来自原级数第10和第9次项；再乘 $10!$ 得答案。
+\end{traininganswer}
+\begin{traininganswer}{V07-09}{$2$}
+设 $r^2=(x-1)^2+y^2$，有 $f(x,y)=2x-y+3-r^2+o(r^2)$。两条路径均满足 $r^2=O(h^2)$，故二次及余项除以 $h$ 后趋零。所求为 $\lim_{h\to0}[2(e^{2h}-1)/h-2]=2$。不必先求各偏导或二阶项。
+\end{traininganswer}
+\begin{traininganswer}{V07-10}{$-1$}
+记通项为 $u_n>0$。$\sqrt[n]{u_n}=e^{-x}/(1+1/n)^n\to e^{-x-1}$，因此 $x>-1$ 收敛，$x<-1$ 发散。临界点 $x=-1$ 时不能用根值判别，取对数得 $\ln u_n=n-n^2\ln(1+1/n)=1/2+O(1/n)$，故 $u_n\to e^{1/2}\ne0$，发散。
+\end{traininganswer}
+\begin{traininganswer}{V07-11}{C}
+连续性给出 $f(0)=0$。差商为 $1+(1-\cos\sqrt[3]{x})/x+o(1)$，其中 $1-\cos\sqrt[3]{x}\sim |x|^{2/3}/2$。故差商右侧趋 $+\infty$，左侧趋 $-\infty$，与 $o(x)$ 的具体形式无关，不可导。
+\end{traininganswer}
+
+\TrainingGroup{V08}{整体配凑与消元}
+\begin{traininganswer}{V08-01}{A}
+代 $x=1$ 得 $2(y-1)(y^2+1)=0$，故 $y=1$。记方程左侧减1为 $F$，该点 $F_x=0,F_y=4$，所以 $y'=0$。二阶微分式在该点只剩 $F_{xx}+F_yy''=0$，$F_{xx}=-2$，得 $y''=1/2$。不先求一般 $y'$、$y''$。
+\end{traininganswer}
+\begin{traininganswer}{V08-02}{D}
+对 $y$ 配方：\[f=4+\frac{e^{2\cos x}}4-(y+e^{\cos x}/2)^2\le4+\frac{e^2}4.\] 当 $x=2k\pi,y=-e/2$ 时达到全局最大，故极大值点无穷多。固定任意 $x$，关于 $y$ 是开口向下的抛物线，不能有局部极小。
+\end{traininganswer}
+\begin{traininganswer}{V08-03}{C}
+直接取平方范数：$\|(A+B)\alpha\|^2=\|A\alpha\|^2+\|B\alpha\|^2+\alpha^{\mathrm T}(A^{\mathrm T}B+B^{\mathrm T}A)\alpha=\|A\alpha\|^2+\|B\alpha\|^2$。实数平方和为零当且仅当两项都为零，故双向成立。无需分别求两个矩阵的核。
+\end{traininganswer}
+\begin{traininganswer}{V08-04}{$200$}
+总作用减去前两列，得 $A\alpha_3=2\alpha_1+\alpha_2+2\alpha_3$。令 $P=(\alpha_1,\alpha_2,\alpha_3)$，由线性无关知 $P$ 可逆，故 $P^{-1}AP=\begin{pmatrix}1&2&2\\3&1&1\\2&1&2\end{pmatrix}$，其行列式为 $1-8+2=-5$。相似保持行列式，$|2A^*|=2^3|A|^2=200$。不必恢复原矩阵。
+\end{traininganswer}
+\begin{traininganswer}{V08-05}{$-\frac1T\int_0^T f(t)\,dt$}
+只比较相隔一周期的增量：$F(x+T)-F(x)=\int_x^{x+T}f(t)\,dt+bT=\int_0^T f(t)\,dt+bT=0$。由于 $T>0$，直接解得答案；反代也保证增量为零。不用求原函数。
+\end{traininganswer}
+\begin{traininganswer}{V08-06}{B}
+配成 $\min\{X,Y\}=(X+Y-|X-Y|)/2$。由独立正态性，$W=X-Y\sim N(0,2)$，所以 $E|W|=2\int_0^\infty w e^{-w^2/4}/(2\sqrt\pi)\,dw=2/\sqrt\pi$。取期望得 $1-1/\sqrt\pi$。不求最小值分布。
+\end{traininganswer}
+\begin{traininganswer}{V08-07}{A}
+样本独立同分布，$\operatorname{Var}(\overline X)=1$ 且 $\operatorname{Cov}(X_i,\overline X)=1$，所以各残差方差 $v=\operatorname{Var}(Y_i)=3$。由可交换性，不同残差的协方差同为 $c$；利用 $\sum_iY_i=0$ 得 $v+3c=0$，即 $c=-1$。再用 $Y_3+Y_4=-(Y_1+Y_2)$，所求为 $-\operatorname{Cov}(2Y_1-Y_2,Y_1+Y_2)=-(v+c)=-2$。无需逐项展开样本均值。
+\end{traininganswer}
+\begin{traininganswer}{V08-08}{$-3\pi$}
+闭曲线首尾同点，$\oint_L dz=0$。其余两项只涉及 $x,y$，投影是逆时针单位圆。格林公式给 $\iint_{x^2+y^2\le1}(-1-2)\,dx\,dy=-3\pi$。无需空间曲线参数化。
+\end{traininganswer}
+\begin{traininganswer}{V08-09}{B}
+把偏导看作算子：$\partial_x=\partial_u+\partial_v$，$c^{-1}\partial_y=-\partial_u+\partial_v$。因二阶连续偏导保证混合偏导可交换，平方差 $(\partial_u+\partial_v)^2-(-\partial_u+\partial_v)^2=4\partial_u\partial_v$。无需分别完整展开两个二阶偏导。
+\end{traininganswer}
+\begin{traininganswer}{V08-10}{$\frac{\pi^2/8+1/2}{1+\pi}$}
+将目标积分记为 $I$，代 $x=\sin t$ 后积分得 $I=\int_0^\pi\sin^2t\arcsin(\sin t)\,dt-\pi I$。利用 $t$ 与 $\pi-t$ 对称，前一积分为 $2\int_0^{\pi/2}t\sin^2t\,dt=\int_0^{\pi/2}t(1-\cos2t)\,dt=\pi^2/8+1/2$。解一元代数式即得，不求完整 $f$。
+\end{traininganswer}
+\begin{traininganswer}{V08-11}{$\begin{pmatrix}0&0&-1\\-1&1/2&-3/2\\-1&0&-2\end{pmatrix}$}
+$|A|=2$。左乘 $A$，由 $AA^*=2E$ 得 $(2E-A)B=E$，故方阵 $B$ 可逆且 $B^{-1}=2E-A$。只需求 $(3E-A)^{-1}$。其中 $3E-A=\begin{pmatrix}2&0&-1\\1&2&-2\\-1&0&0\end{pmatrix}$，行列式为 $-2$，逆矩阵如答案（直接相乘为 $E$）。免求 $A^*,A^{-1},B$。
+\end{traininganswer}
+
+\TrainingGroup{V09}{换元、换序与降维}
+\begin{traininganswer}{V09-01}{A}
+令 $N$ 中 $t=\sin x$，$P$ 中 $t=\tan x$，统一到 $[0,1]$：$N=\int_0^1e^t/\sqrt{1-t^2}\,dt$，$P=\int_0^1e^t/(1+t^2)\,dt$。前者在 $t=1$ 的反常积分收敛；在 $0<t<1$ 上，$1/(1+t^2)<1<1/\sqrt{1-t^2}$。乘正函数 $e^t$ 后积分，严格得 $P<M<N$。
+\end{traininganswer}
+\begin{traininganswer}{V09-02}{$\pi$}
+平面约束给 $z=2x-y-1,dz=2dx-dy$。投影为圆 $(x-1)^2+y^2=1$，逆时针。原式成为 $\oint (y^2+2x)\,dx+(x-y)\,dy$。Green公式得 $\iint_D(1-2y)\,dxdy=\pi$，其中 $D$ 为圆盘，$y$ 项因对称消失。
+\end{traininganswer}
+\begin{traininganswer}{V09-03}{B}
+三向量线性无关，取公共基 $P=(\alpha_1,\alpha_2,\alpha_3)$。直接在基中写列坐标：\[A=P\begin{pmatrix}1&0&1\\-1&1&0\\0&1&3\end{pmatrix},\quad B=P\begin{pmatrix}1&1&0\\a&0&1\\0&2&1\end{pmatrix}.\] 两坐标矩阵的行列式分别为 $2,-2-a$。约去非零公共因子 $|P|$ 后有 $-2-a=4$，故 $a=-6$。无需求原向量的分量。
+\end{traininganswer}
+\begin{traininganswer}{V09-04}{C}
+只需要对角线上的函数值，令 $g(x)=f(x,x)$，链式法则给 $g'(x)=f_x(x,x)+f_y(x,x)=x^2$，且 $g(0)=2$。积分得到 $g(x)=2+x^3/3$，乘回 $e^{-2x}$ 即得。无需求解整个二元偏微分关系。
+\end{traininganswer}
+\begin{traininganswer}{V09-05}{$1$}
+先令 $t=e^{-x}$，则 $dx=-dt/t$。因此 \[\int_{\ln2}^{\infty}S(x)\,dx=\int_0^{1/2}\sum_{n=1}^{\infty}nt^{n-1}\,dt=\sum_{n=1}^{\infty}2^{-n}=1.\] 在 $0\le t\le1/2$ 上，各项绝对值不超过 $n2^{-(n-1)}$，其和收敛，故一致收敛，可逐项积分。无需先求和函数。
+\end{traininganswer}
+\begin{traininganswer}{V09-06}{$2y^2f(xy)$}
+积分只依赖 $s=xy$。令 $G(s)=\int_0^s f(t)(s-t)\,dt+\int_s^1 f(t)(t-s)\,dt$。由变上限积分求导，$G'(s)=\int_0^s f(t)\,dt-\int_s^1 f(t)\,dt$，$G''(s)=2f(s)$。故 $u_{xx}=y^2G''(xy)=2y^2f(xy)$。把绝对值核的一次分段与两次求导都放在一元函数上。
+\end{traininganswer}
+\begin{traininganswer}{V09-07}{$\pi/(2\sqrt2)$}
+两曲面相减，公共指数项消掉，投影域为 $2x^2+y^2\le1$，高度为 $1-2x^2-y^2$。令 $p=\sqrt2x,q=y$，面积因子为 $1/\sqrt2$；再取极坐标得到 \[V=\frac{2\pi}{\sqrt2}\int_0^1(1-r^2)r\,dr=\frac{\pi}{2\sqrt2}.\] 不必分别积分复杂曲面。
+\end{traininganswer}
+\begin{traininganswer}{V09-08}{A}
+令 $s=x+y,v=x$，逆变换 $x=v,y=s-v$ 的Jacobian绝对值为1。区域变为 $0\le s\le a,0\le v\le s$，于是 \[I=\int_0^a f(s)\int_0^s dv\,ds=\int_0^a sf(s)\,ds.\] 其余选项不具备恒等性：例如取 $f(s)=s$，四项依次为 $a^3/3,-a^3/3,a^3/6,-a^3/6$。
+\end{traininganswer}
+\begin{traininganswer}{V09-09}{B}
+写 $\phi$ 为标准正态密度。被积函数非负，可以换序：\[\int_0^\infty x\int_x^\infty\phi(t)\,dt\,dx=\int_0^\infty\phi(t)\int_0^t x\,dx\,dt=\frac12\int_0^\infty t^2\phi(t)\,dt=\frac14.\] 最后一步利用偶对称和 $E(X^2)=1$。免求正态分布函数的积分。
+\end{traininganswer}
+\begin{traininganswer}{V09-10}{$(e-2)/(e-1)$}
+每段 $[k,k+1)$ 都平移到 $[0,1)$。因此 \[E(Y)=\sum_{k=0}^\infty\int_0^1 y e^{-(k+y)}\,dy=\frac{1}{1-e^{-1}}\int_0^1ye^{-y}\,dy=\frac{e-2}{e-1}.\] 各项非负，拆分及换序合法；利用共同区间直接提取几何级数，无需先求分布函数。
+\end{traininganswer}
+\begin{traininganswer}{V09-11}{$17/105$}
+两块区域沿 $y=1$ 拼接。改为固定 $x$ 后整个区域为 $0\le x\le1,\ x^2\le y\le\sqrt{2-x^2}$。先积 $y$，平方恰消掉根式：\[I=\frac12\int_0^1x^2(2-x^2-x^4)\,dx=\frac12\left(\frac23-\frac15-\frac17\right)=\frac{17}{105}.\] 原次序会产生含根式的幂函数积分。
+\end{traininganswer}
+
+\TrainingGroup{V10}{等价模型识别}
+\begin{traininganswer}{V10-01}{B}
+先取对数，原量的对数为 $n^{-1}\sum_{k=1}^n\ln X_k$，是独立同分布样本均值。$E\ln X_k=\int_0^1\ln x\,dx=-1$，由大数定律及指数函数连续性，原量依概率趋于 $e^{-1}$。
+\end{traininganswer}
+\begin{traininganswer}{V10-02}{D}
+连续且严格递增的指数分布函数给 $F(X)\sim U(0,1)$。先看支持集：A 可能大于1，B 正半轴无界，C 大于1/2，只有D支持 $(0,1)$。核验 $0<t<1$ 时，\[P\left(\frac{Y}{X+Y}\le t\right)=\int_0^\infty[1-e^{-\lambda tx/(1-t)}]\lambda e^{-\lambda x}dx=t.\]
+\end{traininganswer}
+\begin{traininganswer}{V10-03}{D}
+令 $s=\xi^T\xi>0$。沿 $\xi$ 方向，$A\xi=(1-s)\xi$；在 $\xi^\perp$ 上 $Av=v$。所以谱为 $1-s$ 及其余方向的 $1$。（1）显然成立；（2）（3）均等价于 $(1-s)^2=1$，即 $s=2$；（4）等价于 $(1-s)^2=1-s$，即 $s=1$；（5）等价于 $1-s>0$。五项全对，无需求特征行列式。
+\end{traininganswer}
+\begin{traininganswer}{V10-04}{D}
+取基 $P=(x,Ax,A^2x)$，三列的作用分别是 $Ax,A^2x,3Ax-2A^2x$，故 $P^{-1}AP=\begin{pmatrix}0&0&0\\1&0&3\\0&1&-2\end{pmatrix}$。直接在此基中计算 $|A+I|=1[1(-1)-3]=-4$，不用反求原矩阵。
+\end{traininganswer}
+\begin{traininganswer}{V10-05}{B}
+记 $g=\nabla f(0,0)$，单位方向 $u$ 的导数为 $g\cdot u$。柯西不等式且取 $u=-g/\|g\|$ 达等号，故 $a=-\|g\|<0$。固定 $(b,c)$ 的长度，再取与 $g$ 同向即得最大值 $\|g\|\sqrt{b^2+c^2}=-a\sqrt{b^2+c^2}$。不需求梯度的两个分量。
+\end{traininganswer}
+\begin{traininganswer}{V10-06}{B}
+将三个特征向量单位化，得到正交基 $u_i$。约束迫使 $x=c_2u_2+c_3u_3$，且 $c_2^2+c_3^2=1$。所求为 $\lambda_2c_2^2+\lambda_3c_3^2\le\lambda_2$；取 $x=u_2$ 达到。把限制条件转成删去特征方向，不必拉格朗日求驻点。
+\end{traininganswer}
+\begin{traininganswer}{V10-07}{C}
+$F_1(2x+1)$ 是 $(X_1-1)/2$ 的分布函数。把 $F$ 识别为两种分布按概率 $0.4,0.6$ 组成的混合分布（不是两随机变量的加权和）。全期望给 $E(X)=0.4E(X_1)+0.6(E(X_1)-1)/2=0.4$，不用求密度。
+\end{traininganswer}
+\begin{traininganswer}{V10-08}{D}
+$(Z,Y)$ 仍联合正态，独立等价于协方差为零。$\operatorname{Cov}(X,Y)=(1/2)\cdot1\cdot2=1$，故 $\operatorname{Cov}(Z,Y)=a+4=0$，即 $a=-4$。若仅有两个正态边缘，不能这样证明独立。
+\end{traininganswer}
+\begin{traininganswer}{V10-09}{B}
+用 $I_j$ 表示第 $j$ 次抽到白球的示性变量，$X=I_1+I_2+I_3$。等概率随机排列意味着每个位置为白球的概率均为 $7/10$。期望线性性不要求独立，故 $E(X)=3(7/10)=21/10$。无需列超几何分布。
+\end{traininganswer}
+\begin{traininganswer}{V10-10}{C}
+配方得 $f(x)=ae^{1/2}e^{-(x-1)^2/2}$，由归一化知 $X\sim N(1,1)$。记 $\phi$ 为标准正态密度，$e^x\phi(x-1)=e^{3/2}\phi(x-2)$。因此 $E(X^2e^X)=e^{3/2}E(W^2)$，其中 $W\sim N(2,1)$；二阶矩为 $1+2^2=5$，故得 $5e^{3/2}$。无需直接做加权高斯积分。
+\end{traininganswer}
+\begin{traininganswer}{V10-12}{$\sqrt{3/2}$}
+令 $Z=(X_1+X_2)/(\sqrt2\sigma)\sim N(0,1)$，$U=(X_3^2+X_4^2+X_5^2)/\sigma^2\sim\chi^2(3)$，二者由样本独立性而独立。原统计量为 $a\sqrt{2/3}\,Z/\sqrt{U/3}$。后面的比值为 $t(3)$，其方差为3（有限且非零），故尺度平方必须为1；$a>0$ 给 $a=\sqrt{3/2}$。
+\end{traininganswer}
+\TrainingPart{sources}{来源索引}
+\noindent V01-E：2027 张宇8套第1卷第6题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#6；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V01-01：2027 张宇8套第1卷第9题（改编）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#9；补充 DY>0 保证相关系数有定义；明确选择对全部合法分布成立的通式，原选项不变。\par\smallskip
+\noindent V01-02：2027 张宇8套第6卷第9题（改编）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan6/\allowbreak main.tex\#9；密度改用标准正态密度表示；明确对全部合法参数选择通式，数学选项不变。\par\smallskip
+\noindent V01-03：2026 李林6套第6卷第12题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan6/\allowbreak main.tex\#12；把隐含定义域显式写为a>0,x>-1\par\smallskip
+\noindent V01-04：2026 李永乐6套第4卷第4题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan4/\allowbreak main.tex\#4；原题固定2025项并为单选；推广为任意正整数n，改为存在性简答，保留端点配对结构。\par\smallskip
+\noindent V01-05：2026 合工大超越第6卷第1题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak chaoyue/\allowbreak juan6/\allowbreak main.tex\#1；固定x0=0，f改为全实轴可导以保证复合定义；将原正确个数单选改为逐项判断。\par\smallskip
+\noindent V01-06：2026 汤家凤8套第4卷第1题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan4/\allowbreak main.tex\#1；将原单选改为逐项判断，明确原函数的区间、任意固定积分下限及函数定义域。②③④因连续性自动保证变上限积分可导，省去重复表述。\par\smallskip
+\noindent V01-07：2026 姜晓千4套第1卷第4题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak jiangxiaoqian/\allowbreak four/\allowbreak juan1/\allowbreak main.tex\#4；只取两个半径结论并固定原半径1\par\smallskip
+\noindent V01-08：原创；原创变式\par\smallskip
+\noindent V01-09：2026 张宇8套第7卷第5题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan7/\allowbreak main.tex\#5；明确全称量词，设置n≥2\par\smallskip
+\noindent V01-10：2026 李良5套第4卷第5题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak liliang/\allowbreak juan4/\allowbreak main.tex\#5；限定实矩阵；合并行、列向量组等价两条，将正确个数单选改为逐项判断。\par\smallskip
+\noindent V01-11：2026 姜晓千4套第1卷第5题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak jiangxiaoqian/\allowbreak four/\allowbreak juan1/\allowbreak main.tex\#5；用P,Q明确方向\par\smallskip
+\noindent V01-12：2024 合工大超越第6卷第5题（改编）；24数学模拟卷/\allowbreak contents/\allowbreak 24hegongdachaoyuejuan/\allowbreak juan6/\allowbreak main.tex\#5；提取同谱与相似的两种候选；明确阶数至少为2。\par\smallskip
+\noindent V01-13：2025 李林4套第4卷第6题（改编）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak four/\allowbreak juan4/\allowbreak main.tex\#6；从原单选抽出和与积的对比改为简答，显式限定实数域、同阶且阶数至少为2。\par\smallskip
+\noindent V01-14：2026 李擂8套第4卷第8题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak lilei/\allowbreak juan4/\allowbreak main.tex\#8；仅抽取原第3个不等式\par\smallskip
+\noindent V01-15：2025 张宇8套第5卷第9题（改编）；25数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan5/\allowbreak main.tex\#9；保留X,Y,XY，改为两种独立性的比较\par\smallskip
+\noindent V01-16：原创；原创变式\par\smallskip
+\noindent V02-E：2025 超越5+5第1卷第1题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak chaoyue5p5/\allowbreak juan1/\allowbreak main.tex\#1；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V02-01：2024 张宇8套第5卷第10题（改编）；24数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan5/\allowbreak main.tex\#10；明确几何分布计数起点及无偏性的全参数含义。\par\smallskip
+\noindent V02-02：2026 余丙森第3卷第13题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak yubingsen/\allowbreak juan3/\allowbreak main.tex\#13；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V02-03：2026 超越第1卷第1题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak chaoyue/\allowbreak juan1/\allowbreak main.tex\#1；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V02-04：2024 合工大超越第3卷第1题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak 24hegongdachaoyuejuan/\allowbreak juan3/\allowbreak main.tex\#1；自写题意，明确取整定义及非零定义域；保留所求和四项。独立推导，未核对官方答案。\par\smallskip
+\noindent V02-05：2026 汤家凤3套第2卷第11题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak three/\allowbreak juan2/\allowbreak main.tex\#11；明确最小常数必须对整个开区间成立，原不等式不变。\par\smallskip
+\noindent V02-06：2025 张宇8套第1卷第4题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#4；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V02-07：2024 合工大共创第2卷第14题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak hegongdagongchuangjuan/\allowbreak juan2/\allowbreak main.tex\#14；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V02-08：2024 合工大超越第4卷第16题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak 24hegongdachaoyuejuan/\allowbreak juan4/\allowbreak main.tex\#16；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-E：2025 超越5+5第1卷第2题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak chaoyue5p5/\allowbreak juan1/\allowbreak main.tex\#2；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V03-01：2024 汤家凤第2卷第5题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak juan2/\allowbreak main.tex\#5；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V03-02：2026 超越卷第5卷第5题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak chaoyue/\allowbreak juan5/\allowbreak main.tex\#5；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-03：2026 李林6套第3卷第5题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan3/\allowbreak main.tex\#5；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-04：2026 李林6套第3卷第12题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan3/\allowbreak main.tex\#12；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-05：2026 李永乐过线急救第3卷第2题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak guoxianjijiu/\allowbreak juan3/\allowbreak main.tex\#2；明确原题根式候选所隐含的正自变量域、严格单调及积分有定义；数学等式及四项不变。\par\smallskip
+\noindent V03-06：2026 汤家凤8套第1卷第4题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#4；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-07：2026 汤家凤8套第6卷第8题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan6/\allowbreak main.tex\#8；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-08：2026 余丙森5套第4卷第7题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak yubingsen/\allowbreak juan4/\allowbreak main.tex\#7；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-09：2024 李林6套第4卷第4题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan4/\allowbreak main.tex\#4；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V03-10：2026 周洋鑫4套第1卷第16题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak zhouyangxin/\allowbreak juan1/\allowbreak main.tex\#16；明确原题随机有放回抽取的等可能独立假设，概率阈值与所求不变。\par\smallskip
+\noindent V03-11：2026 李擂8套第5卷第3题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak lilei/\allowbreak juan5/\allowbreak main.tex\#3；自写题意，保留数学条件与选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V04-E：2027 张宇8套第4卷第6题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan4/\allowbreak main.tex\#6；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-01：2027 张宇8套第1卷第5题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#5；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-02：2027 张宇8套第6卷第7题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan6/\allowbreak main.tex\#7；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-03：2025 超越5+5第9卷第6题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak chaoyue5p5/\allowbreak juan9/\allowbreak main.tex\#6；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-04：2025 李林6套第1卷第6题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan1/\allowbreak main.tex\#6；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-05：2025 李林6套第2卷第7题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan2/\allowbreak main.tex\#7；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-06：2025 李林6套第1卷第7题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan1/\allowbreak main.tex\#7；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-07：2025 李林4套第2卷第3题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak four/\allowbreak juan2/\allowbreak main.tex\#3；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-08：2025 李林4套第3卷第11题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak four/\allowbreak juan3/\allowbreak main.tex\#11；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V04-09：2025 超越5+5第10卷第8题（改编）；25数学模拟卷/\allowbreak contents/\allowbreak chaoyue5p5/\allowbreak juan10/\allowbreak main.tex\#8；自写题意，明确通常的符号函数零点约定，保留原数学选项。\par\smallskip
+\noindent V04-10：2024 李永乐过线急救第1卷第8题（改编）；24数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak guoxianjijiu/\allowbreak juan1/\allowbreak main.tex\#8；原卷A项误写 Lambda，按题设三个事件改为 A；集合运算记号规范化，保留其余选项。\par\smallskip
+\noindent V04-11：2025 李林4套第4卷第3题（改编）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak four/\allowbreak juan4/\allowbreak main.tex\#3；将原题含糊的函数偏导表述明确为一元连续可导函数，并明确要求对任意 f 恒成立；选项不变。\par\smallskip
+\noindent V05-E：2027 张宇8套第1卷第3题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#3；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-01：2025 汤家凤8套第6卷第13题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan6/\allowbreak main.tex\#13；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-02：2025 李永乐过线急救第2卷第4题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak guoxianjijiu/\allowbreak juan2/\allowbreak main.tex\#4；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-03：2027 张宇8套第2卷第2题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan2/\allowbreak main.tex\#2；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-04：2026 李良第4卷第2题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liliang/\allowbreak juan4/\allowbreak main.tex\#2；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-05：2026 超越卷第5卷第11题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak chaoyue/\allowbreak juan5/\allowbreak main.tex\#11；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-06：2026 李林6套第4卷第11题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan4/\allowbreak main.tex\#11；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-07：2026 李林4套第2卷第3题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak four/\allowbreak juan2/\allowbreak main.tex\#3；原题未显式写R>0，补出球面非退化条件，其余数学条件及选项不变。\par\smallskip
+\noindent V05-08：2026 共创卷第4卷第4题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak gongchuang/\allowbreak juan4/\allowbreak main.tex\#4；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-09：2027 张宇8套第5卷第8题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan5/\allowbreak main.tex\#8；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-10：2025 李林6套第3卷第8题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan3/\allowbreak main.tex\#8；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-11：2024 汤家凤第3卷第9题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak juan3/\allowbreak main.tex\#9；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V05-12：2026 李擂第3卷第9题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak lilei/\allowbreak juan3/\allowbreak main.tex\#9；明确题目要求直接使用方差型切比雪夫上界，避免将其他可能更紧的概率界与该公式混淆；保留总体、统计量和选项。\par\smallskip
+\noindent V06-E：2024 合工大超越第1卷第3题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak 24hegongdachaoyuejuan/\allowbreak juan1/\allowbreak main.tex\#3；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V06-01：2026 张宇4套第3卷第4题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak four/\allowbreak juan3/\allowbreak main.tex\#4；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V06-02：2027 张宇8套第7卷第12题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan7/\allowbreak main.tex\#12；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V06-03：2026 李林6套第6卷第1题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak lilin/\allowbreak six/\allowbreak juan6/\allowbreak main.tex\#1；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V06-04：2026 李艳芳3套第2卷第8题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyanfang/\allowbreak juan2/\allowbreak main.tex\#8；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V06-05：2026 李艳芳3套第3卷第11题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyanfang/\allowbreak juan3/\allowbreak main.tex\#11；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V06-06：2026 李永乐过线急救第2卷第2题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak guoxianjijiu/\allowbreak juan2/\allowbreak main.tex\#2；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V06-07：2025 李永乐6套第2卷第4题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan2/\allowbreak main.tex\#4；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V06-08：2024 张宇8套第1卷第4题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#4；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V06-09：2027 张宇8套第8卷第3题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan8/\allowbreak main.tex\#3；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V06-10：2027 张宇8套第2卷第4题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan2/\allowbreak main.tex\#4；自写题意，保留数学条件和选项；独立推导，未核对官方答案。\par\smallskip
+\noindent V07-E：2025 超越5+5第9卷第1题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak chaoyue5p5/\allowbreak juan9/\allowbreak main.tex\#1；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V07-01：2026 李永乐名校冲刺第1卷第11题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak mingxiaochongchi/\allowbreak juan1/\allowbreak main.tex\#11；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V07-02：2024 李永乐名校冲刺第1卷第5题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak mingxiaochongchi/\allowbreak juan1/\allowbreak main.tex\#5；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V07-03：2026 李永乐名校冲刺第1卷第13题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak mingxiaochongchi/\allowbreak juan1/\allowbreak main.tex\#13；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-04：2026 李永乐名校冲刺第3卷第1题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak mingxiaochongchi/\allowbreak juan3/\allowbreak main.tex\#1；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-05：2026 李永乐6套第5卷第3题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan5/\allowbreak main.tex\#3；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-06：2025 李永乐6套第4卷第11题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan4/\allowbreak main.tex\#11；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-07：2025 李永乐6套第5卷第14题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan5/\allowbreak main.tex\#14；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-08：2026 李永乐名校冲刺第3卷第12题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak mingxiaochongchi/\allowbreak juan3/\allowbreak main.tex\#12；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-09：2025 汤家凤8套第4卷第12题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan4/\allowbreak main.tex\#12；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-10：2024 张宇4套第2卷第14题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak four/\allowbreak juan2/\allowbreak main.tex\#14；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V07-11：2024 张宇4套第2卷第2题（题意重述）；24数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak four/\allowbreak juan2/\allowbreak main.tex\#2；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V08-E：2027 张宇8套第4卷第7题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan4/\allowbreak main.tex\#7；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V08-01：2025 李永乐过线急救第2卷第2题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak guoxianjijiu/\allowbreak juan2/\allowbreak main.tex\#2；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V08-02：2025 李永乐6套第4卷第3题（改编）；25数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan4/\allowbreak main.tex\#3；将原题含混的极值个数明确为极值点个数。\par\smallskip
+\noindent V08-03：2026 李永乐6套第6卷第6题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan6/\allowbreak main.tex\#6；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V08-04：2026 李永乐6套第6卷第15题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan6/\allowbreak main.tex\#15；原题给出三个三维线性无关列向量，并非 A 自身的列向量；已按固定原卷澄清，数学条件不变。独立推导，未核对官方答案。\par\smallskip
+\noindent V08-05：2026 汤家凤8套第1卷第2题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#2；原题为单选；当周期均值为零时多个选项数值重合，改为填空并明确 T>0，保持原数学实质。\par\smallskip
+\noindent V08-06：2026 汤家凤8套第1卷第9题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan1/\allowbreak main.tex\#9；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V08-07：2026 汤家凤8套第5卷第10题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan5/\allowbreak main.tex\#10；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V08-08：2026 汤家凤8套第5卷第14题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan5/\allowbreak main.tex\#14；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V08-09：2025 汤家凤3套第3卷第2题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak three/\allowbreak juan3/\allowbreak main.tex\#2；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V08-10：2025 汤家凤3套第3卷第12题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak three/\allowbreak juan3/\allowbreak main.tex\#12；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V08-11：2025 汤家凤3套第1卷第15题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak three/\allowbreak juan1/\allowbreak main.tex\#15；自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。\par\smallskip
+\noindent V09-E：2025 李永乐6套第4卷第4题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak liyongle/\allowbreak six/\allowbreak juan4/\allowbreak main.tex\#4；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V09-01：2025 超越5+5第1卷第4题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak chaoyue5p5/\allowbreak juan1/\allowbreak main.tex\#4；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V09-02：2025 汤家凤8套第6卷第14题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan6/\allowbreak main.tex\#14；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V09-03：2026 汤家凤8套第8卷第5题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak eight/\allowbreak juan8/\allowbreak main.tex\#5；自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。\par\smallskip
+\noindent V09-04：2026 汤家凤3套第2卷第3题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak tangjiafeng/\allowbreak three/\allowbreak juan2/\allowbreak main.tex\#3；自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。\par\smallskip
+\noindent V09-05：2026 余丙森第1卷第14题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak yubingsen/\allowbreak juan1/\allowbreak main.tex\#14；自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。\par\smallskip
+\noindent V09-06：2026 余丙森第2卷第14题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak yubingsen/\allowbreak juan2/\allowbreak main.tex\#14；原题给闭区间；改为内部点，避免边界处双侧偏导定义歧义，其余数学条件不变。\par\smallskip
+\noindent V09-07：2025 张宇8套第4卷第14题（题意重述）；25数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan4/\allowbreak main.tex\#14；自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。\par\smallskip
+\noindent V09-08：2027 张宇8套第8卷第4题（改编）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan8/\allowbreak main.tex\#4；明确要求对任意连续函数成立的积分恒等式；选项保留。解答先一般推导，再用合法特例验证其他选项并非恒等式。\par\smallskip
+\noindent V09-09：2026 共创第3卷第9题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak gongchuang/\allowbreak juan3/\allowbreak main.tex\#9；自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。\par\smallskip
+\noindent V09-10：2026 李雷第3卷第16题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak lilei/\allowbreak juan3/\allowbreak main.tex\#16；自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。\par\smallskip
+\noindent V09-11：2026 超越第2卷第14题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak chaoyue/\allowbreak juan2/\allowbreak main.tex\#14；自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-E：2027 张宇8套第2卷第5题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan2/\allowbreak main.tex\#5；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V10-01：2027 张宇8套第4卷第8题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan4/\allowbreak main.tex\#8；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V10-02：2027 张宇8套第2卷第10题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan2/\allowbreak main.tex\#10；自写题意，保留数学条件与选项；答案为独立推导。\par\smallskip
+\noindent V10-03：2026 张天德5套第1卷第5题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak zhangtiande/\allowbreak juan1/\allowbreak main.tex\#5；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-04：2026 张天德5套第2卷第5题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak zhangtiande/\allowbreak juan2/\allowbreak main.tex\#5；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-05：2026 张宇8套第2卷第2题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan2/\allowbreak main.tex\#2；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-06：2027 张宇8套第2卷第7题（题意重述）；27数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan2/\allowbreak main.tex\#7；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-07：2026 张天德5套第1卷第9题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak zhangtiande/\allowbreak juan1/\allowbreak main.tex\#9；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-08：2026 张天德5套第2卷第9题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak zhangtiande/\allowbreak juan2/\allowbreak main.tex\#9；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-09：2026 张宇8套第2卷第8题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak zhangyu/\allowbreak eight/\allowbreak juan2/\allowbreak main.tex\#8；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-10：2026 合工大超越第5卷第8题（题意重述）；26数学模拟卷/\allowbreak contents/\allowbreak chaoyue/\allowbreak juan5/\allowbreak main.tex\#8；自写题意，数学条件和选项不变；独立推导，未核对官方答案。\par\smallskip
+\noindent V10-12：2026 张天德5套第2卷第16题（改编）；26数学模拟卷/\allowbreak contents/\allowbreak zhangtiande/\allowbreak juan2/\allowbreak main.tex\#16；原题未限定 a 的符号或明确自由度；此处增加 a>0、σ>0、t(3) 条件，使填空答案唯一。\par\smallskip
