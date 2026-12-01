@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "method_id": "V04",
+  "title": "必要条件与不变量",
+  "author": "W04",
+  "status": "draft",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "选项中矩阵的秩、核、谱、维数或概率范围不同，题设已给出部分不变量。",
+    "how": "先提取能限制答案的少量信息；如读出一个特征值、零空间方向、秩或迹，再补足剩余量。",
+    "caution": "必要条件用于排除；若要确定答案，应说明信息足够，或核验唯一剩余选项。"
+  },
+  "example": {
+    "id": "V04-E",
+    "stem": "三阶实对称矩阵 $A$ 的各行和均为2，$\\operatorname{tr}A=5$，$r(A)=2$。求 $x^TAx$ 在 $x^Tx=1$ 下的最大值。",
+    "choices": [
+      "$1/5$",
+      "$1/2$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "行和给出 $A(1,1,1)^T=2(1,1,1)^T$。实对称且秩2，故另有一个零特征值。用迹补全剩余特征值 $5-2-0=3$。单位球面二次型最大值为最大特征值3。无需展开特征多项式。",
+    "model_key": "行和秩迹补全谱",
+    "source_kind": "source_rephrased",
+    "source_key": "27数学模拟卷/contents/zhangyu/eight/juan4/main.tex#6",
+    "source_label": "2027 张宇8套第4卷第6题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V04-01",
+      "stem": "设 $A=\\begin{pmatrix}1&0&1\\\\5&4&9\\\\2&4&6\\end{pmatrix}$。以下关于 $A$ 或 $A^T$ 零空间的结论哪项正确？",
+      "choices": [
+        "$\\ker A=\\{k(1,1,-1)^T:k\\in\\mathbb R\\}$",
+        "$\\dim\\ker A=2$",
+        "$\\ker A^T=\\{k(1,1,-1)^T+l(-1,1,0)^T:k,l\\in\\mathbb R\\}$",
+        "$\\dim\\ker A^T=2$"
+      ],
+      "answer": "A",
+      "solution": "第三列等于前两列之和，故 $(1,1,-1)^T\\in\\ker A$；前两列独立，秩为2，零空间维数1，已知向量恰好张成全核。转置秩仍为2，C、D的二维核不可能。",
+      "model_key": "直接读列关系再用秩锁定零空间",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan1/main.tex#5",
+      "source_label": "2027 张宇8套第1卷第5题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-02",
+      "stem": "设 $A=\\begin{pmatrix}2&a-6&-2\\\\a+3&1&-4\\\\4&2&-4\\end{pmatrix}$。$a=1$ 是存在不同的三阶方阵 $B,C$ 使 $AB=AC$ 的什么条件？",
+      "choices": [
+        "充分必要",
+        "充分非必要",
+        "必要非充分",
+        "既非充分又非必要"
+      ],
+      "answer": "B",
+      "solution": "$AB=AC$ 且 $B\\ne C$ 等价于 $\\ker A$ 非零：若有非零核向量，就可作为 $B-C$ 的一列。因此只查 $A$ 是否奇异。第一列加第三列得到 $(0,a-1,0)^T$，沿该列展开，$\\det A=4(a-1)(a-7)$。$a=1$ 或7均可，故充分非必要。",
+      "model_key": "矩阵消去律失效转成核与临界参数",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan6/main.tex#7",
+      "source_label": "2027 张宇8套第6卷第7题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+}

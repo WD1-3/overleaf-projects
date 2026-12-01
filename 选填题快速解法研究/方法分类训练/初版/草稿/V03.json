@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "method_id": "V03",
+  "title": "逆向代入与选项排除",
+  "author": "W03",
+  "status": "draft",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "正向计算很长，但候选答案容易代回原方程、偏导关系、矩阵恒等式或初始条件。",
+    "how": "先找最能区分选项的必要关系，代入候选验证；若剩余不止一个，再补下一项条件。",
+    "caution": "验证一个必要条件仅能筛选，不能当作充分证明；选项唯一性及求解对象的全部条件须明确。"
+  },
+  "example": {
+    "id": "V03-E",
+    "stem": "已知 $\\frac{ax}{y^3}\\,dx+\\frac{y^2-3x^2}{y^4}\\,dy$ 在 $y>0$ 时的积分与路径无关。下列哪项是其原函数？",
+    "choices": [
+      "$y^2+x^3/y^3-1/y$",
+      "$x^2+x^3/y^3-1/y$",
+      "$x^2/y^3-1/y$",
+      "$x^2/y+x^3/y^3-1/y$"
+    ],
+    "answer": "C",
+    "solution": "由 $P_y=Q_x$ 得 $a=2$。只验各选项对 $x$ 的偏导，C 为 $2x/y^3$，其他均不符。补验 C 对 $y$ 的偏导为 $1/y^2-3x^2/y^4$，故 C 确为原函数。不必正向积分再确定任意函数。",
+    "model_key": "候选原函数先求偏导逆验",
+    "source_kind": "source_rephrased",
+    "source_key": "25数学模拟卷/contents/chaoyue5p5/juan1/main.tex#2",
+    "source_label": "2025 超越5+5第1卷第2题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V03-01",
+      "stem": "三阶矩阵 $A$ 先交换第1、3行，再把第2列的2倍加到第3列，得到 $\\begin{pmatrix}-1&2&1\\\\0&-2&1\\\\0&0&1\\end{pmatrix}$。求 $A^*$。",
+      "choices": [
+        "$\\begin{pmatrix}-4&2&2\\\\-5&0&1\\\\-2&0&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}-4&2&2\\\\-5&1&0\\\\-2&0&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}-2&0&0\\\\-5&1&0\\\\-4&2&2\\end{pmatrix}$",
+        "$\\begin{pmatrix}-4&0&2\\\\0&1&0\\\\-2&0&0\\end{pmatrix}$"
+      ],
+      "answer": "B",
+      "solution": "撤销列变换再撤销行交换得 $A=\\begin{pmatrix}0&0&1\\\\0&-2&5\\\\-1&2&-3\\end{pmatrix}$，$\\det A=-2$。若候选为 $M=A^*$，则 $AM=-2E$。第一行要求 $M$ 第三行为 $(-2,0,0)$，排除 C；第二行验 $-2M_2+5M_3=(0,-2,0)$，只剩 B。第三行再验成立。",
+      "model_key": "用伴随恒等式逐行验证选项",
+      "source_kind": "source_rephrased",
+      "source_key": "24数学模拟卷/contents/tangjiafeng/juan2/main.tex#5",
+      "source_label": "2024 汤家凤第2卷第5题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+}

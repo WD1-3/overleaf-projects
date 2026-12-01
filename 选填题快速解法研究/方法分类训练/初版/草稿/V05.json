@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "method_id": "V05",
+  "title": "对称性与配对",
+  "author": "W05",
+  "status": "draft",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "积分区间、区域、概率分布或求和项具有反射、交换、奇偶关系。",
+    "how": "做一次反射或交换，与原式相加取平均，消掉奇项或复杂权重；中心对称时一次项可直接取中心值。",
+    "caution": "被积域和测度必须在变换下保持，曲线方向和有向积分符号不能遗漏。"
+  },
+  "example": {
+    "id": "V05-E",
+    "stem": "曲线 $L:(x-\\tfrac12)^2+(y-\\tfrac12)^2=\\tfrac12$ 取逆时针方向。令 $I=\\oint_L4y\\,dx+(x+y)^2\\,dy$，$J=\\oint_L4x\\,dx+(x+y)^2\\,dy$，$K=\\oint_L4xy\\,dx+(x+y)^2\\,dy$，比较三者。",
+    "choices": [
+      "$I<K<J$",
+      "$J<K<I$",
+      "$I<J<K$",
+      "$K<I<J$"
+    ],
+    "answer": "A",
+    "solution": "Green公式后，三个面积被积函数依次为 $2(x+y)-4$、$2(x+y)$、$2(x+y)-4x$。圆盘关于中心 $(1/2,1/2)$ 对称，一次函数的积分等于中心值乘面积 $\\pi/2$。于是 $I=-\\pi,J=\\pi,K=0$。",
+    "model_key": "中心对称域一次函数直接取中心值",
+    "source_kind": "source_rephrased",
+    "source_key": "27数学模拟卷/contents/zhangyu/eight/juan1/main.tex#3",
+    "source_label": "2027 张宇8套第1卷第3题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V05-01",
+      "stem": "计算 $\\int_0^\\pi\\frac{x}{1+2\\cos^2x}\\,dx$。",
+      "choices": [],
+      "answer": "$\\frac{\\pi^2}{2\\sqrt3}$",
+      "solution": "记 $w(x)=1/(1+2\\cos^2x)$，有 $w(\\pi-x)=w(x)$。原积分 $I=\\int_0^\\pi(\\pi-x)w(x)\\,dx$，相加得 $I=\\frac\\pi2\\int_0^\\pi w(x)\\,dx$。半区间设 $t=\\tan x$，后者为 $2\\int_0^\\infty dt/(3+t^2)=\\pi/\\sqrt3$。",
+      "model_key": "区间反射使线性因子变常数",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex#13",
+      "source_label": "2025 汤家凤8套第6卷第13题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V05-02",
+      "stem": "设 $\\Omega$ 为半径2的原点中心球，$\\Omega_1=\\Omega\\cap\\{z\\ge0\\}$。判断四个等式的正确个数：① $\\iiint_\\Omega(x+y+z)\\,dV=2\\iiint_{\\Omega_1}(x+y+z)\\,dV$；② 将①两侧被积函数改为 $(x+y+z)^2$；③ 将①两侧被积函数改为 $xyz$；④ $\\iiint_\\Omega(x^2+y^2+z^2)\\,dV=128\\pi/3$。",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "B（②③）",
+      "solution": "①全域奇项为零，半球的 $z$ 积分为正，错。②交叉项因 $x$ 或 $y$ 奇对称消失，剩余平方项关于 $z$ 偶对称，正确。③两域均因 $x$ 奇对称为零，正确。④球坐标为 $4\\pi\\int_0^2r^4dr=128\\pi/5$，错。",
+      "model_key": "球与半球对称性先消奇项",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex#4",
+      "source_label": "2025 李永乐过线急救第2卷第4题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+}

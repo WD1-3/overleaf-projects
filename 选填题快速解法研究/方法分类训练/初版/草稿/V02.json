@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "method_id": "V02",
+  "title": "极限与边界检验",
+  "author": "W02",
+  "status": "draft",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "题目问全域有界、无穷远条件、参数端点或某公式是否对所有参数成立。",
+    "how": "先检查最容易区分的合法边界与增长阶；利用极限消去系数、排除不可能的增长模式。",
+    "caution": "端点不属于定义域时只能取合法单侧极限；要确认其余区间及必要条件的充分性。"
+  },
+  "example": {
+    "id": "V02-E",
+    "stem": "求实数 $\\alpha$ 的范围，使 $x^{-\\alpha}\\int_0^x|\\sin t|\\,dt$ 在 $(0,+\\infty)$ 有界。",
+    "choices": [
+      "$[0,2]$",
+      "$[1,2]$",
+      "$(1,3]$",
+      "$[1,3]$"
+    ],
+    "answer": "B",
+    "solution": "只看两端：$x\\to0^+$ 时积分 $\\sim x^2/2$，要求 $\\alpha\\le2$。写 $x=k\\pi+r$，$0\\le r<\\pi$，积分为 $2k+O(1)\\sim2x/\\pi$，无穷远要求 $\\alpha\\ge1$。两端条件满足时中间紧区间连续，故 $1\\le\\alpha\\le2$。",
+    "model_key": "全域有界由两端增长阶限制",
+    "source_kind": "source_rephrased",
+    "source_key": "25数学模拟卷/contents/chaoyue5p5/juan1/main.tex#1",
+    "source_label": "2025 超越5+5第1卷第1题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V02-01",
+      "stem": "总体 $X$ 服从从1开始计数的几何分布，参数 $0<p<1$。$\\overline X$ 为容量 $n$ 的简单随机样本均值。若 $a\\overline X+b\\overline X^2$ 为 $1/p^2$ 的无偏估计量（对所有 $p$），求 $a+b$。",
+      "choices": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": "C",
+      "solution": "取合法边界 $p\\to1^-$。$E\\overline X=1/p\\to1$，$E\\overline X^2=1/p^2+(1-p)/(np^2)\\to1$，无偏条件两端取极限即 $a+b=1$。无需求出各系数；实际存在的系数为 $a=1/(n+1),b=n/(n+1)$。",
+      "model_key": "合法参数端点消去无偏估计未知系数",
+      "source_kind": "adapted",
+      "source_key": "24数学模拟卷/contents/zhangyu/eight/juan5/main.tex#10",
+      "source_label": "2024 张宇8套第5卷第10题",
+      "source_note": "明确几何分布计数起点及无偏性的全参数含义。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V02-02",
+      "stem": "求微分方程 $y'''+y''+y'-3y=0$ 满足 $\\lim_{x\\to-\\infty}e^{-x}y=1$ 的特解。",
+      "choices": [],
+      "answer": "$y=e^x$",
+      "solution": "特征多项式 $(r-1)(r^2+2r+3)$，通解 $y=C_1e^x+e^{-x}(C_2\\cos\\sqrt2 x+C_3\\sin\\sqrt2 x)$。乘 $e^{-x}$ 后，第二组振荡项若非零，沿固定相位序列趋负无穷时幅度无界，不能有有限极限。故 $C_2=C_3=0,C_1=1$。",
+      "model_key": "边界增长率直接删去通解模态",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/yubingsen/juan3/main.tex#13",
+      "source_label": "2026 余丙森第3卷第13题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+}

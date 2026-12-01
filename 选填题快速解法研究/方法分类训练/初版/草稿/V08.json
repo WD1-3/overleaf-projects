@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "method_id": "V08",
+  "title": "整体配凑与消元",
+  "author": "W08",
+  "status": "draft",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "待求量是矩阵幂、组合式、极值、指定点导数或中间变量难以单独求出。",
+    "how": "先围绕所求量配平方、配乘积、整体相减，或在指定点让不需要的项消失。",
+    "caution": "矩阵不默认可交换；消元后的必要关系还要检查可逆性或存在性。"
+  },
+  "example": {
+    "id": "V08-E",
+    "stem": "设 $A,B$ 为 $n$ 阶方阵且 $AB=A+B$。判断：① $(A-E)^{-1}=B-E$；② $AB=BA$；③ $r(A)=r(B)$；④ 两矩阵的特征向量集合相同。正确结论有几个？",
+    "choices": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "A（4个）",
+    "solution": "直接配成 $(A-E)(B-E)=E$，两因子互逆，故①②成立。又 $A=(A-E)B$，得同秩。由 $B=(A-E)^{-1}A$，若 $Av=\\lambda v$，则 $\\lambda\\ne1$ 且 $Bv=\\lambda/(\\lambda-1)v$，反向同理。四项均真。",
+    "model_key": "矩阵关系配成互逆乘积",
+    "source_kind": "source_rephrased",
+    "source_key": "27数学模拟卷/contents/zhangyu/eight/juan4/main.tex#7",
+    "source_label": "2027 张宇8套第4卷第7题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V08-01",
+      "stem": "实函数 $y=y(x)$ 由 $2y^3-2y^2+2xy-x^2=1$ 在 $x=1$ 附近确定，求 $y''(1)$。",
+      "choices": [
+        "$1/2$",
+        "$-1/2$",
+        "$2$",
+        "$-2$"
+      ],
+      "answer": "A",
+      "solution": "代 $x=1$ 得 $2(y-1)(y^2+1)=0$，故 $y=1$。记方程左侧减1为 $F$，该点 $F_x=0,F_y=4$，所以 $y'=0$。二阶微分式在该点只剩 $F_{xx}+F_yy''=0$，$F_{xx}=-2$，得 $y''=1/2$。不先求一般 $y'$、$y''$。",
+      "model_key": "定点零一阶导数使二阶隐式项消失",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/liyongle/guoxianjijiu/juan2/main.tex#2",
+      "source_label": "2025 李永乐过线急救第2卷第2题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V08-02",
+      "stem": "判断 $f(x,y)=4-ye^{\\cos x}-y^2$ 的极大值点与极小值点情况。",
+      "choices": [
+        "均无",
+        "各恰有一个",
+        "无穷多个极小值点且无极大值点",
+        "无穷多个极大值点且无极小值点"
+      ],
+      "answer": "D",
+      "solution": "对 $y$ 配方：$$f=4+\\frac{e^{2\\cos x}}4-(y+e^{\\cos x}/2)^2\\le4+\\frac{e^2}4.$$ 当 $x=2k\\pi,y=-e/2$ 时达到全局最大，故极大值点无穷多。固定任意 $x$，关于 $y$ 是开口向下的抛物线，不能有局部极小。",
+      "model_key": "二元函数配平方先消一个变量",
+      "source_kind": "adapted",
+      "source_key": "25数学模拟卷/contents/liyongle/six/juan4/main.tex#3",
+      "source_label": "2025 李永乐6套第4卷第3题",
+      "source_note": "将原题含混的极值个数明确为极值点个数。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+}

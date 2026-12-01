@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "method_id": "V10",
+  "title": "等价模型识别",
+  "author": "W10",
+  "status": "draft",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "题面出现标准正交列、残差、几何平均、概率积分变换等熟悉结构的变形。",
+    "how": "辨认其等价对象（投影、方差、样本均值、标准分布），直接调用该对象的性质获取所求量。",
+    "caution": "先确认模型的前提，如标准正交、独立性、连续分布和矩存在；不能因外观相似就套结论。"
+  },
+  "example": {
+    "id": "V10-E",
+    "stem": "设实矩阵 $A$ 为 $3\\times2$，$A^TA=E$，$\\alpha\\ne0$ 为三维列向量，$\\beta=AA^T\\alpha$。判断：① $A$ 的列正交；② $Ax=\\beta$ 无解；③ $A^T\\alpha=A^T\\beta$；④ $\\beta$ 与 $\\alpha-\\beta$ 正交。",
+    "choices": [
+      "①③",
+      "②④",
+      "①②③",
+      "①③④"
+    ],
+    "answer": "D",
+    "solution": "令 $P=AA^T$，则 $P^2=P=P^T$，是列空间的正交投影。①由 $A^TA=E$ 得；②错，取 $x=A^T\\alpha$ 即可；③由 $A^TAA^T=A^T$；④由 $P(I-P)=0$。",
+    "model_key": "正交列识别投影矩阵",
+    "source_kind": "source_rephrased",
+    "source_key": "27数学模拟卷/contents/zhangyu/eight/juan2/main.tex#5",
+    "source_label": "2027 张宇8套第2卷第5题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V10-01",
+      "stem": "相互独立的 $X_k$ 均服从 $U(0,1)$。求 $(\\prod_{k=1}^nX_k)^{1/n}$ 的依概率极限。",
+      "choices": [
+        "$e^{-1/2}$",
+        "$e^{-1}$",
+        "$e^{1/2}$",
+        "$e$"
+      ],
+      "answer": "B",
+      "solution": "先取对数，原量的对数为 $n^{-1}\\sum_{k=1}^n\\ln X_k$，是独立同分布样本均值。$E\\ln X_k=\\int_0^1\\ln x\\,dx=-1$，由大数定律及指数函数连续性，原量依概率趋于 $e^{-1}$。",
+      "model_key": "几何平均转样本算术平均调用大数定律",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan4/main.tex#8",
+      "source_label": "2027 张宇8套第4卷第8题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-02",
+      "stem": "设 $X,Y$ 独立且同服从参数 $\\lambda>0$ 的指数分布，$F$ 为 $X$ 的分布函数。哪一个随机变量与 $F(X)$ 同分布？",
+      "choices": [
+        "$\\frac{2X}{X+Y}$",
+        "$\\frac XY$",
+        "$\\frac{X+Y}{2X}$",
+        "$\\frac Y{X+Y}$"
+      ],
+      "answer": "D",
+      "solution": "连续且严格递增的指数分布函数给 $F(X)\\sim U(0,1)$。先看支持集：A 可能大于1，B 正半轴无界，C 大于1/2，只有D支持 $(0,1)$。核验 $0<t<1$ 时，$$P\\left(\\frac{Y}{X+Y}\\le t\\right)=\\int_0^\\infty[1-e^{-\\lambda tx/(1-t)}]\\lambda e^{-\\lambda x}dx=t.$$",
+      "model_key": "概率积分变换识别均匀分布再筛候选",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan2/main.tex#10",
+      "source_label": "2027 张宇8套第2卷第10题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+}

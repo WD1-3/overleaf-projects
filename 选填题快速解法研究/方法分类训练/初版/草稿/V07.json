@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "method_id": "V07",
+  "title": "主阶与定向展开",
+  "author": "W07",
+  "status": "draft",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "极限或系数只依赖某个局部阶次，存在抵消、复合小量、周期相位或目标幂次。",
+    "how": "先锁定最终需要的阶数，消去已知零项或整周期，再只保留有贡献的项。",
+    "caution": "余项要小于目标主阶；不能直接对一般Peano余项逐项求导。"
+  },
+  "example": {
+    "id": "V07-E",
+    "stem": "令 $f(x)=\\int_0^xe^{t^2}\\,dt$。对 $x\\ne0$，$\\xi$ 在0与 $x$ 之间且 $f(\\xi)=[f(x)+f(0)]/2$。求 $\\lim_{x\\to0}\\xi/x$。",
+    "choices": [
+      "$0$",
+      "$1/3$",
+      "$1/2$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "不求 $\\xi$。因 $f(0)=0,f(t)/t\\to1$，且 $\\xi\\to0$，有 $$\\frac{\\xi}{x}=\\frac{f(\\xi)}{f(x)}\\frac{f(x)/x}{f(\\xi)/\\xi}\\longrightarrow\\frac12.$$",
+    "model_key": "隐含中值点比值通过局部一次主部消元",
+    "source_kind": "source_rephrased",
+    "source_key": "25数学模拟卷/contents/chaoyue5p5/juan9/main.tex#1",
+    "source_label": "2025 超越5+5第9卷第1题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V07-01",
+      "stem": "求 $\\lim_{n\\to\\infty}[1+\\sin(\\pi\\sqrt{4n^2+2})]^n$。",
+      "choices": [],
+      "answer": "$e^{\\pi/2}$",
+      "solution": "先减去整周期 $2\\pi n$：$\\delta_n=\\pi(\\sqrt{4n^2+2}-2n)=2\\pi/(\\sqrt{4n^2+2}+2n)\\sim\\pi/(2n)$。故 $n\\ln(1+\\sin\\delta_n)\\to\\pi/2$，原极限为 $e^{\\pi/2}$。",
+      "model_key": "去整周期仅展开余相位",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex#11",
+      "source_label": "2026 李永乐名校冲刺第1卷第11题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V07-02",
+      "stem": "求行列式 $\\begin{vmatrix}1&x&2x&2x\\\\2&x&1&-1\\\\-3x&2&3&1\\\\-2&x&x&x^2\\end{vmatrix}$ 中 $x^4$ 的系数。",
+      "choices": [
+        "$0$",
+        "$-3$",
+        "$-6$",
+        "$-9$"
+      ],
+      "answer": "D",
+      "solution": "只跟踪能贡献四次项的排列。若选末行末列 $x^2$，前三阶余子式中，二次项来自排列 $(2,3,1)$：$x\\cdot1\\cdot(-3x)=-3x^2$；其余排列为零次、一次或三次项，不贡献所求的四次系数。若不选末行末列，四行都必须取一次因子，唯一可能排列 $(4,2,1,3)$，逆序数4，乘积 $-6x^4$。故总系数 $-3-6=-9$。",
+      "model_key": "行列式只追踪目标幂次",
+      "source_kind": "source_rephrased",
+      "source_key": "24数学模拟卷/contents/liyongle/mingxiaochongchi/juan1/main.tex#5",
+      "source_label": "2024 李永乐名校冲刺第1卷第5题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+}
