@@ -1,0 +1,35 @@
+name: Export fixed math-one LaTeX source
+on:
+  push:
+    branches: [math-one-v1-answer-revision-20261201]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            选填题快速解法研究/方法分类训练/初版/LaTeX
+            skills/exam-solution-style
+            skills/exam-latex-layout
+            skills/math-one-shortcut-layout
+          sparse-checkout-cone-mode: true
+      - name: Copy exact accepted project and skills
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/transfer/project" "$RUNNER_TEMP/transfer/skills"
+          cp -a '选填题快速解法研究/方法分类训练/初版/LaTeX/.' "$RUNNER_TEMP/transfer/project/"
+          for s in exam-solution-style exam-latex-layout math-one-shortcut-layout; do
+            mkdir -p "$RUNNER_TEMP/transfer/skills/$s"
+            cp "skills/$s/SKILL.md" "$RUNNER_TEMP/transfer/skills/$s/"
+            cp -a "skills/$s/references" "$RUNNER_TEMP/transfer/skills/$s/"
+          done
+          git rev-parse HEAD > "$RUNNER_TEMP/transfer/commit.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-math-one-source
+          path: ${{ runner.temp }}/transfer/
+          retention-days: 3
