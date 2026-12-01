@@ -1,3 +1,3 @@
 interface:
   display_name: "考研 LaTeX 浅框排版"
-  short_description: "固定白底黑字浅框模板，原题保真、图像去灰与编译验收"
+  short_description: "固定浅框模板，题面重排、教材插图保真修复与重复验收"

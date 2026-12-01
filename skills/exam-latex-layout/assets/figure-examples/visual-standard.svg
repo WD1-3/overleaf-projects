@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330">
+<rect width="800" height="330" fill="white"/>
+<g font-family="serif" font-size="16" fill="#202020">
+<text x="25" y="27">Reference: preserve meaningful stroke hierarchy</text>
+<text x="425" y="27">Reject: global equal-width reconstruction</text>
+<text x="25" y="180">Local repair: preserve endpoints and labels</text>
+<text x="425" y="180">Reject: join dashes or erase sample dots</text>
+</g>
+<g stroke="#222" fill="none" stroke-linejoin="round">
+<path stroke-width="1.4" d="M30 130H375l-8-5m8 5-8 5M85 143V43l-5 8m5-8 5 8"/>
+<path stroke-width="2.8" d="M85 130V70H180V130H285"/>
+<path stroke-width="1.2" stroke-dasharray="5 5" d="M180 70H265"/>
+<path stroke-width="1.4" d="M430 130H775l-8-5m8 5-8 5M485 143V43l-5 8m5-8 5 8M485 130V70H580V130H685"/>
+<path stroke-width="1.4" stroke-dasharray="5 5" d="M580 70H665"/>
+<path stroke-width="1.5" d="M30 290H375l-8-5m8 5-8 5M85 300V202l-5 8m5-8 5 8"/>
+<path stroke-width="2.7" d="M85 290L85 237H180L230 260H285"/>
+<path stroke-width="1.1" stroke-dasharray="6 5" d="M180 237H300"/>
+<path stroke-width="1.5" d="M430 290H775l-8-5m8 5-8 5M485 300V202l-5 8m5-8 5 8"/>
+<path stroke-width="2.7" d="M485 290L485 237H580L630 260H685M580 237H700"/>
+</g>
+<g font-family="serif" fill="#222" font-size="16"><text x="95" y="60">x(t)</text><text x="495" y="60">x(t)</text><text x="70" y="150">0</text><text x="470" y="150">0</text><text x="95" y="224">x[n]</text><text x="495" y="224">x[n]</text></g>
+<g fill="#222"><circle cx="180" cy="237" r="4"/><circle cx="230" cy="260" r="4"/><circle cx="285" cy="260" r="4"/></g>
+</svg>

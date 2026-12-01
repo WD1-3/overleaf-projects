@@ -1,0 +1,19 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "opencv": "4.13.0",
+    "scipy": "1.17.0",
+    "skimage": "0.26.0",
+    "pillow": "12.3.0"
+  },
+  "synthetic_repeat_pass": 3,
+  "synthetic_total": 3,
+  "color_guard_pass": true,
+  "chapter3_count": 29,
+  "chapter3_enhancement_pixel_exact": 29,
+  "chapter3_refinement_pixel_exact": 29,
+  "chapter3_repeat_pass": 29,
+  "pass": true,
+  "scope": "Local regression on approved chapter-3 images; no textbook image bytes included. Pixel equality does not establish semantic fidelity for new input."
+}
