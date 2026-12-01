@@ -1,0 +1,14 @@
+% Based on latexzero: note/note-setup-leftbar.tex, fenglielie@qq.com, 2026-08-21.
+% Upstream: https://github.com/shunnli/latexzero/blob/main/note/note-setup-leftbar.tex
+% The leftbar geometry below is adopted from the upstream template. The semantic
+% colors, text spacing and macros are adapted to the existing Chinese exercise manuscript.
+\tcbset{
+    theorem box/.style={enhanced,breakable,sharp corners,leftrule=2pt,rightrule=0pt,toprule=0pt,bottomrule=0pt},
+    theorem box rounded/.style={theorem box,rounded corners},
+    lecture leftbar/.style={theorem box,leftrule=1.1pt,boxsep=0pt,left=2.2mm,right=2mm,top=1.2mm,bottom=1.2mm,before skip=3pt,after skip=4pt},
+    lecture problem/.style={lecture leftbar,colframe=lavenderline,colback=questionbg,rightrule=.45pt,toprule=.45pt,bottomrule=.45pt,left=2mm,right=1.7mm,top=1.3mm,bottom=1.3mm,before skip=3pt,after skip=3pt},
+    lecture solution/.style={lecture leftbar,colframe=answerline,colback=answerbg,leftrule=.85pt,rightrule=.45pt,toprule=.45pt,bottomrule=.45pt,left=1.7mm,right=1.5mm,top=1mm,bottom=1mm,before skip=4pt,after skip=3pt},
+    lecture heading/.style={lecture leftbar,colframe=accentline,colback=lavender,rightrule=.4pt,toprule=.4pt,bottomrule=.4pt,top=1.8mm,bottom=1.8mm,before skip=1pt,after skip=5pt},
+    lecture note/.style={lecture leftbar,colframe=gold,colback=soft,top=1mm,bottom=1mm,before skip=4pt,after skip=3pt},
+    lecture method/.style={lecture leftbar,colframe=methodline,colback=paleblue,top=1mm,bottom=1mm,before skip=4pt,after skip=3pt}
+}
