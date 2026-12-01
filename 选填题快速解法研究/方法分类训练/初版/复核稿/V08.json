@@ -51,7 +51,7 @@
     },
     {
       "id": "V08-02",
-      "stem": "判断 $f(x,y)=4-ye^{\\cos x}-y^2$ 的极大值点与极小值点情况。",
+      "stem": "判断二元函数 $f(x,y)=4-ye^{\\cos x}-y^2$ 在 $\\mathbb R^2$ 上的极大值点与极小值点情况。",
       "choices": [
         "均无",
         "各恰有一个",
@@ -89,15 +89,15 @@
     },
     {
       "id": "V08-04",
-      "stem": "三阶矩阵 $A$ 的三个线性无关列向量 $\\alpha_1,\\alpha_2,\\alpha_3$ 满足 $A(\\alpha_1+\\alpha_2+\\alpha_3)=5(\\alpha_1+\\alpha_2+\\alpha_3)$，$A\\alpha_1=\\alpha_1+3\\alpha_2+2\\alpha_3$，$A\\alpha_2=2\\alpha_1+\\alpha_2+\\alpha_3$。求 $|2A^*|$。",
+      "stem": "设 $A$ 为三阶矩阵，$\\alpha_1,\\alpha_2,\\alpha_3$ 为三个三维线性无关列向量（不要求是 $A$ 的列向量）。已知 $A(\\alpha_1+\\alpha_2+\\alpha_3)=5(\\alpha_1+\\alpha_2+\\alpha_3)$，$A\\alpha_1=\\alpha_1+3\\alpha_2+2\\alpha_3$，$A\\alpha_2=2\\alpha_1+\\alpha_2+\\alpha_3$。求 $|2A^*|$，其中 $A^*$ 为 $A$ 的伴随矩阵。",
       "choices": [],
       "answer": "$200$",
-      "solution": "用总作用减去前两列，得 $A\\alpha_3=2\\alpha_1+\\alpha_2+2\\alpha_3$。在该组基底下，$A$ 的矩阵为 $\\begin{pmatrix}1&2&2\\\\3&1&1\\\\2&1&2\\end{pmatrix}$，行列式为 $-5$。相似保持行列式，故 $|2A^*|=2^3|A|^2=200$。不必恢复原矩阵。",
+      "solution": "总作用减去前两列，得 $A\\alpha_3=2\\alpha_1+\\alpha_2+2\\alpha_3$。令 $P=(\\alpha_1,\\alpha_2,\\alpha_3)$，由线性无关知 $P$ 可逆，故 $P^{-1}AP=\\begin{pmatrix}1&2&2\\\\3&1&1\\\\2&1&2\\end{pmatrix}$，其行列式为 $1-8+2=-5$。相似保持行列式，$|2A^*|=2^3|A|^2=200$。不必恢复原矩阵。",
       "model_key": "总作用减已知列补齐坐标矩阵",
       "source_kind": "source_rephrased",
       "source_key": "26数学模拟卷/contents/liyongle/six/juan6/main.tex#15",
       "source_label": "2026 李永乐6套第6卷第15题",
-      "source_note": "自写题意，保留数学条件与选项；固定原卷核读，独立推导，未核对官方答案。",
+      "source_note": "原题给出三个三维线性无关列向量，并非 A 自身的列向量；已按固定原卷澄清，数学条件不变。独立推导，未核对官方答案。",
       "source_checked": true,
       "verification": "independent_derivation"
     },
@@ -144,7 +144,7 @@
         "$1$"
       ],
       "answer": "A",
-      "solution": "利用 $Y_3+Y_4=-(Y_1+Y_2)$，且样本可交换，记 $v=\\operatorname{Var}(Y_i)$，$c=\\operatorname{Cov}(Y_i,Y_j)$（$i\\ne j$）。由 $\\operatorname{Var}(\\overline X)=1$ 和 $\\operatorname{Cov}(X_i,\\overline X)=1$ 得 $v=4-1=3$；由残差总和为零得 $v+3c=0$，故 $c=-1$。所求协方差 $=(2-1)(1+1)c=-2$。不展开四组样本均值。",
+      "solution": "样本独立同分布，$\\operatorname{Var}(\\overline X)=1$ 且 $\\operatorname{Cov}(X_i,\\overline X)=1$，所以各残差方差 $v=\\operatorname{Var}(Y_i)=3$。由可交换性，不同残差的协方差同为 $c$；利用 $\\sum_iY_i=0$ 得 $v+3c=0$，即 $c=-1$。再用 $Y_3+Y_4=-(Y_1+Y_2)$，所求为 $-\\operatorname{Cov}(2Y_1-Y_2,Y_1+Y_2)=-(v+c)=-2$。无需逐项展开样本均值。",
       "model_key": "残差总和为零消去交叉协方差",
       "source_kind": "source_rephrased",
       "source_key": "26数学模拟卷/contents/tangjiafeng/eight/juan5/main.tex#10",
@@ -169,7 +169,7 @@
     },
     {
       "id": "V08-09",
-      "stem": "设 $\\omega=f(u,v)$ 具有二阶连续偏导数，$u=x-cy,\\ v=x+cy$，其中 $c\\ne0$ 为常数。求 $\\omega_{xx}-c^{-2}\\omega_{yy}$。",
+      "stem": "设 $\\omega=f(u,v)$ 具有二阶连续偏导数，$u=x-cy,\\ v=x+cy$，其中 $c\\ne0$ 为常数。下列哪个表达式恒等于 $\\omega_{xx}-c^{-2}\\omega_{yy}$？",
       "choices": [
         "$4f_{uu}$",
         "$4f_{uv}$",
@@ -202,7 +202,7 @@
     },
     {
       "id": "V08-11",
-      "stem": "设 $A=\\begin{pmatrix}1&0&1\\\\-1&1&2\\\\1&0&3\\end{pmatrix}$，矩阵 $B$ 满足 $A^*B=B+A^{-1}$。求 $(B^{-1}+E)^{-1}$。",
+      "stem": "设 $A=\\begin{pmatrix}1&0&1\\\\-1&1&2\\\\1&0&3\\end{pmatrix}$，矩阵 $B$ 满足 $A^*B=B+A^{-1}$，其中 $A^*$ 为 $A$ 的伴随矩阵，$E$ 为单位矩阵。求 $(B^{-1}+E)^{-1}$。",
       "choices": [],
       "answer": "$\\begin{pmatrix}0&0&-1\\\\-1&1/2&-3/2\\\\-1&0&-2\\end{pmatrix}$",
       "solution": "$|A|=2$。左乘 $A$，由 $AA^*=2E$ 得 $(2E-A)B=E$，故方阵 $B$ 可逆且 $B^{-1}=2E-A$。只需求 $(3E-A)^{-1}$。其中 $3E-A=\\begin{pmatrix}2&0&-1\\\\1&2&-2\\\\-1&0&0\\end{pmatrix}$，行列式为 $-2$，逆矩阵如答案（直接相乘为 $E$）。免求 $A^*,A^{-1},B$。",
@@ -218,33 +218,8 @@
   "under_target_reason": "",
   "reviewer": "W09",
   "draft_blob_sha": "874c81469ecf2ffc5685962b9f7ebd8c07d39457",
-  "review_status": "partial",
-  "checked_ids": [],
-  "prechecked_ids": [
-    "V08-E",
-    "V08-01",
-    "V08-02"
-  ],
-  "changes": [],
-  "review_note": "本次run_now交由启动会话执行。已按固定版本原题复算以下题目；checked_ids限此前其他任务独立编写的题，prechecked_ids为启动会话早期起草的题的复算，仅作预检，不冒充另一任务独立复核。其余题尚未完成独立复核；后续指定复核者继续核查未在checked_ids中的所有题、修订项和选题重复。未核官方答案。",
-  "review_checks": [
-    {
-      "id": "V08-E",
-      "check": "(A-E)(B-E)=E，逆序乘积也为E；A=(A-E)B给等秩；B=(A-E)^(-1)A及其对称表达给共同特征向量集合。",
-      "kind": "precheck"
-    },
-    {
-      "id": "V08-01",
-      "check": "x=1得实根y=1，F_y=4、F_x=0、F_xx=-2，所以y'=0、y''=1/2。",
-      "kind": "precheck"
-    },
-    {
-      "id": "V08-02",
-      "check": "配平方给上界4+e²/4，在x=2kπ、y=-e/2达成；每个固定x关于y严格凹，无局部极小。原题极值个数歧义已按极值点明确改编。",
-      "kind": "precheck"
-    }
-  ],
-  "pending_ids": [
+  "review_status": "pass",
+  "checked_ids": [
     "V08-E",
     "V08-01",
     "V08-02",
@@ -257,5 +232,92 @@
     "V08-09",
     "V08-10",
     "V08-11"
-  ]
+  ],
+  "prechecked_ids": [],
+  "changes": [
+    {
+      "id": "V08-02",
+      "description": "明确自然定义域为 R²；保留作者将极值个数改为极值点个数的改编。"
+    },
+    {
+      "id": "V08-04",
+      "description": "回读固定原卷第15题，纠正将三个三维线性无关列向量误写成 A 自身列向量的题意；明确 P 可逆并写出相似关系，答案200不变。"
+    },
+    {
+      "id": "V08-07",
+      "description": "使解答与残差总和消元动作一致，直接计算 -(v+c)，答案A不变。"
+    },
+    {
+      "id": "V08-09",
+      "description": "明确选择的是对任意满足条件的 f 成立的恒等式，而非某个点上偶然相等的数值。"
+    },
+    {
+      "id": "V08-11",
+      "description": "补明伴随矩阵和单位矩阵的符号含义。"
+    }
+  ],
+  "review_note": "W09 指定独立复核：本轮逐题重新读取固定原卷 33952c95cfc5cd725ddfddd06c62acb89fde4978，复算1例11练，含原先3道启动会话预检题；检查必要条件、选择项唯一性或填空确定性、来源和省算动作。修正V08-04题意等五处表述/推导，无答案变更。模块内题源及模型键均不重复；与本轮读取的其余九份复核稿无相同source_key。未核官方答案、未实测速度。",
+  "review_checks": [
+    {
+      "id": "V08-E",
+      "check": "原卷第7题条件及四项匹配。配得 (A-E)(B-E)=E，方阵互逆给逆序乘积，A=(A-E)B 给等秩。若 Av=λv，则 λ≠1 且 Bv=λ/(λ-1)v；交换 A、B 反向亦成立。4项均真，A唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-01",
+      "check": "原卷第2题及选项匹配。x=1 的方程为2(y-1)(y²+1)=0，实根唯一 y=1。F_y=4≠0保证局部隐函数，F_x=0，二阶链式式仅余 F_xx+F_y y''=0，F_xx=-2。答案1/2，A唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-02",
+      "check": "原卷第3题极值个数措辞含混，已明确改编为极值点个数。f=4+e^(2cos x)/4-(y+e^(cos x)/2)²；x=2kπ、y=-e/2 达全局最大；任意固定x的严格凹抛物线不可能有局部极小。D唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-03",
+      "check": "原卷第6题实矩阵、维数及选项一致。两向量内积为0，和的范数平方等于各自范数平方之和；和为零 iff 两项皆零。C唯一，无需猜测核维数。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-04",
+      "check": "原卷第15题明确三个三维线性无关列向量，不是 A 的列。总坐标(5,5,5)减(1,3,2)与(2,1,1)得(2,1,2)。P可逆，坐标矩阵行列式 1-8+2=-5，伴随行列式25，乘2的三阶行列式200。确定填空。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-05",
+      "check": "原卷第2题四选项在均值为0时重合，保留有依据的填空改编。周期增量为 J+bT；T>0使 b=-J/T 唯一，且充分保证周期性。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-06",
+      "check": "原卷第9题独立同分布 N(1,1) 和选项一致。差 W~N(0,2)，E|W|=2/√π（标准正态绝对值矩），min=(X+Y-|W|)/2，Emin=1-1/√π，B唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-07",
+      "check": "原卷第10题样本4个、总体方差4、目标协方差及选项一致。Var(Y_i)=4+1-2=3；Cov(Y_i,Y_j)=0-1-1+1=-1。残差和为0，故目标=-(v+c)=-2，A唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-08",
+      "check": "原卷第14题闭交线及逆时针方向一致。参数 x=cos t,y=sin t,z=cos t+2sin t+1；dz闭积分0，其余为-2sin²t-cos²t，积分-3π。与投影格林公式吻合。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-09",
+      "check": "原卷第2题 c非零、二阶连续偏导及选项一致。D_x=D_u+D_v，D_y/c=-D_u+D_v，平方差=4D_uv，混合偏导可交换。B为唯一普遍恒等式。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-10",
+      "check": "原卷第12题积分方程及目标一致。设I，(1+π)I=2∫_0^(π/2)t sin²t dt。分部得 ∫t cos2t dt 在该区间为-1/2，故分子π²/8+1/2；分母非零，I唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V08-11",
+      "check": "原卷第15题矩阵和关系一致。det A=2，左乘 A 得 (2E-A)B=E，B可逆，B^{-1}+E=3E-A。det(3E-A)=-2；原答案矩阵与3E-A相乘逐项得E，故逆唯一。",
+      "kind": "independent_review"
+    }
+  ],
+  "pending_ids": []
 }
