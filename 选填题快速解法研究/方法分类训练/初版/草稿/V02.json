@@ -3,12 +3,12 @@
   "method_id": "V02",
   "title": "极限与边界检验",
   "author": "W02",
-  "status": "draft",
+  "status": "ready",
   "official_answer_verified": false,
   "intro": {
-    "when": "题目问全域有界、无穷远条件、参数端点或某公式是否对所有参数成立。",
-    "how": "先检查最容易区分的合法边界与增长阶；利用极限消去系数、排除不可能的增长模式。",
-    "caution": "端点不属于定义域时只能取合法单侧极限；要确认其余区间及必要条件的充分性。"
+    "when": "题目涉及全域有界、值域、参数端点、无穷远的解、分布函数的合法性或最优常数；答案常受一处极端行为约束。",
+    "how": "先找能区分候选的合法端点：① 两端看增长阶和趋向，锁定参数范围或删去发散项；② 令参数逼近端点，直接消去不需要的未知系数；③ 用归一性、右连续性、收敛边界等必要条件快速排除；④ 求最佳常数时先用边界求必要下界，再证明全域成立。",
+    "caution": "端点不在定义域时取合法单侧极限，不直接代入。单选在确定恰有一项正确且严格排除其余项后可锁定；一个特例成立不能证明一般成立。填空、全域范围或最值必须补足充分性及必要时的取等或逼近证明。"
   },
   "example": {
     "id": "V02-E",
@@ -62,7 +62,106 @@
       "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
       "source_checked": true,
       "verification": "independent_derivation"
+    },
+    {
+      "id": "V02-03",
+      "stem": "函数 $y=(1+e^x)^{1/x}$（$x\\ne0$）的值域是什么？",
+      "choices": [
+        "$(1,+\\infty)$",
+        "$(0,+\\infty)$",
+        "$(0,1)\\cup(e,+\\infty)$",
+        "$(0,1)\\cup(1,+\\infty)$"
+      ],
+      "answer": "C",
+      "solution": "取对数。$x<0$ 时 $\\ln y=\\ln(1+e^x)/x<0$，在 $x\\to-\\infty,0^-$ 时分别趋 $0,-\\infty$。$x>0$ 时 $\\ln y=1+\\ln(1+e^{-x})/x>1$，在 $x\\to0^+,+\\infty$ 时分别趋 $+\\infty,1$。两支连续，介值定理保证取遍各自区间；不必求导或反解。",
+      "model_key": "端点极限加严格界确定两支值域",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/chaoyue/juan1/main.tex#1",
+      "source_label": "2026 超越第1卷第1题",
+      "source_note": "自写题意，保留数学条件和选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V02-04",
+      "stem": "连续型随机变量 $X$ 的密度、分布函数分别为 $f,F$，不假定分布对称。令 $Y=X^2+1$。以下四项均规定 $y<1$ 时 $F_Y(y)=0$，$y\\le1$ 时密度取 $0$。记 $r=\\sqrt{y-1}$，各项所列密度对应 $y>1$，分布函数对应 $y\\ge1$。哪一项对任意这样的 $X$ 都成立？",
+      "choices": [
+        "$f_Y(y)=\\frac{f(r)+f(-r)}{2r}$，$F_Y(y)=\\frac{F(r)+F(-r)}2$",
+        "$f_Y(y)=\\frac{f(r)+f(-r)}{2r}$，$F_Y(y)=\\frac{F(r)-F(-r)}2$",
+        "$f_Y(y)=\\frac{f(r)}r$，$F_Y(y)=F(r)-F(-r)$",
+        "$f_Y(y)=\\frac{f(r)+f(-r)}{2r}$，$F_Y(y)=F(r)-F(-r)$"
+      ],
+      "answer": "D",
+      "solution": "先检查 $y\\to+\\infty$：$F(r)\\to1,F(-r)\\to0$，A、B 的分布函数都趋 $1/2$，直接排除。C 的密度积分为 $2\\int_0^\\infty f(x)\\,dx$，取 $X$ 在 $(-2,-1)$ 均匀分布即为0，故不是通式。严格验证 D：$P(Y\\le y)=P(-r\\le X\\le r)=F(r)-F(-r)$，对 $y>1$ 几乎处处求导即得所列密度。",
+      "model_key": "分布函数无穷远归一性与密度积分检验",
+      "source_kind": "adapted",
+      "source_key": "26数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex#8",
+      "source_label": "2026 汤家凤8套第6卷第8题",
+      "source_note": "将各选项相同的分段条件提到题干，明确要求一般分布通式；数学选项不变。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V02-05",
+      "stem": "使不等式 $(1+x)^{1/x+\\lambda}\\ge e$ 对所有 $0<x<1$ 成立的最小实数 $\\lambda$ 是多少？",
+      "choices": [],
+      "answer": "$\\frac12$",
+      "solution": "取对数得 $\\lambda\\ge g(x)=1/\\ln(1+x)-1/x$。由 $\\ln(1+x)=x-x^2/2+O(x^3)$，知 $g(x)\\to1/2$（$x\\to0^+$），故 $\\lambda\\ge1/2$ 必要。再令 $h(x)=\\ln(1+x)-2x/(2+x)$，有 $h(0)=0$，$h'(x)=x^2/[(1+x)(2+x)^2]\\ge0$，故 $\\ln(1+x)\\ge2x/(2+x)$，即 $g(x)\\le1/2$。两步确定最小值；不必直接求 $g$ 的极值。",
+      "model_key": "边界锁定最佳常数再证明全域不等式",
+      "source_kind": "adapted",
+      "source_key": "26数学模拟卷/contents/tangjiafeng/three/juan2/main.tex#11",
+      "source_label": "2026 汤家凤3套第2卷第11题",
+      "source_note": "明确最小常数必须对整个开区间成立，原不等式不变。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V02-06",
+      "stem": "设正项数列 $\\{a_n\\}$ 单调增加。下列哪一条件能够保证 $\\{a_n\\}$ 收敛？",
+      "choices": [
+        "$(1+a_n)^{1/a_n}\\to1$",
+        "$(1+1/a_n)^{a_n}\\to e$",
+        "$a_n\\ln a_n\\to0$",
+        "$\\ln a_n/a_n\\to0$"
+      ],
+      "answer": "C",
+      "solution": "单调增加的正项数列若不收敛，必有 $a_n\\to+\\infty$。此时 $a_n\\ln a_n\\to+\\infty$，与 C 矛盾，所以 C 保证有界并收敛。A、B、D 在 $a_n=n$ 时全部成立，却有 $a_n\\to+\\infty$；均不能保证收敛。",
+      "model_key": "用单调数列唯一发散模式检验充分条件",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/zhangyu/eight/juan1/main.tex#4",
+      "source_label": "2025 张宇8套第1卷第4题",
+      "source_note": "自写题意，保留数学条件和选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V02-07",
+      "stem": "已知幂级数 $\\sum_{n=0}^{\\infty}a_nx^n$ 在 $x=-1$ 处条件收敛。求级数 $\\sum_{n=0}^{\\infty}\\frac{a_n}{(1+n^2)2^n}(x-1)^n$ 的收敛域。",
+      "choices": [],
+      "answer": "$[-1,3]$",
+      "solution": "原级数在 $-1$ 条件收敛，故收敛半径恰为1（小于1则发散，大于1则绝对收敛）。由于 $(1+n^2)^{1/n}\\to1$，根值公式给新半径2，中心为1。原级数收敛还给出 $a_n\\to0$，故 $|a_n|\\le M$。新端点 $x=-1,3$ 的通项绝对值均为 $|a_n|/(1+n^2)\\le M/(1+n^2)$，两端绝对收敛。",
+      "model_key": "由条件收敛端点锁定半径并迁移端点判定",
+      "source_kind": "source_rephrased",
+      "source_key": "24数学模拟卷/contents/hegongdagongchuangjuan/juan2/main.tex#14",
+      "source_label": "2024 合工大共创第2卷第14题",
+      "source_note": "自写题意，保留数学条件和选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V02-08",
+      "stem": "总体 $X$ 取0和1的概率分别为 $1-p,p$，$p\\in[1/3,2/3]$。仅观察一个样本值 $x_1\\in\\{0,1\\}$，求 $p$ 的最大似然估计值，用 $x_1$ 表示。",
+      "choices": [],
+      "answer": "$\\widehat p=(1+x_1)/3$",
+      "solution": "似然为 $L(p)=p^{x_1}(1-p)^{1-x_1}$。当 $x_1=0$ 时，$L=1-p$ 严格递减，在左端 $1/3$ 取最大值；当 $x_1=1$ 时，$L=p$ 严格递增，在右端 $2/3$ 取最大值。合写即所求。无需令对数似然导数为0；无约束估计值0或1均不合法。",
+      "model_key": "闭参数区间的边界极大似然",
+      "source_kind": "source_rephrased",
+      "source_key": "24数学模拟卷/contents/24hegongdachaoyuejuan/juan4/main.tex#16",
+      "source_label": "2024 合工大超越第4卷第16题",
+      "source_note": "自写题意，保留数学条件和选项；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
     }
   ],
-  "under_target_reason": "本次立即执行先保存实际核算的例题与首批练习；未达到目标题量，下一轮只续写尚缺练习。"
+  "under_target_reason": ""
 }
