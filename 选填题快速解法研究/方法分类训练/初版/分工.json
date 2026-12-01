@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "workflow": "v1_three_rounds",
+  "input_snapshot": "45ec0426e5476f47c2b389c6f62a3d2820065f87",
+  "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
+  "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
+  "original_question_count": 3504,
+  "raw_primary_counts": {
+    "S01": 8,
+    "S02": 9,
+    "S03": 137,
+    "S04": 416,
+    "S05": 45,
+    "S06": 239,
+    "S07": 87,
+    "S08": 123,
+    "S09": 296,
+    "S10": 622,
+    "S11": 228,
+    "S12": 506
+  },
+  "original_candidate_counts": {
+    "core": 2637,
+    "supplement": 79,
+    "routine": 573,
+    "unresolved": 215
+  },
+  "coordinator": "W01",
+  "assignments": [
+    {
+      "method_id": "V01",
+      "title": "特殊值与反例",
+      "author": "W01",
+      "reviewer": "W02",
+      "raw_tags": [
+        "S01",
+        "S03"
+      ],
+      "target_exercises": [
+        12,
+        16
+      ],
+      "focus": "参数取值、简单函数或数列、低阶矩阵、特殊分布；同时利用已复核首组试练，补上非反例的特殊化选择题。"
+    },
+    {
+      "method_id": "V02",
+      "title": "极限与边界检验",
+      "author": "W02",
+      "reviewer": "W03",
+      "raw_tags": [
+        "S02"
+      ],
+      "target_exercises": [
+        6,
+        10
+      ],
+      "focus": "参数趋端点、无穷远、临界数量级检验候选；可从 S04/S07/S09/S12 补选真实边界路线，不把普通求极限充数。"
+    },
+    {
+      "method_id": "V03",
+      "title": "逆向代入与选项排除",
+      "author": "W03",
+      "reviewer": "W04",
+      "raw_tags": [
+        "S05"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "选项代回、验初值、验关键分量、候选范围；可从 S04/S10 补选更短的逆验路线。"
+    },
+    {
+      "method_id": "V04",
+      "title": "必要条件与不变量",
+      "author": "W04",
+      "reviewer": "W05",
+      "raw_tags": [
+        "S04"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "秩、核、维数、迹、谱、概率可行域；只提取足够的信息，不求完整对象；区分排除和充分证明。"
+    },
+    {
+      "method_id": "V05",
+      "title": "对称性与配对",
+      "author": "W05",
+      "reviewer": "W06",
+      "raw_tags": [
+        "S06"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "反射、交换、奇偶消项、中心矩、概率对称；优先跨学科可迁移动作。"
+    },
+    {
+      "method_id": "V06",
+      "title": "单调、图像与估计放缩",
+      "author": "W06",
+      "reviewer": "W07",
+      "raw_tags": [
+        "S07",
+        "S08"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "利用交点、割线、切线、上下界、单调核，得到足以区分答案的区间或符号。"
+    },
+    {
+      "method_id": "V07",
+      "title": "主阶与定向展开",
+      "author": "W07",
+      "reviewer": "W08",
+      "raw_tags": [
+        "S09"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "锁阶、保留有效项、局部主部、指定系数；避免机械展开与普通套公式。"
+    },
+    {
+      "method_id": "V08",
+      "title": "整体配凑与消元",
+      "author": "W08",
+      "reviewer": "W09",
+      "raw_tags": [
+        "S10"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "直接围绕待求组合、配平方或乘积、合并微分算子、消掉中间未知量。"
+    },
+    {
+      "method_id": "V09",
+      "title": "换元、换序与降维",
+      "author": "W09",
+      "reviewer": "W10",
+      "raw_tags": [
+        "S11"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "改变坐标、积分或求和次序，避免难积分或多余变量；常规换元不单列。"
+    },
+    {
+      "method_id": "V10",
+      "title": "等价模型识别",
+      "author": "W10",
+      "reviewer": "W01",
+      "raw_tags": [
+        "S12"
+      ],
+      "target_exercises": [
+        10,
+        12
+      ],
+      "focus": "识别投影、残差、方差、标准分布、优化结构；只取明显缩短路径的模型。"
+    }
+  ]
+}

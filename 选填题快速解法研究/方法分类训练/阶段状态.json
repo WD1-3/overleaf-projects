@@ -1,10 +1,14 @@
 {
   "schema_version": 1,
-  "stage": "extract",
+  "stage": "v1_build_review",
   "coordinator": "W01",
   "source_ref": "33952c95cfc5cd725ddfddd06c62acb89fde4978",
   "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
   "baseline_owner": "current_session",
   "completed": false,
-  "note": "开始第一轮抽取。候选目录尚未定稿；只有当前阶段的数据通过检查才能推进。"
+  "note": "原3504题抽取完成；用户要求优先初版。十任务可各自开始编写和交叉复核，不再以全量重分类、旧脚本或W01全库归并为门槛。初版以实际通过模块发布。",
+  "workflow": "v1_three_rounds",
+  "plan": "初版/执行计划.md",
+  "assignment": "初版/分工.json",
+  "input_snapshot": "45ec0426e5476f47c2b389c6f62a3d2820065f87"
 }
