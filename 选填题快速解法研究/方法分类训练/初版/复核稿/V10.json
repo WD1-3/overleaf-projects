@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "method_id": "V10",
+  "title": "等价模型识别",
+  "author": "W10",
+  "status": "reviewed",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "当矩阵、积分、随机变量或最值的外形陌生，而内部结构恰好对应一个熟悉对象时，先识别对象再计算。重点看外积与正交列、已知基上的作用、平方误差、计数、分布函数混合、密度核与标准统计量。",
+    "how": "先圈出待求量；把原式改写为等价模型（例如正交投影、受限谱极值、示性变量之和、混合分布或标准正态核）；核对模型的条件；直接读性质或只计算模型所需的少量参数。能确定答案就停止，不必还原原矩阵、完整密度或完整方程组。",
+    "caution": "只凭相似外形不能套结论。注意单位长度、正交性、联合正态而非仅边缘正态、独立性、矩存在、正方差及自由度。单选中合法特例只能排除被它否定的全称选项，剩唯一项时才依单选约定作答；特例成立不是一般证明，填空必须由确定性等价推导给出。"
+  },
+  "example": {
+    "id": "V10-E",
+    "stem": "设实矩阵 $A$ 为 $3\\times2$，$A^TA=E$，$\\alpha\\ne0$ 为三维列向量，$\\beta=AA^T\\alpha$。判断：① $A$ 的列正交；② $Ax=\\beta$ 无解；③ $A^T\\alpha=A^T\\beta$；④ $\\beta$ 与 $\\alpha-\\beta$ 正交。",
+    "choices": [
+      "①③",
+      "②④",
+      "①②③",
+      "①③④"
+    ],
+    "answer": "D",
+    "solution": "令 $P=AA^T$，则 $P^2=P=P^T$，是列空间的正交投影。①由 $A^TA=E$ 得；②错，取 $x=A^T\\alpha$ 即可；③由 $A^TAA^T=A^T$；④由 $P(I-P)=0$。",
+    "model_key": "正交列识别投影矩阵",
+    "source_kind": "source_rephrased",
+    "source_key": "27数学模拟卷/contents/zhangyu/eight/juan2/main.tex#5",
+    "source_label": "2027 张宇8套第2卷第5题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V10-01",
+      "stem": "相互独立的 $X_k$ 均服从 $U(0,1)$。求 $(\\prod_{k=1}^nX_k)^{1/n}$ 的依概率极限。",
+      "choices": [
+        "$e^{-1/2}$",
+        "$e^{-1}$",
+        "$e^{1/2}$",
+        "$e$"
+      ],
+      "answer": "B",
+      "solution": "先取对数，原量的对数为 $n^{-1}\\sum_{k=1}^n\\ln X_k$，是独立同分布样本均值。$E\\ln X_k=\\int_0^1\\ln x\\,dx=-1$，由大数定律及指数函数连续性，原量依概率趋于 $e^{-1}$。",
+      "model_key": "几何平均转样本算术平均调用大数定律",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan4/main.tex#8",
+      "source_label": "2027 张宇8套第4卷第8题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-02",
+      "stem": "设 $X,Y$ 独立且同服从参数 $\\lambda>0$ 的指数分布，$F$ 为 $X$ 的分布函数。哪一个随机变量与 $F(X)$ 同分布？",
+      "choices": [
+        "$\\frac{2X}{X+Y}$",
+        "$\\frac XY$",
+        "$\\frac{X+Y}{2X}$",
+        "$\\frac Y{X+Y}$"
+      ],
+      "answer": "D",
+      "solution": "连续且严格递增的指数分布函数给 $F(X)\\sim U(0,1)$。先看支持集：A 可能大于1，B 正半轴无界，C 大于1/2，只有D支持 $(0,1)$。核验 $0<t<1$ 时，$$P\\left(\\frac{Y}{X+Y}\\le t\\right)=\\int_0^\\infty[1-e^{-\\lambda tx/(1-t)}]\\lambda e^{-\\lambda x}dx=t.$$",
+      "model_key": "概率积分变换识别均匀分布再筛候选",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan2/main.tex#10",
+      "source_label": "2027 张宇8套第2卷第10题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-03",
+      "stem": "设 $\\xi$ 为 $n$ 维非零实列向量，$A=I-\\xi\\xi^T$。下列五项中正确的有几项？① $A$ 实对称；② $A^2=I$ 当且仅当 $\\xi^T\\xi=2$；③ $A$ 正交当且仅当 $\\xi^T\\xi=2$；④ $A^2=A$ 当且仅当 $\\xi^T\\xi=1$；⑤ $A$ 正定当且仅当 $0<\\xi^T\\xi<1$。",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "D",
+      "solution": "令 $s=\\xi^T\\xi>0$。沿 $\\xi$ 方向，$A\\xi=(1-s)\\xi$；在 $\\xi^\\perp$ 上 $Av=v$。所以谱为 $1-s$ 及其余方向的 $1$。①显然成立；②③均等价于 $(1-s)^2=1$，即 $s=2$；④等价于 $(1-s)^2=1-s$，即 $s=1$；⑤等价于 $1-s>0$。五项全对，无需求特征行列式。",
+      "model_key": "秩一扰动分解为一个方向和正交补",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/zhangtiande/juan1/main.tex#5",
+      "source_label": "2026 张天德5套第1卷第5题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-04",
+      "stem": "三阶矩阵 $A$ 与三维列向量 $x$ 满足 $x,Ax,A^2x$ 线性无关，且 $A^3x+2A^2x-3Ax=0$。求 $|A+I|$。",
+      "choices": [
+        "$-1$",
+        "$-2$",
+        "$-3$",
+        "$-4$"
+      ],
+      "answer": "D",
+      "solution": "取基 $P=(x,Ax,A^2x)$，三列的作用分别是 $Ax,A^2x,3Ax-2A^2x$，故 $P^{-1}AP=\\begin{pmatrix}0&0&0\\\\1&0&3\\\\0&1&-2\\end{pmatrix}$。直接在此基中计算 $|A+I|=1[1(-1)-3]=-4$，不用反求原矩阵。",
+      "model_key": "循环基读算子矩阵",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/zhangtiande/juan2/main.tex#5",
+      "source_label": "2026 张天德5套第2卷第5题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-05",
+      "stem": "可微函数 $f(x,y)$ 在 $(0,0)$ 处的最小方向导数为 $a$，其中 $a\\ne0,-1$。实数 $b,c$ 满足 $b^2+c^2$ 为固定正常数。求 $\\nabla f(0,0)$ 与 $(b,c)$ 的内积最大值。",
+      "choices": [
+        "$a\\sqrt{b^2+c^2}$",
+        "$-a\\sqrt{b^2+c^2}$",
+        "$\\sqrt{|a|(b^2+c^2)}$",
+        "$-\\sqrt{|a|(b^2+c^2)}$"
+      ],
+      "answer": "B",
+      "solution": "记 $g=\\nabla f(0,0)$，单位方向 $u$ 的导数为 $g\\cdot u$。柯西不等式且取 $u=-g/\\|g\\|$ 达等号，故 $a=-\\|g\\|<0$。固定 $(b,c)$ 的长度，再取与 $g$ 同向即得最大值 $\\|g\\|\\sqrt{b^2+c^2}=-a\\sqrt{b^2+c^2}$。不需求梯度的两个分量。",
+      "model_key": "方向导数极值识别向量长度与内积最值",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/zhangyu/eight/juan2/main.tex#2",
+      "source_label": "2026 张宇8套第2卷第2题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-06",
+      "stem": "设 $A$ 为三阶实对称矩阵，特征值 $\\lambda_1>\\lambda_2>\\lambda_3$ 对应非零特征向量 $\\xi_1,\\xi_2,\\xi_3$。若三维实列向量 $x$ 满足 $x^Tx=1$、$x^T\\xi_1=0$，求 $x^TAx$ 的最大值。",
+      "choices": [
+        "$\\lambda_1$",
+        "$\\lambda_2$",
+        "$\\lambda_1+\\lambda_2$",
+        "$\\lambda_2+\\lambda_3$"
+      ],
+      "answer": "B",
+      "solution": "将三个特征向量单位化，得到正交基 $u_i$。约束迫使 $x=c_2u_2+c_3u_3$，且 $c_2^2+c_3^2=1$。所求为 $\\lambda_2c_2^2+\\lambda_3c_3^2\\le\\lambda_2$；取 $x=u_2$ 达到。把限制条件转成删去特征方向，不必拉格朗日求驻点。",
+      "model_key": "正交约束下的谱极值",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan2/main.tex#7",
+      "source_label": "2027 张宇8套第2卷第7题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-07",
+      "stem": "随机变量 $X_1$ 的分布函数、概率密度分别为 $F_1,f_1$，且 $E(X_1)=1$。若 $X$ 的分布函数为 $F(x)=0.4F_1(x)+0.6F_1(2x+1)$，求 $E(X)$。",
+      "choices": [
+        "0.6",
+        "0.5",
+        "0.4",
+        "1"
+      ],
+      "answer": "C",
+      "solution": "$F_1(2x+1)$ 是 $(X_1-1)/2$ 的分布函数。把 $F$ 识别为两种分布按概率 $0.4,0.6$ 组成的混合分布（不是两随机变量的加权和）。全期望给 $E(X)=0.4E(X_1)+0.6(E(X_1)-1)/2=0.4$，不用求密度。",
+      "model_key": "CDF凸组合识别混合分布",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/zhangtiande/juan1/main.tex#9",
+      "source_label": "2026 张天德5套第1卷第9题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-08",
+      "stem": "二维随机变量 $(X,Y)$ 服从正态分布，均值均为 $0$，方差分别为 $1,4$，相关系数为 $1/2$。若 $Z=aX+Y$ 与 $Y$ 独立，求 $a$。",
+      "choices": [
+        "2",
+        "$-2$",
+        "4",
+        "$-4$"
+      ],
+      "answer": "D",
+      "solution": "$(Z,Y)$ 仍联合正态，独立等价于协方差为零。$\\operatorname{Cov}(X,Y)=(1/2)\\cdot1\\cdot2=1$，故 $\\operatorname{Cov}(Z,Y)=a+4=0$，即 $a=-4$。若仅有两个正态边缘，不能这样证明独立。",
+      "model_key": "联合正态下独立与零协方差等价",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/zhangtiande/juan2/main.tex#9",
+      "source_label": "2026 张天德5套第2卷第9题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-09",
+      "stem": "10个球中有3个红球、7个白球，不放回随机抽取3个球。记抽到的白球数为 $X$，求 $E(X)$。",
+      "choices": [
+        "$\\frac7{10}$",
+        "$\\frac{21}{10}$",
+        "$\\frac75$",
+        "$\\frac{21}5$"
+      ],
+      "answer": "B",
+      "solution": "用 $I_j$ 表示第 $j$ 次抽到白球的示性变量，$X=I_1+I_2+I_3$。等概率随机排列意味着每个位置为白球的概率均为 $7/10$。期望线性性不要求独立，故 $E(X)=3(7/10)=21/10$。无需列超几何分布。",
+      "model_key": "计数转示性变量和",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/zhangyu/eight/juan2/main.tex#8",
+      "source_label": "2026 张宇8套第2卷第8题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-10",
+      "stem": "设随机变量 $X$ 的密度为 $f(x)=a e^{x(2-x)/2}$，$-\\infty<x<+\\infty$。求 $E(X^2e^X)$。",
+      "choices": [
+        "$5e^{1/2}$",
+        "$3e^{1/2}$",
+        "$5e^{3/2}$",
+        "$3e^{3/2}$"
+      ],
+      "answer": "C",
+      "solution": "配方得 $f(x)=ae^{1/2}e^{-(x-1)^2/2}$，由归一化知 $X\\sim N(1,1)$。记 $\\phi$ 为标准正态密度，$e^x\\phi(x-1)=e^{3/2}\\phi(x-2)$。因此 $E(X^2e^X)=e^{3/2}E(W^2)$，其中 $W\\sim N(2,1)$；二阶矩为 $1+2^2=5$，故得 $5e^{3/2}$。无需直接做加权高斯积分。",
+      "model_key": "指数加权正态核配方平移",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/chaoyue/juan5/main.tex#8",
+      "source_label": "2026 合工大超越第5卷第8题",
+      "source_note": "自写题意，数学条件和选项不变；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V10-12",
+      "stem": "$X_1,\\ldots,X_5$ 是来自 $N(0,\\sigma^2)$（$\\sigma>0$）的简单随机样本。若 $a>0$ 且 $\\frac{a(X_1+X_2)}{\\sqrt{X_3^2+X_4^2+X_5^2}}$ 服从自由度为3的标准 $t$ 分布，求 $a$。",
+      "choices": [],
+      "answer": "$\\sqrt{3/2}$",
+      "solution": "令 $Z=(X_1+X_2)/(\\sqrt2\\sigma)\\sim N(0,1)$，$U=(X_3^2+X_4^2+X_5^2)/\\sigma^2\\sim\\chi^2(3)$，二者由样本独立性而独立。原统计量为 $a\\sqrt{2/3}\\,Z/\\sqrt{U/3}$。后面的比值为 $t(3)$，其方差为3（有限且非零），故尺度平方必须为1；$a>0$ 给 $a=\\sqrt{3/2}$。",
+      "model_key": "标准正态与独立卡方之比匹配t分布",
+      "source_kind": "adapted",
+      "source_key": "26数学模拟卷/contents/zhangtiande/juan2/main.tex#16",
+      "source_label": "2026 张天德5套第2卷第16题",
+      "source_note": "原题未限定 a 的符号或明确自由度；此处增加 a>0、σ>0、t(3) 条件，使填空答案唯一。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "",
+  "reviewer": "W01",
+  "draft_blob_sha": "23703c73ea14c0ac3ccb653610af360cbee364ce",
+  "review_status": "partial",
+  "checked_ids": [
+    "V10-03",
+    "V10-04",
+    "V10-05",
+    "V10-06",
+    "V10-07",
+    "V10-08",
+    "V10-09",
+    "V10-10",
+    "V10-12"
+  ],
+  "prechecked_ids": [
+    "V10-E",
+    "V10-01",
+    "V10-02"
+  ],
+  "changes": [
+    {
+      "id": "V10-11",
+      "reason": "与已通过复核的V01-01同源同题；初版不重复计题。保留该模型的另一解法为共享题说明。待定时复核者确认。",
+      "shared_question": "V01-01",
+      "alternative_solution": "把平方误差拆为均值平方与方差：$G=(EY-a-bEX)^2+D(Y)-2b\\operatorname{Cov}(X,Y)+b^2D(X)$。驻点先令均值项为零，再令 $b=\\operatorname{Cov}(X,Y)/D(X)$；两项配成平方，驻点也是唯一最小点。代入得 $D(Y)-\\operatorname{Cov}(X,Y)^2/D(X)=(1-\\rho_{XY}^2)D(Y)$。不需求完整二元偏导方程组。"
+    }
+  ],
+  "review_note": "本次run_now交由启动会话执行。已按固定版本原题复算以下题目；checked_ids限此前其他任务独立编写的题，prechecked_ids为启动会话早期起草的题的复算，仅作预检，不冒充另一任务独立复核。其余题尚未完成独立复核；后续指定复核者继续核查未在checked_ids中的所有题、修订项和选题重复。未核官方答案。",
+  "review_checks": [
+    {
+      "id": "V10-E",
+      "check": "P=AA^T为正交投影，Ax=β显有解x=A^Tα，A^Tβ=A^Tα，投影与残差正交；D。",
+      "kind": "precheck"
+    },
+    {
+      "id": "V10-01",
+      "check": "对数均值期望-1且方差有限，大数定律和连续映射得e^(-1)；B。",
+      "kind": "precheck"
+    },
+    {
+      "id": "V10-02",
+      "check": "F(X)均匀；A有超1的正概率，B无界，C>1/2；指数变量比值Y/(X+Y)的CDF为t；D。",
+      "kind": "precheck"
+    },
+    {
+      "id": "V10-03",
+      "check": "s=ξ^Tξ>0，沿ξ特征值1-s，正交补为1；五个断言均成立，包含n=1。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-04",
+      "check": "以x,Ax,A²x为基得到伴随形式，特征多项式t(t+3)(t-1)，det(A+I)=1·(-2)·2=-4。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-05",
+      "check": "最小单位方向导数a=-||g||；固定长度的内积最大值=-a√(b²+c²)，a≠0,-1排除数值巧合。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-06",
+      "check": "限制x⊥ξ₁后仅λ₂,λ₃两方向，最大λ₂并由对应单位特征向量取得。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-07",
+      "check": "混合分布的第二成分是(X₁-1)/2，均值0；混合均值0.4。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-08",
+      "check": "Cov(X,Y)=1，Cov(aX+Y,Y)=a+4；联合正态下零协方差等价独立，a=-4。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-09",
+      "check": "三个抽取位置的白球指示变量各均值7/10，线性性得21/10。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-10",
+      "check": "归一化后X~N(1,1)；指数倾斜e^xφ(x-1)=e^(3/2)φ(x-2)，二阶矩5，答案5e^(3/2)。",
+      "kind": "cross_check"
+    },
+    {
+      "id": "V10-11",
+      "check": "中心化配方得DY-Cov²/DX，与V01-01为同一题源、同一目标；保留替代解法说明，不重复计为练习。",
+      "kind": "duplicate"
+    },
+    {
+      "id": "V10-12",
+      "check": "标准正态分子与χ²(3)分母独立，比例为a√(2/3)乘t(3)，由方差3且a>0得√(3/2)。原题自由度及符号明确化已注明。",
+      "kind": "cross_check"
+    }
+  ],
+  "pending_ids": [
+    "V10-E",
+    "V10-01",
+    "V10-02"
+  ]
+}

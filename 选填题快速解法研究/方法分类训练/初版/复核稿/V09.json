@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "method_id": "V09",
+  "title": "换元、换序与降维",
+  "author": "W09",
+  "status": "reviewed",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "遇到内层难积、被积式只依赖变量组合、多个积分区间不一致，或只需要高维对象在某条路径或某组坐标中的信息时，先判断能否换变量或降维。",
+    "how": "先确定难点是积分次序、坐标选择还是多余变量。换序先画区域或列不等式；换坐标优先选被积式中的组合量并计算Jacobian；只求路径值、矩或矩阵的坐标关系时直接消去未使用的自由度。比较积分时可统一到同一区间比较权重。",
+    "caution": "变换后必须检查定义域、Jacobian绝对值、有向积分方向及换序条件。单选可用合法特例排除不恒成立的选项，但特例成立不能证明一般公式；填空须确定性推导。仅改符号而不减少计算的普通换元不单列。"
+  },
+  "example": {
+    "id": "V09-E",
+    "stem": "计算 $\\int_0^1dx\\int_0^{\\sqrt x}e^{-y^2/2}\\,dy$。",
+    "choices": [
+      "$e^{1/2}$",
+      "$e^{-1/2}$",
+      "$e^2$",
+      "$e^{-2}$"
+    ],
+    "answer": "B",
+    "solution": "内层无初等原函数。换序为 $0\\le y\\le1,\\ y^2\\le x\\le1$，故 $$\\int_0^1(1-y^2)e^{-y^2/2}\\,dy=[ye^{-y^2/2}]_0^1=e^{-1/2}.$$",
+    "model_key": "非初等积分换序后出现全导数",
+    "source_kind": "source_rephrased",
+    "source_key": "25数学模拟卷/contents/liyongle/six/juan4/main.tex#4",
+    "source_label": "2025 李永乐6套第4卷第4题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V09-01",
+      "stem": "记 $M=\\int_0^1e^x\\,dx$，$N=\\int_0^{\\pi/2}e^{\\sin x}\\,dx$，$P=\\int_0^{\\pi/4}e^{\\tan x}\\,dx$，比较三者。",
+      "choices": [
+        "$P<M<N$",
+        "$P<N<M$",
+        "$M<P<N$",
+        "$N<P<M$"
+      ],
+      "answer": "A",
+      "solution": "令 $N$ 中 $t=\\sin x$，$P$ 中 $t=\\tan x$，统一到 $[0,1]$：$N=\\int_0^1e^t/\\sqrt{1-t^2}\\,dt$，$P=\\int_0^1e^t/(1+t^2)\\,dt$。两权重分别大于、小于1（除端点），直接比较得 $P<M<N$。",
+      "model_key": "不同积分同域同变量后比较权重",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/chaoyue5p5/juan1/main.tex#4",
+      "source_label": "2025 超越5+5第1卷第4题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-02",
+      "stem": "空间曲线 $L$ 为 $x^2+y^2=2x$ 与 $2x-y-z=1$ 的交线，从 $z$ 轴正向看为逆时针。计算 $\\oint_Ly^2\\,dx+(z+1)\\,dy+x\\,dz$。",
+      "choices": [],
+      "answer": "$\\pi$",
+      "solution": "平面约束给 $z=2x-y-1,dz=2dx-dy$。投影为圆 $(x-1)^2+y^2=1$，逆时针。原式成为 $\\oint (y^2+2x)\\,dx+(x-y)\\,dy$。Green公式得 $\\iint_D(1-2y)\\,dxdy=\\pi$，其中 $D$ 为圆盘，$y$ 项因对称消失。",
+      "model_key": "利用平面约束将空间曲线积分降为平面",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/tangjiafeng/eight/juan6/main.tex#14",
+      "source_label": "2025 汤家凤8套第6卷第14题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-03",
+      "stem": "三维向量 $\\alpha_1,\\alpha_2$ 线性无关，非零向量 $\\alpha_3$ 与二者均正交。令 $A=(\\alpha_1-\\alpha_2,\\alpha_2+\\alpha_3,\\alpha_1+3\\alpha_3)$，$B=(\\alpha_1+a\\alpha_2,\\alpha_1+2\\alpha_3,\\alpha_2+\\alpha_3)$。若 $|B|=2|A|$，求 $a$。",
+      "choices": [
+        "$6$",
+        "$-6$",
+        "$0$",
+        "$4$"
+      ],
+      "answer": "B",
+      "solution": "三向量线性无关，取公共基 $P=(\\alpha_1,\\alpha_2,\\alpha_3)$。直接在基中写列坐标：$$A=P\\begin{pmatrix}1&0&1\\\\-1&1&0\\\\0&1&3\\end{pmatrix},\\quad B=P\\begin{pmatrix}1&1&0\\\\a&0&1\\\\0&2&1\\end{pmatrix}.$$ 两坐标矩阵的行列式分别为 $2,-2-a$。约去非零公共因子 $|P|$ 后有 $-2-a=4$，故 $a=-6$。无需求原向量的分量。",
+      "model_key": "公共基坐标消除未知向量分量",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/tangjiafeng/eight/juan8/main.tex#5",
+      "source_label": "2026 汤家凤8套第8卷第5题",
+      "source_note": "自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-04",
+      "stem": "函数 $f(x,y)$ 的一阶偏导连续，并满足 $f_x+f_y=xy$。设 $h(x)=e^{-2x}f(x,x)$ 且 $h(0)=2$，求 $h(x)$。",
+      "choices": [
+        "$(x^2/2+2)e^{-2x}$",
+        "$(x+2)e^{-2x}$",
+        "$(x^3/3+2)e^{-2x}$",
+        "$(x^3/3+x+2)e^{-2x}$"
+      ],
+      "answer": "C",
+      "solution": "只需要对角线上的函数值，令 $g(x)=f(x,x)$，链式法则给 $g'(x)=f_x(x,x)+f_y(x,x)=x^2$，且 $g(0)=2$。积分得到 $g(x)=2+x^3/3$，乘回 $e^{-2x}$ 即得。无需求解整个二元偏微分关系。",
+      "model_key": "限制到目标路径后变成一元导数",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/tangjiafeng/three/juan2/main.tex#3",
+      "source_label": "2026 汤家凤3套第2卷第3题",
+      "source_note": "自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-05",
+      "stem": "对 $x>0$ 定义 $S(x)=\\sum_{n=1}^{\\infty}ne^{-nx}$，求 $\\int_{\\ln 2}^{+\\infty}S(x)\\,dx$。",
+      "choices": [],
+      "answer": "$1$",
+      "solution": "各项非负，部分和单调递增，可交换积分与求和（单调收敛）。$$\\int_{\\ln2}^{\\infty}S(x)\\,dx=\\sum_{n=1}^{\\infty}\\int_{\\ln2}^{\\infty}ne^{-nx}\\,dx=\\sum_{n=1}^{\\infty}2^{-n}=1.$$ 无需先求和函数再积分。",
+      "model_key": "非负级数先逐项积分再求几何级数",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/yubingsen/juan1/main.tex#14",
+      "source_label": "2026 余丙森第1卷第14题",
+      "source_note": "自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-06",
+      "stem": "设 $f$ 在 $[0,1]$ 上连续，$u(x,y)=\\int_0^1 f(t)|xy-t|\\,dt$，其中 $0<x<1,0<y<1$。求 $u_{xx}(x,y)$。",
+      "choices": [],
+      "answer": "$2y^2f(xy)$",
+      "solution": "积分只依赖 $s=xy$。令 $G(s)=\\int_0^s f(t)(s-t)\\,dt+\\int_s^1 f(t)(t-s)\\,dt$。由变上限积分求导，$G'(s)=\\int_0^s f(t)\\,dt-\\int_s^1 f(t)\\,dt$，$G''(s)=2f(s)$。故 $u_{xx}=y^2G''(xy)=2y^2f(xy)$。把绝对值核的一次分段与两次求导都放在一元函数上。",
+      "model_key": "绝对值核只依赖乘积，先一元化",
+      "source_kind": "adapted",
+      "source_key": "26数学模拟卷/contents/yubingsen/juan2/main.tex#14",
+      "source_label": "2026 余丙森第2卷第14题",
+      "source_note": "原题给闭区间；改为内部点，避免边界处双侧偏导定义歧义，其余数学条件不变。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-07",
+      "stem": "求曲面 $z=e^{x^2-y^2}+2x^2$ 与 $z=e^{x^2-y^2}-y^2+1$ 所围封闭区域的体积。",
+      "choices": [],
+      "answer": "$\\pi/(2\\sqrt2)$",
+      "solution": "两曲面相减，公共指数项消掉，投影域为 $2x^2+y^2\\le1$，高度为 $1-2x^2-y^2$。令 $p=\\sqrt2x,q=y$，面积因子为 $1/\\sqrt2$；再取极坐标得到 $$V=\\frac{2\\pi}{\\sqrt2}\\int_0^1(1-r^2)r\\,dr=\\frac{\\pi}{2\\sqrt2}.$$ 不必分别积分复杂曲面。",
+      "model_key": "高度相减后椭圆伸缩为单位圆",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/zhangyu/eight/juan4/main.tex#14",
+      "source_label": "2025 张宇8套第4卷第14题",
+      "source_note": "自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-08",
+      "stem": "设 $f$ 连续，$a>0$，$D=\\{(x,y):x\\ge0,y\\ge0,x+y\\le a\\}$。将 $I=\\iint_D f(x+y)\\,dx\\,dy$ 写为一重积分。",
+      "choices": [
+        "$\\int_0^a x f(x)\\,dx$",
+        "$\\int_a^0 x f(x)\\,dx$",
+        "$\\int_0^a(a-x)f(x)\\,dx$",
+        "$\\int_a^0(a-x)f(x)\\,dx$"
+      ],
+      "answer": "A",
+      "solution": "令 $s=x+y,v=x$，逆变换 $x=v,y=s-v$ 的Jacobian绝对值为1。区域变为 $0\\le s\\le a,0\\le v\\le s$，于是 $$I=\\int_0^a f(s)\\int_0^s dv\\,ds=\\int_0^a sf(s)\\,ds.$$ 其余选项不具备恒等性：例如取 $f(s)=s$，四项依次为 $a^3/3,-a^3/3,a^3/6,-a^3/6$。",
+      "model_key": "和变量坐标化，以截宽替代一层积分",
+      "source_kind": "adapted",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan8/main.tex#4",
+      "source_label": "2027 张宇8套第8卷第4题",
+      "source_note": "明确要求对任意连续函数成立的积分恒等式；选项保留。解答先一般推导，再用合法特例验证其他选项并非恒等式。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-09",
+      "stem": "随机变量 $X\\sim N(0,1)$。求 $\\int_0^\\infty xP(X>x)\\,dx$。",
+      "choices": [
+        "$1/2$",
+        "$1/4$",
+        "$1/3$",
+        "$1$"
+      ],
+      "answer": "B",
+      "solution": "写 $\\phi$ 为标准正态密度。被积函数非负，可以换序：$$\\int_0^\\infty x\\int_x^\\infty\\phi(t)\\,dt\\,dx=\\int_0^\\infty\\phi(t)\\int_0^t x\\,dx\\,dt=\\frac12\\int_0^\\infty t^2\\phi(t)\\,dt=\\frac14.$$ 最后一步利用偶对称和 $E(X^2)=1$。免求正态分布函数的积分。",
+      "model_key": "尾概率换序后直接读取二阶矩",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/gongchuang/juan3/main.tex#9",
+      "source_label": "2026 共创第3卷第9题",
+      "source_note": "自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-10",
+      "stem": "随机变量 $X$ 的密度为 $e^{-x}$（$x\\ge0$），其他处为0。令 $Y=X-\\lfloor X\\rfloor$，其中 $\\lfloor x\\rfloor$ 为不超过 $x$ 的最大整数。求 $E(Y)$。",
+      "choices": [],
+      "answer": "$(e-2)/(e-1)$",
+      "solution": "每段 $[k,k+1)$ 都平移到 $[0,1)$。因此 $$E(Y)=\\sum_{k=0}^\\infty\\int_0^1 y e^{-(k+y)}\\,dy=\\frac{1}{1-e^{-1}}\\int_0^1ye^{-y}\\,dy=\\frac{e-2}{e-1}.$$ 各项非负，拆分及换序合法；利用共同区间直接提取几何级数，无需先求分布函数。",
+      "model_key": "周期折叠到单位区间后提取几何级数",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/lilei/juan3/main.tex#16",
+      "source_label": "2026 李雷第3卷第16题",
+      "source_note": "自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V09-11",
+      "stem": "计算 $\\int_0^1dy\\int_0^{\\sqrt y}x^2y\\,dx+\\int_1^{\\sqrt2}dy\\int_0^{\\sqrt{2-y^2}}x^2y\\,dx$。",
+      "choices": [],
+      "answer": "$17/105$",
+      "solution": "两块区域沿 $y=1$ 拼接。改为固定 $x$ 后整个区域为 $0\\le x\\le1,\\ x^2\\le y\\le\\sqrt{2-x^2}$。先积 $y$，平方恰消掉根式：$$I=\\frac12\\int_0^1x^2(2-x^2-x^4)\\,dx=\\frac12\\left(\\frac23-\\frac15-\\frac17\\right)=\\frac{17}{105}.$$ 原次序会产生含根式的幂函数积分。",
+      "model_key": "分块区域合并后换序消掉根式",
+      "source_kind": "source_rephrased",
+      "source_key": "26数学模拟卷/contents/chaoyue/juan2/main.tex#14",
+      "source_label": "2026 超越第2卷第14题",
+      "source_note": "自写题意，保留数学条件及选项（若有）；独立推导，未核对官方答案。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "",
+  "reviewer": "W10",
+  "draft_blob_sha": "7e0b78119ad4801cde8980d19da8e0695b601902",
+  "review_status": "partial",
+  "checked_ids": [],
+  "prechecked_ids": [
+    "V09-E",
+    "V09-01",
+    "V09-02"
+  ],
+  "changes": [],
+  "review_note": "本次run_now交由启动会话执行。已按固定版本原题复算以下题目；checked_ids限此前其他任务独立编写的题，prechecked_ids为启动会话早期起草的题的复算，仅作预检，不冒充另一任务独立复核。其余题尚未完成独立复核；后续指定复核者继续核查未在checked_ids中的所有题、修订项和选题重复。未核官方答案。",
+  "review_checks": [
+    {
+      "id": "V09-E",
+      "check": "换序后(1-y²)e^(-y²/2)是ye^(-y²/2)导数，结果e^(-1/2)。",
+      "kind": "precheck"
+    },
+    {
+      "id": "V09-01",
+      "check": "统一t∈(0,1)，权重1/(1+t²)<1<1/√(1-t²)，故P<M<N。",
+      "kind": "precheck"
+    },
+    {
+      "id": "V09-02",
+      "check": "消去z后P=y²+2x,Q=x-y；Green给1-2y；圆盘中心(1,0)半径1，积分π。",
+      "kind": "precheck"
+    }
+  ],
+  "pending_ids": [
+    "V09-E",
+    "V09-01",
+    "V09-02",
+    "V09-03",
+    "V09-04",
+    "V09-05",
+    "V09-06",
+    "V09-07",
+    "V09-08",
+    "V09-09",
+    "V09-10",
+    "V09-11"
+  ]
+}

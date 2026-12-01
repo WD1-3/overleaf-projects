@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "method_id": "V04",
+  "title": "必要条件与不变量",
+  "author": "W04",
+  "status": "reviewed",
+  "official_answer_verified": false,
+  "intro": {
+    "when": "选项在秩、核、谱、维数、参数范围或概率可行性上有差别；题设给出的信息可能已足以限制答案，不必先求整个矩阵、函数或分布。",
+    "how": "先问待求对象必须满足什么：线代优先看秩、零空间维数、迹、行列式和谱；微分方程看特征根实部；全微分看混合偏导；概率看值域、单调性和退化事件。必要条件冲突就排除，条件足够时直接锁定答案。",
+    "caution": "必要条件不自动成为充分条件。单选中，合法特例可以否定全称选项，但某个特例成立不能证明一般命题；仅当其余选项已排除且题目保证唯一答案时才能据此选择。填空须有确定性推导；涉及端点、重根或等号时单独检查。"
+  },
+  "example": {
+    "id": "V04-E",
+    "stem": "三阶实对称矩阵 $A$ 的各行和均为2，$\\operatorname{tr}A=5$，$r(A)=2$。求 $x^TAx$ 在 $x^Tx=1$ 下的最大值。",
+    "choices": [
+      "$1/5$",
+      "$1/2$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "行和给出 $A(1,1,1)^T=2(1,1,1)^T$。实对称且秩2，故另有一个零特征值。用迹补全剩余特征值 $5-2-0=3$。单位球面二次型最大值为最大特征值3。无需展开特征多项式。",
+    "model_key": "行和秩迹补全谱",
+    "source_kind": "source_rephrased",
+    "source_key": "27数学模拟卷/contents/zhangyu/eight/juan4/main.tex#6",
+    "source_label": "2027 张宇8套第4卷第6题",
+    "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+    "source_checked": true,
+    "verification": "independent_derivation"
+  },
+  "exercises": [
+    {
+      "id": "V04-01",
+      "stem": "设 $A=\\begin{pmatrix}1&0&1\\\\5&4&9\\\\2&4&6\\end{pmatrix}$。以下关于 $A$ 或 $A^T$ 零空间的结论哪项正确？",
+      "choices": [
+        "$\\ker A=\\{k(1,1,-1)^T:k\\in\\mathbb R\\}$",
+        "$\\dim\\ker A=2$",
+        "$\\ker A^T=\\{k(1,1,-1)^T+l(-1,1,0)^T:k,l\\in\\mathbb R\\}$",
+        "$\\dim\\ker A^T=2$"
+      ],
+      "answer": "A",
+      "solution": "第三列等于前两列之和，故 $(1,1,-1)^T\\in\\ker A$；前两列独立，秩为2，零空间维数1，已知向量恰好张成全核。转置秩仍为2，C、D的二维核不可能。",
+      "model_key": "直接读列关系再用秩锁定零空间",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan1/main.tex#5",
+      "source_label": "2027 张宇8套第1卷第5题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-02",
+      "stem": "设 $A=\\begin{pmatrix}2&a-6&-2\\\\a+3&1&-4\\\\4&2&-4\\end{pmatrix}$。$a=1$ 是存在不同的三阶方阵 $B,C$ 使 $AB=AC$ 的什么条件？",
+      "choices": [
+        "充分必要",
+        "充分非必要",
+        "必要非充分",
+        "既非充分又非必要"
+      ],
+      "answer": "B",
+      "solution": "$AB=AC$ 且 $B\\ne C$ 等价于 $\\ker A$ 非零：若有非零核向量，就可作为 $B-C$ 的一列。因此只查 $A$ 是否奇异。第一列加第三列得到 $(0,a-1,0)^T$，沿该列展开，$\\det A=4(a-1)(a-7)$。$a=1$ 或7均可，故充分非必要。",
+      "model_key": "矩阵消去律失效转成核与临界参数",
+      "source_kind": "source_rephrased",
+      "source_key": "27数学模拟卷/contents/zhangyu/eight/juan6/main.tex#7",
+      "source_label": "2027 张宇8套第6卷第7题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-03",
+      "stem": "设 $\\alpha_1,\\alpha_2$ 和 $\\beta_1,\\beta_2$ 都是线性无关的三维列向量组。下列必然成立的是哪项？",
+      "choices": [
+        "两组向量等价",
+        "方程组 $\\begin{pmatrix}\\alpha_1^T\\\\\\alpha_2^T\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}\\beta_1^T\\\\\\beta_2^T\\end{pmatrix}x=0$ 同解",
+        "上述两个齐次方程组必有非零公共解",
+        "存在非零向量同时可由两组向量线性表示"
+      ],
+      "answer": "D",
+      "solution": "记两组张成的空间为 $U,V$，均为二维。$\\dim(U\\cap V)=4-\\dim(U+V)\\ge 1$，D成立。取 $U=\\operatorname{span}(e_1,e_2)$、$V=\\operatorname{span}(e_2,e_3)$，二者不等，正交补分别为 $\\operatorname{span}(e_3)$ 和 $\\operatorname{span}(e_1)$，没有非零公共向量，排除A、B、C。无需构造一般方程组。",
+      "model_key": "子空间交维下界",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/chaoyue5p5/juan9/main.tex#6",
+      "source_label": "2025 超越5+5第9卷第6题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-04",
+      "stem": "设 $A,B$ 分别是 $m\\times n$、$n\\times s$ 矩阵，且 $r(A)=n$。下列必然成立的是哪项？",
+      "choices": [
+        "$AB$ 与 $B$ 的列向量组等价",
+        "$AB$ 与 $B$ 的行向量组等价",
+        "$AB$ 与 $A$ 的列向量组等价",
+        "$AB$ 与 $A$ 的行向量组等价"
+      ],
+      "answer": "B",
+      "solution": "$AB$ 的每一行都是 $B$ 的行的线性组合；$A$ 满列秩，存在左逆 $L$ 使 $LA=I_n$，故 $B=L(AB)$，反向包含也成立。A可用 $A=\\operatorname{diag}(1,2)$、$B=(1,1)^T$ 否定；同一反例否定C，D甚至可能行向量维数不同（也可令同阶 $B=0$ 否定）。不用具体计算乘积的行空间。",
+      "model_key": "满列秩左逆锁定行空间",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/lilin/six/juan1/main.tex#6",
+      "source_label": "2025 李林6套第1卷第6题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-05",
+      "stem": "实矩阵 $A=\\begin{pmatrix}2&2\\\\2&a\\end{pmatrix}$ 与 $B=\\begin{pmatrix}4&b\\\\3&1\\end{pmatrix}$ 合同，以下必然成立的是哪项？",
+      "choices": [
+        "$a>2,\\ b=3$",
+        "$a<2,\\ b=3$",
+        "$a>1,\\ b=3$",
+        "$a<1,\\ b=3$"
+      ],
+      "answer": "B",
+      "solution": "由 $B=P^TAP$ 知 $B$ 对称，故 $b=3$。又 $\\det B=-5=(\\det P)^2\\det A$，所以 $\\det A=2a-4<0$，即 $a<2$。反过来任意 $a<2$ 时，两实对称矩阵均一正一负，惯性相同，确实合同；取 $a=0$ 排除C，$a=3/2$ 排除D。无需找合同变换矩阵。",
+      "model_key": "合同保持对称性及行列式符号",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/lilin/six/juan2/main.tex#7",
+      "source_label": "2025 李林6套第2卷第7题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-06",
+      "stem": "设 $n$ 阶非零实矩阵 $A$ 满足 $A^T+A=0$，$X$ 为 $n$ 维实列向量。下列结论正确的是哪项？",
+      "choices": [
+        "$AX=X$ 有无穷多解",
+        "$AX=-X$ 有无穷多解",
+        "$AX=X$ 只有零解",
+        "$AX=-X$ 无解"
+      ],
+      "answer": "C",
+      "solution": "实标量满足 $X^TAX=(X^TAX)^T=X^TA^TX=-X^TAX$，故恒为零。若 $AX=\\pm X$，则 $0=\\pm X^TX$，只能 $X=0$。两个方程均恰有零解，选C。无需计算 $A\\pm I$ 的行列式。",
+      "model_key": "实反对称二次型恒零",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/lilin/six/juan1/main.tex#7",
+      "source_label": "2025 李林6套第1卷第7题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-07",
+      "stem": "若微分方程 $y''+ay'+y=0$ 的每个解在 $[0,+\\infty)$ 上均有界，求实参数 $a$ 的取值范围。",
+      "choices": [
+        "$(-\\infty,0)$",
+        "$(-\\infty,4]$",
+        "$[0,+\\infty)$",
+        "$(0,+\\infty)$"
+      ],
+      "answer": "C",
+      "solution": "特征根满足 $r_1+r_2=-a,\\ r_1r_2=1$。若 $a<0$，实根为正或共轭复根实部为正，存在无界实解。若 $a>0$，两根实部均负，重根 $-1$ 时 $xe^{-x}$ 也有界；若 $a=0$，根为 $\\pm i$，正弦余弦均有界。因此 $a\\ge0$。无需写出各参数下的具体通解。",
+      "model_key": "特征根和积约束模态增长",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/lilin/four/juan2/main.tex#3",
+      "source_label": "2025 李林4套第2卷第3题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-08",
+      "stem": "设 $k$ 为常数，函数 $f(x,y)$ 的全微分为 $\\mathrm df=(2xy^3+ke^y\\sin x)\\mathrm dx+(3x^2y^2+e^y\\cos x)\\mathrm dy$。求 $f$ 在点 $(\\pi/4,0)$ 处的方向导数最大值。",
+      "choices": [],
+      "answer": "$1$",
+      "solution": "设两系数为 $P,Q$。因它们光滑且为全微分的系数，$P_y=Q_x$，即 $6xy^2+ke^y\\sin x=6xy^2-e^y\\sin x$，得 $k=-1$。故 $\\nabla f(\\pi/4,0)=(-\\sqrt2/2,\\sqrt2/2)$，最大方向导数等于梯度模长1。无需先积分求 $f$。",
+      "model_key": "全微分混合偏导相等定参数",
+      "source_kind": "source_rephrased",
+      "source_key": "25数学模拟卷/contents/lilin/four/juan3/main.tex#11",
+      "source_label": "2025 李林4套第3卷第11题",
+      "source_note": "自写题意，保留数学条件与选项；答案为独立推导。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-09",
+      "stem": "下列函数中，哪一个可以是随机变量的分布函数？约定 $\\operatorname{sgn}(0)=0$。",
+      "choices": [
+        "$F(x)=(1+\\operatorname{sgn}(x))/2$",
+        "$F(x)=x/(x+e^{-x})$",
+        "$F(x)=1/(1+e^x)$",
+        "$F(x)=1/(1+e^{-x})$"
+      ],
+      "answer": "D",
+      "solution": "A在0处的值为 $1/2$，右极限为1，不右连续；B在 $x=-1$ 处为负；C严格递减。D连续递增，左右无穷远极限分别为0、1，符合分布函数的充要条件。只查性质，不必反求密度。",
+      "model_key": "分布函数合法性逐项排除",
+      "source_kind": "adapted",
+      "source_key": "25数学模拟卷/contents/chaoyue5p5/juan10/main.tex#8",
+      "source_label": "2025 超越5+5第10卷第8题",
+      "source_note": "自写题意，明确通常的符号函数零点约定，保留原数学选项。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-10",
+      "stem": "设 $A,B,C$ 为三个随机事件。以下哪一项是它们相互独立的充分条件？",
+      "choices": [
+        "$A,B,C$ 两两独立",
+        "$P(A\\cup B\\cup C)=1-P(\\overline A)P(\\overline B)P(\\overline C)$",
+        "$P(A\\cap B\\cap C)=P(A)P(B)P(C)$",
+        "$P(B\\setminus A)=1$"
+      ],
+      "answer": "D",
+      "solution": "D迫使 $P(B)=1,P(A)=0$，故所有包含 $A$ 的交集概率均为0，而 $P(B\\cap C)=P(C)$，相互独立的四个等式全满足。A反例：两次独立公平抛币的两次正面事件及同面事件，两两独立但三重交集概率 $1/4\\ne1/8$。B反例：8个等可能点，取 $A=B=\\{1,2,3,4\\},C=\\{1,5,6,7\\}$，并集概率 $7/8$，右边也为 $7/8$，但 $A,B$ 不独立。C取 $C=\\varnothing$、$A=B$ 且 $0<P(A)<1$ 即可否定。",
+      "model_key": "极端概率强制退化事件",
+      "source_kind": "adapted",
+      "source_key": "24数学模拟卷/contents/liyongle/guoxianjijiu/juan1/main.tex#8",
+      "source_label": "2024 李永乐过线急救第1卷第8题",
+      "source_note": "原卷A项误写 Lambda，按题设三个事件改为 A；集合运算记号规范化，保留其余选项。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    },
+    {
+      "id": "V04-11",
+      "stem": "设 $f$ 为一元连续可导函数，曲面由 $z=x+f(y-z)$ 给出。无论 $f$ 如何选取，下列哪条直线的方向均平行于该曲面每一点处的切平面？",
+      "choices": [
+        "$x=y=-z$",
+        "$x=y=z$",
+        "$x/(-1)=y/2=z/1$",
+        "$x/1=y/1=z/2$"
+      ],
+      "answer": "B",
+      "solution": "令 $G=z-x-f(y-z)$，法向量 $\\nabla G=(-1,-f',1+f')$ 恒非零，与 $(1,1,1)$ 内积恒为0。其余方向对应内积分别为 $-2-2f'$、$2-f'$、$1+f'$，均不恒为0（取 $f=0$ 即排除）。不必把 $z$ 解成显函数，也不必求切平面方程。",
+      "model_key": "切向量与隐式曲面梯度正交",
+      "source_kind": "adapted",
+      "source_key": "25数学模拟卷/contents/lilin/four/juan4/main.tex#3",
+      "source_label": "2025 李林4套第4卷第3题",
+      "source_note": "将原题含糊的函数偏导表述明确为一元连续可导函数，并明确要求对任意 f 恒成立；选项不变。",
+      "source_checked": true,
+      "verification": "independent_derivation"
+    }
+  ],
+  "under_target_reason": "",
+  "reviewer": "W05",
+  "draft_blob_sha": "f55f63ab86b93c416cdc4846c56317dd08c5abfd",
+  "review_status": "partial",
+  "checked_ids": [],
+  "prechecked_ids": [
+    "V04-E",
+    "V04-01",
+    "V04-02"
+  ],
+  "changes": [],
+  "review_note": "本次run_now交由启动会话执行。已按固定版本原题复算以下题目；checked_ids限此前其他任务独立编写的题，prechecked_ids为启动会话早期起草的题的复算，仅作预检，不冒充另一任务独立复核。其余题尚未完成独立复核；后续指定复核者继续核查未在checked_ids中的所有题、修订项和选题重复。未核官方答案。",
+  "review_checks": [
+    {
+      "id": "V04-E",
+      "check": "谱为0、2、3，正交对角化后单位球最大值3。",
+      "kind": "precheck"
+    },
+    {
+      "id": "V04-01",
+      "check": "第三列为前两列之和，前两列独立，核维数1且转置核维数1，A唯一。",
+      "kind": "precheck"
+    },
+    {
+      "id": "V04-02",
+      "check": "存在非零 B-C 等价于非零核；第一列加第三列得(0,a-1,0)，展开 det A=4(a-1)(a-7)，故a=1充分非必要。",
+      "kind": "precheck"
+    }
+  ],
+  "pending_ids": [
+    "V04-E",
+    "V04-01",
+    "V04-02",
+    "V04-03",
+    "V04-04",
+    "V04-05",
+    "V04-06",
+    "V04-07",
+    "V04-08",
+    "V04-09",
+    "V04-10",
+    "V04-11"
+  ]
+}
