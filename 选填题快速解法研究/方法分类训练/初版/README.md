@@ -1,21 +1,16 @@
 # 考研数学一快速解法与分类训练 · 初版正式交付
 
-本册为初版正式正文，共10个方法、10道代表例题、112道分类练习。9个专题通过指定交叉复核，1个专题由交付会话完成数学复算；全部保留题均有推导。原始主标签计数仅作选题背景，不表示全部可用频率；未核对官方答案，未实测提速。
+**PDF 已通过排版验收，正文及源码正式冻结。** 10 个方法、10 道代表例题、112 道分类练习；41 页 A4。9 个专题通过指定交叉复核，1 个专题由交付会话完成数学复算。未核对官方答案，未实测提速；原始主标签计数不代表全部可用频率。
 
-- [完整正文（Markdown）](初版.md)：方法目录、10个代表例题、112道练习、独立答案、来源索引。
-- [下载完整 LaTeX 源码 ZIP](math-one-shortcut-v1-latex.zip)：可直接上传到 Overleaf。
-- [完整固定 XeLaTeX 工程](LaTeX/)：主文件 main.tex，使用 XeLaTeX；不需要重新设计模板。
-- [终稿数学及结构验收记录](验收报告.md)
-- [终稿数据](终稿内容.json)
+- [下载正式 PDF（Actions 构建产物 ZIP）](https://github.com/WD1-3/overleaf-projects/actions/runs/46578180229/artifacts/15452949496)：含实际 PDF、原始 build-report.json、41 张页面 PNG。需要有仓库访问权限，保留至 2026-12-15 04:49 UTC；W01会话亦提供直接PDF。
+- [下载最终 LaTeX 完整源码 ZIP](math-one-shortcut-v1-latex.zip)：已同步通过构建的9个文件，可上传 Overleaf，选择 XeLaTeX、main.tex。
+- [完整正文（Markdown）](初版.md) · [固定 XeLaTeX 工程](LaTeX/)
+- [数学及结构验收](验收报告.md) · [逐页排版验收](排版验收.md) · [终稿数据](终稿内容.json)
 
-正文及固定源码已交付。PDF必须实际编译及视觉验收后另标 pdf_verified，当前不冒称已生成PDF。原始作者稿和任务复核稿保留用于追溯，不再增题、重新统计或设置新审核轮次。
+## 最终编译验收（2026-12-01）
 
-## 最终编译结论（2026-12-01）
+[专用 CI](https://github.com/WD1-3/overleaf-projects/actions/runs/46578180229)，输入 `e2649a2f843f278320c97f83ea53b29f86f794b7`。实际运行原 prepare.py 和 build.py --repeat 2；双次各41页，缺字0，超宽>1pt为0，文本及渲染一致，源文件未变。W08对同一产物完成41/41页逐页视觉检查；W01实际下载并核对原始构建报告和PDF SHA256。
 
-**正文与固定工程交付完成，PDF未生成。** 最终独立运行使用 GitHub 连接器读到固定 ZIP（blob `bddf23b78f372206cf8fa5c874c078d04e67d4d7`，160863 字节，9 个文件）。编译容器存在 XeLaTeX（TeX Live 2025/dev）及 pdftoppm，但 `git ls-remote` 无法解析 github.com，`curl` 无法解析 raw.githubusercontent.com；独立下载工具也未能取得 ZIP，故未将完整工程传入编译容器。没有执行原 `build.py`、双次 XeLaTeX 工程构建或逐页视觉检查，不发布假 PDF。
+PDF SHA256：`a5d975fedf33423b54cf208d7395d6ef6787811daa978bbb8d9a3432b753416a`（483295 字节）。源码ZIP blob：`73d8744a9711131047c402af07ab3c8ef9a890a8`（165544 字节），直接从通过构建的工程文件重新打包，不使用旧ZIP。PDF不另存仓库二进制；CI产物有期限，长期以仓库源码及正文为准。
 
-保留现有 [正文](初版.md) 与 [完整源码 ZIP](math-one-shortcut-v1-latex.zip)，可将 ZIP 导入 Overleaf，选择 XeLaTeX 与主文件 `main.tex`。阶段保持 `content_ready=true`、`pdf_verified=false`、`completed=false`；最终编译结论已记录，W01不再自动重试。数学正文和原模板均未修改。
-
-## 最新排版收尾
-
-[排版收尾调度](排版收尾调度.md)。GitHub Actions 已真实编译40页，两次结果稳定且无缺字；3处超宽尚需修复，本次已按日志修正总览表与来源索引。最终PDF以专用CI通过及实际视觉验收为准，旧源码ZIP待最终同步更新。
+第5、6、34、35页仍有均衡分页的留白，保留正常分区，不为压页改变模板、字号或数学内容。已消除孤立末项及短答框单独占整页等问题。正文、题量、固定模板不变。阶段状态为 content_ready=true、pdf_verified=true、completed=true。W08无需再次检查；本轮排版收尾结束，不再触发构建或研究。
