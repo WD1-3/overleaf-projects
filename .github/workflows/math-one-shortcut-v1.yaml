@@ -27,9 +27,10 @@ jobs:
       - name: Install XeLaTeX and fixed template dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-lang-chinese texlive-fonts-extra texlive-latex-extra texlive-bibtex-extra texlive-science poppler-utils
+          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-lang-chinese texlive-fonts-extra texlive-latex-extra texlive-bibtex-extra texlive-science texlive-plain-generic poppler-utils
           python -m pip install pymupdf pillow
           xelatex --version
+          kpsewhich binhex.tex
       - name: Prepare and verify the original skill templates
         shell: bash
         run: |
