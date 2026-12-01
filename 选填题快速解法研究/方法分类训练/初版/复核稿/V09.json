@@ -40,7 +40,7 @@
         "$N<P<M$"
       ],
       "answer": "A",
-      "solution": "令 $N$ 中 $t=\\sin x$，$P$ 中 $t=\\tan x$，统一到 $[0,1]$：$N=\\int_0^1e^t/\\sqrt{1-t^2}\\,dt$，$P=\\int_0^1e^t/(1+t^2)\\,dt$。两权重分别大于、小于1（除端点），直接比较得 $P<M<N$。",
+      "solution": "令 $N$ 中 $t=\\sin x$，$P$ 中 $t=\\tan x$，统一到 $[0,1]$：$N=\\int_0^1e^t/\\sqrt{1-t^2}\\,dt$，$P=\\int_0^1e^t/(1+t^2)\\,dt$。前者在 $t=1$ 的反常积分收敛；在 $0<t<1$ 上，$1/(1+t^2)<1<1/\\sqrt{1-t^2}$。乘正函数 $e^t$ 后积分，严格得 $P<M<N$。",
       "model_key": "不同积分同域同变量后比较权重",
       "source_kind": "source_rephrased",
       "source_key": "25数学模拟卷/contents/chaoyue5p5/juan1/main.tex#4",
@@ -65,7 +65,7 @@
     },
     {
       "id": "V09-03",
-      "stem": "三维向量 $\\alpha_1,\\alpha_2$ 线性无关，非零向量 $\\alpha_3$ 与二者均正交。令 $A=(\\alpha_1-\\alpha_2,\\alpha_2+\\alpha_3,\\alpha_1+3\\alpha_3)$，$B=(\\alpha_1+a\\alpha_2,\\alpha_1+2\\alpha_3,\\alpha_2+\\alpha_3)$。若 $|B|=2|A|$，求 $a$。",
+      "stem": "三维向量 $\\alpha_1,\\alpha_2$ 线性无关，非零向量 $\\alpha_3$ 与二者均正交。令 $A=(\\alpha_1-\\alpha_2,\\alpha_2+\\alpha_3,\\alpha_1+3\\alpha_3)$，$B=(\\alpha_1+a\\alpha_2,\\alpha_1+2\\alpha_3,\\alpha_2+\\alpha_3)$。若 $\\det B=2\\det A$，求 $a$。",
       "choices": [
         "$6$",
         "$-6$",
@@ -106,7 +106,7 @@
       "stem": "对 $x>0$ 定义 $S(x)=\\sum_{n=1}^{\\infty}ne^{-nx}$，求 $\\int_{\\ln 2}^{+\\infty}S(x)\\,dx$。",
       "choices": [],
       "answer": "$1$",
-      "solution": "各项非负，部分和单调递增，可交换积分与求和（单调收敛）。$$\\int_{\\ln2}^{\\infty}S(x)\\,dx=\\sum_{n=1}^{\\infty}\\int_{\\ln2}^{\\infty}ne^{-nx}\\,dx=\\sum_{n=1}^{\\infty}2^{-n}=1.$$ 无需先求和函数再积分。",
+      "solution": "先令 $t=e^{-x}$，则 $dx=-dt/t$。因此 $$\\int_{\\ln2}^{\\infty}S(x)\\,dx=\\int_0^{1/2}\\sum_{n=1}^{\\infty}nt^{n-1}\\,dt=\\sum_{n=1}^{\\infty}2^{-n}=1.$$ 在 $0\\le t\\le1/2$ 上，各项绝对值不超过 $n2^{-(n-1)}$，其和收敛，故一致收敛，可逐项积分。无需先求和函数。",
       "model_key": "非负级数先逐项积分再求几何级数",
       "source_kind": "source_rephrased",
       "source_key": "26数学模拟卷/contents/yubingsen/juan1/main.tex#14",
@@ -145,7 +145,7 @@
     },
     {
       "id": "V09-08",
-      "stem": "设 $f$ 连续，$a>0$，$D=\\{(x,y):x\\ge0,y\\ge0,x+y\\le a\\}$。将 $I=\\iint_D f(x+y)\\,dx\\,dy$ 写为一重积分。",
+      "stem": "设 $a>0$，$D=\\{(x,y):x\\ge0,y\\ge0,x+y\\le a\\}$，$I=\\iint_D f(x+y)\\,dx\\,dy$。下列哪一式对任意在 $[0,a]$ 上连续的函数 $f$ 恒成立？",
       "choices": [
         "$\\int_0^a x f(x)\\,dx$",
         "$\\int_a^0 x f(x)\\,dx$",
@@ -213,33 +213,8 @@
   "under_target_reason": "",
   "reviewer": "W10",
   "draft_blob_sha": "7e0b78119ad4801cde8980d19da8e0695b601902",
-  "review_status": "partial",
-  "checked_ids": [],
-  "prechecked_ids": [
-    "V09-E",
-    "V09-01",
-    "V09-02"
-  ],
-  "changes": [],
-  "review_note": "本次run_now交由启动会话执行。已按固定版本原题复算以下题目；checked_ids限此前其他任务独立编写的题，prechecked_ids为启动会话早期起草的题的复算，仅作预检，不冒充另一任务独立复核。其余题尚未完成独立复核；后续指定复核者继续核查未在checked_ids中的所有题、修订项和选题重复。未核官方答案。",
-  "review_checks": [
-    {
-      "id": "V09-E",
-      "check": "换序后(1-y²)e^(-y²/2)是ye^(-y²/2)导数，结果e^(-1/2)。",
-      "kind": "precheck"
-    },
-    {
-      "id": "V09-01",
-      "check": "统一t∈(0,1)，权重1/(1+t²)<1<1/√(1-t²)，故P<M<N。",
-      "kind": "precheck"
-    },
-    {
-      "id": "V09-02",
-      "check": "消去z后P=y²+2x,Q=x-y；Green给1-2y；圆盘中心(1,0)半径1，积分π。",
-      "kind": "precheck"
-    }
-  ],
-  "pending_ids": [
+  "review_status": "pass",
+  "checked_ids": [
     "V09-E",
     "V09-01",
     "V09-02",
@@ -252,5 +227,88 @@
     "V09-09",
     "V09-10",
     "V09-11"
-  ]
+  ],
+  "prechecked_ids": [],
+  "changes": [
+    {
+      "id": "V09-01",
+      "change": "补充正弦换元后端点为收敛的反常积分，严格比较在开区间进行。"
+    },
+    {
+      "id": "V09-03",
+      "change": "将原行列式竖线明确为 det，避免误读为绝对值。"
+    },
+    {
+      "id": "V09-05",
+      "change": "逐项积分改为先变换到紧区间并用一致收敛说明合法性，保留换序省算动作。"
+    },
+    {
+      "id": "V09-08",
+      "change": "题干明确要求对任意连续 f 恒成立，与改编来源说明一致，排除个别函数导致多选项数值相同的歧义。"
+    }
+  ],
+  "review_note": "W10 本轮独立回读固定原卷12题并逐题复算，核对全部条件、选项、来源及训练动作；此前3题预检已重新独立确认，不直接计作通过。保留1例11练，10道题意重述、2道注明改编。4处修订见changes；12个来源键无模块内重复，与本轮读取的其他9份复核稿也无同源重复。V09-E与V09-11分别训练非初等核变全导数与拼接区域消根式，V09-02与V08-08的关键动作分别为平面约束降维与全微分消元，保留不同训练价值。未核对官方答案，未实测提速；不涉及PDF验收。",
+  "review_checks": [
+    {
+      "id": "V09-E",
+      "check": "原卷第4题条件选项一致。连续函数在紧域可换序，截宽1-y²；导数(ye^(-y²/2))'=(1-y²)e^(-y²/2)，值e^(-1/2)，四项不同，B唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-01",
+      "check": "原卷第4题一致。统一变量后P权重1/(1+t²)、M权重1、N权重1/√(1-t²)，开区间严格不等，N端点可积，A唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-02",
+      "check": "原卷第14题一致。投影圆周按逆时针参数 x=1+cos t,y=sin t,z=2x-y-1；∮2x dx=∮(-y)dy=0，∮y²dx=-∫sin³t dt=0，∮xdy=∫cos²t dt=π。与Green推导一致。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-03",
+      "check": "原卷第5题一致。α3非零且垂直于α1、α2的张成空间，公共基可逆。列坐标行列式A为3-1=2，B为-2-a，故-2-a=4，a=-6，B唯一。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-04",
+      "check": "原卷第3题一致。g=e^(2x)h=f(x,x)，链式法则g'=x²，g(0)=2，唯一解g=2+x³/3，C；其余三个导数分别x、1、x²+1，不符合全域条件。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-05",
+      "check": "原卷第14题一致。t=e^-x后各项为nt^(n-1)，在[0,1/2]上一致收敛，逐项积分得几何级数1。另以S=e^-x/(1-e^-x)²直接积分也为1。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-06",
+      "check": "原卷第14题闭区间，保留注明的内部点改编；0<xy<1。G'(s)=2∫₀ˢf-∫₀¹f，连续性给G''=2f(s)，复合线性内变量两次求x偏导得2y²f(xy)。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-07",
+      "check": "原卷第14题一致。上下曲面差1-2x²-y²在椭圆内非负；椭圆面积π/√2，伸缩后高度1-r²，径向积分∫₀¹(1-r²)r dr=1/4，体积π/(2√2)。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-08",
+      "check": "原卷第4题连续f与选项一致；用固定x时先令s=x+y，积分为∫₀ᵃdx∫ₓᵃf(s)ds，换序得∫₀ᵃsf(s)ds。对任意连续f的恒等式A；取f(s)=s，四项各为a³/3,-a³/3,a³/6,-a³/6，严格区分。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-09",
+      "check": "原卷第9题一致。有限R上积分分部得 R²P(X>R)/2+∫₀ᴿx²φ(x)dx/2；R²尾项趋0（例如正态尾界），半轴二阶矩1/2，值1/4，B唯一。正文非负换序合法。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-10",
+      "check": "原卷第16题一致。对0≤y<1，小数部分密度为Σe^-(k+y)=e^-y/(1-e^-1)，归一化成立；∫₀¹ye^-y dy=1-2/e，期望(e-2)/(e-1)，确定。",
+      "kind": "independent_review"
+    },
+    {
+      "id": "V09-11",
+      "check": "原卷第14题一致。两域拼接0≤x≤1且x²≤y≤√(2-x²)；内积分得x²(2-x²-x⁴)/2；积分(2/3-1/5-1/7)/2=17/105。",
+      "kind": "independent_review"
+    }
+  ],
+  "pending_ids": []
 }
