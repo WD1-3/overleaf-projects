@@ -6,7 +6,7 @@
   "research_ref": "e8b377ded9db3ed24f381278a9077f8b935d9ae8",
   "baseline_owner": "current_session",
   "completed": false,
-  "note": "初版正文、数学核验记录、固定LaTeX工程与完整ZIP已交付。2026-12-01最终独立编译尝试因容器无法取得工程文件而结束；未执行双次XeLaTeX或逐页视觉验收，不发布PDF，不再自动重试或重启研究。",
+  "note": "原数学正文及固定模板冻结。GitHub CI 已完成双次编译，因3处溢出未通过；本次修复实际排版问题并直接触发下一次构建，W01/W08仅收尾。旧源码ZIP是修复前版本，最终编译后同步更新。",
   "workflow": "v1_three_rounds",
   "plan": "初版/执行计划.md",
   "assignment": "初版/分工.json",
@@ -29,7 +29,7 @@
   "final_source_zip": "初版/math-one-shortcut-v1-latex.zip",
   "final_source_zip_blob": "bddf23b78f372206cf8fa5c874c078d04e67d4d7",
   "final_compile": {
-    "status": "blocked_final",
+    "status": "ci_fixing_layout",
     "date": "2026-12-01",
     "input_commit": "9f7b95979ca0874008b2d74a7d9a6df8c59de99d",
     "source_zip_blob": "bddf23b78f372206cf8fa5c874c078d04e67d4d7",
@@ -47,7 +47,14 @@
     "xelatex_project_runs": 0,
     "visual_review": false,
     "pdf_created": false,
-    "auto_retry": false,
-    "report": "初版/README.md"
+    "auto_retry": true,
+    "report": "初版/README.md",
+    "previous_run_id": 46562175561,
+    "previous_run_url": "https://github.com/WD1-3/overleaf-projects/actions/runs/46562175561",
+    "previous_compiled_pages": 40,
+    "previous_identical_text_and_renders": true,
+    "previous_missing_glyphs": 0,
+    "previous_overflows_above_1pt": 3,
+    "execution_plan": "初版/排版收尾调度.md"
   }
 }
